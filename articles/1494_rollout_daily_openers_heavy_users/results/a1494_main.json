@@ -1,0 +1,75 @@
+{
+ "setting": {
+  "users": 200000,
+  "chosen": 2000,
+  "opens_per_day_mean": 1.5,
+  "crash_per10k": 20,
+  "days": 7,
+  "past_days_for_weight": 28,
+  "reps_base": 2000,
+  "reps_check": 1000
+ },
+ "base": {
+  "all": {
+   "heavy_pct_mean": 19.98,
+   "launch_per_user_mean": 10.49,
+   "user_rate_pct_mean": 2.252,
+   "user_rate_pct_p10": 1.816,
+   "user_rate_pct_p90": 2.719,
+   "user_rate_over_target": 1.0,
+   "per10k_mean": 20.008,
+   "per10k_over_target": 1.0
+  },
+  "openers": {
+   "heavy_pct_mean": 32.1,
+   "launch_per_user_mean": 14.683,
+   "user_rate_pct_mean": 2.916,
+   "user_rate_pct_p10": 2.434,
+   "user_rate_pct_p90": 3.413,
+   "user_rate_over_target": 1.295,
+   "per10k_mean": 19.979,
+   "per10k_over_target": 0.999
+  },
+  "weighted": {
+   "heavy_pct_mean": 19.22,
+   "launch_per_user_mean": 10.217,
+   "user_rate_pct_mean": 2.183,
+   "user_rate_pct_p10": 1.773,
+   "user_rate_pct_p90": 2.604,
+   "user_rate_over_target": 0.969,
+   "per10k_mean": 19.992,
+   "per10k_over_target": 1.0
+  }
+ },
+ "target": {
+  "target_heavy_pct": 20.0,
+  "target_launch_per_user": 10.496,
+  "target_user_rate_pct": 2.252,
+  "target_per10k": 20.0
+ },
+ "openers_share_pct": 60.09,
+ "grid_openers_user_rate_over_target_range": [
+  1.054,
+  1.573
+ ],
+ "grid_openers_per10k_over_target_range_kindA": [
+  0.996,
+  1.002
+ ],
+ "grid_weighted_user_rate_over_target_range": [
+  0.945,
+  0.996
+ ],
+ "grid_openers_per10k_over_target_range_kindB": [
+  1.042,
+  1.066
+ ],
+ "grid_openers_per10k_over_target_range_kindC": [
+  0.846,
+  0.956
+ ],
+ "grid_openers_heavy_pct_range": [
+  25.57,
+  50.53
+ ]
+}

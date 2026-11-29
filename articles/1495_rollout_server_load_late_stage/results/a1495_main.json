@@ -1,0 +1,125 @@
+{
+ "setting": {
+  "users": 40000,
+  "launch_per_user_day": 6,
+  "requests_old": 10,
+  "k_base": 2.0,
+  "rho0_base": 0.7,
+  "crash_per_timeout": 0.02,
+  "base_crash_per10k": 5,
+  "line_per10k": 7.5,
+  "stages": [
+   [
+    0.01,
+    3
+   ],
+   [
+    0.1,
+    3
+   ],
+   [
+    0.5,
+    3
+   ],
+   [
+    1.0,
+    3
+   ]
+  ],
+  "sweep_days": 40,
+  "peak_minute_launch_mean": 768.81,
+  "capacity_requests_per_min_base": 10982.9
+ },
+ "stages_base": [
+  {
+   "stage_pct": 1.0,
+   "launch_new": 6432,
+   "crash_new": 2,
+   "new_per10k": 3.109,
+   "launch_old": 647248,
+   "crash_old": 339,
+   "old_per10k": 5.238,
+   "ratio_new_over_old": 0.594,
+   "over_minutes_per_day": 0.0,
+   "over_line": false
+  },
+  {
+   "stage_pct": 10.0,
+   "launch_new": 65049,
+   "crash_new": 43,
+   "new_per10k": 6.61,
+   "launch_old": 585851,
+   "crash_old": 294,
+   "old_per10k": 5.018,
+   "ratio_new_over_old": 1.317,
+   "over_minutes_per_day": 0.0,
+   "over_line": false
+  },
+  {
+   "stage_pct": 50.0,
+   "launch_new": 360427,
+   "crash_new": 725,
+   "new_per10k": 20.115,
+   "launch_old": 361304,
+   "crash_old": 481,
+   "old_per10k": 13.313,
+   "ratio_new_over_old": 1.511,
+   "over_minutes_per_day": 20.33,
+   "over_line": true
+  },
+  {
+   "stage_pct": 100.0,
+   "launch_new": 702006,
+   "crash_new": 11421,
+   "new_per10k": 162.691,
+   "launch_old": 0,
+   "crash_old": 0,
+   "old_per10k": NaN,
+   "ratio_new_over_old": NaN,
+   "over_minutes_per_day": 82.0,
+   "over_line": true
+  }
+ ],
+ "base_sweep_new_per10k": {
+  "1": 4.72,
+  "2": 4.304,
+  "5": 5.251,
+  "10": 5.071,
+  "20": 5.14,
+  "30": 6.719,
+  "40": 12.158,
+  "50": 23.323,
+  "60": 41.406,
+  "70": 66.593,
+  "80": 96.319,
+  "90": 131.61,
+  "100": 168.566
+ },
+ "base_sweep_load_added_per10k_expected": {
+  "1": 0.0,
+  "2": 0.0,
+  "5": 0.0,
+  "10": 0.0,
+  "20": 0.019,
+  "30": 1.523,
+  "40": 7.177,
+  "50": 18.676,
+  "60": 36.048,
+  "70": 61.435,
+  "80": 91.46,
+  "90": 126.65,
+  "100": 163.532
+ },
+ "base_first_share_pct": 40.0,
+ "first_share_range_pct": [
+  10.0,
+  90.0
+ ],
+ "first_share_never_count": 2,
+ "first_minus_formula_pt_range": [
+  -15.7,
+  0.0
+ ],
+ "share_1_10_max_load_added_per10k_over_grid": 7.521,
+ "share_1_max_load_added_per10k_over_grid": 0.005
+}

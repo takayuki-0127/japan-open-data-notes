@@ -1,0 +1,124 @@
+{
+ "setup": {
+  "users": 100000,
+  "share_new": 0.1,
+  "days": 14,
+  "device_share": [
+   0.3,
+   0.25,
+   0.18,
+   0.12,
+   0.1,
+   0.05
+  ],
+  "device_old_rate_per10k": [
+   3,
+   4,
+   5,
+   7,
+   10,
+   15
+  ],
+  "launch_mean": 5.0,
+  "launch_sd": 0.8,
+  "r": 1.5,
+  "p_rb": 0.3,
+  "sigma": 1.0,
+  "reps": 100
+ },
+ "base": {
+  "assigned": {
+   "new_per10k": 7.98,
+   "old_per10k": 5.38,
+   "ratio_mean": 1.483,
+   "ratio_p5": 1.382,
+   "ratio_p95": 1.595
+  },
+  "per_launch": {
+   "new_per10k": 7.84,
+   "old_per10k": 5.4,
+   "ratio_mean": 1.452,
+   "ratio_p5": 1.343,
+   "ratio_p95": 1.571
+  },
+  "rollers_to_old": {
+   "new_per10k": 5.3,
+   "old_per10k": 5.68,
+   "ratio_mean": 0.934,
+   "ratio_p5": 0.855,
+   "ratio_p95": 1.025
+  },
+  "drop_rollers": {
+   "new_per10k": 5.3,
+   "old_per10k": 5.38,
+   "ratio_mean": 0.985,
+   "ratio_p5": 0.902,
+   "ratio_p95": 1.081
+  },
+  "true_new": 8.07,
+  "true_old": 5.39,
+  "share_rolled": 1.62,
+  "share_new_crashes_from_rolled": 33.47,
+  "share_new_launches_rolled_users": 1.59,
+  "share_rolled_top10pct_frail": 6.78,
+  "share_rolled_rest": 1.05
+ },
+ "no_rollback_check": {
+  "assigned": 1.493,
+  "per_launch": 1.493,
+  "rollers_to_old": 1.493,
+  "drop_rollers": 1.493
+ },
+ "random_rollback_check": {
+  "assigned": 1.467,
+  "per_launch": 1.478,
+  "rollers_to_old": 1.476,
+  "drop_rollers": 1.479,
+  "share_rolled": 5.47,
+  "share_new_crashes_from_rolled": 2.92,
+  "rollback_per_day": 0.004,
+  "max_minus_min_ratio": 0.012
+ },
+ "grid_range": {
+  "ratio_assigned": [
+   0.987,
+   1.977
+  ],
+  "ratio_per_launch": [
+   0.964,
+   1.991
+  ],
+  "ratio_rollers_to_old": [
+   0.348,
+   1.739
+  ],
+  "ratio_drop_rollers": [
+   0.371,
+   1.779
+  ],
+  "r1_ratio_assigned": [
+   0.987,
+   1.029
+  ],
+  "r1_ratio_per_launch": [
+   0.964,
+   1.017
+  ],
+  "r1_ratio_rollers_to_old": [
+   0.348,
+   0.887
+  ],
+  "r2_ratio_assigned": [
+   1.931,
+   1.977
+  ],
+  "r2_ratio_rollers_to_old": [
+   0.618,
+   1.739
+  ],
+  "share_rolled_pct": [
+   0.36,
+   4.28
+  ]
+ }
+}

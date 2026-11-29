@@ -1,0 +1,74 @@
+{
+ "setup": {
+  "users": 200000,
+  "stage_share": 0.01,
+  "days": 2,
+  "launch_mean_per_day": 4.0,
+  "device_share": [
+   0.3,
+   0.25,
+   0.18,
+   0.12,
+   0.1,
+   0.05
+  ],
+  "device_old_rate_per10k": [
+   3,
+   4,
+   5,
+   7,
+   10,
+   15
+  ],
+  "old_rate_per10k": 5.39,
+  "user_spread": 1.0,
+  "line": 1.5,
+  "reps": 10000
+ },
+ "base": {
+  "mean_crashes_same_rate": 8.6,
+  "mean_crashes_2x": 17.21,
+  "share_runs_0_to_4_crashes_same_rate_pct": 6.57,
+  "stop_same_rate_pct": 8.03,
+  "pass_same_rate_pct": 91.97,
+  "stop_2x_pct": 83.75,
+  "pass_2x_pct": 16.25,
+  "ratio_same_rate_p5_p95": [
+   0.47,
+   1.605
+  ],
+  "ratio_2x_p5_p95": [
+   1.227,
+   2.846
+  ]
+ },
+ "no_spread": {
+  "stop_same_rate_pct": 7.92,
+  "pass_2x_pct": 14.51,
+  "mean_crashes_same_rate": 8.65,
+  "need_crashes_share_pct": {
+   "12": 3.51,
+   "13": 51.64,
+   "14": 42.12,
+   "15": 2.72,
+   "16": 0.01
+  }
+ },
+ "formula_no_spread": {
+  "expected_crashes_same_rate": 8.62,
+  "line_count": 12.94,
+  "stop_if_more_than": 12,
+  "stop_same_rate_pct": 9.86,
+  "pass_2x_pct": 12.3
+ },
+ "grid_range": {
+  "stop_same_rate_line15": [
+   0.0,
+   9.7
+  ],
+  "pass_2x_line15": [
+   0.0,
+   15.2
+  ]
+ }
+}
