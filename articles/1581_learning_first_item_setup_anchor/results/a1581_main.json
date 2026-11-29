@@ -1,0 +1,118 @@
+{
+ "setup": {
+  "first_item_true_min": 60.0,
+  "true_rate": 0.8,
+  "noise_sd": 0.15,
+  "records_used": 10,
+  "setup_min_base": 30.0,
+  "target_item": 100,
+  "order_items": 100,
+  "work_min_per_day": 360.0,
+  "reps": 10000,
+  "seed": 1581
+ },
+ "true_100th_min": 13.6237,
+ "true_order_days": 5.4418,
+ "base_setup30": {
+  "A 1個目の記録×決まった率（8割）": {
+   "ratio100_median": 1.4991,
+   "ratio100_p10": 1.3262,
+   "ratio100_p90": 1.7105,
+   "pred100_median_min": 20.4238,
+   "true100_min": 13.6237,
+   "rate_median": 0.8,
+   "rate_p10": 0.8,
+   "rate_p90": 0.8,
+   "days_median": 8.158,
+   "true_days": 5.4418,
+   "days_diff_median": 2.7162,
+   "within10pct_100th_pct": 0.02
+  },
+  "B 1個目を起点に、最初の10個で率を当てる": {
+   "ratio100_median": 0.5412,
+   "ratio100_p10": 0.4151,
+   "ratio100_p90": 0.6935,
+   "pred100_median_min": 7.3726,
+   "true100_min": 13.6237,
+   "rate_median": 0.6865,
+   "rate_p10": 0.6489,
+   "rate_p90": 0.7232,
+   "days_median": 4.0832,
+   "true_days": 5.4418,
+   "days_diff_median": -1.3586,
+   "within10pct_100th_pct": 0.53
+  },
+  "C 最初の10個に直線を当てる（起点を決めない）": {
+   "ratio100_median": 0.7028,
+   "ratio100_p10": 0.5479,
+   "ratio100_p90": 0.8975,
+   "pred100_median_min": 9.5744,
+   "true100_min": 13.6237,
+   "rate_median": 0.7325,
+   "rate_p10": 0.6949,
+   "rate_p90": 0.771,
+   "days_median": 4.5762,
+   "true_days": 5.4418,
+   "days_diff_median": -0.8657,
+   "within10pct_100th_pct": 8.74
+  },
+  "D 1個目を除いた2〜10個目に直線を当てる": {
+   "ratio100_median": 0.9967,
+   "ratio100_p10": 0.6845,
+   "ratio100_p90": 1.4536,
+   "pred100_median_min": 13.5788,
+   "true100_min": 13.6237,
+   "rate_median": 0.7989,
+   "rate_p10": 0.7328,
+   "rate_p90": 0.8732,
+   "days_median": 5.441,
+   "true_days": 5.4418,
+   "days_diff_median": -0.0008,
+   "within10pct_100th_pct": 26.79
+  }
+ },
+ "formula_A_ratio_if_no_noise": 1.5,
+ "sensitivity_with_setup_range": {
+  "A 1個目の記録×決まった率（8割）": {
+   "ratio100_median_min": 1.4964,
+   "ratio100_median_max": 2.0079,
+   "cases": 36
+  },
+  "B 1個目を起点に、最初の10個で率を当てる": {
+   "ratio100_median_min": 0.1654,
+   "ratio100_median_max": 0.6914,
+   "cases": 36
+  },
+  "C 最初の10個に直線を当てる（起点を決めない）": {
+   "ratio100_median_min": 0.2507,
+   "ratio100_median_max": 0.862,
+   "cases": 36
+  },
+  "D 1個目を除いた2〜10個目に直線を当てる": {
+   "ratio100_median_min": 0.9784,
+   "ratio100_median_max": 1.0156,
+   "cases": 36
+  }
+ },
+ "sensitivity_no_setup_range": {
+  "A 1個目の記録×決まった率（8割）": {
+   "ratio100_median_min": 0.9949,
+   "ratio100_median_max": 1.0031
+  },
+  "B 1個目を起点に、最初の10個で率を当てる": {
+   "ratio100_median_min": 0.9895,
+   "ratio100_median_max": 1.0067
+  },
+  "C 最初の10個に直線を当てる（起点を決めない）": {
+   "ratio100_median_min": 0.9849,
+   "ratio100_median_max": 1.0058
+  },
+  "D 1個目を除いた2〜10個目に直線を当てる": {
+   "ratio100_median_min": 0.9773,
+   "ratio100_median_max": 1.0129
+  }
+ },
+ "sensitivity_B_closer_than_A_cases": 30,
+ "sensitivity_B_below1_cases": 36,
+ "sensitivity_cases_with_setup": 36
+}
