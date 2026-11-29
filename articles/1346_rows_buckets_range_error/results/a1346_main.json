@@ -1,0 +1,709 @@
+{
+ "setup": {
+  "rows": 200000,
+  "median_g": 300,
+  "sigma": 0.8,
+  "spike_share": 0.2,
+  "spikes_g": [
+   100,
+   250,
+   500,
+   1000,
+   2000
+  ],
+  "spike_weights": [
+   0.25,
+   0.2,
+   0.25,
+   0.2,
+   0.1
+  ],
+  "clip_g": [
+   1,
+   20000
+  ],
+  "queries_per_width": 3000
+ },
+ "data": {
+  "min": 5,
+  "max": 9065,
+  "median": 306.0,
+  "distinct": 2921,
+  "share_le_1000g_pct": 92.71,
+  "width_10_first_bucket_share_pct": 87.37,
+  "width_10_bucket_width_g": 906
+ },
+ "by_buckets": [
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 5,
+   "median_off": 3.0066,
+   "p90_off": 94.045,
+   "max_off": 1242.559,
+   "share_within_1_1x_pct": 3.0,
+   "share_within_2x_pct": 24.9,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 10,
+   "median_off": 1.7794,
+   "p90_off": 53.4375,
+   "max_off": 660.802,
+   "share_within_1_1x_pct": 7.03,
+   "share_within_2x_pct": 66.27,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 20,
+   "median_off": 1.3026,
+   "p90_off": 35.8019,
+   "max_off": 361.7252,
+   "share_within_1_1x_pct": 15.07,
+   "share_within_2x_pct": 74.83,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 50,
+   "median_off": 1.2442,
+   "p90_off": 34.3643,
+   "max_off": 166.0562,
+   "share_within_1_1x_pct": 24.4,
+   "share_within_2x_pct": 76.87,
+   "n_buckets_used": 50
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 100,
+   "median_off": 1.2624,
+   "p90_off": 22.2476,
+   "max_off": 86.9244,
+   "share_within_1_1x_pct": 23.8,
+   "share_within_2x_pct": 75.67,
+   "n_buckets_used": 100
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 200,
+   "median_off": 1.0975,
+   "p90_off": 18.4515,
+   "max_off": 43.7859,
+   "share_within_1_1x_pct": 50.6,
+   "share_within_2x_pct": 76.67,
+   "n_buckets_used": 200
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 500,
+   "median_off": 1.0511,
+   "p90_off": 11.7444,
+   "max_off": 19.286,
+   "share_within_1_1x_pct": 68.9,
+   "share_within_2x_pct": 74.77,
+   "n_buckets_used": 500
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0425,
+   "p90_off": 7.246,
+   "max_off": 32.203,
+   "share_within_1_1x_pct": 74.6,
+   "share_within_2x_pct": 77.57,
+   "n_buckets_used": 1000
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 5,
+   "median_off": 1.2834,
+   "p90_off": 36.6441,
+   "max_off": 1717.4064,
+   "share_within_1_1x_pct": 16.3,
+   "share_within_2x_pct": 66.57,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 10,
+   "median_off": 1.2182,
+   "p90_off": 41.2779,
+   "max_off": 2195.1187,
+   "share_within_1_1x_pct": 36.6,
+   "share_within_2x_pct": 73.07,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 20,
+   "median_off": 1.1009,
+   "p90_off": 11.3066,
+   "max_off": 3103.1249,
+   "share_within_1_1x_pct": 49.93,
+   "share_within_2x_pct": 66.33,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 50,
+   "median_off": 1.0572,
+   "p90_off": 7.6397,
+   "max_off": 344.4274,
+   "share_within_1_1x_pct": 64.33,
+   "share_within_2x_pct": 74.93,
+   "n_buckets_used": 45
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 100,
+   "median_off": 1.0475,
+   "p90_off": 5.2223,
+   "max_off": 174.5761,
+   "share_within_1_1x_pct": 70.6,
+   "share_within_2x_pct": 77.0,
+   "n_buckets_used": 84
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 200,
+   "median_off": 1.0371,
+   "p90_off": 2.9225,
+   "max_off": 174.5761,
+   "share_within_1_1x_pct": 75.13,
+   "share_within_2x_pct": 79.43,
+   "n_buckets_used": 164
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 500,
+   "median_off": 1.0078,
+   "p90_off": 1.2499,
+   "max_off": 59.6397,
+   "share_within_1_1x_pct": 88.93,
+   "share_within_2x_pct": 90.3,
+   "n_buckets_used": 404
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0,
+   "p90_off": 1.0424,
+   "max_off": 59.6397,
+   "share_within_1_1x_pct": 93.97,
+   "share_within_2x_pct": 94.5,
+   "n_buckets_used": 646
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 5,
+   "median_off": 3.0697,
+   "p90_off": 78.7132,
+   "max_off": 1242.559,
+   "share_within_1_1x_pct": 2.9,
+   "share_within_2x_pct": 24.3,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 10,
+   "median_off": 1.8296,
+   "p90_off": 52.2191,
+   "max_off": 660.802,
+   "share_within_1_1x_pct": 6.17,
+   "share_within_2x_pct": 63.33,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 20,
+   "median_off": 1.3033,
+   "p90_off": 35.8019,
+   "max_off": 361.7252,
+   "share_within_1_1x_pct": 12.67,
+   "share_within_2x_pct": 71.3,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 50,
+   "median_off": 1.2386,
+   "p90_off": 34.3643,
+   "max_off": 166.0562,
+   "share_within_1_1x_pct": 23.63,
+   "share_within_2x_pct": 73.47,
+   "n_buckets_used": 50
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 100,
+   "median_off": 1.2723,
+   "p90_off": 22.2476,
+   "max_off": 86.9244,
+   "share_within_1_1x_pct": 25.63,
+   "share_within_2x_pct": 71.63,
+   "n_buckets_used": 100
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 200,
+   "median_off": 1.0664,
+   "p90_off": 18.4515,
+   "max_off": 43.7859,
+   "share_within_1_1x_pct": 52.97,
+   "share_within_2x_pct": 73.17,
+   "n_buckets_used": 200
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 500,
+   "median_off": 1.0175,
+   "p90_off": 11.7444,
+   "max_off": 17.7981,
+   "share_within_1_1x_pct": 68.3,
+   "share_within_2x_pct": 73.67,
+   "n_buckets_used": 500
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0106,
+   "p90_off": 7.246,
+   "max_off": 8.9481,
+   "share_within_1_1x_pct": 71.83,
+   "share_within_2x_pct": 76.77,
+   "n_buckets_used": 1000
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 5,
+   "median_off": 1.3018,
+   "p90_off": 44.1444,
+   "max_off": 1717.4064,
+   "share_within_1_1x_pct": 15.43,
+   "share_within_2x_pct": 64.07,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 10,
+   "median_off": 1.2372,
+   "p90_off": 39.7755,
+   "max_off": 2195.1187,
+   "share_within_1_1x_pct": 37.97,
+   "share_within_2x_pct": 69.57,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 20,
+   "median_off": 1.0918,
+   "p90_off": 17.2724,
+   "max_off": 3103.1249,
+   "share_within_1_1x_pct": 50.87,
+   "share_within_2x_pct": 63.97,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 50,
+   "median_off": 1.0225,
+   "p90_off": 5.3417,
+   "max_off": 344.4274,
+   "share_within_1_1x_pct": 67.87,
+   "share_within_2x_pct": 73.7,
+   "n_buckets_used": 45
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 100,
+   "median_off": 1.0123,
+   "p90_off": 5.2223,
+   "max_off": 174.5761,
+   "share_within_1_1x_pct": 72.63,
+   "share_within_2x_pct": 75.8,
+   "n_buckets_used": 84
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 200,
+   "median_off": 1.0071,
+   "p90_off": 2.9225,
+   "max_off": 174.5761,
+   "share_within_1_1x_pct": 76.3,
+   "share_within_2x_pct": 77.33,
+   "n_buckets_used": 164
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 500,
+   "median_off": 1.0013,
+   "p90_off": 2.9225,
+   "max_off": 59.6397,
+   "share_within_1_1x_pct": 87.17,
+   "share_within_2x_pct": 87.4,
+   "n_buckets_used": 404
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0,
+   "p90_off": 1.0052,
+   "max_off": 59.6397,
+   "share_within_1_1x_pct": 93.0,
+   "share_within_2x_pct": 93.17,
+   "n_buckets_used": 646
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 5,
+   "median_off": 3.1748,
+   "p90_off": 4.9751,
+   "max_off": 6.2591,
+   "share_within_1_1x_pct": 0.0,
+   "share_within_2x_pct": 24.5,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 10,
+   "median_off": 1.8488,
+   "p90_off": 2.8484,
+   "max_off": 3.4754,
+   "share_within_1_1x_pct": 8.3,
+   "share_within_2x_pct": 61.63,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 20,
+   "median_off": 1.3923,
+   "p90_off": 2.0742,
+   "max_off": 2.6356,
+   "share_within_1_1x_pct": 4.17,
+   "share_within_2x_pct": 88.1,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 50,
+   "median_off": 1.2574,
+   "p90_off": 1.7485,
+   "max_off": 2.2349,
+   "share_within_1_1x_pct": 12.93,
+   "share_within_2x_pct": 96.03,
+   "n_buckets_used": 50
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 100,
+   "median_off": 1.2202,
+   "p90_off": 1.3691,
+   "max_off": 2.7811,
+   "share_within_1_1x_pct": 28.37,
+   "share_within_2x_pct": 95.53,
+   "n_buckets_used": 100
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 200,
+   "median_off": 1.0644,
+   "p90_off": 1.5474,
+   "max_off": 2.2107,
+   "share_within_1_1x_pct": 54.73,
+   "share_within_2x_pct": 99.23,
+   "n_buckets_used": 200
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 500,
+   "median_off": 1.0036,
+   "p90_off": 1.2777,
+   "max_off": 2.0673,
+   "share_within_1_1x_pct": 59.07,
+   "share_within_2x_pct": 99.3,
+   "n_buckets_used": 500
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0015,
+   "p90_off": 1.3298,
+   "max_off": 1.8653,
+   "share_within_1_1x_pct": 71.67,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 1000
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 5,
+   "median_off": 1.2967,
+   "p90_off": 4.4789,
+   "max_off": 14.6178,
+   "share_within_1_1x_pct": 23.63,
+   "share_within_2x_pct": 81.07,
+   "n_buckets_used": 5
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 10,
+   "median_off": 1.226,
+   "p90_off": 1.9489,
+   "max_off": 11.3159,
+   "share_within_1_1x_pct": 38.57,
+   "share_within_2x_pct": 91.0,
+   "n_buckets_used": 10
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 20,
+   "median_off": 1.0153,
+   "p90_off": 1.6303,
+   "max_off": 3.7799,
+   "share_within_1_1x_pct": 59.13,
+   "share_within_2x_pct": 96.93,
+   "n_buckets_used": 20
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 50,
+   "median_off": 1.0021,
+   "p90_off": 1.4392,
+   "max_off": 1.7077,
+   "share_within_1_1x_pct": 75.83,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 45
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 100,
+   "median_off": 1.0012,
+   "p90_off": 1.4149,
+   "max_off": 1.7105,
+   "share_within_1_1x_pct": 78.23,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 84
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 200,
+   "median_off": 1.0007,
+   "p90_off": 1.335,
+   "max_off": 1.5578,
+   "share_within_1_1x_pct": 79.67,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 164
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 500,
+   "median_off": 1.0001,
+   "p90_off": 1.0011,
+   "max_off": 1.4938,
+   "share_within_1_1x_pct": 92.0,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 404
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 1000,
+   "median_off": 1.0,
+   "p90_off": 1.0003,
+   "max_off": 1.4012,
+   "share_within_1_1x_pct": 98.33,
+   "share_within_2x_pct": 100.0,
+   "n_buckets_used": 646
+  }
+ ],
+ "shrink": [
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ幅の区切り",
+   "median_off_10": 1.7794,
+   "median_off_100": 1.2624,
+   "median_off_1000": 1.0425,
+   "excess_ratio_10_to_100": 0.3367,
+   "excess_ratio_100_to_1000": 0.162,
+   "p90_off_10": 53.4375,
+   "p90_off_100": 22.2476,
+   "p90_off_1000": 7.246
+  },
+  {
+   "query_width": "狭い（行の0.1%）",
+   "kind": "同じ件数ずつの区切り",
+   "median_off_10": 1.2182,
+   "median_off_100": 1.0475,
+   "median_off_1000": 1.0,
+   "excess_ratio_10_to_100": 0.2177,
+   "excess_ratio_100_to_1000": 0.0,
+   "p90_off_10": 41.2779,
+   "p90_off_100": 5.2223,
+   "p90_off_1000": 1.0424
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ幅の区切り",
+   "median_off_10": 1.8296,
+   "median_off_100": 1.2723,
+   "median_off_1000": 1.0106,
+   "excess_ratio_10_to_100": 0.3282,
+   "excess_ratio_100_to_1000": 0.0389,
+   "p90_off_10": 52.2191,
+   "p90_off_100": 22.2476,
+   "p90_off_1000": 7.246
+  },
+  {
+   "query_width": "中くらい（行の1%）",
+   "kind": "同じ件数ずつの区切り",
+   "median_off_10": 1.2372,
+   "median_off_100": 1.0123,
+   "median_off_1000": 1.0,
+   "excess_ratio_10_to_100": 0.0519,
+   "excess_ratio_100_to_1000": 0.0,
+   "p90_off_10": 39.7755,
+   "p90_off_100": 5.2223,
+   "p90_off_1000": 1.0052
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ幅の区切り",
+   "median_off_10": 1.8488,
+   "median_off_100": 1.2202,
+   "median_off_1000": 1.0015,
+   "excess_ratio_10_to_100": 0.2594,
+   "excess_ratio_100_to_1000": 0.0068,
+   "p90_off_10": 2.8484,
+   "p90_off_100": 1.3691,
+   "p90_off_1000": 1.3298
+  },
+  {
+   "query_width": "広い（行の10%）",
+   "kind": "同じ件数ずつの区切り",
+   "median_off_10": 1.226,
+   "median_off_100": 1.0012,
+   "median_off_1000": 1.0,
+   "excess_ratio_10_to_100": 0.0053,
+   "excess_ratio_100_to_1000": 0.0,
+   "p90_off_10": 1.9489,
+   "p90_off_100": 1.4149,
+   "p90_off_1000": 1.0003
+  }
+ ],
+ "narrow_spike": [
+  {
+   "kind": "同じ幅の区切り",
+   "n_buckets": 10,
+   "median_off_with_spike": 53.4375,
+   "median_off_without_spike": 1.6513,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  },
+  {
+   "kind": "同じ幅の区切り",
+   "n_buckets": 100,
+   "median_off_with_spike": 22.2476,
+   "median_off_without_spike": 1.1911,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  },
+  {
+   "kind": "同じ幅の区切り",
+   "n_buckets": 1000,
+   "median_off_with_spike": 7.246,
+   "median_off_without_spike": 1.0311,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  },
+  {
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 10,
+   "median_off_with_spike": 41.2779,
+   "median_off_without_spike": 1.1182,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  },
+  {
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 100,
+   "median_off_with_spike": 5.2223,
+   "median_off_without_spike": 1.0361,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  },
+  {
+   "kind": "同じ件数ずつの区切り",
+   "n_buckets": 1000,
+   "median_off_with_spike": 1.0,
+   "median_off_without_spike": 1.0,
+   "n_with_spike": 579,
+   "n_without_spike": 2421,
+   "share_with_spike_pct": 19.3
+  }
+ ],
+ "grid_summary": {
+  "count_10_min": 1.0107,
+  "count_10_max": 3.7393,
+  "count_100_min": 1.0009,
+  "count_100_max": 1.2015,
+  "width_10_min": 1.238,
+  "width_10_max": 4.4076,
+  "width_100_min": 1.0048,
+  "width_100_max": 2.6271,
+  "n_count100_better_than_width100": 27,
+  "n_width100_worse_than_count10": 6,
+  "n_count_shrinks": 27
+ }
+}
