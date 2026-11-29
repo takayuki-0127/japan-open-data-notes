@@ -1,0 +1,194 @@
+{
+ "setting": {
+  "slots": [
+   1000,
+   10000,
+   100000
+  ],
+  "runs": [
+   1000,
+   1000,
+   1000
+  ],
+  "probe_loads": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "seed": 1556
+ },
+ "base_1000": {
+  "0.5": {
+   "slots": 1000.0,
+   "runs": 1000.0,
+   "probe_keys": 500.0,
+   "chain_keys": 993.0,
+   "chain_load": 0.993,
+   "probe_mean_probes": 1.4961,
+   "probe_worst_mean": 11.94,
+   "probe_worst_p10": 8.0,
+   "probe_worst_p90": 17.0,
+   "probe_worst_min": 5.0,
+   "probe_worst_max": 35.0,
+   "probe_p99_single": 7.0,
+   "probe_p999_single": 13.0,
+   "probe_share_over10_pct": 0.2274,
+   "chain_mean_probes": 1.4967,
+   "chain_worst_mean": 5.5,
+   "chain_worst_p10": 5.0,
+   "chain_worst_p90": 6.0,
+   "chain_worst_min": 4.0,
+   "chain_worst_max": 8.0,
+   "chain_p99_single": 4.0,
+   "chain_p999_single": 5.0,
+   "chain_share_over10_pct": 0.0,
+   "worst_ratio": 2.171,
+   "samekeys_chain_slots": 504.0,
+   "samekeys_chain_load": 0.992,
+   "samekeys_chain_mean_probes": 1.4943,
+   "samekeys_chain_worst_mean": 5.1,
+   "samekeys_worst_ratio": 2.341
+  },
+  "0.7": {
+   "slots": 1000.0,
+   "runs": 1000.0,
+   "probe_keys": 700.0,
+   "chain_keys": 2289.0,
+   "chain_load": 2.289,
+   "probe_mean_probes": 2.1442,
+   "probe_worst_mean": 31.1,
+   "probe_worst_p10": 19.0,
+   "probe_worst_p90": 47.0,
+   "probe_worst_min": 13.0,
+   "probe_worst_max": 116.0,
+   "probe_p99_single": 15.0,
+   "probe_p999_single": 33.0,
+   "probe_share_over10_pct": 2.228,
+   "chain_mean_probes": 2.1434,
+   "chain_worst_mean": 8.54,
+   "chain_worst_p10": 8.0,
+   "chain_worst_p90": 10.0,
+   "chain_worst_min": 7.0,
+   "chain_worst_max": 14.0,
+   "chain_p99_single": 6.0,
+   "chain_p999_single": 8.0,
+   "chain_share_over10_pct": 0.002,
+   "worst_ratio": 3.642,
+   "samekeys_chain_slots": 306.0,
+   "samekeys_chain_load": 2.288,
+   "samekeys_chain_mean_probes": 2.1428,
+   "samekeys_chain_worst_mean": 7.68,
+   "samekeys_worst_ratio": 4.049
+  },
+  "0.9": {
+   "slots": 1000.0,
+   "runs": 1000.0,
+   "probe_keys": 900.0,
+   "chain_keys": 8077.0,
+   "chain_load": 8.077,
+   "probe_mean_probes": 5.0382,
+   "probe_worst_mean": 149.31,
+   "probe_worst_p10": 80.0,
+   "probe_worst_p90": 234.1,
+   "probe_worst_min": 39.0,
+   "probe_worst_max": 422.0,
+   "probe_p99_single": 66.0,
+   "probe_p999_single": 170.0,
+   "probe_share_over10_pct": 9.5662,
+   "chain_mean_probes": 5.0381,
+   "chain_worst_mean": 18.72,
+   "chain_worst_p10": 17.0,
+   "chain_worst_p90": 20.0,
+   "chain_worst_min": 15.0,
+   "chain_worst_max": 26.0,
+   "chain_p99_single": 13.0,
+   "chain_p999_single": 16.0,
+   "chain_share_over10_pct": 5.5397,
+   "worst_ratio": 7.976,
+   "samekeys_chain_slots": 111.0,
+   "samekeys_chain_load": 8.108,
+   "samekeys_chain_mean_probes": 5.0492,
+   "samekeys_chain_worst_mean": 16.26,
+   "samekeys_worst_ratio": 9.183
+  }
+ },
+ "worst_ratio_range_all": [
+  2.171,
+  25.932
+ ],
+ "samekeys_worst_ratio_range_all": [
+  2.341,
+  28.55
+ ],
+ "by_size": {
+  "1000": {
+   "0.5": {
+    "probe_worst_mean": 11.94,
+    "chain_worst_mean": 5.5,
+    "worst_ratio": 2.171,
+    "probe_mean": 1.4961,
+    "chain_mean": 1.4967
+   },
+   "0.7": {
+    "probe_worst_mean": 31.1,
+    "chain_worst_mean": 8.54,
+    "worst_ratio": 3.642,
+    "probe_mean": 2.1442,
+    "chain_mean": 2.1434
+   },
+   "0.9": {
+    "probe_worst_mean": 149.31,
+    "chain_worst_mean": 18.72,
+    "worst_ratio": 7.976,
+    "probe_mean": 5.0382,
+    "chain_mean": 5.0381
+   }
+  },
+  "10000": {
+   "0.5": {
+    "probe_worst_mean": 19.5,
+    "chain_worst_mean": 6.68,
+    "worst_ratio": 2.919,
+    "probe_mean": 1.5003,
+    "chain_mean": 1.5003
+   },
+   "0.7": {
+    "probe_worst_mean": 54.87,
+    "chain_worst_mean": 10.13,
+    "worst_ratio": 5.417,
+    "probe_mean": 2.1635,
+    "chain_mean": 2.1636
+   },
+   "0.9": {
+    "probe_worst_mean": 356.66,
+    "chain_worst_mean": 22.47,
+    "worst_ratio": 15.873,
+    "probe_mean": 5.4458,
+    "chain_mean": 5.4459
+   }
+  },
+  "100000": {
+   "0.5": {
+    "probe_worst_mean": 27.86,
+    "chain_worst_mean": 7.8,
+    "worst_ratio": 3.572,
+    "probe_mean": 1.4997,
+    "chain_mean": 1.4998
+   },
+   "0.7": {
+    "probe_worst_mean": 82.62,
+    "chain_worst_mean": 11.59,
+    "worst_ratio": 7.129,
+    "probe_mean": 2.1654,
+    "chain_mean": 2.1654
+   },
+   "0.9": {
+    "probe_worst_mean": 644.67,
+    "chain_worst_mean": 24.86,
+    "worst_ratio": 25.932,
+    "probe_mean": 5.4915,
+    "chain_mean": 5.4914
+   }
+  }
+ }
+}
