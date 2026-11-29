@@ -1,0 +1,122 @@
+{
+ "base": {
+  "n_people": 400,
+  "n_courses": 8,
+  "cap": 55,
+  "n_decline": 40,
+  "reps": 200,
+  "order_wait": {
+   "moved_mean": 41.52,
+   "up_mean": 41.52,
+   "down_mean": 0.0,
+   "down_p95": 0.0,
+   "down_reps_pct": 0.0,
+   "down_levels_mean": null,
+   "down_levels_max": 0,
+   "first_after_pct": 75.62,
+   "rank_mean_after": 1.408,
+   "moves_mean": 41.52
+  },
+  "order_redo": {
+   "moved_mean": 41.52,
+   "up_mean": 41.52,
+   "down_mean": 0.0,
+   "down_p95": 0.0,
+   "down_reps_pct": 0.0,
+   "down_levels_mean": null,
+   "down_levels_max": 0,
+   "first_after_pct": 75.62,
+   "rank_mean_after": 1.408
+  },
+  "order_init": {
+   "first_before_pct": 69.63,
+   "rank_mean_before": 1.616,
+   "same_result_reps_pct": 100.0,
+   "diff_people_mean": 0.0
+  },
+  "sum_wait": {
+   "moved_mean": 22.61,
+   "up_mean": 22.61,
+   "down_mean": 0.0,
+   "down_p95": 0.0,
+   "down_reps_pct": 0.0,
+   "down_levels_mean": null,
+   "down_levels_max": 0,
+   "first_after_pct": 79.06,
+   "rank_mean_after": 1.231,
+   "moves_mean": 22.61
+  },
+  "sum_redo": {
+   "moved_mean": 31.78,
+   "up_mean": 26.62,
+   "down_mean": 5.16,
+   "down_p95": 10.0,
+   "down_reps_pct": 96.5,
+   "down_levels_mean": 1.04,
+   "down_levels_max": 2,
+   "first_after_pct": 79.33,
+   "rank_mean_after": 1.211
+  },
+  "sum_init": {
+   "first_before_pct": 73.95,
+   "rank_mean_before": 1.298,
+   "same_result_reps_pct": 0.0,
+   "diff_people_mean": 31.83
+  }
+ },
+ "example_rep1": {
+  "order": {
+   "wait_moved": 59,
+   "wait_up": 59,
+   "redo_moved": 59,
+   "redo_up": 59,
+   "redo_down": 0
+  },
+  "sum": {
+   "wait_moved": 25,
+   "wait_up": 25,
+   "redo_moved": 37,
+   "redo_up": 31,
+   "redo_down": 6
+  }
+ },
+ "grid_summary": {
+  "sum_redo_down_range": [
+   0.47,
+   9.9
+  ],
+  "sum_redo_moved_range": [
+   8.17,
+   64.9
+  ],
+  "sum_wait_moved_range": [
+   5.5,
+   59.13
+  ],
+  "sum_redo_up_minus_wait_up_range": [
+   -3.73,
+   6.5
+  ],
+  "order_redo_down_max": 0.0,
+  "wait_down_max": 0.0,
+  "order_same_result_min_pct": 100.0,
+  "order_wait_moved_range": [
+   7.27,
+   111.6
+  ],
+  "sum_redo_down_by_decline": {
+   "5": [
+    1.33,
+    6.77
+   ],
+   "10": [
+    0.5,
+    9.2
+   ],
+   "20": [
+    0.47,
+    9.9
+   ]
+  }
+ }
+}

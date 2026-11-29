@@ -1,0 +1,116 @@
+{
+ "setting": {
+  "people": 300,
+  "courses": 10,
+  "seats_total": 330,
+  "skew": 1.0,
+  "strength_range": [
+   0.5,
+   2.5
+  ],
+  "kuse": 0.0,
+  "reps": 200
+ },
+ "base": {
+  "rank": {
+   "method_ja": "①順位で集める",
+   "mean_v_per_person": 7.18,
+   "total_v": 2154.0,
+   "first_pct": 60.497,
+   "mean_rank": 1.582
+  },
+  "points": {
+   "method_ja": "②点数で集める",
+   "mean_v_per_person": 7.335,
+   "total_v": 2200.6,
+   "first_pct": 55.197,
+   "mean_rank": 1.96
+  },
+  "best": {
+   "method_ja": "③本当の行きたさで決める（上限・参考）",
+   "mean_v_per_person": 7.397,
+   "total_v": 2219.1,
+   "first_pct": 56.912,
+   "mean_rank": 1.824
+  },
+  "random": {
+   "method_ja": "④でたらめに割り当て（参考）",
+   "mean_v_per_person": 4.999,
+   "total_v": 1499.8,
+   "first_pct": 10.188,
+   "mean_rank": 5.504
+  }
+ },
+ "base_compare": {
+  "points_minus_rank_total": 46.6,
+  "points_minus_rank_total_p5": 30.3,
+  "points_minus_rank_total_p95": 61.8,
+  "points_minus_rank_per_person": 0.155,
+  "reps_points_higher_pct": 100.0,
+  "rank_share_of_gain_pct": 90.95,
+  "points_share_of_gain_pct": 97.43,
+  "rank_below_best_pct": 2.93,
+  "points_below_best_pct": 0.83,
+  "people_lower_in_rank_mean": 46.2,
+  "people_higher_in_rank_mean": 68.09,
+  "first_pct_rank_minus_points_pt": 5.3
+ },
+ "grid_summary": {
+  "points_minus_rank_total_range": [
+   -23.2,
+   155.0
+  ],
+  "rank_share_range": [
+   81.33,
+   95.59
+  ],
+  "points_share_range": [
+   87.14,
+   98.4
+  ],
+  "n_points_higher": 22,
+  "n_total": 27,
+  "by_kuse_points_minus_rank_total": {
+   "0.0": [
+    13.0,
+    155.0
+   ],
+   "0.3": [
+    8.3,
+    125.0
+   ],
+   "0.6": [
+    -23.2,
+    70.9
+   ]
+  },
+  "by_strength_points_minus_rank_total": {
+   "same": [
+    -11.0,
+    67.9
+   ],
+   "base": [
+    -13.9,
+    107.5
+   ],
+   "wide": [
+    -23.2,
+    155.0
+   ]
+  },
+  "by_kuse_points_share": {
+   "0.0": [
+    97.34,
+    98.4
+   ],
+   "0.3": [
+    93.48,
+    96.85
+   ],
+   "0.6": [
+    87.14,
+    93.97
+   ]
+  }
+ }
+}
