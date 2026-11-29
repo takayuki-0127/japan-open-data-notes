@@ -1,0 +1,637 @@
+{
+ "setting": {
+  "open_hours": "9-21",
+  "customers_per_hour": [
+   43.6,
+   72.0,
+   99.0,
+   99.1,
+   73.0,
+   49.4,
+   50.8,
+   77.7,
+   106.6,
+   106.5,
+   76.8,
+   45.6
+  ],
+  "mean_service_min": 2.5,
+  "service_cv": 1.0,
+  "target_formula_mean_wait_min": 1.0,
+  "days": 200,
+  "profiles": 600,
+  "seed": 1523,
+  "customers_per_day": 900.1
+ },
+ "required": [
+  3,
+  5,
+  6,
+  6,
+  5,
+  4,
+  4,
+  5,
+  6,
+  6,
+  5,
+  3
+ ],
+ "required_person_hours": 58,
+ "workload_person_hours": 37.5,
+ "base": {
+  "8h": {
+   "label": "8時間だけ",
+   "person_hours": 88,
+   "excess_person_hours": 30,
+   "excess_share_pct": 51.7,
+   "cover": [
+    3,
+    5,
+    6,
+    8,
+    11,
+    11,
+    11,
+    11,
+    8,
+    6,
+    5,
+    3
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 8,
+     "count": 3
+    },
+    {
+     "start": 10,
+     "length_h": 8,
+     "count": 2
+    },
+    {
+     "start": 11,
+     "length_h": 8,
+     "count": 1
+    },
+    {
+     "start": 12,
+     "length_h": 8,
+     "count": 2
+    },
+    {
+     "start": 13,
+     "length_h": 8,
+     "count": 3
+    }
+   ],
+   "hours_with_excess": 6,
+   "max_excess_in_one_hour": 7
+  },
+  "4h": {
+   "label": "4時間だけ",
+   "person_hours": 60,
+   "excess_person_hours": 2,
+   "excess_share_pct": 3.4,
+   "cover": [
+    3,
+    5,
+    6,
+    7,
+    5,
+    4,
+    4,
+    5,
+    7,
+    6,
+    5,
+    3
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 4,
+     "count": 3
+    },
+    {
+     "start": 10,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 11,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 12,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 13,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 14,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 15,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 16,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 17,
+     "length_h": 4,
+     "count": 3
+    }
+   ],
+   "hours_with_excess": 2,
+   "max_excess_in_one_hour": 1
+  },
+  "4h8h": {
+   "label": "4時間と8時間",
+   "person_hours": 60,
+   "excess_person_hours": 2,
+   "excess_share_pct": 3.4,
+   "cover": [
+    3,
+    5,
+    6,
+    7,
+    5,
+    4,
+    4,
+    5,
+    7,
+    6,
+    5,
+    3
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 10,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 11,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 12,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 14,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 15,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 16,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 17,
+     "length_h": 4,
+     "count": 3
+    },
+    {
+     "start": 9,
+     "length_h": 8,
+     "count": 1
+    }
+   ],
+   "hours_with_excess": 2,
+   "max_excess_in_one_hour": 1
+  },
+  "4h6h8h": {
+   "label": "4・6・8時間",
+   "person_hours": 58,
+   "excess_person_hours": 0,
+   "excess_share_pct": 0.0,
+   "cover": [
+    3,
+    5,
+    6,
+    6,
+    5,
+    4,
+    4,
+    5,
+    6,
+    6,
+    5,
+    3
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 10,
+     "length_h": 4,
+     "count": 2
+    },
+    {
+     "start": 16,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 17,
+     "length_h": 4,
+     "count": 3
+    },
+    {
+     "start": 14,
+     "length_h": 6,
+     "count": 1
+    },
+    {
+     "start": 9,
+     "length_h": 8,
+     "count": 2
+    },
+    {
+     "start": 11,
+     "length_h": 8,
+     "count": 1
+    }
+   ],
+   "hours_with_excess": 0,
+   "max_excess_in_one_hour": 0
+  },
+  "4h8h_fixed": {
+   "label": "4時間と8時間（始まりは4時間おき）",
+   "person_hours": 68,
+   "excess_person_hours": 10,
+   "excess_share_pct": 17.2,
+   "cover": [
+    6,
+    6,
+    6,
+    6,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 4,
+     "count": 6
+    },
+    {
+     "start": 17,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 13,
+     "length_h": 8,
+     "count": 5
+    }
+   ],
+   "hours_with_excess": 6,
+   "max_excess_in_one_hour": 3
+  },
+  "4h8h_half8": {
+   "label": "4時間と8時間（人の時間の半分以上は8時間）",
+   "person_hours": 60,
+   "excess_person_hours": 2,
+   "excess_share_pct": 3.4,
+   "cover": [
+    4,
+    5,
+    6,
+    7,
+    5,
+    4,
+    4,
+    5,
+    6,
+    6,
+    5,
+    3
+   ],
+   "shifts": [
+    {
+     "start": 9,
+     "length_h": 4,
+     "count": 4
+    },
+    {
+     "start": 10,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 16,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 17,
+     "length_h": 4,
+     "count": 1
+    },
+    {
+     "start": 11,
+     "length_h": 8,
+     "count": 1
+    },
+    {
+     "start": 12,
+     "length_h": 8,
+     "count": 1
+    },
+    {
+     "start": 13,
+     "length_h": 8,
+     "count": 2
+    }
+   ],
+   "hours_with_excess": 2,
+   "max_excess_in_one_hour": 1
+  }
+ },
+ "sim": {
+  "req": {
+   "mean_wait_min": 0.45,
+   "ge5_pct": 1.14,
+   "max_hour_mean_wait_min": 0.89,
+   "hour_mean": [
+    0.6,
+    0.27,
+    0.38,
+    0.48,
+    0.42,
+    0.24,
+    0.28,
+    0.35,
+    0.5,
+    0.6,
+    0.46,
+    0.89
+   ]
+  },
+  "8h": {
+   "mean_wait_min": 0.25,
+   "ge5_pct": 0.66,
+   "max_hour_mean_wait_min": 0.89,
+   "hour_mean": [
+    0.6,
+    0.27,
+    0.37,
+    0.05,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.06,
+    0.52,
+    0.47,
+    0.89
+   ]
+  },
+  "4h8h": {
+   "mean_wait_min": 0.37,
+   "ge5_pct": 0.84,
+   "max_hour_mean_wait_min": 0.89,
+   "hour_mean": [
+    0.6,
+    0.27,
+    0.37,
+    0.16,
+    0.35,
+    0.24,
+    0.28,
+    0.35,
+    0.17,
+    0.55,
+    0.46,
+    0.89
+   ]
+  },
+  "4h8h_half8": {
+   "mean_wait_min": 0.39,
+   "ge5_pct": 0.89,
+   "max_hour_mean_wait_min": 0.89,
+   "hour_mean": [
+    0.11,
+    0.25,
+    0.37,
+    0.16,
+    0.35,
+    0.24,
+    0.28,
+    0.35,
+    0.5,
+    0.6,
+    0.46,
+    0.89
+   ]
+  }
+ },
+ "profiles_summary": {
+  "8h": {
+   "median": 45.5,
+   "p10": 24.7,
+   "p90": 74.4,
+   "max": 163.2,
+   "zero_share_pct": 0.0
+  },
+  "4h": {
+   "median": 5.9,
+   "p10": 1.5,
+   "p90": 18.5,
+   "max": 47.4,
+   "zero_share_pct": 6.8
+  },
+  "4h8h": {
+   "median": 5.9,
+   "p10": 1.5,
+   "p90": 18.5,
+   "max": 47.4,
+   "zero_share_pct": 6.8
+  },
+  "4h8h_half8": {
+   "median": 6.7,
+   "p10": 1.5,
+   "p90": 24.0,
+   "max": 79.0,
+   "zero_share_pct": 6.5
+  },
+  "4h6h8h": {
+   "median": 2.7,
+   "p10": 0.0,
+   "p90": 10.5,
+   "max": 39.5,
+   "zero_share_pct": 17.2
+  },
+  "4h8h_fixed": {
+   "median": 21.2,
+   "p10": 9.6,
+   "p90": 43.5,
+   "max": 76.0,
+   "zero_share_pct": 0.7
+  }
+ },
+ "profiles_by_size": {
+  "small": {
+   "required_person_hours_range": [
+    32,
+    55
+   ],
+   "profiles": 205,
+   "excess_share_8h_median_pct": 42.2,
+   "excess_share_4h8h_median_pct": 6.1,
+   "excess_share_4h8h_half8_median_pct": 7.3
+  },
+  "middle": {
+   "required_person_hours_range": [
+    56,
+    75
+   ],
+   "profiles": 201,
+   "excess_share_8h_median_pct": 47.7,
+   "excess_share_4h8h_median_pct": 5.6,
+   "excess_share_4h8h_half8_median_pct": 6.7
+  },
+  "large": {
+   "required_person_hours_range": [
+    76,
+    98
+   ],
+   "profiles": 194,
+   "excess_share_8h_median_pct": 45.8,
+   "excess_share_4h8h_median_pct": 5.3,
+   "excess_share_4h8h_half8_median_pct": 5.8
+  }
+ },
+ "profiles_4h8h_le_4h_share_pct": 100.0,
+ "profiles_4h8h_lt_4h_share_pct": 0.0,
+ "grid_summary": {
+  "combos": 27,
+  "excess_share_8h_pct": [
+   14.3,
+   91.2
+  ],
+  "excess_share_4h_pct": [
+   0.0,
+   33.3
+  ],
+  "excess_share_4h8h_pct": [
+   0.0,
+   33.3
+  ],
+  "excess_share_4h8h_half8_pct": [
+   0.0,
+   33.3
+  ],
+  "excess_4h8h_person_hours": [
+   0,
+   27
+  ],
+  "combos_4h8h_equal_4h": 27,
+  "combos_half8_gt_4h8h": 6,
+  "combos_8h_gt_4h8h": 26
+ },
+ "by_open_hours": [
+  {
+   "open_hours": 10,
+   "profiles": 200,
+   "excess_share_8h_median_pct": 46.5,
+   "excess_share_8h_p10_pct": 22.2,
+   "excess_share_8h_p90_pct": 79.0,
+   "excess_share_4h8h_median_pct": 15.2,
+   "excess_share_4h8h_p10_pct": 8.1,
+   "excess_share_4h8h_p90_pct": 23.8,
+   "excess_share_4h8h_half8_median_pct": 15.2,
+   "excess_share_4h8h_half8_p10_pct": 8.1,
+   "excess_share_4h8h_half8_p90_pct": 25.7
+  },
+  {
+   "open_hours": 11,
+   "profiles": 200,
+   "excess_share_8h_median_pct": 45.5,
+   "excess_share_8h_p10_pct": 23.1,
+   "excess_share_8h_p90_pct": 76.4,
+   "excess_share_4h8h_median_pct": 10.8,
+   "excess_share_4h8h_p10_pct": 6.7,
+   "excess_share_4h8h_p90_pct": 18.9,
+   "excess_share_4h8h_half8_median_pct": 11.1,
+   "excess_share_4h8h_half8_p10_pct": 6.7,
+   "excess_share_4h8h_half8_p90_pct": 23.1
+  },
+  {
+   "open_hours": 12,
+   "profiles": 200,
+   "excess_share_8h_median_pct": 44.0,
+   "excess_share_8h_p10_pct": 24.1,
+   "excess_share_8h_p90_pct": 78.8,
+   "excess_share_4h8h_median_pct": 6.2,
+   "excess_share_4h8h_p10_pct": 1.4,
+   "excess_share_4h8h_p90_pct": 17.1,
+   "excess_share_4h8h_half8_median_pct": 7.7,
+   "excess_share_4h8h_half8_p10_pct": 1.4,
+   "excess_share_4h8h_half8_p90_pct": 25.8
+  },
+  {
+   "open_hours": 13,
+   "profiles": 200,
+   "excess_share_8h_median_pct": 40.6,
+   "excess_share_8h_p10_pct": 21.5,
+   "excess_share_8h_p90_pct": 76.5,
+   "excess_share_4h8h_median_pct": 14.6,
+   "excess_share_4h8h_p10_pct": 9.1,
+   "excess_share_4h8h_p90_pct": 22.6,
+   "excess_share_4h8h_half8_median_pct": 15.8,
+   "excess_share_4h8h_half8_p10_pct": 10.5,
+   "excess_share_4h8h_half8_p90_pct": 26.6
+  },
+  {
+   "open_hours": 14,
+   "profiles": 200,
+   "excess_share_8h_median_pct": 38.8,
+   "excess_share_8h_p10_pct": 19.5,
+   "excess_share_8h_p90_pct": 69.6,
+   "excess_share_4h8h_median_pct": 12.6,
+   "excess_share_4h8h_p10_pct": 7.7,
+   "excess_share_4h8h_p90_pct": 20.7,
+   "excess_share_4h8h_half8_median_pct": 12.8,
+   "excess_share_4h8h_half8_p10_pct": 8.4,
+   "excess_share_4h8h_half8_p90_pct": 22.4
+  }
+ ]
+}

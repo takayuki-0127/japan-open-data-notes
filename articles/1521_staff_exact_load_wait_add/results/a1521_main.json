@@ -1,0 +1,133 @@
+{
+ "setting": {
+  "open_hours": "10-20",
+  "customers_per_hour": [
+   42,
+   66,
+   104,
+   128,
+   86,
+   58,
+   72,
+   96,
+   118,
+   64
+  ],
+  "mean_service_min": 3.0,
+  "service_cv": 1.0,
+  "target_hour_mean_wait_min": 1.0,
+  "days": 300,
+  "seed": 1521,
+  "customers_per_day_mean": 834.4
+ },
+ "workload_person_hours": 41.7,
+ "plans": {
+  "round": {
+   "person_hours": 41,
+   "mean_wait_min": 16.56,
+   "ge5_pct": 74.03,
+   "max_hour_mean_wait_min": 29.66,
+   "hours_over_target": 10,
+   "day_mean_wait_p10_p90_min": [
+    6.09,
+    31.62
+   ],
+   "days_with_some_hour_over_target_pct": 100.0
+  },
+  "exact": {
+   "person_hours": 47,
+   "mean_wait_min": 4.07,
+   "ge5_pct": 28.37,
+   "max_hour_mean_wait_min": 6.98,
+   "hours_over_target": 10,
+   "day_mean_wait_p10_p90_min": [
+    1.81,
+    7.18
+   ],
+   "days_with_some_hour_over_target_pct": 100.0
+  },
+  "exact_plus1": {
+   "person_hours": 57,
+   "mean_wait_min": 0.79,
+   "ge5_pct": 3.19,
+   "max_hour_mean_wait_min": 1.22,
+   "hours_over_target": 3,
+   "day_mean_wait_p10_p90_min": [
+    0.43,
+    1.17
+   ],
+   "days_with_some_hour_over_target_pct": 90.7
+  },
+  "exact_plus2": {
+   "person_hours": 67,
+   "mean_wait_min": 0.25,
+   "ge5_pct": 0.33,
+   "max_hour_mean_wait_min": 0.39,
+   "hours_over_target": 0,
+   "day_mean_wait_p10_p90_min": [
+    0.12,
+    0.4
+   ],
+   "days_with_some_hour_over_target_pct": 29.3
+  },
+  "exact_plus3": {
+   "person_hours": 77,
+   "mean_wait_min": 0.09,
+   "ge5_pct": 0.02,
+   "max_hour_mean_wait_min": 0.15,
+   "hours_over_target": 0,
+   "day_mean_wait_p10_p90_min": [
+    0.03,
+    0.15
+   ],
+   "days_with_some_hour_over_target_pct": 2.7
+  },
+  "by_hour": {
+   "person_hours": 60,
+   "mean_wait_min": 0.52,
+   "ge5_pct": 1.44,
+   "max_hour_mean_wait_min": 0.71,
+   "hours_over_target": 0,
+   "day_mean_wait_p10_p90_min": [
+    0.27,
+    0.81
+   ],
+   "days_with_some_hour_over_target_pct": 71.3,
+   "added_person_hours": 13
+  }
+ },
+ "exact_busy_share_range_pct": [
+  70.0,
+  98.3
+ ],
+ "exact_hour_wait_range_min": [
+  1.14,
+  6.98
+ ],
+ "by_hour_steps": 13,
+ "one_day_customers": 861,
+ "grid_summary": {
+  "mean_wait_exact_min_range": [
+   2.67,
+   5.62
+  ],
+  "max_hour_wait_exact_min_range": [
+   5.02,
+   10.83
+  ],
+  "uniform_add_needed_range": [
+   1,
+   3
+  ],
+  "by_hour_added_person_hours_range": [
+   4,
+   24
+  ],
+  "by_hour_added_share_pct_range": [
+   6.8,
+   69.2
+  ],
+  "combos_where_uniform_plus1_enough": 11,
+  "combos": 27
+ }
+}

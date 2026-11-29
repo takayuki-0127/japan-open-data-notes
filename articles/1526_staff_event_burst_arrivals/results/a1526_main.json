@@ -1,0 +1,69 @@
+{
+ "settings": {
+  "open_hours": [
+   10,
+   18
+  ],
+  "days": 150,
+  "service_mean_min": 3.0,
+  "service_sd_min": 2.121,
+  "target_wait_mean_min": 2.0,
+  "lam": 60,
+  "share": 0.8,
+  "window": 10,
+  "interval": 60
+ },
+ "base": {
+  "customers_per_hour_random": 59.889,
+  "customers_per_hour_burst": 59.902,
+  "rate_in_window_vs_hour": 5.0,
+  "just_enough_hour": 3.0,
+  "just_enough_window": 15.0,
+  "need_random": 4,
+  "need_burst": 10,
+  "extra": 6,
+  "ratio": 2.5,
+  "random_at_random_need": {
+   "wait_mean": 1.124,
+   "wait_p90": 3.603,
+   "over10_pct": 0.43,
+   "no_wait_pct": 50.311
+  },
+  "burst_at_burst_need": {
+   "wait_mean": 1.627,
+   "wait_p90": 4.524,
+   "over10_pct": 0.067,
+   "no_wait_pct": 38.866
+  },
+  "burst_at_random_need": {
+   "wait_mean": 12.154,
+   "wait_p90": 25.06,
+   "over10_pct": 54.634,
+   "no_wait_pct": 12.441
+  },
+  "interval30_need_burst": 6,
+  "interval30_ratio": 1.5
+ },
+ "grid_summary": {
+  "rows": 72,
+  "ratio_min": 1.0,
+  "ratio_max": 4.4286,
+  "extra_min": 0,
+  "extra_max": 24,
+  "interval60_ratio_min": 1.0,
+  "interval60_ratio_max": 4.4286,
+  "rows_extra_zero": 20,
+  "interval60_rows_extra_zero": 3,
+  "interval60_rows": 36,
+  "uniform_rows": 9,
+  "uniform_rows_extra_zero": 9,
+  "wait_at_random_need_min": 0.362,
+  "wait_at_random_need_max": 21.734,
+  "lam30_ratio_min": 1.0,
+  "lam30_ratio_max": 3.0,
+  "lam60_ratio_min": 1.0,
+  "lam60_ratio_max": 4.0,
+  "lam120_ratio_min": 1.0,
+  "lam120_ratio_max": 4.4286
+ }
+}

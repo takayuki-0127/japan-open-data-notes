@@ -1,0 +1,137 @@
+{
+ "settings": {
+  "service_mean_min": 3.0,
+  "service_sd_min_base": 2.121,
+  "service_sd_min_large": 4.243,
+  "target_wait_mean_min": 2.0,
+  "steady_hours": 400,
+  "day_shape_customers_per_hour": [
+   60,
+   80,
+   110,
+   150,
+   170,
+   130,
+   90,
+   90,
+   110,
+   140,
+   120,
+   70
+  ],
+  "days": 200
+ },
+ "doubling": [
+  {
+   "from": 10,
+   "to": 20,
+   "need_from": 2,
+   "need_to": 2,
+   "need_ratio": 1.0,
+   "per_staff_from": 5.0,
+   "per_staff_to": 10.0
+  },
+  {
+   "from": 20,
+   "to": 40,
+   "need_from": 2,
+   "need_to": 3,
+   "need_ratio": 1.5,
+   "per_staff_from": 10.0,
+   "per_staff_to": 13.333
+  },
+  {
+   "from": 40,
+   "to": 80,
+   "need_from": 3,
+   "need_to": 5,
+   "need_ratio": 1.6667,
+   "per_staff_from": 13.333,
+   "per_staff_to": 16.0
+  },
+  {
+   "from": 80,
+   "to": 160,
+   "need_from": 5,
+   "need_to": 9,
+   "need_ratio": 1.8,
+   "per_staff_from": 16.0,
+   "per_staff_to": 17.778
+  },
+  {
+   "from": 160,
+   "to": 320,
+   "need_from": 9,
+   "need_to": 17,
+   "need_ratio": 1.8889,
+   "per_staff_from": 17.778,
+   "per_staff_to": 18.824
+  }
+ ],
+ "per_staff_min": 5.0,
+ "per_staff_max_320": 18.824,
+ "per_staff_10": 5.0,
+ "per_staff_320_over_10": 3.7647,
+ "busy_share_10": 25.0,
+ "busy_share_320": 94.12,
+ "extra_over_just_enough_10": 1.5,
+ "extra_over_just_enough_320": 1.0,
+ "shops_day": [
+  {
+   "shop": "小さい店（基本の0.5倍）",
+   "scale": 0.5,
+   "customers_per_day": 660,
+   "staff_hours": 46,
+   "customers_per_staff_hour": 14.348,
+   "busy_share_pct": 71.74,
+   "wait_mean_day": 1.175,
+   "over10_pct_day": 1.154
+  },
+  {
+   "shop": "基本の店",
+   "scale": 1.0,
+   "customers_per_day": 1320,
+   "staff_hours": 82,
+   "customers_per_staff_hour": 16.098,
+   "busy_share_pct": 80.49,
+   "wait_mean_day": 0.879,
+   "over10_pct_day": 0.24
+  },
+  {
+   "shop": "大きい店（基本の2倍）",
+   "scale": 2.0,
+   "customers_per_day": 2640,
+   "staff_hours": 144,
+   "customers_per_staff_hour": 18.333,
+   "busy_share_pct": 91.67,
+   "wait_mean_day": 1.454,
+   "over10_pct_day": 0.918
+  },
+  {
+   "shop": "とても大きい店（基本の4倍）",
+   "scale": 4.0,
+   "customers_per_day": 5280,
+   "staff_hours": 278,
+   "customers_per_staff_hour": 18.993,
+   "busy_share_pct": 94.96,
+   "wait_mean_day": 1.183,
+   "over10_pct_day": 0.262
+  }
+ ],
+ "shop_staff_ratio_2x_over_1x": 1.7561,
+ "shop_staff_ratio_1x_over_half": 1.7826,
+ "shop_staff_ratio_4x_over_2x": 1.9306,
+ "robust_summary": {
+  "rows": 12,
+  "ratio_min": 1.0,
+  "ratio_max": 2.0,
+  "ratio_eq_2_cells": 9,
+  "ratio_cells": 60,
+  "ratio_40_80_min": 1.5,
+  "ratio_40_80_max": 2.0,
+  "ratio_160_320_min": 1.8,
+  "ratio_160_320_max": 2.0,
+  "per_staff_320_over_10_min": 1.8824,
+  "per_staff_320_over_10_max": 3.7647
+ }
+}

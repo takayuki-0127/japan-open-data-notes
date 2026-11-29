@@ -1,0 +1,185 @@
+{
+ "settings": {
+  "open_hours": [
+   9,
+   21
+  ],
+  "customers_per_hour": [
+   60,
+   80,
+   110,
+   150,
+   170,
+   130,
+   90,
+   90,
+   110,
+   140,
+   120,
+   70
+  ],
+  "service_mean_min": 3.0,
+  "service_sd_min": 2.121,
+  "target_wait_mean_min": 2.0,
+  "days": 300,
+  "shift8_starts": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "shift4_starts": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "base_break_rule": "4・5時間目に半分ずつ",
+  "base_shift4_cap": "4時間の勤務の数は8時間の勤務の数まで"
+ },
+ "base": {
+  "need": [
+   4,
+   5,
+   7,
+   9,
+   10,
+   8,
+   6,
+   6,
+   7,
+   8,
+   7,
+   5
+  ],
+  "need_staff_hours": 82,
+  "A_paid_hours": 88.0,
+  "B_paid_hours": 92.0,
+  "B_minus_A_hours": 4.0,
+  "B_over_A": 1.0455,
+  "B_on_floor_hours": 84,
+  "plans": {
+   "P": {
+    "present_hours": 88,
+    "on_floor_hours": 80,
+    "break_staff_hours": 8,
+    "short_staff_hours": 4,
+    "short_hours": [
+     12,
+     13
+    ],
+    "short_max": 2,
+    "all": {
+     "wait_mean": 2.381,
+     "over10_pct": 6.347,
+     "customers": 396012
+    },
+    "short_hours_wait": {
+     "wait_mean": 6.033,
+     "over10_pct": 20.521,
+     "customers": 96257
+    },
+    "next_hours": [
+     14
+    ],
+    "next_hours_wait": {
+     "wait_mean": 3.439,
+     "over10_pct": 11.141,
+     "customers": 38901
+    },
+    "worst_hour": {
+     "hour": 13,
+     "wait_mean": 7.8,
+     "over10_pct": 31.61
+    },
+    "B_same_hours_wait": {
+     "wait_mean": 0.649,
+     "over10_pct": 0.0,
+     "customers": 96257
+    }
+   },
+   "Q": {
+    "present_hours": 88,
+    "on_floor_hours": 80,
+    "break_staff_hours": 8,
+    "short_staff_hours": 3,
+    "short_hours": [
+     16,
+     17
+    ],
+    "short_max": 2,
+    "all": {
+     "wait_mean": 1.624,
+     "over10_pct": 2.987,
+     "customers": 396012
+    },
+    "short_hours_wait": {
+     "wait_mean": 4.032,
+     "over10_pct": 11.339,
+     "customers": 60242
+    },
+    "next_hours": [
+     18
+    ],
+    "next_hours_wait": {
+     "wait_mean": 3.448,
+     "over10_pct": 7.387,
+     "customers": 41886
+    },
+    "worst_hour": {
+     "hour": 17,
+     "wait_mean": 5.72,
+     "over10_pct": 19.41
+    },
+    "B_same_hours_wait": {
+     "wait_mean": 0.62,
+     "over10_pct": 0.022,
+     "customers": 60242
+    }
+   },
+   "R": {
+    "present_hours": 88,
+    "on_floor_hours": 80,
+    "break_staff_hours": 8,
+    "short_staff_hours": 3,
+    "short_hours": [
+     13,
+     16,
+     17
+    ],
+    "short_max": 1
+   }
+  },
+  "B_all": {
+   "wait_mean": 0.745,
+   "over10_pct": 0.187,
+   "customers": 396012
+  },
+  "P_nobreak_all": {
+   "wait_mean": 0.674,
+   "over10_pct": 0.189,
+   "customers": 396012
+  }
+ },
+ "robust_summary": {
+  "rows": 27,
+  "short_min_min": 0,
+  "short_min_max": 4,
+  "short_max_min": 2,
+  "short_max_max": 10,
+  "rows_short_min_zero": 11,
+  "short_max_over_break_min": 0.24,
+  "short_max_over_break_max": 1.0,
+  "short_max_hour_first": 11,
+  "short_max_hour_last": 17,
+  "rows_B_equals_A_hours": 13,
+  "B_minus_A_hours_min": 0.0,
+  "B_minus_A_hours_max": 16.0
+ }
+}
