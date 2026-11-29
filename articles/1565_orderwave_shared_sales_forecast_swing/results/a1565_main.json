@@ -1,0 +1,98 @@
+{
+ "runs": 200,
+ "days_counted": 305,
+ "base": {
+  "store_orders_ratio_var_mean": 2.773,
+  "wholesale_orders_ratio_var_mean": 9.366,
+  "wholesale_orders_ratio_var_p10": 8.633,
+  "wholesale_orders_ratio_var_p90": 10.054,
+  "wholesale_orders_ratio_sd_mean": 3.059,
+  "wholesale_orders_sd": 48.39,
+  "sales_sd": 15.82,
+  "wholesale_orders_mean": 200.04,
+  "wholesale_zero_order_day_pct": 0.0,
+  "wholesale_orders_p10_p90": [
+   138.1,
+   262.2
+  ]
+ },
+ "shared": {
+  "store_orders_ratio_var_mean": 2.773,
+  "wholesale_orders_ratio_var_mean": 5.88,
+  "wholesale_orders_ratio_var_p10": 5.533,
+  "wholesale_orders_ratio_var_p90": 6.216,
+  "wholesale_orders_ratio_sd_mean": 2.424,
+  "wholesale_orders_sd": 38.35,
+  "sales_sd": 15.82,
+  "wholesale_orders_mean": 200.04,
+  "wholesale_zero_order_day_pct": 0.0,
+  "wholesale_orders_p10_p90": [
+   151.0,
+   249.5
+  ]
+ },
+ "shared_over_base_var": 0.628,
+ "shared_reduction_var_pct": 37.22,
+ "shared_over_base_sd": 0.792,
+ "shared_lower_runs_pct": 100.0,
+ "shared_minus_store_ratio": 3.107,
+ "formula": {
+  "store": 2.796,
+  "base_wholesale": 9.43,
+  "shared_wholesale": 5.898,
+  "shared_over_base": 0.625
+ },
+ "noclip_wholesale_ratio_var_mean": {
+  "base": 9.424,
+  "shared": 5.894
+ },
+ "grid_shared_over_base_min_max": [
+  0.186,
+  0.978
+ ],
+ "grid_reduction_pct_min_max": [
+  2.2,
+  81.4
+ ],
+ "grid_shared_lower_all": true,
+ "grid_n": 27,
+ "grid_w7_28_cv_le_quarter_over_formula_min_max": [
+  0.957,
+  1.01
+ ],
+ "grid_window28_shared_over_base_lead2_cv025": 0.957,
+ "by_window_lead2": {
+  "3": {
+   "base": 58.596,
+   "shared": 19.129,
+   "ratio": 0.326
+  },
+  "7": {
+   "base": 9.366,
+   "shared": 5.88,
+   "ratio": 0.628
+  },
+  "28": {
+   "base": 1.81,
+   "shared": 1.732,
+   "ratio": 0.957
+  }
+ },
+ "by_lead_window7": {
+  "1": {
+   "base": 5.656,
+   "shared": 4.162,
+   "ratio": 0.736
+  },
+  "2": {
+   "base": 9.366,
+   "shared": 5.88,
+   "ratio": 0.628
+  },
+  "4": {
+   "base": 21.6,
+   "shared": 10.04,
+   "ratio": 0.465
+  }
+ }
+}
