@@ -1,0 +1,67 @@
+{
+ "setting": {
+  "n_runners": 200,
+  "n_x": 100,
+  "n_y": 100,
+  "short_pct": 0.5,
+  "basis": "線を越えてからのタイム（net）",
+  "n_rep": 20000,
+  "seed": 1612
+ },
+ "base": {
+  "n_rep": 20000,
+  "short_pct": 0.5,
+  "n_y": 100,
+  "basis": "net",
+  "top3_mean_swapped": 0.1602,
+  "top3_p_any_swap_pct": 15.82,
+  "top10_mean_swapped": 0.2251,
+  "top10_p_any_swap_pct": 21.89,
+  "top20_mean_swapped": 0.3595,
+  "top20_p_any_swap_pct": 33.66,
+  "top50_mean_swapped": 0.6992,
+  "top50_p_any_swap_pct": 58.45,
+  "top20_y_true_mean": 9.9904,
+  "top20_y_rec_mean": 10.35,
+  "top20_max_swapped": 3,
+  "winner_changed_pct": 8.66,
+  "y_mean_time_cut_sec": 6.486,
+  "y_mean_rank_gain_all": 1.343,
+  "within_event_rank_changes": 0
+ },
+ "first_table": {
+  "top20_swapped": 1,
+  "entered": [
+   {
+    "runner_no": 200,
+    "event": "Y",
+    "correct_rank": 21,
+    "table_rank": 20
+   }
+  ],
+  "dropped": [
+   {
+    "runner_no": 90,
+    "event": "X",
+    "correct_rank": 19,
+    "table_rank": 21
+   }
+  ],
+  "top20_y_true": 10,
+  "top20_y_table": 11,
+  "time_20th_sec": 1103.498,
+  "gap_20_21_sec": 0.642
+ },
+ "near_cutoff": {
+  "mean_20th_time_sec": 1118.81,
+  "mean_half_pct_of_20th_sec": 5.594,
+  "mean_runners_within_that_behind_20th": 1.471
+ },
+ "robust_top20_mean_swapped_range": [
+  0.054,
+  1.4565
+ ],
+ "robust_within_event_rank_changes_net": 0,
+ "robust_within_event_rank_changes_gun": 305600,
+ "gun_05_100_within_event_moved_per_rep": 2.942
+}

@@ -1,0 +1,75 @@
+{
+ "setting": {
+  "n_runners": 200,
+  "laps": 5,
+  "lap_km": 1,
+  "miscount_rate_pct": 1,
+  "short_share_pct": 50,
+  "basis": "合図からのタイム（gun）",
+  "n_events": 20000,
+  "seed": 1611
+ },
+ "base": {
+  "n_events": 20000,
+  "miscount_rate_pct": 1.0,
+  "short_share_pct": 50.0,
+  "basis": "gun",
+  "mean_miscounters": 2.008,
+  "p_top10_has_wrong_pct": 45.38,
+  "mean_wrong_in_top10": 0.6001,
+  "mean_short_in_top10": 0.6001,
+  "mean_long_in_top10": 0.0,
+  "p_winner_wrong_pct": 28.39,
+  "mean_true_top10_pushed_out": 0.5754,
+  "short_in_top10_pct_of_short": 59.72,
+  "long_in_top10_pct_of_long": 0.0,
+  "short_mean_rank_gain": 84.7,
+  "long_mean_rank_drop": 76.7,
+  "short_mean_time_cut_sec": 259.22,
+  "long_mean_time_add_sec": 259.51
+ },
+ "first_event": {
+  "n_miscount": 3,
+  "miscounters": [
+   {
+    "runner_no": 95,
+    "laps_run": 4,
+    "correct_rank": 128,
+    "recorded_rank": 16
+   },
+   {
+    "runner_no": 129,
+    "laps_run": 4,
+    "correct_rank": 67,
+    "recorded_rank": 2
+   },
+   {
+    "runner_no": 185,
+    "laps_run": 6,
+    "correct_rank": 70,
+    "recorded_rank": 185
+   }
+  ],
+  "top10_wrong": 1
+ },
+ "p_enter_top10_if_one_short_pct": 61.07,
+ "p_enter_top10_if_one_short_net_pct": 62.05,
+ "short_rank_quantiles": {
+  "q10": 1,
+  "q50": 6,
+  "q90": 43
+ },
+ "long_rank_quantiles": {
+  "q10": 127,
+  "q50": 193,
+  "q90": 200
+ },
+ "long_best_recorded_rank": 27,
+ "long_any_in_top10": 0,
+ "n_short_total": 20100,
+ "n_long_total": 20060,
+ "robust_range_p_top10_has_wrong_pct": [
+  14.2,
+  98.04
+ ]
+}

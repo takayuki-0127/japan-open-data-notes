@@ -1,0 +1,82 @@
+{
+ "setting": {
+  "r_med": 0.1,
+  "r_sig": 0.25,
+  "d_med": 0.05,
+  "d_sig": 0.3,
+  "a_lo": -0.1,
+  "early_share": 0.01,
+  "line": 0.1,
+  "n_starts_per_meet": 200,
+  "heats": 20,
+  "per_heat": 10,
+  "seed": 1613,
+  "note": "r は合図を聞いてから動き出すまで（中央値と対数の標準偏差）、d は機械が動きを拾うまでの遅れ、a_lo は合図の前に動き出す早さの下限"
+ },
+ "base": {
+  "listener_flagged_pct": 1.5,
+  "early_missed_pct": 0.115,
+  "n_listener_starts": 1000000,
+  "n_early_starts": 1000000,
+  "listener_rec_median_sec": 0.1525,
+  "listener_move_q01_sec": 0.0559,
+  "early_rec_median_sec": 0.0023,
+  "all_mean_lag_sec": 0.0523,
+  "flagged_listener_mean_lag_sec": 0.0337,
+  "flagged_listener_mean_move_sec": 0.0599,
+  "missed_early_mean_lag_sec": 0.1232,
+  "missed_early_mean_move_sec": -0.0116,
+  "missed_early_head_start_vs_listener_median_sec": 0.1116
+ },
+ "meets": {
+  "n_meets": 1000,
+  "n_starts": 200000,
+  "n_early": 1957,
+  "per_meet_early_mean": 1.957,
+  "per_meet_listener_flagged_mean": 3.003,
+  "per_meet_early_missed_mean": 0.004,
+  "p_meet_any_listener_flagged_pct": 94.7,
+  "p_meet_any_early_missed_pct": 0.4,
+  "flagged_share_truly_early_pct": 39.41
+ },
+ "by_early_share": [
+  {
+   "early_share_pct": 0.5,
+   "flagged_share_truly_early_pct": 25.07,
+   "per_meet_listener_flagged": 2.985,
+   "per_meet_early_caught": 0.999
+  },
+  {
+   "early_share_pct": 1.0,
+   "flagged_share_truly_early_pct": 40.21,
+   "per_meet_listener_flagged": 2.97,
+   "per_meet_early_caught": 1.998
+  },
+  {
+   "early_share_pct": 2.0,
+   "flagged_share_truly_early_pct": 57.61,
+   "per_meet_listener_flagged": 2.94,
+   "per_meet_early_caught": 3.995
+  },
+  {
+   "early_share_pct": 5.0,
+   "flagged_share_truly_early_pct": 77.8,
+   "per_meet_listener_flagged": 2.85,
+   "per_meet_early_caught": 9.989
+  }
+ ],
+ "first_meet": {
+  "n_early": 1,
+  "n_flagged": 5,
+  "n_listener_flagged": 4,
+  "n_early_missed": 0
+ },
+ "robust_listener_flagged_pct_range": [
+  0.0,
+  15.374
+ ],
+ "robust_early_missed_pct_range": [
+  0.0,
+  8.713
+ ]
+}
