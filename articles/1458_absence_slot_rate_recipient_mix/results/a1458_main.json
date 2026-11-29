@@ -1,0 +1,218 @@
+{
+ "visits_per_world": 40000,
+ "business_share_set_pct": 20.0,
+ "max_abs_diff_from_expected_pt": 0.77,
+ "worlds": {
+  "ア 家にいる割合の差が主": {
+   "absent_pct": {
+    "午前": 13.45,
+    "昼": 19.83,
+    "午後": 23.92,
+    "夕方": 25.11
+   },
+   "absent_expected_pct": {
+    "午前": 13.27,
+    "昼": 20.6,
+    "午後": 24.27,
+    "夕方": 25.0
+   },
+   "business_share_pct": {
+    "午前": 27.18,
+    "昼": 26.38,
+    "午後": 27.19,
+    "夕方": 0.0
+   },
+   "home_absent_pct": {
+    "午前": 17.39,
+    "昼": 25.95,
+    "午後": 31.7,
+    "夕方": 25.11
+   },
+   "business_absent_pct": {
+    "午前": 2.88,
+    "昼": 2.77,
+    "午後": 3.07,
+    "夕方": NaN
+   },
+   "evening_minus_morning_pt": 11.66,
+   "home_evening_minus_morning_pt": 7.72,
+   "mix_part_pt": 3.94,
+   "morning_slot_rate_minus_home_morning_pt": -3.94
+  },
+  "イ 顔ぶれの差だけ": {
+   "absent_pct": {
+    "午前": 12.64,
+    "昼": 21.06,
+    "午後": 24.53,
+    "夕方": 25.23
+   },
+   "absent_expected_pct": {
+    "午前": 13.27,
+    "昼": 20.6,
+    "午後": 24.27,
+    "夕方": 25.0
+   },
+   "business_share_pct": {
+    "午前": 53.81,
+    "昼": 20.24,
+    "午後": 3.42,
+    "夕方": 0.0
+   },
+   "home_absent_pct": {
+    "午前": 23.93,
+    "昼": 25.6,
+    "午後": 25.27,
+    "夕方": 25.23
+   },
+   "business_absent_pct": {
+    "午前": 2.95,
+    "昼": 3.18,
+    "午後": 3.66,
+    "夕方": NaN
+   },
+   "evening_minus_morning_pt": 12.59,
+   "home_evening_minus_morning_pt": 1.3,
+   "mix_part_pt": 11.29,
+   "morning_slot_rate_minus_home_morning_pt": -11.29
+  },
+  "ウ 両方": {
+   "absent_pct": {
+    "午前": 14.01,
+    "昼": 22.83,
+    "午後": 24.25,
+    "夕方": 15.54
+   },
+   "absent_expected_pct": {
+    "午前": 14.67,
+    "昼": 22.2,
+    "午後": 24.27,
+    "夕方": 15.0
+   },
+   "business_share_pct": {
+    "午前": 53.1,
+    "昼": 20.2,
+    "午後": 3.3,
+    "夕方": 0.0
+   },
+   "home_absent_pct": {
+    "午前": 26.67,
+    "昼": 28.03,
+    "午後": 24.99,
+    "夕方": 15.54
+   },
+   "business_absent_pct": {
+    "午前": 2.83,
+    "昼": 2.3,
+    "午後": 2.78,
+    "夕方": NaN
+   },
+   "evening_minus_morning_pt": 1.53,
+   "home_evening_minus_morning_pt": -11.13,
+   "mix_part_pt": 12.66,
+   "morning_slot_rate_minus_home_morning_pt": -12.66
+  }
+ },
+ "home_absent_set_world_A_pct": {
+  "午前": 17.0,
+  "昼": 27.0,
+  "午後": 32.0,
+  "夕方": 25.0
+ },
+ "grid": {
+  "mix_part_min_pt": 3.1,
+  "mix_part_max_pt": 21.4,
+  "mix_part_by_route": {
+   "40.0": {
+    "min": 3.1,
+    "max": 11.14
+   },
+   "60.0": {
+    "min": 4.42,
+    "max": 15.86
+   },
+   "80.0": {
+    "min": 5.88,
+    "max": 21.4
+   }
+  },
+  "morning_slot_minus_home_min_pt": -21.4,
+  "morning_slot_minus_home_max_pt": -3.1,
+  "n_sign_differs_from_home": 10,
+  "n_sign_differs_with_home_gap_set": 6,
+  "n_with_home_gap_set": 18,
+  "sign_differs_cases": [
+   {
+    "business_share_pct": 10.0,
+    "business_morning_route_pct": 60.0,
+    "home_slot_gap": "なし",
+    "evening_minus_morning_pt": 4.21,
+    "home_gap_pt": -0.21
+   },
+   {
+    "business_share_pct": 10.0,
+    "business_morning_route_pct": 80.0,
+    "home_slot_gap": "なし",
+    "evening_minus_morning_pt": 5.73,
+    "home_gap_pt": -0.15
+   },
+   {
+    "business_share_pct": 20.0,
+    "business_morning_route_pct": 60.0,
+    "home_slot_gap": "弱い",
+    "evening_minus_morning_pt": 2.21,
+    "home_gap_pt": -7.6
+   },
+   {
+    "business_share_pct": 20.0,
+    "business_morning_route_pct": 80.0,
+    "home_slot_gap": "弱い",
+    "evening_minus_morning_pt": 5.35,
+    "home_gap_pt": -7.81
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 40.0,
+    "home_slot_gap": "なし",
+    "evening_minus_morning_pt": 8.9,
+    "home_gap_pt": -0.34
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 40.0,
+    "home_slot_gap": "弱い",
+    "evening_minus_morning_pt": 1.91,
+    "home_gap_pt": -8.05
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 60.0,
+    "home_slot_gap": "なし",
+    "evening_minus_morning_pt": 12.62,
+    "home_gap_pt": -0.07
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 60.0,
+    "home_slot_gap": "弱い",
+    "evening_minus_morning_pt": 7.71,
+    "home_gap_pt": -6.8
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 80.0,
+    "home_slot_gap": "弱い",
+    "evening_minus_morning_pt": 12.1,
+    "home_gap_pt": -5.6
+   },
+   {
+    "business_share_pct": 30.0,
+    "business_morning_route_pct": 80.0,
+    "home_slot_gap": "強い",
+    "evening_minus_morning_pt": 3.18,
+    "home_gap_pt": -18.22
+   }
+  ],
+  "flat_home_evening_minus_morning_min_pt": 3.12,
+  "flat_home_evening_minus_morning_max_pt": 17.8
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "runs": 2000,
+ "days": 80,
+ "spike_day": 21,
+ "base": {
+  "capacity": 130,
+  "spike_absent_pct": 40.0,
+  "arrival_spread": "約10個",
+  "utilization_pct": 90.5,
+  "extra_left_spike_day_mean": 29.44,
+  "simple_estimate_days": 2.8,
+  "recover_days_mean": 4.82,
+  "recover_days_median": 4.0,
+  "recover_days_p90": 8.0,
+  "recover_days_max": 16.0,
+  "not_recovered_in_59_days_pct": 0.0,
+  "recovered_next_day_pct": 0.25,
+  "extra_visits_total_mean": 34.64,
+  "base_days_full_pct": 17.39,
+  "need_visits_per_day": 117.65,
+  "slack_visits_per_day": 12.35,
+  "mean_over_estimate": 1.72,
+  "pre_spike_left_all_equal": true,
+  "base_left_over_absent_day20_mean": 18.77
+ },
+ "grid": {
+  "median_min": 2.0,
+  "median_max": 12.0,
+  "p90_min": 3.0,
+  "p90_max": 34.0,
+  "mean_over_estimate_min": 1.14,
+  "mean_over_estimate_max": 4.82,
+  "by_capacity": {
+   "125": {
+    "median_min": 3.0,
+    "median_max": 12.0,
+    "p90_min": 5.0,
+    "p90_max": 34.0
+   },
+   "130": {
+    "median_min": 2.0,
+    "median_max": 8.0,
+    "p90_min": 3.0,
+    "p90_max": 17.0
+   },
+   "140": {
+    "median_min": 2.0,
+    "median_max": 5.0,
+    "p90_min": 3.0,
+    "p90_max": 9.0
+   }
+  },
+  "not_recovered_max_pct": 1.95
+ }
+}

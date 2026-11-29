@@ -1,0 +1,101 @@
+{
+ "parcels_per_setting": 40000,
+ "mean_days_to_request_set": 3.0,
+ "mean_days_to_request_drawn": {
+  "ア 早い山": 3.028,
+  "イ 平ら": 2.993,
+  "ウ 2つの組": 2.98
+ },
+ "seven_vs_five": {
+  "ア 早い山": {
+   "returned_7d_pct": 13.49,
+   "returned_5d_pct": 23.32,
+   "diff_pt": 9.83,
+   "ratio_5_over_7": 1.729,
+   "increase_pct": 72.9,
+   "first_request_day5_6_pct": 9.455,
+   "first_request_after_day4_pct": 19.194
+  },
+  "イ 平ら": {
+   "returned_7d_pct": 4.058,
+   "returned_5d_pct": 21.682,
+   "diff_pt": 17.624,
+   "ratio_5_over_7": 5.343,
+   "increase_pct": 434.3,
+   "first_request_day5_6_pct": 16.367,
+   "first_request_after_day4_pct": 16.367
+  },
+  "ウ 2つの組": {
+   "returned_7d_pct": 22.25,
+   "returned_5d_pct": 29.587,
+   "diff_pt": 7.337,
+   "ratio_5_over_7": 1.33,
+   "increase_pct": 33.0,
+   "first_request_day5_6_pct": 7.625,
+   "first_request_after_day4_pct": 26.454
+  }
+ },
+ "grid": {
+  "diff_min_pt": 1.382,
+  "diff_max_pt": 24.875,
+  "increase_min_pct": 15.9,
+  "increase_max_pct": 819.7,
+  "by_shape": {
+   "ア 早い山": {
+    "diff_min_pt": 5.69,
+    "diff_max_pt": 11.753,
+    "increase_min_pct": 47.2,
+    "increase_max_pct": 135.3
+   },
+   "イ 平ら": {
+    "diff_min_pt": 1.382,
+    "diff_max_pt": 24.875,
+    "increase_min_pct": 21.6,
+    "increase_max_pct": 819.7
+   },
+   "ウ 2つの組": {
+    "diff_min_pt": 5.307,
+    "diff_max_pt": 11.502,
+    "increase_min_pct": 15.9,
+    "increase_max_pct": 79.8
+   }
+  },
+  "by_never": {
+   "1.0": {
+    "increase_min_pct": 18.4,
+    "increase_max_pct": 819.7,
+    "diff_min_pt": 1.48,
+    "diff_max_pt": 24.875
+   },
+   "3.0": {
+    "increase_min_pct": 16.7,
+    "increase_max_pct": 417.6,
+    "diff_min_pt": 1.547,
+    "diff_max_pt": 24.155
+   },
+   "6.0": {
+    "increase_min_pct": 15.9,
+    "increase_max_pct": 244.5,
+    "diff_min_pt": 1.382,
+    "diff_max_pt": 23.555
+   }
+  }
+ },
+ "early_mean3_by_never": [
+  {
+   "never_request_pct": 1.0,
+   "diff_pt": 10.113,
+   "increase_pct": 87.7
+  },
+  {
+   "never_request_pct": 3.0,
+   "diff_pt": 9.415,
+   "increase_pct": 71.3
+  },
+  {
+   "never_request_pct": 6.0,
+   "diff_pt": 9.09,
+   "increase_pct": 56.4
+  }
+ ]
+}

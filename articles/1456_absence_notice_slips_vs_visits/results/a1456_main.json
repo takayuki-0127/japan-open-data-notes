@@ -1,0 +1,86 @@
+{
+ "days": 60,
+ "mean_per_day": {
+  "not_home_visits": 186.2,
+  "taken_back_visits": 157.9,
+  "paper_slips": 175.88,
+  "taken_back_invoices": 198.8,
+  "visits": 1026.95,
+  "invoices": 1289.87,
+  "spot_not_home": 28.3,
+  "app_not_home": 18.12,
+  "extra_slips_multi": 36.1
+ },
+ "formula_not_home_per_day": 185.14,
+ "formula_slips_per_day": 174.78,
+ "diff_decomp_mean": {
+  "minus_spot": -28.3,
+  "minus_app": -18.12,
+  "plus_multi_invoice": 36.1
+ },
+ "slips_over_nothome_ratio_mean": 0.9375,
+ "slips_over_nothome_ratio_min": 0.8038,
+ "slips_over_nothome_ratio_max": 1.1377,
+ "diff_slips_minus_nothome_min": -31,
+ "diff_slips_minus_nothome_max": 34,
+ "diff_slips_minus_takenback_min": -6,
+ "diff_slips_minus_takenback_max": 75,
+ "rate_not_home_pct_mean": 18.15,
+ "rate_slips_per_visit_pct_mean": 17.02,
+ "diff_slips_minus_nothome_mean": -10.32,
+ "diff_slips_minus_takenback_mean": 17.98,
+ "rank_corr_slips_vs_nothome": 0.9353,
+ "rank_corr_slips_vs_takenback": 0.9517,
+ "direction_differs_slips_vs_nothome_pct": 8.47,
+ "direction_differs_slips_vs_takenback_pct": 10.17,
+ "top_day_same_slips_vs_nothome": 1,
+ "mon_over_thu_not_home": 1.428,
+ "mon_over_thu_slips": 1.777,
+ "weekday_most_not_home": "月",
+ "weekday_most_slips": "月",
+ "weekday_diff_min": {
+  "weekday": "木",
+  "value": -21.11
+ },
+ "weekday_diff_max": {
+  "weekday": "月",
+  "value": 18.89
+ },
+ "reps20_base": {
+  "diff_slips_minus_nothome_mean": -10.627,
+  "diff_slips_minus_takenback_mean": 17.2835,
+  "rank_corr_slips_vs_nothome": 0.9292,
+  "rank_corr_slips_vs_takenback": 0.9427,
+  "direction_differs_slips_vs_nothome_pct": 11.7775,
+  "direction_differs_slips_vs_takenback_pct": 11.3535,
+  "top_day_same_slips_vs_nothome": 0.75
+ },
+ "grid": {
+  "diff_min": -93.2,
+  "diff_max": 97.13,
+  "ratio_min": 0.4975,
+  "ratio_max": 1.5031,
+  "direction_min_pct": 0.0,
+  "direction_max_pct": 15.85,
+  "rank_corr_min": 0.8624,
+  "rank_corr_max": 1.0,
+  "all_zero_setting": {
+   "spot_share": 0.0,
+   "app_share": 0.0,
+   "invoice_mult": 0.0,
+   "diff_slips_minus_nothome": 0.0,
+   "slips_over_nothome": 1.0,
+   "rank_corr": 1.0,
+   "direction_differs_pct": 0.0
+  },
+  "near_zero_diff": {
+   "spot_share": 0.0,
+   "app_share": 0.2,
+   "invoice_mult": 1.0,
+   "diff_slips_minus_nothome": 0.94,
+   "slips_over_nothome": 0.9974,
+   "rank_corr": 0.9285,
+   "direction_differs_pct": 10.17
+  }
+ }
+}
