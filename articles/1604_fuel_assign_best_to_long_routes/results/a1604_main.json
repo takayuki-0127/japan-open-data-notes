@@ -1,0 +1,239 @@
+{
+ "cars_true_kmpl": {
+  "M": 14.56,
+  "N": 13.44,
+  "O": 11.66,
+  "P": 14.17,
+  "Q": 9.94,
+  "R": 12.92,
+  "S": 11.73,
+  "T": 12.16
+ },
+ "routes_km_mid": [
+  120.0,
+  131.4,
+  142.9,
+  154.3,
+  165.7,
+  177.1,
+  188.6,
+  200.0
+ ],
+ "routes_starts": [
+  4,
+  2,
+  4,
+  3,
+  2,
+  4,
+  4,
+  2
+ ],
+ "base": {
+  "label": "基本",
+  "exact": {
+   "best_to_long": {
+    "pooled_kmpl": 12.4864,
+    "mean_of_cars_kmpl": 12.421,
+    "year_fuel_l": 25627.9,
+    "perm": "QOSTRNPM"
+   },
+   "worst_to_long": {
+    "pooled_kmpl": 12.0346,
+    "mean_of_cars_kmpl": 12.4052,
+    "year_fuel_l": 26590.1,
+    "perm": "MPNRTSOQ"
+   },
+   "random_all_perms": {
+    "pooled_kmpl_mean": 12.257,
+    "pooled_kmpl_min": 12.0346,
+    "pooled_kmpl_max": 12.4864,
+    "pooled_kmpl_p10": 12.1374,
+    "pooled_kmpl_p90": 12.3776,
+    "mean_of_cars_kmpl_mean": 12.4129,
+    "mean_of_cars_kmpl_min": 12.4009,
+    "mean_of_cars_kmpl_max": 12.4251,
+    "year_fuel_l_mean": 26109.0,
+    "n_perms": 40320
+   },
+   "best_vs_random_pooled_pct": 1.872,
+   "best_vs_worst_pooled_pct": 3.754,
+   "best_vs_worst_mean_of_cars_pct": 0.127,
+   "best_vs_worst_fuel_l": -962.2,
+   "best_vs_worst_fuel_pct": -3.619,
+   "best_vs_random_fuel_l": -481.1
+  },
+  "records": {
+   "best_to_long": {
+    "mean_of_cars_records_kmpl_mean": 12.4208,
+    "mean_of_cars_records_kmpl_p10": 12.4192,
+    "mean_of_cars_records_kmpl_p90": 12.4223,
+    "pooled_true_kmpl_mean": 12.4792,
+    "pooled_true_kmpl_p10": 12.4783,
+    "pooled_true_kmpl_p90": 12.4801,
+    "year_fuel_true_l_mean": 25623.0
+   },
+   "worst_to_long": {
+    "mean_of_cars_records_kmpl_mean": 12.4055,
+    "mean_of_cars_records_kmpl_p10": 12.4038,
+    "mean_of_cars_records_kmpl_p90": 12.4072,
+    "pooled_true_kmpl_mean": 12.0419,
+    "pooled_true_kmpl_p10": 12.0411,
+    "pooled_true_kmpl_p90": 12.0428,
+    "year_fuel_true_l_mean": 26553.4
+   },
+   "random": {
+    "mean_of_cars_records_kmpl_mean": 12.4132,
+    "mean_of_cars_records_kmpl_p10": 12.4067,
+    "mean_of_cars_records_kmpl_p90": 12.4196,
+    "pooled_true_kmpl_mean": 12.2545,
+    "pooled_true_kmpl_p10": 12.1404,
+    "pooled_true_kmpl_p90": 12.372,
+    "year_fuel_true_l_mean": 26094.1
+   }
+  }
+ },
+ "checks": [
+  {
+   "label": "便の距離を150〜170kmに狭める",
+   "exact": {
+    "best_to_long": {
+     "pooled_kmpl": 12.313,
+     "mean_of_cars_kmpl": 12.4213,
+     "year_fuel_l": 25988.9,
+     "perm": "QOSTRNPM"
+    },
+    "worst_to_long": {
+     "pooled_kmpl": 12.2002,
+     "mean_of_cars_kmpl": 12.4143,
+     "year_fuel_l": 26229.1,
+     "perm": "MPNRTSOQ"
+    },
+    "random_all_perms": {
+     "pooled_kmpl_mean": 12.2564,
+     "pooled_kmpl_min": 12.2002,
+     "pooled_kmpl_max": 12.313,
+     "pooled_kmpl_p10": 12.2264,
+     "pooled_kmpl_p90": 12.2864,
+     "mean_of_cars_kmpl_mean": 12.4178,
+     "mean_of_cars_kmpl_min": 12.4084,
+     "mean_of_cars_kmpl_max": 12.4273,
+     "year_fuel_l_mean": 26109.0,
+     "n_perms": 40320
+    },
+    "best_vs_random_pooled_pct": 0.462,
+    "best_vs_worst_pooled_pct": 0.925,
+    "best_vs_worst_mean_of_cars_pct": 0.056,
+    "best_vs_worst_fuel_l": -240.2,
+    "best_vs_worst_fuel_pct": -0.916,
+    "best_vs_random_fuel_l": -120.1
+   }
+  },
+  {
+   "label": "便の距離を80〜240kmに広げる（共通の場の120〜200kmの外）",
+   "exact": {
+    "best_to_long": {
+     "pooled_kmpl": 12.7252,
+     "mean_of_cars_kmpl": 12.4119,
+     "year_fuel_l": 25146.9,
+     "perm": "QOSTRNPM"
+    },
+    "worst_to_long": {
+     "pooled_kmpl": 11.8207,
+     "mean_of_cars_kmpl": 12.3797,
+     "year_fuel_l": 27071.1,
+     "perm": "MPNRTSOQ"
+    },
+    "random_all_perms": {
+     "pooled_kmpl_mean": 12.2589,
+     "pooled_kmpl_min": 11.8207,
+     "pooled_kmpl_max": 12.7252,
+     "pooled_kmpl_p10": 12.0209,
+     "pooled_kmpl_p90": 12.5012,
+     "mean_of_cars_kmpl_mean": 12.3953,
+     "mean_of_cars_kmpl_min": 12.3774,
+     "mean_of_cars_kmpl_max": 12.4138,
+     "year_fuel_l_mean": 26109.0,
+     "n_perms": 40320
+    },
+    "best_vs_random_pooled_pct": 3.804,
+    "best_vs_worst_pooled_pct": 7.652,
+    "best_vs_worst_mean_of_cars_pct": 0.26,
+    "best_vs_worst_fuel_l": -1924.2,
+    "best_vs_worst_fuel_pct": -7.108,
+    "best_vs_random_fuel_l": -962.1
+   }
+  },
+  {
+   "label": "燃費を11〜13km/Lに狭める",
+   "exact": {
+    "best_to_long": {
+     "pooled_kmpl": 11.9315,
+     "mean_of_cars_kmpl": 11.8591,
+     "year_fuel_l": 26819.7,
+     "perm": "QOSTRNPM"
+    },
+    "worst_to_long": {
+     "pooled_kmpl": 11.7226,
+     "mean_of_cars_kmpl": 11.8526,
+     "year_fuel_l": 27297.6,
+     "perm": "MPNRTSOQ"
+    },
+    "random_all_perms": {
+     "pooled_kmpl_mean": 11.8263,
+     "pooled_kmpl_min": 11.7226,
+     "pooled_kmpl_max": 11.9315,
+     "pooled_kmpl_p10": 11.7735,
+     "pooled_kmpl_p90": 11.8793,
+     "mean_of_cars_kmpl_mean": 11.8559,
+     "mean_of_cars_kmpl_min": 11.8504,
+     "mean_of_cars_kmpl_max": 11.8614,
+     "year_fuel_l_mean": 27058.7,
+     "n_perms": 40320
+    },
+    "best_vs_random_pooled_pct": 0.89,
+    "best_vs_worst_pooled_pct": 1.782,
+    "best_vs_worst_mean_of_cars_pct": 0.055,
+    "best_vs_worst_fuel_l": -477.9,
+    "best_vs_worst_fuel_pct": -1.751,
+    "best_vs_random_fuel_l": -239.0
+   }
+  },
+  {
+   "label": "走り出しをどの便も1日3回",
+   "exact": {
+    "best_to_long": {
+     "pooled_kmpl": 12.4925,
+     "mean_of_cars_kmpl": 12.4255,
+     "year_fuel_l": 25615.4,
+     "perm": "QOSTRNPM"
+    },
+    "worst_to_long": {
+     "pooled_kmpl": 12.0402,
+     "mean_of_cars_kmpl": 12.4148,
+     "year_fuel_l": 26577.6,
+     "perm": "MPNRTSOQ"
+    },
+    "random_all_perms": {
+     "pooled_kmpl_mean": 12.2628,
+     "pooled_kmpl_min": 12.0402,
+     "pooled_kmpl_max": 12.4925,
+     "pooled_kmpl_p10": 12.1432,
+     "pooled_kmpl_p90": 12.3836,
+     "mean_of_cars_kmpl_mean": 12.4202,
+     "mean_of_cars_kmpl_min": 12.4148,
+     "mean_of_cars_kmpl_max": 12.4255,
+     "year_fuel_l_mean": 26096.5,
+     "n_perms": 40320
+    },
+    "best_vs_random_pooled_pct": 1.873,
+    "best_vs_worst_pooled_pct": 3.757,
+    "best_vs_worst_mean_of_cars_pct": 0.086,
+    "best_vs_worst_fuel_l": -962.2,
+    "best_vs_worst_fuel_pct": -3.62,
+    "best_vs_random_fuel_l": -481.1
+   }
+  }
+ ],
+ "reps_records": 1000
+}

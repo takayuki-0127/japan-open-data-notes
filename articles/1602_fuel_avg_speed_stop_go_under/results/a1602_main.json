@@ -1,0 +1,275 @@
+{
+ "params": {
+  "days": 250,
+  "idle_l_per_h": 0.6,
+  "warm_l_per_start": 0.05,
+  "ref_speed_kmh": 50.0,
+  "cube_share_at_ref": 0.2,
+  "accel_l_at_40kmh_for_12kmpl": 0.01,
+  "segment_speed_sd": 0.2,
+  "true_kmpl_range": [
+   9,
+   15
+  ]
+ },
+ "pair": {
+  "car_true_kmpl": 12.0,
+  "km": 60.0,
+  "avg_speed": 30.0,
+  "starts": 15,
+  "pred_l": 4.84,
+  "A_steady": {
+   "move_speed": 30.0,
+   "stops": 0,
+   "idle_min": 0.0,
+   "run_idle_l": 4.84,
+   "accel_l": 0.084,
+   "warm_l": 0.75,
+   "true_l": 5.674,
+   "under_pct": 14.7,
+   "true_kmpl": 10.57
+  },
+  "B_stop_go": {
+   "move_speed": 45.0,
+   "stops": 120,
+   "idle_min": 40.0,
+   "sec_per_stop": 20.0,
+   "run_idle_l": 5.29,
+   "accel_l": 1.709,
+   "warm_l": 0.75,
+   "true_l": 7.749,
+   "under_pct": 37.54,
+   "true_kmpl": 7.74
+  },
+  "pred_kmpl": 12.4,
+  "B_minus_A_l": 2.074,
+  "B_run_idle_minus_pred_l": 0.45,
+  "coef_b": 0.054667,
+  "coef_c": 6.667e-06,
+  "formula_67500c_l": 0.45
+ },
+ "base": {
+  "all": 23.45,
+  "街中": {
+   "under_pct": 33.45,
+   "share_speed_swing_pct": 6.06,
+   "share_accel_pct": 16.64,
+   "share_warm_pct": 10.75,
+   "avg_speed_p10": 21.3,
+   "avg_speed_p90": 38.5
+  },
+  "郊外": {
+   "under_pct": 17.11,
+   "share_speed_swing_pct": 8.53,
+   "share_accel_pct": 7.67,
+   "share_warm_pct": 0.91,
+   "avg_speed_p10": 45.0,
+   "avg_speed_p90": 64.0
+  }
+ },
+ "same_speed_25_30_urban": [
+  {
+   "stops_group": "少ない",
+   "days": 307,
+   "stops_per_km_mean": 0.77,
+   "avg_speed_mean": 27.74,
+   "starts_mean": 14.93,
+   "under_pct": 24.11,
+   "under_pct_pred_plus_warm": 11.88,
+   "true_l_per_100km": 10.5,
+   "pred_l_per_100km": 7.97
+  },
+  {
+   "stops_group": "中くらい",
+   "days": 309,
+   "stops_per_km_mean": 1.44,
+   "avg_speed_mean": 27.45,
+   "starts_mean": 15.07,
+   "under_pct": 34.53,
+   "under_pct_pred_plus_warm": 24.0,
+   "true_l_per_100km": 12.39,
+   "pred_l_per_100km": 8.11
+  },
+  {
+   "stops_group": "多い",
+   "days": 305,
+   "stops_per_km_mean": 2.08,
+   "avg_speed_mean": 26.98,
+   "starts_mean": 15.3,
+   "under_pct": 40.92,
+   "under_pct_pred_plus_warm": 31.21,
+   "true_l_per_100km": 13.5,
+   "pred_l_per_100km": 7.97
+  }
+ ],
+ "by_stops_per_km": [
+  {
+   "stops_per_km": "(0.0, 0.5]",
+   "days": 399,
+   "under_pct": 23.39,
+   "speed_swing_pct": 3.71,
+   "accel_pct": 7.15,
+   "warm_pct": 12.53
+  },
+  {
+   "stops_per_km": "(0.5, 1.0]",
+   "days": 630,
+   "under_pct": 28.6,
+   "speed_swing_pct": 5.26,
+   "accel_pct": 11.43,
+   "warm_pct": 11.91
+  },
+  {
+   "stops_per_km": "(1.0, 1.5]",
+   "days": 620,
+   "under_pct": 33.1,
+   "speed_swing_pct": 6.3,
+   "accel_pct": 15.85,
+   "warm_pct": 10.95
+  },
+  {
+   "stops_per_km": "(1.5, 2.0]",
+   "days": 697,
+   "under_pct": 36.48,
+   "speed_swing_pct": 6.84,
+   "accel_pct": 19.64,
+   "warm_pct": 10.0
+  },
+  {
+   "stops_per_km": "(2.0, 2.6]",
+   "days": 598,
+   "under_pct": 39.08,
+   "speed_swing_pct": 6.82,
+   "accel_pct": 22.69,
+   "warm_pct": 9.58
+  }
+ ],
+ "year_total": {
+  "true_l": 54145.9,
+  "pred_l": 41446.2,
+  "under_l": 12699.8,
+  "under_pct": 23.45,
+  "car_under_min_pct": 16.03,
+  "car_under_max_pct": 36.08,
+  "urban_car_under_min_pct": 30.55,
+  "urban_car_under_max_pct": 36.08,
+  "suburb_car_under_min_pct": 16.03,
+  "suburb_car_under_max_pct": 18.03
+ },
+ "checks": [
+  {
+   "key": "base",
+   "setting": "基本",
+   "all_under_pct": 23.42,
+   "urban_under_pct": 33.22,
+   "suburb_under_pct": 17.23,
+   "urban_speed_swing_pct": 6.03,
+   "urban_accel_pct": 16.4,
+   "urban_warm_pct": 10.78,
+   "same_speed_few_stops_under_pct": 23.37,
+   "same_speed_many_stops_under_pct": 41.66,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  },
+  {
+   "key": "no_accel",
+   "setting": "上げる分なし",
+   "all_under_pct": 13.86,
+   "urban_under_pct": 20.12,
+   "suburb_under_pct": 10.27,
+   "urban_speed_swing_pct": 7.22,
+   "urban_accel_pct": 0.0,
+   "urban_warm_pct": 12.9,
+   "same_speed_few_stops_under_pct": 16.85,
+   "same_speed_many_stops_under_pct": 22.73,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  },
+  {
+   "key": "accel_half",
+   "setting": "上げる分を半分",
+   "all_under_pct": 18.92,
+   "urban_under_pct": 27.25,
+   "suburb_under_pct": 13.89,
+   "urban_speed_swing_pct": 6.57,
+   "urban_accel_pct": 8.93,
+   "urban_warm_pct": 11.75,
+   "same_speed_few_stops_under_pct": 20.24,
+   "same_speed_many_stops_under_pct": 33.51,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  },
+  {
+   "key": "cube10",
+   "setting": "式の曲がり（c·50²）を10%",
+   "all_under_pct": 20.25,
+   "urban_under_pct": 29.82,
+   "suburb_under_pct": 13.74,
+   "urban_speed_swing_pct": 2.98,
+   "urban_accel_pct": 16.19,
+   "urban_warm_pct": 10.65,
+   "same_speed_few_stops_under_pct": 20.92,
+   "same_speed_many_stops_under_pct": 37.67,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  },
+  {
+   "key": "cube30",
+   "setting": "式の曲がり（c·50²）を30%",
+   "all_under_pct": 26.41,
+   "urban_under_pct": 36.71,
+   "suburb_under_pct": 20.33,
+   "urban_speed_swing_pct": 9.17,
+   "urban_accel_pct": 16.61,
+   "urban_warm_pct": 10.93,
+   "same_speed_few_stops_under_pct": 26.01,
+   "same_speed_many_stops_under_pct": 45.67,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  },
+  {
+   "key": "sig0",
+   "setting": "区間の速さの振れなし",
+   "all_under_pct": 21.12,
+   "urban_under_pct": 31.74,
+   "suburb_under_pct": 14.35,
+   "urban_speed_swing_pct": 5.19,
+   "urban_accel_pct": 15.51,
+   "urban_warm_pct": 11.04,
+   "same_speed_few_stops_under_pct": 22.9,
+   "same_speed_many_stops_under_pct": 39.77,
+   "same_speed_few_stops_per_km": 0.77,
+   "same_speed_many_stops_per_km": 2.1
+  },
+  {
+   "key": "sig04",
+   "setting": "区間の速さの振れ0.4",
+   "all_under_pct": 30.43,
+   "urban_under_pct": 37.91,
+   "suburb_under_pct": 25.8,
+   "urban_speed_swing_pct": 8.66,
+   "urban_accel_pct": 19.28,
+   "urban_warm_pct": 9.97,
+   "same_speed_few_stops_under_pct": 27.18,
+   "same_speed_many_stops_under_pct": 47.47,
+   "same_speed_few_stops_per_km": 0.67,
+   "same_speed_many_stops_per_km": 2.05
+  },
+  {
+   "key": "no_warm",
+   "setting": "暖まるまでの分なし",
+   "all_under_pct": 19.62,
+   "urban_under_pct": 25.14,
+   "suburb_under_pct": 16.47,
+   "urban_speed_swing_pct": 6.76,
+   "urban_accel_pct": 18.38,
+   "urban_warm_pct": 0.0,
+   "same_speed_few_stops_under_pct": 12.75,
+   "same_speed_many_stops_under_pct": 35.59,
+   "same_speed_few_stops_per_km": 0.72,
+   "same_speed_many_stops_per_km": 2.07
+  }
+ ],
+ "fuel_formula_min_speed_kmh": 35.6,
+ "base_day_pct_under_positive": 100.0
+}
