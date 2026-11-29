@@ -1,0 +1,185 @@
+{
+ "settings": {
+  "n_products": 40,
+  "returns_per_product": "150〜800件（対数で一様）",
+  "true_defect_share_range": [
+   0.03,
+   0.25
+  ],
+  "subtle_product_share": 0.5,
+  "choice_table_rows": [
+   "不良（はっきり）",
+   "不良（分かりにくい）",
+   "大きさが合わない",
+   "思っていたのと違う",
+   "いらなくなった"
+  ],
+  "choice_table_cols": [
+   "不良・傷",
+   "大きさが合わない",
+   "思っていたのと違う",
+   "いらなくなった",
+   "その他"
+  ],
+  "choice_table": [
+   [
+    0.9,
+    0.0,
+    0.06,
+    0.0,
+    0.04
+   ],
+   [
+    0.45,
+    0.05,
+    0.35,
+    0.0,
+    0.15
+   ],
+   [
+    0.03,
+    0.85,
+    0.07,
+    0.0,
+    0.05
+   ],
+   [
+    0.12,
+    0.08,
+    0.7,
+    0.03,
+    0.07
+   ],
+   [
+    0.1,
+    0.05,
+    0.15,
+    0.6,
+    0.1
+   ]
+  ],
+  "warehouse_sensitivity": {
+   "visible": 0.95,
+   "subtle": 0.85
+  },
+  "warehouse_false_positive": 0.01,
+  "n_returns_total": 16164,
+  "n_subtle_products": 15,
+  "n_visible_products": 25
+ },
+ "formula": {
+  "customer_defect": 0.1796,
+  "true_defect": 0.1585,
+  "customer_over_true": 1.1334
+ },
+ "reps200_mean": {
+  "true": 0.1586,
+  "customer": 0.1797,
+  "warehouse": 0.1528,
+  "visible_true": 0.1616,
+  "visible_customer": 0.2097,
+  "visible_warehouse": 0.1621,
+  "subtle_true": 0.154,
+  "subtle_customer": 0.1352,
+  "subtle_warehouse": 0.139,
+  "customer_defect_truly_defect": 0.6391,
+  "true_defect_chosen_defect": 0.7243,
+  "rankcorr_customer": 0.7379,
+  "rankcorr_warehouse": 0.9773,
+  "top5_hit_customer": 0.681,
+  "top5_hit_warehouse": 0.812,
+  "top5_customer_subtle_share": 0.001,
+  "top5_true_subtle_share": 0.216
+ },
+ "reps200_p10_p90": {
+  "customer": [
+   0.1757,
+   0.1839
+  ],
+  "warehouse": [
+   0.1493,
+   0.1563
+  ],
+  "rankcorr_customer": [
+   0.6735,
+   0.7963
+  ],
+  "rankcorr_warehouse": [
+   0.9687,
+   0.9854
+  ],
+  "visible_customer": [
+   0.2046,
+   0.2154
+  ],
+  "subtle_customer": [
+   0.1295,
+   0.141
+  ]
+ },
+ "share_reps_customer_above_true": 1.0,
+ "share_reps_visible_customer_above_true": 1.0,
+ "share_reps_subtle_customer_below_true": 1.0,
+ "share_reps_rankcorr_customer_below_warehouse": 1.0,
+ "ratios": {
+  "customer_over_true": 1.1334,
+  "warehouse_over_true": 0.9635,
+  "visible_customer_over_true": 1.2972,
+  "subtle_customer_over_true": 0.8779
+ },
+ "pooled200": {
+  "customer_defect_true_reason": {
+   "不良": 0.6391,
+   "大きさが合わない": 0.0593,
+   "思っていたのと違う": 0.1824,
+   "いらなくなった": 0.1193
+  },
+  "true_defect_chosen_reason": {
+   "不良・傷": 0.7243,
+   "大きさが合わない": 0.0195,
+   "思っていたのと違う": 0.1735,
+   "いらなくなった": 0.0,
+   "その他": 0.0827
+  },
+  "true_defect_not_chosen_defect": 0.2757,
+  "customer_defect_not_truly_defect": 0.3609
+ },
+ "grid27_range": {
+  "customer_over_true": [
+   0.7146,
+   1.8424
+  ],
+  "warehouse_over_true": [
+   0.9344,
+   0.9891
+  ],
+  "visible_customer_over_true": [
+   1.1438,
+   1.9493
+  ],
+  "subtle_customer_over_true": [
+   0.5462,
+   1.7096
+  ],
+  "rankcorr_customer": [
+   0.3069,
+   0.9349
+  ],
+  "rankcorr_warehouse": [
+   0.9749,
+   0.9856
+  ],
+  "top5_hit_customer": [
+   0.24,
+   0.71
+  ],
+  "top5_hit_warehouse": [
+   0.71,
+   0.87
+  ]
+ },
+ "grid27_count_customer_above_true": 22,
+ "grid27_count_rankcorr_customer_below_warehouse": 27,
+ "grid27_count_visible_above_subtle": 27,
+ "grid27_max_abs_diff_formula": 0.0078
+}

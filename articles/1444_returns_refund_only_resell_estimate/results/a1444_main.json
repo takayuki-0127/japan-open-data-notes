@@ -1,0 +1,199 @@
+{
+ "settings": {
+  "n_products": 60,
+  "price_range": [
+   300,
+   20000
+  ],
+  "sold_range": [
+   500,
+   5000
+  ],
+  "request_prob_range": [
+   0.03,
+   0.15
+  ],
+  "defect_share_range": [
+   0.1,
+   0.4
+  ],
+  "refund_only": {
+   "base_share": 0.1,
+   "price_slope": 1.2,
+   "defect_odds": 4.0
+  },
+  "resell_prob": {
+   "ok": 0.85,
+   "defect": 0.05
+  },
+  "total_sold": 112019,
+  "n_products_by_band": {
+   "安い（1,500未満）": 24,
+   "中くらい（1,500〜6,000未満）": 18,
+   "高い（6,000以上）": 18
+  }
+ },
+ "formula": {
+  "refund_only_share": 0.1912,
+  "rate_incl": 0.0898,
+  "rate_excl": 0.0727,
+  "resell_est_incl_over_true_approx": 1.2364
+ },
+ "reps200_mean": {
+  "rate_incl": 0.0898,
+  "rate_excl": 0.0727,
+  "refund_only_share": 0.191,
+  "resell_share_of_returned": 0.672,
+  "resell_est_incl_over_true": 1.2362,
+  "defect_share_requests": 0.2684,
+  "defect_share_returned": 0.223,
+  "rankcorr": 0.8703,
+  "top10_overlap": 0.7965,
+  "cheap_mean_rank_incl": 30.9485,
+  "cheap_mean_rank_excl": 38.631,
+  "cheap_mean_rank_true": 31.375,
+  "share_cheap_products": 0.4
+ },
+ "reps200_p10_p90": {
+  "rate_incl": [
+   0.0889,
+   0.0908
+  ],
+  "rate_excl": [
+   0.0718,
+   0.0735
+  ],
+  "resell_est_incl_over_true": [
+   1.2289,
+   1.2426
+  ],
+  "rankcorr": [
+   0.8498,
+   0.8904
+  ],
+  "top10_overlap": [
+   0.7,
+   0.9
+  ]
+ },
+ "excl_over_incl": 0.809,
+ "cheap_rank_change_excl_minus_incl": 7.6825,
+ "share_reps_resell_est_over_1_1": 1.0,
+ "by_price_band": [
+  {
+   "band": "安い（1,500未満）",
+   "n_products": 24,
+   "rate_incl": 0.0886,
+   "rate_excl": 0.056,
+   "excl_over_incl": 0.6317,
+   "refund_only_share": 0.3683,
+   "resell_est_incl_over_true": 1.4911
+  },
+  {
+   "band": "中くらい（1,500〜6,000未満）",
+   "n_products": 18,
+   "rate_incl": 0.0892,
+   "rate_excl": 0.0807,
+   "excl_over_incl": 0.9046,
+   "refund_only_share": 0.0954,
+   "resell_est_incl_over_true": 1.1228
+  },
+  {
+   "band": "高い（6,000以上）",
+   "n_products": 18,
+   "rate_incl": 0.0923,
+   "rate_excl": 0.0902,
+   "excl_over_incl": 0.9771,
+   "refund_only_share": 0.0229,
+   "resell_est_incl_over_true": 1.0714
+  }
+ ],
+ "grid27_range": {
+  "refund_only_share": [
+   0.0503,
+   0.3388
+  ],
+  "excl_over_incl": [
+   0.6612,
+   0.9497
+  ],
+  "resell_est_incl_over_true": [
+   1.053,
+   1.5125
+  ],
+  "defect_share_requests": [
+   0.2672,
+   0.2696
+  ],
+  "defect_share_returned": [
+   0.1146,
+   0.2692
+  ],
+  "rankcorr": [
+   0.7415,
+   0.9971
+  ],
+  "top10_overlap": [
+   0.7575,
+   0.9375
+  ],
+  "cheap_mean_rank_incl": [
+   30.7406,
+   31.1531
+  ],
+  "cheap_mean_rank_excl": [
+   30.5354,
+   42.3651
+  ]
+ },
+ "grid27_no_price_no_defect": [
+  {
+   "base_share": 0.05,
+   "price_slope": 0.0,
+   "defect_odds": 1.0,
+   "refund_only_share": 0.0503,
+   "excl_over_incl": 0.9497,
+   "resell_est_incl_over_true": 1.053,
+   "defect_share_requests": 0.269,
+   "defect_share_returned": 0.2691,
+   "rankcorr": 0.9971,
+   "top10_overlap": 0.9375,
+   "cheap_mean_rank_incl": 31.1531,
+   "cheap_mean_rank_excl": 31.1312
+  },
+  {
+   "base_share": 0.1,
+   "price_slope": 0.0,
+   "defect_odds": 1.0,
+   "refund_only_share": 0.0996,
+   "excl_over_incl": 0.9004,
+   "resell_est_incl_over_true": 1.1106,
+   "defect_share_requests": 0.2683,
+   "defect_share_returned": 0.2683,
+   "rankcorr": 0.995,
+   "top10_overlap": 0.9175,
+   "cheap_mean_rank_incl": 30.8104,
+   "cheap_mean_rank_excl": 30.838
+  },
+  {
+   "base_share": 0.2,
+   "price_slope": 0.0,
+   "defect_odds": 1.0,
+   "refund_only_share": 0.2008,
+   "excl_over_incl": 0.7992,
+   "resell_est_incl_over_true": 1.2512,
+   "defect_share_requests": 0.2681,
+   "defect_share_returned": 0.2682,
+   "rankcorr": 0.9899,
+   "top10_overlap": 0.86,
+   "cheap_mean_rank_incl": 30.8349,
+   "cheap_mean_rank_excl": 30.749
+  }
+ ],
+ "grid27_count_defect_returned_below_requests": 24,
+ "grid18_price_slope_pos_count_cheap_rank_down_by_1": 18,
+ "grid9_price_slope0_max_abs_cheap_rank_change": 0.3807,
+ "grid18_defect_odds_gt1_count_defect_returned_lower": 18,
+ "grid9_defect_odds1_max_abs_defect_diff": 0.0016,
+ "grid27_count_cheap_rank_down": 19
+}

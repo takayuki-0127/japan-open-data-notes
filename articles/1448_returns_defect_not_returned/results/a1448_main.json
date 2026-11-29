@@ -1,0 +1,113 @@
+{
+ "base": {
+  "notice": 0.8,
+  "return_prob_if_noticed": {
+   "小": 0.85,
+   "中": 0.55,
+   "大": 0.25
+  },
+  "overall_true_pct": 4.9,
+  "overall_from_returns_pct": 2.32,
+  "overall_ratio": 0.4736,
+  "ratio_by_hassle": {
+   "小": 0.68,
+   "中": 0.44,
+   "大": 0.2
+  },
+  "first_run": {
+   "defective": 2335,
+   "noticed": 1842,
+   "returned_as_defect": 1087,
+   "sold": 49307
+  },
+  "formula_top5_overlap": 2,
+  "formula_rank_corr": 0.6737,
+  "true_worst": "上着",
+  "true_worst_rank_from_returns_formula": 1,
+  "max_abs_diff_sim_vs_formula_pt": 0.079
+ },
+ "rank_methods": {
+  "返品から数える": {
+   "top5_overlap_mean": 2.505,
+   "rank_corr_mean": 0.6602,
+   "share_true_worst_in_top5": 0.995
+  },
+  "倉庫で50個ずつ確かめる": {
+   "top5_overlap_mean": 2.455,
+   "rank_corr_mean": 0.533,
+   "share_true_worst_in_top5": 0.575
+  },
+  "倉庫で100個ずつ確かめる": {
+   "top5_overlap_mean": 2.865,
+   "rank_corr_mean": 0.6619,
+   "share_true_worst_in_top5": 0.7
+  },
+  "倉庫で200個ずつ確かめる": {
+   "top5_overlap_mean": 3.175,
+   "rank_corr_mean": 0.7816,
+   "share_true_worst_in_top5": 0.725
+  }
+ },
+ "grid27": {
+  "overall_ratio_range": [
+   0.1703,
+   0.7295
+  ],
+  "top5_overlap_range": [
+   0.0,
+   4.5
+  ],
+  "rank_corr_range": [
+   -0.6094,
+   0.9675
+  ],
+  "share_true_worst_in_top5_range": [
+   0.0,
+   1.0
+  ]
+ },
+ "grid27_by_link": {
+  "手間の大きい品ほど不良が少ない": {
+   "top5_overlap_range": [
+    4.04,
+    4.5
+   ],
+   "rank_corr_range": [
+    0.9397,
+    0.9675
+   ],
+   "overall_ratio_range": [
+    0.306,
+    0.7295
+   ]
+  },
+  "結びつきなし": {
+   "top5_overlap_range": [
+    2.12,
+    3.88
+   ],
+   "rank_corr_range": [
+    0.3823,
+    0.916
+   ],
+   "overall_ratio_range": [
+    0.2414,
+    0.7019
+   ]
+  },
+  "手間の大きい品ほど不良が多い": {
+   "top5_overlap_range": [
+    0.0,
+    3.6
+   ],
+   "rank_corr_range": [
+    -0.6094,
+    0.8881
+   ],
+   "overall_ratio_range": [
+    0.1703,
+    0.6672
+   ]
+  }
+ }
+}

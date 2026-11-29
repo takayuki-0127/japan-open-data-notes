@@ -1,0 +1,198 @@
+{
+ "settings": {
+  "n_products": 50,
+  "first_sold_range": [
+   500,
+   4000
+  ],
+  "flaw_share_range": [
+   0.01,
+   0.1
+  ],
+  "ok_return_range": [
+   0.04,
+   0.12
+  ],
+  "flaw_return": 0.6,
+  "catch": 0.6,
+  "resell_ok": 0.9,
+  "total_first_sold": 97553
+ },
+ "formula": {
+  "rate_all": 0.1188,
+  "rate_new": 0.1127,
+  "count_inflation": 1.1551,
+  "rate_inflation": 1.0544
+ },
+ "reps200_mean": {
+  "rate_all": 0.1187,
+  "rate_new": 0.1126,
+  "rate_resold": 0.1828,
+  "count_inflation": 1.1551,
+  "rate_inflation": 1.0544,
+  "sales_inflation": 1.0955,
+  "repeat_share_of_returns": 0.1343,
+  "units_returned_rate": 0.1126,
+  "flaw_share_first_returns": 0.291,
+  "flaw_share_all_returns": 0.3315,
+  "flaw_share_repeat_returns": 0.5929,
+  "units_2plus_share_of_returned_units": 0.1276,
+  "flaw_share_units_2plus": 0.548,
+  "rankcorr_all_new": 0.9779,
+  "product_count_inflation_min": 1.0454,
+  "product_count_inflation_max": 1.2695,
+  "top10_overlap": 0.8825
+ },
+ "reps200_p10_p90": {
+  "rate_all": [
+   0.1175,
+   0.1199
+  ],
+  "rate_new": [
+   0.1115,
+   0.1138
+  ],
+  "rate_resold": [
+   0.1771,
+   0.1883
+  ],
+  "count_inflation": [
+   1.1498,
+   1.1609
+  ],
+  "rate_inflation": [
+   1.0497,
+   1.0592
+  ],
+  "rankcorr_all_new": [
+   0.9685,
+   0.985
+  ],
+  "top10_overlap": [
+   0.8,
+   1.0
+  ]
+ },
+ "share_reps_rate_resold_above_new": 1.0,
+ "by_product_count_inflation_range": [
+  1.0828,
+  1.1936
+ ],
+ "by_product_max_abs_diff_formula": 0.0064,
+ "by_product_corr_inflation_flaw": 0.9438,
+ "by_product_rank_moves_max_up": 5,
+ "by_product_rank_moves_max_down": 6,
+ "one_run_by_return_no": [
+  {
+   "return_no": 1,
+   "n": 10932,
+   "flaw_share": 0.2901
+  },
+  {
+   "return_no": 2,
+   "n": 1382,
+   "flaw_share": 0.5507
+  },
+  {
+   "return_no": 3,
+   "n": 237,
+   "flaw_share": 0.7384
+  },
+  {
+   "return_no": 4,
+   "n": 44,
+   "flaw_share": 0.9318
+  },
+  {
+   "return_no": 5,
+   "n": 8,
+   "flaw_share": 1.0
+  }
+ ],
+ "grid27_range": {
+  "rate_new": [
+   0.0928,
+   0.1631
+  ],
+  "rate_all": [
+   0.0931,
+   0.2311
+  ],
+  "rate_resold": [
+   0.0959,
+   0.5521
+  ],
+  "count_inflation": [
+   1.071,
+   1.7207
+  ],
+  "formula_count_inflation": [
+   1.072,
+   1.7242
+  ],
+  "rate_inflation": [
+   0.9927,
+   1.419
+  ],
+  "repeat_share_of_returns": [
+   0.0662,
+   0.4188
+  ],
+  "rankcorr_all_new": [
+   0.8805,
+   0.9956
+  ],
+  "top10_overlap": [
+   0.695,
+   0.96
+  ]
+ },
+ "grid27_max_abs_diff_formula": 0.0035,
+ "grid_by_catch": {
+  "0.3": {
+   "count_inflation": [
+    1.1234,
+    1.7207
+   ],
+   "rate_inflation": [
+    1.0299,
+    1.419
+   ],
+   "repeat_share_of_returns": [
+    0.1099,
+    0.4188
+   ]
+  },
+  "0.6": {
+   "count_inflation": [
+    1.1006,
+    1.2921
+   ],
+   "rate_inflation": [
+    1.0139,
+    1.1486
+   ],
+   "repeat_share_of_returns": [
+    0.0914,
+    0.2261
+   ]
+  },
+  "0.9": {
+   "count_inflation": [
+    1.071,
+    1.0884
+   ],
+   "rate_inflation": [
+    0.9927,
+    1.0054
+   ],
+   "repeat_share_of_returns": [
+    0.0662,
+    0.0812
+   ]
+  }
+ },
+ "grid_count_inflation_decreasing_in_catch_all9": true,
+ "grid_catch03_06_increasing_in_flaw_return_and_scale": true,
+ "grid27_count_rate_resold_above_new": 24
+}
