@@ -1,0 +1,232 @@
+{
+ "base": {
+  "files": 500,
+  "reps": 200,
+  "hard_fn_pct": 0.88,
+  "hard_total": 52.8,
+  "files_with_hard_pct": 7.42,
+  "rank_sum_vs_nfun": 0.9,
+  "rank_max_vs_nfun": 0.468,
+  "rank_mean_vs_nfun": 0.07,
+  "overlap_sum_max_range_20": [
+   1,
+   10
+  ],
+  "sum_more_hard_than_max_pct": 0.0
+ },
+ "by_k": [
+  {
+   "k": 10,
+   "overlap_sum_max": 2.38,
+   "overlap_sum_mean": 0.72,
+   "overlap_max_mean": 3.89,
+   "hard_sum": 14.62,
+   "hard_max": 20.07,
+   "hard_mean": 13.95,
+   "hard_oracle": 25.19,
+   "zero_hard_sum": 4.42,
+   "zero_hard_max": 0.0,
+   "zero_hard_mean": 2.84,
+   "nfun_med_sum": 59.84,
+   "nfun_med_max": 17.0,
+   "nfun_med_mean": 5.34,
+   "fns_sum": 662.51,
+   "fns_max": 234.54,
+   "fns_mean": 79.22,
+   "overlap_sum_max_pct": 23.8,
+   "hard_sum_share_pct": 26.71,
+   "hard_max_share_pct": 38.12,
+   "hard_mean_share_pct": 26.18,
+   "hard_oracle_share_pct": 47.47,
+   "hard_per_100fns_sum": 2.28,
+   "hard_per_100fns_max": 9.05,
+   "hard_per_100fns_mean": 17.97
+  },
+  {
+   "k": 20,
+   "overlap_sum_max": 6.33,
+   "overlap_sum_mean": 2.46,
+   "overlap_max_mean": 8.98,
+   "hard_sum": 21.09,
+   "hard_max": 33.79,
+   "hard_mean": 22.66,
+   "hard_oracle": 35.72,
+   "zero_hard_sum": 10.45,
+   "zero_hard_max": 0.0,
+   "zero_hard_mean": 7.66,
+   "nfun_med_sum": 47.61,
+   "nfun_med_max": 15.89,
+   "nfun_med_mean": 6.03,
+   "fns_sum": 1077.65,
+   "fns_max": 452.02,
+   "fns_mean": 182.88,
+   "overlap_sum_max_pct": 31.65,
+   "hard_sum_share_pct": 39.05,
+   "hard_max_share_pct": 64.72,
+   "hard_mean_share_pct": 42.49,
+   "hard_oracle_share_pct": 68.08,
+   "hard_per_100fns_sum": 1.98,
+   "hard_per_100fns_max": 7.71,
+   "hard_per_100fns_mean": 12.48
+  },
+  {
+   "k": 50,
+   "overlap_sum_max": 22.2,
+   "overlap_sum_mean": 11.61,
+   "overlap_max_mean": 27.14,
+   "hard_sum": 32.3,
+   "hard_max": 52.82,
+   "hard_mean": 36.1,
+   "hard_oracle": 52.82,
+   "zero_hard_sum": 31.99,
+   "zero_hard_max": 12.9,
+   "zero_hard_mean": 27.63,
+   "nfun_med_sum": 33.68,
+   "nfun_med_max": 14.53,
+   "nfun_med_mean": 6.76,
+   "fns_sum": 1964.56,
+   "fns_max": 1038.61,
+   "fns_mean": 513.8,
+   "overlap_sum_max_pct": 44.4,
+   "hard_sum_share_pct": 60.68,
+   "hard_max_share_pct": 99.98,
+   "hard_mean_share_pct": 68.02,
+   "hard_oracle_share_pct": 99.98,
+   "hard_per_100fns_sum": 1.65,
+   "hard_per_100fns_max": 5.14,
+   "hard_per_100fns_mean": 7.04
+  }
+ ],
+ "example": {
+  "n_functions": 5998,
+  "hard_total": 50,
+  "overlap_sum_max": 7,
+  "hard_sum": 21,
+  "hard_max": 33,
+  "hard_mean": 18,
+  "zero_hard_sum": 10,
+  "zero_hard_max": 0,
+  "nfun_med_sum": 46.0,
+  "nfun_med_max": 14.5,
+  "nfun_med_all": 8.0,
+  "max_of_sum_top_nohard_branch_max_min": 7,
+  "example_sum_only": {
+   "file": "f228",
+   "n_functions": 150,
+   "branch_sum": 381,
+   "branch_max": 8,
+   "hard": 0
+  },
+  "example_max_only": {
+   "file": "f309",
+   "n_functions": 2,
+   "branch_sum": 28,
+   "branch_max": 26,
+   "hard": 1
+  }
+ },
+ "grid_summary": {
+  "overlap_sum_max": [
+   1.86,
+   11.7
+  ],
+  "hard_sum_share_pct": [
+   12.41,
+   73.4
+  ],
+  "hard_max_share_pct": [
+   27.74,
+   100.0
+  ],
+  "hard_fn_pct": [
+   0.118,
+   11.24
+  ],
+  "zero_hard_sum": [
+   0.04,
+   18.98
+  ],
+  "zero_hard_max": [
+   0.0,
+   10.37
+  ],
+  "rank_sum_vs_nfun": [
+   0.689,
+   0.961
+  ],
+  "rank_max_vs_nfun": [
+   0.106,
+   0.778
+  ],
+  "sum_minus_max_share": [
+   -87.59,
+   7.11
+  ],
+  "n_sum_more_share": 7,
+  "sum_more_share_cases": [
+   {
+    "nfun_spread": 0.5,
+    "rho": 0.0,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 0.5,
+    "rho": 0.3,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 0.9,
+    "rho": 0.0,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 0.9,
+    "rho": 0.3,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 1.3,
+    "rho": 0.0,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 1.3,
+    "rho": 0.3,
+    "threshold": 10
+   },
+   {
+    "nfun_spread": 1.3,
+    "rho": 0.3,
+    "threshold": 15
+   }
+  ],
+  "by_rho_sum_minus_max": {
+   "-0.3": [
+    -87.59,
+    -2.2
+   ],
+   "0.0": [
+    -57.15,
+    2.45
+   ],
+   "0.3": [
+    -39.59,
+    7.11
+   ]
+  },
+  "by_spread_overlap": {
+   "0.5": [
+    6.52,
+    9.21
+   ],
+   "0.9": [
+    3.22,
+    9.97
+   ],
+   "1.3": [
+    1.86,
+    11.7
+   ]
+  }
+ }
+}

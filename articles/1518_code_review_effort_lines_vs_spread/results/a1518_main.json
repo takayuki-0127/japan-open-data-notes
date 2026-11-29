@@ -1,0 +1,85 @@
+{
+ "base": {
+  "a": 3.0,
+  "b": 1.0,
+  "c": 0.1,
+  "scatter": 0.25,
+  "conc": 0.15,
+  "n_changes": 3000,
+  "rate1_min_per_line": 0.4549,
+  "weights2_min_per_line": 0.1105,
+  "weights2_min_per_file": 4.267,
+  "within2_pct_all_1": 44.5,
+  "within2_pct_test_2": 99.07,
+  "top10_overlap_pct_1": 0.33,
+  "top10_overlap_pct_2_test": 78.67,
+  "median_ratio1_formula_only": {
+   "集中": 0.26,
+   "ふつう": 0.605,
+   "散らばり": 2.878
+  }
+ },
+ "pair_formula": {
+  "big_rewrite": {
+   "files": 1,
+   "places": 1,
+   "lines": 400,
+   "effort_formula_min": 44.0,
+   "pred1_min": 182.0
+  },
+  "scattered": {
+   "files": 40,
+   "places": 40,
+   "lines": 200,
+   "effort_formula_min": 180.0,
+   "pred1_min": 91.0
+  },
+  "pred1_big_over_scattered": 2.0,
+  "actual_big_over_scattered": 0.244
+ },
+ "grid_summary": {
+  "ratio1_集中": [
+   0.085,
+   0.616
+  ],
+  "ratio2_集中": [
+   0.88,
+   0.998
+  ],
+  "ratio1_ふつう": [
+   0.362,
+   0.961
+  ],
+  "ratio2_ふつう": [
+   0.996,
+   1.129
+  ],
+  "ratio1_散らばり": [
+   1.882,
+   5.394
+  ],
+  "ratio2_散らばり": [
+   0.93,
+   1.048
+  ],
+  "within2_pct_all_1": [
+   22.0,
+   84.9
+  ],
+  "within2_pct_test_2": [
+   98.6,
+   99.73
+  ],
+  "top10_overlap_pct_1": [
+   0.0,
+   36.0
+  ],
+  "top10_overlap_pct_2_test": [
+   58.67,
+   96.0
+  ],
+  "n_ratio1_conc_below1": 27,
+  "n_ratio1_scatter_above1": 27,
+  "n_within2_2_gt_1": 27
+ }
+}
