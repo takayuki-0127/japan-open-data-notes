@@ -1,0 +1,134 @@
+{
+ "setting": {
+  "work_minutes": 480.0,
+  "drive_minutes": 4.0,
+  "handover_minutes": 2.0,
+  "notice_minutes": 1.5,
+  "request_share": 0.6,
+  "requested_visit_absence": 0.03,
+  "spread": 4.0,
+  "max_visits": 3,
+  "plan_first_absence": 0.05,
+  "target_first_absence": 0.2,
+  "parcels": 400000,
+  "days": 200,
+  "burn_in_days": 10
+ },
+ "at_20pct": {
+  "visits_per_parcel": 1.232,
+  "formula_no_cap": 1.25,
+  "minutes_per_parcel": 7.275,
+  "capacity": 65.98,
+  "delivered_within_3_pct": 99.34
+ },
+ "at_5pct": {
+  "capacity": 76.1,
+  "visits_per_parcel": 1.056
+ },
+ "at_0pct": {
+  "capacity": 80.0
+ },
+ "overestimate_from_5pct_at_20pct": 15.34,
+ "overestimate_from_0pct_at_20pct": 21.25,
+ "control_20pct": {
+  "no_spread_no_request_no_cap_visits": 1.249,
+  "no_spread_with_request_and_cap_visits": 1.219
+ },
+ "daily": {
+  "load_plan": 76,
+  "load_true": 65,
+  "days_counted": 190,
+  "plan_load_at_20": {
+   "visits_per_new_parcel": 1.232,
+   "mean_minutes": 552.6,
+   "over_days_pct": 100.0,
+   "mean_over_minutes": 72.6,
+   "over_minutes_p10_p90": [
+    42.3,
+    102.5
+   ],
+   "first_absence_pct": 20.03
+  },
+  "true_load_at_20": {
+   "mean_minutes": 473.7,
+   "over_days_pct": 35.26,
+   "mean_over_minutes": 5.4
+  },
+  "plan_load_at_5": {
+   "mean_minutes": 478.6,
+   "over_days_pct": 37.89,
+   "visits_per_new_parcel": 1.054
+  }
+ },
+ "grid": {
+  "n": 27,
+  "overestimate_pct_range": [
+   11.38,
+   23.25
+  ],
+  "visits_per_parcel_20_range": [
+   1.21,
+   1.276
+  ],
+  "max_change_by_request_share_pt": 5.34,
+  "max_change_by_notice_minutes_pt": 8.98,
+  "max_change_by_spread_pt": 3.9,
+  "overestimate_by_request_share": {
+   "0.3": [
+    12.82,
+    23.25
+   ],
+   "0.6": [
+    11.91,
+    20.27
+   ],
+   "0.9": [
+    11.38,
+    17.91
+   ]
+  },
+  "overestimate_by_notice_minutes": {
+   "0.5": [
+    11.38,
+    14.27
+   ],
+   "1.5": [
+    13.9,
+    17.83
+   ],
+   "3.0": [
+    17.42,
+    23.25
+   ]
+  },
+  "overestimate_by_spread": {
+   "base": [
+    11.62,
+    21.64
+   ],
+   "large": [
+    11.56,
+    23.25
+   ],
+   "none": [
+    11.38,
+    19.35
+   ]
+  }
+ },
+ "curve_overestimate_from_5pct": {
+  "0.0": -4.88,
+  "2.5": -2.45,
+  "5.0": 0.0,
+  "7.5": 2.46,
+  "10.0": 4.97,
+  "12.5": 7.49,
+  "15.0": 10.05,
+  "17.5": 12.66,
+  "20.0": 15.34,
+  "22.5": 18.04,
+  "25.0": 20.68,
+  "27.5": 23.52,
+  "30.0": 26.31
+ }
+}

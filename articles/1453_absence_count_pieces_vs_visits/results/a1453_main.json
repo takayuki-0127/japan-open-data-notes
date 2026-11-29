@@ -1,0 +1,189 @@
+{
+ "setting": {
+  "days": 300,
+  "addresses_per_day": [
+   100,
+   140
+  ],
+  "office_share": 0.2,
+  "max_visits": 3,
+  "shipments_extra": {
+   "home": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0.85,
+     0.12,
+     0.03
+    ]
+   ],
+   "office": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0.4,
+     0.3,
+     0.2,
+     0.1
+    ]
+   ]
+  },
+  "pieces_other_than_one": {
+   "home": [
+    [
+     2,
+     3
+    ],
+    [
+     0.07,
+     0.03
+    ]
+   ],
+   "office": [
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0.2,
+     0.12,
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  "absence_mean": {
+   "same": [
+    0.17,
+    0.17
+   ],
+   "base": [
+    0.2,
+    0.04
+   ],
+   "reverse": [
+    0.15,
+    0.25
+   ]
+  },
+  "spread": 4.0
+ },
+ "totals": {
+  "first_absent_visits": 6086,
+  "first_absent_shipments": 7497,
+  "first_absent_pieces": 8958,
+  "addresses": 36140,
+  "shipments": 48607,
+  "pieces": 66005,
+  "visits": 44341,
+  "first_visits": 36140,
+  "revisits": 8201,
+  "absent_visits": 9174,
+  "absent_shipments": 11205,
+  "absent_pieces": 13288,
+  "revisit_shipments": 10050,
+  "revisit_pieces": 11962,
+  "attempt_shipments": 58657,
+  "attempt_pieces": 77967,
+  "never_delivered_addresses": 973,
+  "never_delivered_pieces": 1326
+ },
+ "ratios": {
+  "first_absent_pieces_per_first_absent_visit": 1.472,
+  "first_absent_shipments_per_first_absent_visit": 1.232,
+  "absent_pieces_per_absent_visit": 1.448,
+  "absent_shipments_per_absent_visit": 1.221,
+  "revisit_pieces_per_revisit": 1.459,
+  "revisit_shipments_per_revisit": 1.225,
+  "attempt_shipments_per_visit": 1.323,
+  "attempt_pieces_per_visit": 1.758,
+  "pieces_per_address": 1.826,
+  "pieces_per_shipment": 1.358
+ },
+ "first_absence_rate_pct": {
+  "visits": 16.84,
+  "shipments": 15.42,
+  "pieces": 13.57
+ },
+ "attempt_pieces_minus_visits": 33626,
+ "attempt_pieces_over_visits_pct": 75.84,
+ "absent_pieces_over_visits_pct": 44.84,
+ "revisit_pieces_over_visits_pct": 45.86,
+ "daily": {
+  "absent_ratio_p10_p90": [
+   1.172,
+   1.75
+  ],
+  "rate_gap_pt_p10_p90": [
+   -5.78,
+   -0.38
+  ],
+  "share_days_pieces_rate_lower_pct": 91.0
+ },
+ "by_type": {
+  "home": {
+   "share_of_addresses_pct": 79.73,
+   "share_of_pieces_pct": 58.12,
+   "share_of_first_absent_visits_pct": 94.82,
+   "share_of_first_absent_pieces_pct": 86.67,
+   "pieces_per_address": 1.332,
+   "first_absence_rate_pct": 20.03
+  },
+  "office": {
+   "share_of_addresses_pct": 20.27,
+   "share_of_pieces_pct": 41.88,
+   "share_of_first_absent_visits_pct": 5.18,
+   "share_of_first_absent_pieces_pct": 13.33,
+   "pieces_per_address": 3.772,
+   "first_absence_rate_pct": 4.3
+  }
+ },
+ "grid": {
+  "n": 27,
+  "absent_pieces_per_absent_visit_range": [
+   1.286,
+   3.726
+  ],
+  "revisit_pieces_per_revisit_range": [
+   1.286,
+   3.693
+  ],
+  "rate_gap_pt_range": [
+   -5.15,
+   3.25
+  ],
+  "rate_gap_pt_range_same": [
+   -0.14,
+   0.21
+  ],
+  "absent_pieces_per_absent_visit_range_same": [
+   1.409,
+   3.15
+  ],
+  "rate_gap_pt_range_base": [
+   -5.15,
+   -1.66
+  ],
+  "absent_pieces_per_absent_visit_range_base": [
+   1.286,
+   1.868
+  ],
+  "rate_gap_pt_range_reverse": [
+   0.97,
+   3.25
+  ],
+  "absent_pieces_per_absent_visit_range_reverse": [
+   1.537,
+   3.726
+  ]
+ }
+}

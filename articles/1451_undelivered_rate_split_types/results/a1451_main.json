@@ -1,0 +1,171 @@
+{
+ "seed": 1451,
+ "parcels_per_month": 10000,
+ "revisit_absent_prob": 0.3,
+ "found_prob": 0.6,
+ "sims": 1000,
+ "months_formula": [
+  {
+   "month": "1か月目",
+   "absent": 0.12,
+   "refused": 0.005,
+   "wrong_address": 0.005,
+   "combined": 0.13,
+   "revisits": 1590.0,
+   "returns": 178.0,
+   "rechecks": 50.0,
+   "visits_total": 11590.0,
+   "revisits_vs_m1": 1.0,
+   "returns_vs_m1": 1.0,
+   "returns_if_m1_mix": 178.0,
+   "revisits_if_m1_mix": 1590.0
+  },
+  {
+   "month": "2か月目",
+   "absent": 0.09,
+   "refused": 0.01,
+   "wrong_address": 0.03,
+   "combined": 0.13,
+   "revisits": 1350.0,
+   "returns": 301.0,
+   "rechecks": 300.0,
+   "visits_total": 11350.0,
+   "revisits_vs_m1": 0.849,
+   "returns_vs_m1": 1.691,
+   "returns_if_m1_mix": 178.0,
+   "revisits_if_m1_mix": 1590.0
+  },
+  {
+   "month": "3か月目",
+   "absent": 0.105,
+   "refused": 0.02,
+   "wrong_address": 0.005,
+   "combined": 0.13,
+   "revisits": 1395.0,
+   "returns": 314.5,
+   "rechecks": 50.0,
+   "visits_total": 11395.0,
+   "revisits_vs_m1": 0.877,
+   "returns_vs_m1": 1.767,
+   "returns_if_m1_mix": 178.0,
+   "revisits_if_m1_mix": 1590.0
+  },
+  {
+   "month": "4か月目",
+   "absent": 0.08,
+   "refused": 0.01,
+   "wrong_address": 0.03,
+   "combined": 0.12,
+   "revisits": 1220.0,
+   "returns": 292.0,
+   "rechecks": 300.0,
+   "visits_total": 11220.0,
+   "revisits_vs_m1": 0.767,
+   "returns_vs_m1": 1.64,
+   "returns_if_m1_mix": 164.3,
+   "revisits_if_m1_mix": 1467.7
+  }
+ ],
+ "months_sim": [
+  {
+   "month": "1か月目",
+   "combined_mean": 0.1299,
+   "combined_p10": 0.1254,
+   "combined_p90": 0.1345,
+   "revisits_mean": 1589.197,
+   "returns_mean": 177.249,
+   "returns_p10": 160.9,
+   "returns_p90": 193.0
+  },
+  {
+   "month": "2か月目",
+   "combined_mean": 0.1301,
+   "combined_p10": 0.1258,
+   "combined_p90": 0.1346,
+   "revisits_mean": 1349.983,
+   "returns_mean": 301.033,
+   "returns_p10": 279.0,
+   "returns_p90": 323.0
+  },
+  {
+   "month": "3か月目",
+   "combined_mean": 0.13,
+   "combined_p10": 0.1256,
+   "combined_p90": 0.1345,
+   "revisits_mean": 1394.306,
+   "returns_mean": 314.666,
+   "returns_p10": 293.0,
+   "returns_p90": 337.0
+  },
+  {
+   "month": "4か月目",
+   "combined_mean": 0.1199,
+   "combined_p10": 0.1157,
+   "combined_p90": 0.1242,
+   "revisits_mean": 1219.989,
+   "returns_mean": 292.357,
+   "returns_p10": 270.9,
+   "returns_p90": 314.0
+  }
+ ],
+ "compare_sim": {
+  "m4_combined_lower_share": 0.984,
+  "m4_returns_higher_share": 1.0,
+  "m4_both_share": 0.984,
+  "m4_revisits_lower_share": 1.0,
+  "m2_combined_lower_or_equal_share": 0.492,
+  "m2_returns_higher_share": 1.0,
+  "m2_combined_diff_p10": -0.0058,
+  "m2_combined_diff_p90": 0.0065
+ },
+ "corr_combined_returns_within_month": {
+  "1か月目": 0.346,
+  "2か月目": 0.496,
+  "3か月目": 0.461,
+  "4か月目": 0.509
+ },
+ "grid9": {
+  "returns_m2_vs_m1": [
+   1.206,
+   2.469
+  ],
+  "returns_m4_vs_m1": [
+   1.143,
+   2.438
+  ],
+  "revisits_m2_vs_m1": [
+   0.812,
+   0.892
+  ],
+  "revisits_m4_vs_m1": [
+   0.729,
+   0.811
+  ]
+ },
+ "same_next_step": [
+  {
+   "month": "1か月目",
+   "combined": 0.13,
+   "revisits": 1690.0,
+   "returns": 117.0
+  },
+  {
+   "month": "2か月目",
+   "combined": 0.13,
+   "revisits": 1690.0,
+   "returns": 117.0
+  },
+  {
+   "month": "3か月目",
+   "combined": 0.13,
+   "revisits": 1690.0,
+   "returns": 117.0
+  },
+  {
+   "month": "4か月目",
+   "combined": 0.12,
+   "revisits": 1560.0,
+   "returns": 108.0
+  }
+ ]
+}

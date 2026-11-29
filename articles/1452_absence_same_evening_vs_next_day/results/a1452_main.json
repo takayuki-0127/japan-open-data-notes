@@ -1,0 +1,121 @@
+{
+ "setting": {
+  "parcels": 1000000,
+  "first_visit": "daytime",
+  "away_all_day_mean": 0.08,
+  "away_persist": 0.3,
+  "daytime_out_share": 0.2,
+  "home_type": {
+   "daytime": 0.93,
+   "evening": 0.93
+  },
+  "out_type": {
+   "daytime": 0.5,
+   "evening": 0.88
+  },
+  "spread": 10.0,
+  "away_spread": 5.0,
+  "grid_parcels": 300000
+ },
+ "base_pct": {
+  "first_absence": 22.36,
+  "evening_first_visit_absence": 15.38,
+  "second_same_evening": 42.4,
+  "second_next_evening": 27.25,
+  "second_next_daytime": 47.26,
+  "share_away_all_day_among_first_absent": 35.81,
+  "share_away_all_day_all": 8.01,
+  "share_other_among_first_absent": 64.19,
+  "away_day_same_evening": 100.0,
+  "away_day_next_evening": 50.35,
+  "away_day_next_daytime": 54.58,
+  "other_same_evening": 10.27,
+  "other_next_evening": 14.36,
+  "other_next_daytime": 43.17,
+  "share_out_type_among_first_absent": 48.26,
+  "share_out_type_all": 20.02
+ },
+ "base_same_minus_next_evening_pt": 15.15,
+ "base_same_evening_minus_next_daytime_pt": -4.86,
+ "base_same_over_next_evening_ratio": 1.556,
+ "base_same_evening_over_evening_first_visit_ratio": 2.758,
+ "base_delivered_within_two_pct": {
+  "same_evening": 90.52,
+  "next_evening": 93.91,
+  "next_daytime": 89.43
+ },
+ "control_no_away_day_pct": {
+  "first_absence": 15.65,
+  "evening_first_visit_absence": 7.98,
+  "second_same_evening": 10.09,
+  "second_next_evening": 10.17,
+  "second_next_daytime": 40.36,
+  "share_away_all_day_among_first_absent": 0.0,
+  "share_away_all_day_all": 0.0,
+  "share_other_among_first_absent": 100.0,
+  "other_same_evening": 10.09,
+  "other_next_evening": 10.17,
+  "other_next_daytime": 40.36,
+  "share_out_type_among_first_absent": 64.02,
+  "share_out_type_all": 20.01
+ },
+ "control_same_minus_next_evening_pt": -0.08,
+ "grid": {
+  "n": 36,
+  "same_minus_next_evening_pt_range_with_away": [
+   3.2,
+   36.18
+  ],
+  "same_minus_next_evening_pt_range_no_away": [
+   -0.17,
+   0.36
+  ],
+  "same_evening_minus_next_daytime_pt_range": [
+   -36.9,
+   27.14
+  ],
+  "n_same_evening_higher_than_next_daytime": 9,
+  "n_same_evening_higher_than_next_evening_with_away": 27,
+  "n_with_away": 27,
+  "same_evening_pct_range": [
+   9.11,
+   66.31
+  ],
+  "next_evening_pct_range": [
+   9.22,
+   51.63
+  ],
+  "same_minus_next_evening_by_persist": {
+   "0.0": [
+    8.61,
+    36.18
+   ],
+   "0.3": [
+    5.56,
+    25.14
+   ],
+   "0.6": [
+    3.2,
+    14.5
+   ]
+  },
+  "same_minus_next_evening_by_away_mean": {
+   "0.0": [
+    -0.17,
+    0.36
+   ],
+   "0.04": [
+    3.2,
+    17.36
+   ],
+   "0.08": [
+    5.84,
+    27.5
+   ],
+   "0.16": [
+    8.69,
+    36.18
+   ]
+  }
+ }
+}
