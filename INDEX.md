@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1195本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1255本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -10,22 +10,22 @@
 
 | 手法 | 本数 |
 |---|---|
-| 予測・時系列 | 147 |
+| 予測・時系列 | 148 |
 | 因果推論・効果検証 | 95 |
 | A/B テスト・実験 | 27 |
 | 統計の考え方（検定・区間・回帰） | 343 |
 | 機械学習・モデル評価 | 105 |
-| 顧客分析・生存分析 | 78 |
+| 顧客分析・生存分析 | 80 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
-| 集計の定義・KPI | 184 |
+| 集計の定義・KPI | 185 |
 | 可視化・報告・BI | 49 |
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 813 |
+| その他（記述・要因分解など） | 869 |
 
-<details><summary><b>予測・時系列</b>（147本）</summary>
+<details><summary><b>予測・時系列</b>（148本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -176,6 +176,7 @@
 | 1268 | 週ごとに見直した見込みが期の終わりほど当たって見えるのは、見込みが良くなったからか、決まった分が増えたからか？ | [1268_deal_weekly_forecast_late_accuracy](articles/1268_deal_weekly_forecast_late_accuracy) |
 | 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
 | 1429 | 夏に両方よく売れる2つの商品は、同じ月の中では結びつきがなくても、1年分をまとめて数えると、どれだけ一緒に買われて見えるのか？ | [1429_basket_season_both_summer](articles/1429_basket_season_both_summer) |
+| 1528 | 客数の見込みが上にも下にも20%外れると、見込みどおりの人数での平均の待ちは当たった日よりどれだけ長いのか？ | [1528_staff_forecast_swing_wait](articles/1528_staff_forecast_swing_wait) |
 
 </details>
 
@@ -777,7 +778,7 @@
 
 </details>
 
-<details><summary><b>顧客分析・生存分析</b>（78本）</summary>
+<details><summary><b>顧客分析・生存分析</b>（80本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -859,6 +860,8 @@
 | 1166 | 古いものを消す決まりを入れると、量はどこで止まり、何日かかるのか？ | [1166_storage_retention_plateau_days](articles/1166_storage_retention_plateau_days) |
 | 1178 | 優先の印を一部の人に配ると、印のない人の当たる見込みはどれだけ下がるのか？ | [1178_lottery_priority_mark](articles/1178_lottery_priority_mark) |
 | 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
+| 1511 | 変更の多いファイルほどバグが多いのは、変更のせいか、ファイルの大きさのせいか？ | [1511_code_churn_measures_vs_size](articles/1511_code_churn_measures_vs_size) |
+| 1512 | 変更の量を「足した行＋消した行」か「足した行−消した行」で数えると、書き直しの多い月はどう見えるのか？ | [1512_code_churn_plus_vs_net](articles/1512_code_churn_plus_vs_net) |
 
 </details>
 
@@ -983,7 +986,7 @@
 
 </details>
 
-<details><summary><b>集計の定義・KPI</b>（184本）</summary>
+<details><summary><b>集計の定義・KPI</b>（185本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1171,6 +1174,7 @@
 | 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
 | 1428 | 1品だけのかごを分母に入れるか除くかで、「Aを買ったかごのうちBも」の割合と持ち上げの度合いはどれだけ動くのか？ | [1428_basket_single_item_denominator](articles/1428_basket_single_item_denominator) |
 | 1455 | 再配達の依頼の締め切りを1時間ずらすと、当日に届く割合はどれだけ動くのか？ | [1455_absence_request_time_cutoff](articles/1455_absence_request_time_cutoff) |
+| 1497 | 組む相手の力の幅を±50点から±150点に広げると、待ちと力の差はどう動くか？ | [1497_match_width_wait_vs_gap](articles/1497_match_width_wait_vs_gap) |
 
 </details>
 
@@ -1442,7 +1446,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（813本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（869本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2259,6 +2263,62 @@
 | 1469 | 人の手間を「人に回った欄の数」で見込むのと「回った書類の枚数」で見込むのとで、何倍違うのか？ | [1469_docread_review_fields_vs_sheets](articles/1469_docread_review_fields_vs_sheets) |
 | 1470 | 2つの読み取りの仕組みを別々の書類の束で測るのと同じ束で測るのとで、どちらが良いかの答えはどれだけ入れかわるのか？ | [1470_docread_compare_same_vs_separate_batches](articles/1470_docread_compare_same_vs_separate_batches) |
 | 1472 | 確かめのぬき取りを100枚に1枚にすると、調子が落ちたことに気づくまでに何枚の書類が通り、誤りはいくつ残るのか？ | [1472_docread_spot_check_interval_drift](articles/1472_docread_spot_check_interval_drift) |
+| 1473 | 1人が出会う確率が31%の問題は、5人に使ってもらうと何割の確率で見つかり、「5人で8割」は人数と確率のどんな組で成り立つのか？ | [1473_usertest_five_users_found_share](articles/1473_usertest_five_users_found_share) |
+| 1474 | 見つかった問題だけから「1人が問題に出会う確率」を見積もると、誰も出会わなかった問題が抜けて、「もう8割見つかった」はどれだけ言いすぎになるのか？ | [1474_usertest_found_only_rate_overclaim](articles/1474_usertest_found_only_rate_overclaim) |
+| 1475 | 8人中6人が課題をやり終えたとき、成功率の「95%の幅」は出し方によって、本当の成功率を何%含むのか？ | [1475_usertest_success_rate_interval_8users](articles/1475_usertest_success_rate_interval_8users) |
+| 1476 | 作業の時間を5人で測ると、1人の大きな迷いで平均はどれだけ動き、平均と中央値のどちらがふつうの時間に近いのか？ | [1476_usertest_time_mean_vs_median](articles/1476_usertest_time_mean_vs_median) |
+| 1477 | 5人のうち1人だけが出会った問題を「たまたま」として外すと、本当は3割以上が出会う問題を何割外すのか？ | [1477_usertest_drop_single_finds](articles/1477_usertest_drop_single_finds) |
+| 1478 | 同じテストの時間で、課題8つを5人か、4つずつ10人か、見つかる問題の数はどれだけ違うのか？ | [1478_usertest_tasks_vs_people](articles/1478_usertest_tasks_vs_people) |
+| 1479 | 似た問題を1つにまとめるか、別々に数えるかで、見つかった問題の数と「5人で見つかった割合」はどれだけ変わるのか？ | [1479_usertest_merge_similar_problems](articles/1479_usertest_merge_similar_problems) |
+| 1480 | 課題の文に画面のボタンの言葉をそのまま書くと、言葉の分かりにくさから来る問題は、何割見つからなくなるのか？ | [1480_usertest_task_wording_button_words](articles/1480_usertest_task_wording_button_words) |
+| 1481 | 15人を1回で試すのと、5人ずつ3回に分けて直してから次の5人で試すのとで、最後に残る問題の数はどれだけ違うのか？ | [1481_usertest_15_once_vs_5x3_fix](articles/1481_usertest_15_once_vs_5x3_fix) |
+| 1482 | 声に出して考えながら使ってもらった時間から、ふだんの時間を見込むと、どれだけ長く見込み、案の差はどれだけ動くのか？ | [1482_usertest_think_aloud_time](articles/1482_usertest_think_aloud_time) |
+| 1483 | 「助けなしでやり終えた」だけを成功に数えるか、ヒント1回も入れるかで、成功率と良い案はどれだけ入れかわるのか？ | [1483_usertest_success_hint_definition](articles/1483_usertest_success_hint_definition) |
+| 1484 | テストで5人中4人がつまずいた問題は、使う人全体の何割がつまずくのか、操作を使う人の割合でどう変わるのか？ | [1484_usertest_stumble_share_usage](articles/1484_usertest_stumble_share_usage) |
+| 1485 | 1%の利用者に配った版で落ちた件数が0のとき、落ちる率はどこまで言え、見落とす不具合はどれくらいか？ | [1485_rollout_zero_crash_1pct_launches](articles/1485_rollout_zero_crash_1pct_launches) |
+| 1486 | 新しい版を自分で先に入れる人は端末も使い方も全体と違うとき、先に入れた人だけの落ちる率は全員に配ったときからどれだけずれるのか？ | [1486_rollout_early_adopters_bias](articles/1486_rollout_early_adopters_bias) |
+| 1487 | 配った直後の3日の落ちる率だけで見ると、何日か使い続けてからたまって出る不具合は、全員に配ったあとの率のどれだけを見落とすのか？ | [1487_rollout_first3days_late_bugs](articles/1487_rollout_first3days_late_bugs) |
+| 1488 | 配る割合を1%→10%→50%と上げて累計で落ちる率を見ると、50%の段で初めて入る端末の不具合はどれだけ薄まるのか？ | [1488_rollout_cumulative_late_device](articles/1488_rollout_cumulative_late_device) |
+| 1489 | 古い版との違いを差で見るか比で見るかで、新しい版がいちばん悪い端末の種類は入れかわるのか？ | [1489_rollout_diff_vs_ratio_worst_device](articles/1489_rollout_diff_vs_ratio_worst_device) |
+| 1490 | 落ちる率を起動の回数で数えるか利用者の数で数えるかで、悪く見える不具合は入れかわるのか？ | [1490_rollout_launch_vs_user_count](articles/1490_rollout_launch_vs_user_count) |
+| 1491 | 新しい版で困って元の版に戻した人を、どちらの版の利用者に数えるかで、新しい版の落ちる率はどれだけ違って見えるのか？ | [1491_rollout_rollback_users_count](articles/1491_rollout_rollback_users_count) |
+| 1492 | 「元の版の1.5倍を超えたら止める」と決めると、1%の段の件数では、本当は同じ率の版を何回止め、2倍悪い版を何回通すのか？ | [1492_rollout_stop_line_1pct_errors](articles/1492_rollout_stop_line_1pct_errors) |
+| 1493 | 次の段へ進む決まりを「起動1万回」にするか「2日」にするかで、見逃しと全員に届く日数はどう引きかわるのか？ | [1493_rollout_advance_rule_launches_vs_days](articles/1493_rollout_advance_rule_launches_vs_days) |
+| 1494 | 1%の段の人を、その日に開いた人から選ぶと、利用者あたりの落ちる率はどれだけ高く出るのか？ | [1494_rollout_daily_openers_heavy_users](articles/1494_rollout_daily_openers_heavy_users) |
+| 1495 | サーバが混んで起きる不具合は、段階配信の何%の段で初めて現れるのか？ | [1495_rollout_server_load_late_stage](articles/1495_rollout_server_load_late_stage) |
+| 1496 | 落ちやすい人ほど使うのをやめていくと、落ちる率の下がり幅のうち、版が良くなった分ではないのはどれだけか？ | [1496_rollout_quitters_rate_decline](articles/1496_rollout_quitters_rate_decline) |
+| 1498 | 1日の平均の待ちを試合の数で出すと、人の少ない時間帯の待ちはどれだけ見えなくなるか？ | [1498_match_mean_wait_by_match_vs_hour](articles/1498_match_mean_wait_by_match_vs_hour) |
+| 1499 | 力の点数がいちばん上の1%の人は、真ん中の人の何倍待ち、相手との差はどれだけ開くか？ | [1499_match_top1pct_wait_gap](articles/1499_match_top1pct_wait_gap) |
+| 1500 | 平均の待ちが30秒でも、2分以上待つ人は何%いて、時間帯と力の高さでどれだけ違うのか？ | [1500_match_wait_mean30_over2min](articles/1500_match_wait_mean30_over2min) |
+| 1501 | 力の近い人どうしを組むと、強い人も弱い人も勝率が5割に寄るのはなぜで、勝率から力の差はどれだけ読めなくなるのか？ | [1501_match_close_winrate_width](articles/1501_match_close_winrate_width) |
+| 1502 | 2人組を2人の点数の平均で組むと、力が大きく違う2人の組は、平均の同じ1人ずつの組よりどれだけ勝ち負けが偏るのか？ | [1502_match_duo_average_uneven_pair](articles/1502_match_duo_average_uneven_pair) |
+| 1503 | 待った時間が長い人ほど力の幅を広げる決まりは、初めから幅を広げておくのと比べてどう違うのか？ | [1503_match_widen_by_wait_vs_fixed](articles/1503_match_widen_by_wait_vs_fixed) |
+| 1504 | 力の点数の見込みに誤差があると、点数がほぼ同じ相手と組んでも本当の力の差はどれだけ開くのか？ | [1504_match_rating_error_true_gap](articles/1504_match_rating_error_true_gap) |
+| 1505 | 来た瞬間に組むのと、何秒かごとにためてまとめて組むのとで、待ちと力の差はどれだけ違うのか？ | [1505_match_batch_interval_vs_instant](articles/1505_match_batch_interval_vs_instant) |
+| 1506 | 人の少ない時間帯に同じ相手と続けて当たる割合は、遊ぶ人の数と力の幅でどれだけ変わるのか？ | [1506_match_rematch_quiet_hours](articles/1506_match_rematch_quiet_hours) |
+| 1507 | 遊び方の種類を2つから4つに増やすと、1つあたりの人が減った分だけで、平均の待ちと力の差はどれだけ伸びるのか？ | [1507_match_modes_split_wait_gap](articles/1507_match_modes_split_wait_gap) |
+| 1508 | 組み合わせの良さを、組んだ2人の力の差の平均で見るか、差が200点を超えた組の割合で見るかで、2つの組み方のどちらが良いかは入れかわるのか？ | [1508_match_gap_mean_vs_over200](articles/1508_match_gap_mean_vs_over200) |
+| 1509 | 空いた行・説明の行・自動で作られたコードを入れるか除くかで、行数と部分の大きさの順はどれだけ変わるのか？ | [1509_code_lines_count_rules_rank](articles/1509_code_lines_count_rules_rank) |
+| 1510 | 千行あたりのバグ数で、大きさの違うコードの部分どうしを比べると、作りの確かな部分をどれだけ当てられるのか？ | [1510_code_bugs_per_kloc_parts](articles/1510_code_bugs_per_kloc_parts) |
+| 1513 | 同じ行を1週間に何度も書き直すと、毎日の変更を足した量は、週の初めと終わりを比べた量とどれだけ違うのか？ | [1513_code_week_rewrites_daily_vs_weekly](articles/1513_code_week_rewrites_daily_vs_weekly) |
+| 1514 | 似たコードの写しが何か所にもあるとき、1つずつ数えるかまとめて数えるかで、行数と直しの行数はどれだけ違って見えるのか？ | [1514_code_copies_lines_fix_size](articles/1514_code_copies_lines_fix_size) |
+| 1515 | ファイルの移動や名前の変更を「全部消して全部足した」と数えると、その月の変更の量はどれだけふくらむのか？ | [1515_code_move_rename_inflate](articles/1515_code_move_rename_inflate) |
+| 1516 | とても長い関数が少しまざると、関数の長さの平均はどれだけ動き、「平均30行」から長い関数の割合をどれだけ読み違えるのか？ | [1516_code_long_function_mean](articles/1516_code_long_function_mean) |
+| 1517 | 関数の分かれ道の数を、ファイルで足すか、いちばん大きい関数で見るかで、見直しの先のファイルはどれだけ入れかわるのか？ | [1517_code_complexity_sum_vs_max](articles/1517_code_complexity_sum_vs_max) |
+| 1518 | 変更の行数で見直しの手間を見込むと、どれだけ外れるのか？ | [1518_code_review_effort_lines_vs_spread](articles/1518_code_review_effort_lines_vs_spread) |
+| 1519 | 枝分かれした変更を本線に取りこむと、月ごとの変更の量はどれだけ多く出るのか？ | [1519_code_branch_merge_double_count](articles/1519_code_branch_merge_double_count) |
+| 1520 | 整え方の決まり（1行の長さ・字下げ）を変えると、行数と変更の量はどれだけ動くのか？ | [1520_code_format_rule_line_count](articles/1520_code_format_rule_line_count) |
+| 1521 | 平均の客数と会計の時間から「ちょうど足りる人数」を置くと、待ちはどれだけ長くなり、何人足すと落ち着くのか？ | [1521_staff_exact_load_wait_add](articles/1521_staff_exact_load_wait_add) |
+| 1522 | 人を1人ずつ増やすと、平均の待ちは何人目まで大きく減り、時間帯の混み具合でどう変わるのか？ | [1522_staff_add_one_by_hour](articles/1522_staff_add_one_by_hour) |
+| 1523 | 勤務の長さが4時間と8時間に決まっていると、余る人の時間は1日にどれだけ出るのか？ | [1523_staff_shift_4h8h_excess_hours](articles/1523_staff_shift_4h8h_excess_hours) |
+| 1524 | 休憩で抜ける分を入れずに時間帯ごとの人数を決めると、昼の前後の時間帯で、要る人数にどれだけ足りなくなるのか？ | [1524_staff_break_lunch_short](articles/1524_staff_break_lunch_short) |
+| 1525 | 客が2倍の店は、同じ待ちにするのに人数も2倍要るのか、店の大きさで1人あたりの受けられる客数はどれだけ違うのか？ | [1525_staff_double_customers_scale](articles/1525_staff_double_customers_scale) |
+| 1526 | 催しの回が終わるたびに客がまとまって来ると、1時間の客数が同じでも、ばらばらに来るときより要る人数はどれだけ増えるのか？ | [1526_staff_event_burst_arrivals](articles/1526_staff_event_burst_arrivals) |
+| 1527 | 人数を1時間ごとに決めるか15分ごとに決めるかで、足りない時間と人の時間はどれだけ違うのか？ | [1527_staff_15min_vs_hourly_peak](articles/1527_staff_15min_vs_hourly_peak) |
+| 1529 | 受付と案内の両方をこなせる人を何割入れると、要る人数はどれだけ減り、2割でどこまで届くのか？ | [1529_staff_flexible_share_pooling](articles/1529_staff_flexible_share_pooling) |
+| 1530 | 待ちの目標を「平均3分以内」にするか「9割の客が5分以内」にするかで、時間帯ごとに要る人数はどれだけ違うのか？ | [1530_staff_wait_target_mean_vs_p90](articles/1530_staff_wait_target_mean_vs_p90) |
+| 1531 | 混んだ時間帯に並ばずに帰った客が記録に残らないと、記録の客数から決めた人数は、混む時間帯ほどどれだけ足りなくなるのか？ | [1531_staff_balked_unrecorded_peak](articles/1531_staff_balked_unrecorded_peak) |
+| 1532 | 「1人が1時間に受けられる客の数」を空いた時間帯の記録から出すと、どれだけ少なく出て、要る人数をどれだけ多く見込むのか？ | [1532_staff_rate_from_quiet_hours](articles/1532_staff_rate_from_quiet_hours) |
 
 </details>
 
@@ -2267,16 +2327,16 @@
 
 | 場面 | 本数 |
 |---|---|
-| 小売・店舗 | 241 |
+| 小売・店舗 | 242 |
 | EC・会員・Web | 127 |
-| マーケティング・広告 | 35 |
+| マーケティング・広告 | 36 |
 | 需要予測・在庫 | 31 |
-| 業務の集計・報告 | 150 |
+| 業務の集計・報告 | 151 |
 | 作業時間・処理件数 | 6 |
 | 保険 | 72 |
 | 公的統計・地域・人口 | 437 |
 
-<details><summary><b>小売・店舗</b>（241本）</summary>
+<details><summary><b>小売・店舗</b>（242本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2521,6 +2581,7 @@
 | 1442 | 返品の理由の選択肢を細かく分けるかまとめるかで、「いちばん多い理由」はどれだけ入れかわるのか？ | [1442_returns_reason_options_top](articles/1442_returns_reason_options_top) |
 | 1443 | 客が選んだ返品の理由で数えた「不良」の割合は、倉庫で確かめた結果とどれだけ違うのか？ | [1443_returns_reason_customer_vs_warehouse](articles/1443_returns_reason_customer_vs_warehouse) |
 | 1446 | 交換先の大きさに売上を付けると、大きさごとの返品率はどれだけずれ、合わない大きさの読みは入れかわるのか？ | [1446_returns_exchange_size_attribution](articles/1446_returns_exchange_size_attribution) |
+| 1525 | 客が2倍の店は、同じ待ちにするのに人数も2倍要るのか、店の大きさで1人あたりの受けられる客数はどれだけ違うのか？ | [1525_staff_double_customers_scale](articles/1525_staff_double_customers_scale) |
 
 </details>
 
@@ -2658,7 +2719,7 @@
 
 </details>
 
-<details><summary><b>マーケティング・広告</b>（35本）</summary>
+<details><summary><b>マーケティング・広告</b>（36本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2697,6 +2758,7 @@
 | 1204 | 迷惑メールに振り分けられた分は、開封率の数字のどこに表れるのか？ | [1204_mail_spam_folder_open_rate](articles/1204_mail_spam_folder_open_rate) |
 | 1243 | 付ける件数を付け手に均等に配るか、早い人に多く配るかで、全体のまちがいはどう変わるのか？ | [1243_label_assign_equal_vs_fast](articles/1243_label_assign_equal_vs_fast) |
 | 1318 | 割り当てのあとに参加する人どうしで講座を交換してよいことにすると、第1希望に入れた人はどれだけ増え、割り当ての決まりによる違いはどれだけ縮まるのか？ | [1318_assign_swap_after_allocation](articles/1318_assign_swap_after_allocation) |
+| 1488 | 配る割合を1%→10%→50%と上げて累計で落ちる率を見ると、50%の段で初めて入る端末の不具合はどれだけ薄まるのか？ | [1488_rollout_cumulative_late_device](articles/1488_rollout_cumulative_late_device) |
 
 </details>
 
@@ -2738,7 +2800,7 @@
 
 </details>
 
-<details><summary><b>業務の集計・報告</b>（150本）</summary>
+<details><summary><b>業務の集計・報告</b>（151本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2892,6 +2954,7 @@
 | 1385 | 新しい仕事が来るたびに並べ直すのと朝に1回だけ並べるのとで、平均の終わる時刻と遅れる件数はどれだけ違うのか？ | [1385_order_resort_each_arrival_vs_morning](articles/1385_order_resort_each_arrival_vs_morning) |
 | 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
 | 1455 | 再配達の依頼の締め切りを1時間ずらすと、当日に届く割合はどれだけ動くのか？ | [1455_absence_request_time_cutoff](articles/1455_absence_request_time_cutoff) |
+| 1530 | 待ちの目標を「平均3分以内」にするか「9割の客が5分以内」にするかで、時間帯ごとに要る人数はどれだけ違うのか？ | [1530_staff_wait_target_mean_vs_p90](articles/1530_staff_wait_target_mean_vs_p90) |
 
 </details>
 
