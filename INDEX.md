@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1255本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1315本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -10,12 +10,12 @@
 
 | 手法 | 本数 |
 |---|---|
-| 予測・時系列 | 148 |
+| 予測・時系列 | 150 |
 | 因果推論・効果検証 | 95 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 343 |
+| 統計の考え方（検定・区間・回帰） | 346 |
 | 機械学習・モデル評価 | 105 |
-| 顧客分析・生存分析 | 80 |
+| 顧客分析・生存分析 | 81 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
 | 集計の定義・KPI | 185 |
@@ -23,9 +23,9 @@
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 869 |
+| その他（記述・要因分解など） | 924 |
 
-<details><summary><b>予測・時系列</b>（148本）</summary>
+<details><summary><b>予測・時系列</b>（150本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -177,6 +177,8 @@
 | 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
 | 1429 | 夏に両方よく売れる2つの商品は、同じ月の中では結びつきがなくても、1年分をまとめて数えると、どれだけ一緒に買われて見えるのか？ | [1429_basket_season_both_summer](articles/1429_basket_season_both_summer) |
 | 1528 | 客数の見込みが上にも下にも20%外れると、見込みどおりの人数での平均の待ちは当たった日よりどれだけ長いのか？ | [1528_staff_forecast_swing_wait](articles/1528_staff_forecast_swing_wait) |
+| 1562 | 見込みを直近の何日分の平均で直すか（3日・7日・28日）で、振れの倍率はどれだけ変わるのか？ | [1562_orderwave_forecast_window_3_7_28](articles/1562_orderwave_forecast_window_3_7_28) |
+| 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
 
 </details>
 
@@ -316,7 +318,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（343本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（346本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -663,6 +665,9 @@
 | 1448 | 不良に気づいても返品しない人がいると、返品から数えた不良の割合は本当の何割になり、手間の大きい品ほどどれだけ少なく出るのか？ | [1448_returns_defect_not_returned](articles/1448_returns_defect_not_returned) |
 | 1457 | 保管の期限を7日から5日にすると、送り主に戻る荷物は何%増えるのか？ | [1457_absence_storage_days_return](articles/1457_absence_storage_days_return) |
 | 1471 | 数量の欄で「1」と「7」の読み違えが片方の向きに寄ると、数量の合計はどちらにどれだけずれるのか？ | [1471_docread_qty_1_7_direction_sum](articles/1471_docread_qty_1_7_direction_sum) |
+| 1557 | 直近7日の平均で見込んで頼む決まりで、店の売れ方の振れが平均の4分の1と小さくても、店から卸への注文の振れは何倍になるのか？ | [1557_orderwave_store_order_swing_ratio](articles/1557_orderwave_store_order_swing_ratio) |
+| 1558 | 全部の段が直近7日の平均で見込んで頼むとき、段が3つから4つになると、メーカーが受ける注文の振れは3段の何倍か？ | [1558_orderwave_four_tiers_top_swing](articles/1558_orderwave_four_tiers_top_swing) |
+| 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
 
 </details>
 
@@ -778,7 +783,7 @@
 
 </details>
 
-<details><summary><b>顧客分析・生存分析</b>（80本）</summary>
+<details><summary><b>顧客分析・生存分析</b>（81本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -862,6 +867,7 @@
 | 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
 | 1511 | 変更の多いファイルほどバグが多いのは、変更のせいか、ファイルの大きさのせいか？ | [1511_code_churn_measures_vs_size](articles/1511_code_churn_measures_vs_size) |
 | 1512 | 変更の量を「足した行＋消した行」か「足した行−消した行」で数えると、書き直しの多い月はどう見えるのか？ | [1512_code_churn_plus_vs_net](articles/1512_code_churn_plus_vs_net) |
+| 1550 | 消した印を残す表で入れて消すのをくり返すと、鍵の数が同じでも探す回数はどれだけ増えるのか？ | [1550_hash_tombstone_churn](articles/1550_hash_tombstone_churn) |
 
 </details>
 
@@ -1446,7 +1452,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（869本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（924本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2319,6 +2325,61 @@
 | 1530 | 待ちの目標を「平均3分以内」にするか「9割の客が5分以内」にするかで、時間帯ごとに要る人数はどれだけ違うのか？ | [1530_staff_wait_target_mean_vs_p90](articles/1530_staff_wait_target_mean_vs_p90) |
 | 1531 | 混んだ時間帯に並ばずに帰った客が記録に残らないと、記録の客数から決めた人数は、混む時間帯ほどどれだけ足りなくなるのか？ | [1531_staff_balked_unrecorded_peak](articles/1531_staff_balked_unrecorded_peak) |
 | 1532 | 「1人が1時間に受けられる客の数」を空いた時間帯の記録から出すと、どれだけ少なく出て、要る人数をどれだけ多く見込むのか？ | [1532_staff_rate_from_quiet_hours](articles/1532_staff_rate_from_quiet_hours) |
+| 1533 | 残りの席が1割（60席）になった公演で、2人並びで買える公演は何割あり、4人並びで買える公演はどれだけ残っているのか？ | [1533_seat_last10pct_pairs_left](articles/1533_seat_last10pct_pairs_left) |
+| 1534 | 客が好きな並びを選ぶと、1席だけ取り残された空き（両どなりが埋まった席・区画の端の1席）は、売り終わりに全部の席の何%で止まるのか？ | [1534_seat_orphan_single_seats](articles/1534_seat_orphan_single_seats) |
+| 1535 | 前の列から端に詰めて案内する決まりと、客が好きな並びを選ぶ決まりとで、売れる人数と座れずに帰る組はどれだけ違うのか？ | [1535_seat_guided_pack_vs_choice](articles/1535_seat_guided_pack_vs_choice) |
+| 1536 | 列の数を20から40に増やして席を2倍にし、来る人も2倍にすると、売れ残る席の割合と座れずに帰る組の割合は小さくなるのか？ | [1536_seat_double_rows_scale](articles/1536_seat_double_rows_scale) |
+| 1537 | 団体のために中央の区画の前3列（42席）を押さえ、使わなかった分を売り出しの何日前に戻すかで、戻した席のうち売れ残る割合はどれだけ違うのか？ | [1537_seat_group_hold_release](articles/1537_seat_group_hold_release) |
+| 1538 | 1人で来る客の割合の多い公演ほど埋まり率が高く出るのは、人気が高いからなのか、1人の客がすき間を埋めるからなのか？ | [1538_seat_solo_share_fill](articles/1538_seat_solo_share_fill) |
+| 1539 | 取り消しで戻った席が飛び飛びに空くと、2人・4人の組は、まとまって空いているときよりどれだけ座れないのか？ | [1539_seat_cancel_scattered_vs_together](articles/1539_seat_cancel_scattered_vs_together) |
+| 1540 | 並びが取れないときに分かれて座ってよい組を0%から50%に上げると、売れる人数はどれだけ増えるのか？ | [1540_seat_split_allowed_groups](articles/1540_seat_split_allowed_groups) |
+| 1541 | 1列30席の区画を10席ずつ・15席ずつ・30席1つに変えると、売れ残る席はどれだけ変わるのか？ | [1541_seat_section_width_leftover](articles/1541_seat_section_width_leftover) |
+| 1542 | 前の列から売れる様子で後ろの列の嫌われ方を読むと、小さな好みの差はどれだけ強く見えるのか？ | [1542_seat_front_first_pref_strength](articles/1542_seat_front_first_pref_strength) |
+| 1543 | 埋まり率が8割を過ぎて1日に売れる席が減るのを、買いたい人が減ったと読むと、どれだけ鈍って見えるのか？ | [1543_seat_daily_sales_slowdown_80pct](articles/1543_seat_daily_sales_slowdown_80pct) |
+| 1544 | 1回に取れる席の上限を4席から6席に上げると、売れる人数と2人・4人の組の座れずに帰る数はどう動くのか？ | [1544_seat_max_per_order_large_groups](articles/1544_seat_max_per_order_large_groups) |
+| 1545 | 表を2倍に広げる線を詰め具合7割にするか9割にするかで、使う枠と探す回数はどう引きかわるのか？ | [1545_hash_grow_line_7vs9](articles/1545_hash_grow_line_7vs9) |
+| 1546 | 空きを隣へ順に探す表で、詰め具合を5割から9割に上げると、鍵を探す回数は1.8倍で済むのか？ | [1546_hash_probe_load_5to9](articles/1546_hash_probe_load_5to9) |
+| 1547 | 入っている鍵と、入っていない鍵を探す回数は、詰め具合が上がるとどれだけ開くのか？ | [1547_hash_hit_vs_miss_probes](articles/1547_hash_hit_vs_miss_probes) |
+| 1548 | よく探される鍵を先に入れるか後に入れるかで、表を探す回数の平均はどれだけ違うのか？ | [1548_hash_insert_order_popular](articles/1548_hash_insert_order_popular) |
+| 1549 | 広げるときに2倍にするか1.5倍にするかで、移し替えと空いた枠はどう引きかわるのか？ | [1549_hash_grow_2x_vs_1_5x](articles/1549_hash_grow_2x_vs_1_5x) |
+| 1551 | 鍵が10おきに並ぶとき、割った余りで場所を決めると、枠の数1,000と997でどれだけ違うのか？ | [1551_hash_mod_step10_1000_vs_997](articles/1551_hash_mod_step10_1000_vs_997) |
+| 1552 | 空きを隣へ順に探す方式と飛ばす幅を鍵ごとに変える方式で、同じ詰め具合のとき固まりの長さと探す回数はどれだけ違うのか？ | [1552_hash_neighbor_vs_keystep_cluster](articles/1552_hash_neighbor_vs_keystep_cluster) |
+| 1553 | 印の表を入れる数の見込み1,000個で作ったのに2,000個入ると、誤って「ある」の割合は2倍になるのか？ | [1553_hash_mark_table_double_items](articles/1553_hash_mark_table_double_items) |
+| 1554 | 印の表で、印を付ける関数の数を増やすと、誤って「ある」の割合は下がり続けるのか？ | [1554_hash_mark_funcs_count_false_rate](articles/1554_hash_mark_funcs_count_false_rate) |
+| 1555 | 印の表を数を数える形にして消せるようにすると、表は何倍要り、上限にあふれる枠はどれだけ出るのか？ | [1555_hash_counting_marks_size_overflow](articles/1555_hash_counting_marks_size_overflow) |
+| 1556 | 空きを隣へ順に探す方式とつないでおく方式を、探す回数の平均がそろう詰め具合で比べると、遅い1回はどれだけ違うのか？ | [1556_hash_probe_vs_chain_worst_probe](articles/1556_hash_probe_vs_chain_worst_probe) |
+| 1559 | 店が頼むのを週1回（7日分）にすると、卸が受ける1日の注文の振れはどう動くのか？ | [1559_orderwave_weekly_order_daily_swing](articles/1559_orderwave_weekly_order_daily_swing) |
+| 1560 | 12個入りのケースに切り上げて頼むと、店の注文の振れはどれだけ増え、10軒を合わせるとどこまで打ち消されるのか？ | [1560_orderwave_case12_roundup_swing](articles/1560_orderwave_case12_roundup_swing) |
+| 1561 | 届くまでの日数を0日から8日に延ばすと、注文の振れの倍率はどれだけ大きくなるのか？ | [1561_orderwave_leadtime_0to8_swing](articles/1561_orderwave_leadtime_0to8_swing) |
+| 1563 | 足りないと卸が注文の割合で配ると知る店が多めに頼むと、卸から見える注文はどれだけふくらむのか？ | [1563_orderwave_rationing_inflated_orders](articles/1563_orderwave_rationing_inflated_orders) |
+| 1564 | 安全分を毎週の売れ方の振れから決め直すと、注文の振れの倍率はさらに大きくなるのか？ | [1564_orderwave_safety_weekly_reset_swing](articles/1564_orderwave_safety_weekly_reset_swing) |
+| 1566 | 売れ方が1日0.2%ずつ伸びるとき、メーカーが受けた注文から伸びを読むとどれだけずれ、伸びない年にも伸びて見える日はどれだけ出るのか？ | [1566_orderwave_growth_read_upstream](articles/1566_orderwave_growth_read_upstream) |
+| 1567 | 売れ方に1年の山（±30%）があるとき、段をさかのぼるほど、注文の山はどれだけ早く、どれだけ高く出るのか？ | [1567_orderwave_season_peak_earlier](articles/1567_orderwave_season_peak_earlier) |
+| 1568 | 同じ記録の注文の振れの倍率を、1日の数で数えるか1週間の合計で数えるかで、倍率はどれだけ違って見えるのか？ | [1568_orderwave_daily_vs_weekly_ratio](articles/1568_orderwave_daily_vs_weekly_ratio) |
+| 1569 | 16チームの勝ち抜き戦の準優勝は、本当に2番目に強いチームなのか？ | [1569_knockout_runnerup_second_best](articles/1569_knockout_runnerup_second_best) |
+| 1570 | 3位を決める試合がないとき、準決勝で「優勝したチームに負けたほう」を強いと見ると当たるのか？ | [1570_knockout_semi_losers_who_stronger](articles/1570_knockout_semi_losers_who_stronger) |
+| 1571 | 前の大会の成績でシードを付けると、いちばん強いチームの優勝はどれだけ上がるのか？ | [1571_knockout_seed_prev_results](articles/1571_knockout_seed_prev_results) |
+| 1572 | 13チームで3チームだけ1回戦がないとき、準決勝に残る割合は同じ強さで1回戦から出るときの何倍か？ | [1572_knockout_13teams_bye_semifinal](articles/1572_knockout_13teams_bye_semifinal) |
+| 1573 | 2チームが大会のどこかで当たる割合は、くじとシードで強さの順位の組ごとにどう変わるのか？ | [1573_knockout_pair_meet_draw_vs_seed](articles/1573_knockout_pair_meet_draw_vs_seed) |
+| 1574 | 同じ所属のチームを別の山に分けると、山ごとの強さの合計の偏りは大きくなるのか小さくなるのか？ | [1574_knockout_same_group_split_sections](articles/1574_knockout_same_group_split_sections) |
+| 1575 | 前の大会の成績でシードを付け続けると、早く負けてシードを外れたいちばん強いチームは何大会で戻るのか？ | [1575_knockout_seed_prev_result_return](articles/1575_knockout_seed_prev_result_return) |
+| 1576 | 2回負けたら終わりで、決勝を1試合にするか負けなしの側に1敗の余裕を残すかで、優勝は動くのか？ | [1576_knockout_double_elim_final_reset](articles/1576_knockout_double_elim_final_reset) |
+| 1577 | 厳しい山かどうかを、相手3チームの強さの平均で決めるか、そのチームが山を勝ち抜く割合で決めるかで、判定はどれだけ入れかわるのか？ | [1577_knockout_tough_block_mean_vs_winprob](articles/1577_knockout_tough_block_mean_vs_winprob) |
+| 1578 | 参加が16チームから13チームに減ると、コート4面で全部が終わるまでの時間枠は減るのか？ | [1578_knockout_13teams_court_slots](articles/1578_knockout_13teams_court_slots) |
+| 1579 | 勝ち抜き戦の決勝は、1回戦より力の近いチームどうしの試合になるのか？ | [1579_knockout_round_gap_strong_win](articles/1579_knockout_round_gap_strong_win) |
+| 1580 | 勝ち抜き戦で「1チーム平均何試合」と見込むと何を見落とすのか？ | [1580_knockout_games_per_team_mean](articles/1580_knockout_games_per_team_mean) |
+| 1581 | 1個目の記録に準備30分がまざると、100個目の見込みはどれだけ外れるのか？ | [1581_learning_first_item_setup_anchor](articles/1581_learning_first_item_setup_anchor) |
+| 1582 | 「1個の時間が2倍ごとに8割」を「累計の平均が2倍ごとに8割」と取り違えると？ | [1582_learning_cumavg_vs_unit_rate](articles/1582_learning_cumavg_vs_unit_rate) |
+| 1583 | 最初の10個の記録で減り方の式を決めて400個目まで伸ばすと、どれだけ外れるのか？ | [1583_learning_first10_extrapolate_400](articles/1583_learning_first10_extrapolate_400) |
+| 1584 | 機械の時間が減らない分としてまざると、「2倍ごとに8割」の式はどこから合わなくなるのか？ | [1584_learning_machine_floor_overshoot](articles/1584_learning_machine_floor_overshoot) |
+| 1585 | 次の注文まで4週あくと、戻った分を入れずに見込んだ日数はどれだけ短く出るのか？ | [1585_learning_gap_4weeks_restart](articles/1585_learning_gap_4weeks_restart) |
+| 1586 | 2つの品を交互に作り、もう片方の慣れが半分入ると、品ごとの記録で当てた減り方はどれだけ違って見えるのか？ | [1586_learning_two_items_shared_practice](articles/1586_learning_two_items_shared_practice) |
+| 1587 | 道具を替えた段差のまざった記録から「2倍ごとに何割」を当てると、慣れをどれだけ大きく見るのか？ | [1587_learning_tool_change_overcount](articles/1587_learning_tool_change_overcount) |
+| 1588 | 記録の振れが0.15から0.3になると、30個の記録から当てた「2倍ごとに何割」はどれだけ振れるのか？ | [1588_learning_noise_rate_spread](articles/1588_learning_noise_rate_spread) |
+| 1589 | 100個の注文の日数を「最初の10個の平均の時間×100個」で見込むと、何日長く出るのか？ | [1589_learning_first10_mean_days](articles/1589_learning_first10_mean_days) |
+| 1590 | やり直した1個の時間を記録から除くか入れるかで、慣れの見込みは変わるのか？ | [1590_learning_redo_exclude_vs_include](articles/1590_learning_redo_exclude_vs_include) |
+| 1591 | 下限に近づく記録も、対数の図で直線に見えるのか？ | [1591_learning_loglog_straight_not_fit](articles/1591_learning_loglog_straight_not_fit) |
+| 1592 | 大きさの違う注文の記録を注文の回で並べると、慣れはどう見えるのか？ | [1592_learning_order_sizes_cum_vs_order](articles/1592_learning_order_sizes_cum_vs_order) |
 
 </details>
 
@@ -2327,16 +2388,16 @@
 
 | 場面 | 本数 |
 |---|---|
-| 小売・店舗 | 242 |
-| EC・会員・Web | 127 |
-| マーケティング・広告 | 36 |
+| 小売・店舗 | 249 |
+| EC・会員・Web | 143 |
+| マーケティング・広告 | 37 |
 | 需要予測・在庫 | 31 |
 | 業務の集計・報告 | 151 |
 | 作業時間・処理件数 | 6 |
 | 保険 | 72 |
 | 公的統計・地域・人口 | 437 |
 
-<details><summary><b>小売・店舗</b>（242本）</summary>
+<details><summary><b>小売・店舗</b>（249本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2582,10 +2643,17 @@
 | 1443 | 客が選んだ返品の理由で数えた「不良」の割合は、倉庫で確かめた結果とどれだけ違うのか？ | [1443_returns_reason_customer_vs_warehouse](articles/1443_returns_reason_customer_vs_warehouse) |
 | 1446 | 交換先の大きさに売上を付けると、大きさごとの返品率はどれだけずれ、合わない大きさの読みは入れかわるのか？ | [1446_returns_exchange_size_attribution](articles/1446_returns_exchange_size_attribution) |
 | 1525 | 客が2倍の店は、同じ待ちにするのに人数も2倍要るのか、店の大きさで1人あたりの受けられる客数はどれだけ違うのか？ | [1525_staff_double_customers_scale](articles/1525_staff_double_customers_scale) |
+| 1557 | 直近7日の平均で見込んで頼む決まりで、店の売れ方の振れが平均の4分の1と小さくても、店から卸への注文の振れは何倍になるのか？ | [1557_orderwave_store_order_swing_ratio](articles/1557_orderwave_store_order_swing_ratio) |
+| 1559 | 店が頼むのを週1回（7日分）にすると、卸が受ける1日の注文の振れはどう動くのか？ | [1559_orderwave_weekly_order_daily_swing](articles/1559_orderwave_weekly_order_daily_swing) |
+| 1560 | 12個入りのケースに切り上げて頼むと、店の注文の振れはどれだけ増え、10軒を合わせるとどこまで打ち消されるのか？ | [1560_orderwave_case12_roundup_swing](articles/1560_orderwave_case12_roundup_swing) |
+| 1561 | 届くまでの日数を0日から8日に延ばすと、注文の振れの倍率はどれだけ大きくなるのか？ | [1561_orderwave_leadtime_0to8_swing](articles/1561_orderwave_leadtime_0to8_swing) |
+| 1562 | 見込みを直近の何日分の平均で直すか（3日・7日・28日）で、振れの倍率はどれだけ変わるのか？ | [1562_orderwave_forecast_window_3_7_28](articles/1562_orderwave_forecast_window_3_7_28) |
+| 1563 | 足りないと卸が注文の割合で配ると知る店が多めに頼むと、卸から見える注文はどれだけふくらむのか？ | [1563_orderwave_rationing_inflated_orders](articles/1563_orderwave_rationing_inflated_orders) |
+| 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（127本）</summary>
+<details><summary><b>EC・会員・Web</b>（143本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2716,10 +2784,26 @@
 | 1437 | 返品率を注文の数・品の数・金額のどれで割るかで、返品率の高い商品の順位はどれだけ入れかわるのか？ | [1437_returns_denominator_order_piece_amount](articles/1437_returns_denominator_order_piece_amount) |
 | 1440 | 大きさ違いを2つ頼む注文が3割に広がると、品の数で数えた返品率はどれだけ上がり、何割がこの頼み方の分か？ | [1440_returns_bracket_two_sizes](articles/1440_returns_bracket_two_sizes) |
 | 1447 | 返品した客のほうが次の月も買う割合が高いのは、返品したからか、よく買う客ほど返品の機会が多いからか？ | [1447_returns_returners_buy_again](articles/1447_returns_returners_buy_again) |
+| 1557 | 直近7日の平均で見込んで頼む決まりで、店の売れ方の振れが平均の4分の1と小さくても、店から卸への注文の振れは何倍になるのか？ | [1557_orderwave_store_order_swing_ratio](articles/1557_orderwave_store_order_swing_ratio) |
+| 1558 | 全部の段が直近7日の平均で見込んで頼むとき、段が3つから4つになると、メーカーが受ける注文の振れは3段の何倍か？ | [1558_orderwave_four_tiers_top_swing](articles/1558_orderwave_four_tiers_top_swing) |
+| 1559 | 店が頼むのを週1回（7日分）にすると、卸が受ける1日の注文の振れはどう動くのか？ | [1559_orderwave_weekly_order_daily_swing](articles/1559_orderwave_weekly_order_daily_swing) |
+| 1560 | 12個入りのケースに切り上げて頼むと、店の注文の振れはどれだけ増え、10軒を合わせるとどこまで打ち消されるのか？ | [1560_orderwave_case12_roundup_swing](articles/1560_orderwave_case12_roundup_swing) |
+| 1561 | 届くまでの日数を0日から8日に延ばすと、注文の振れの倍率はどれだけ大きくなるのか？ | [1561_orderwave_leadtime_0to8_swing](articles/1561_orderwave_leadtime_0to8_swing) |
+| 1562 | 見込みを直近の何日分の平均で直すか（3日・7日・28日）で、振れの倍率はどれだけ変わるのか？ | [1562_orderwave_forecast_window_3_7_28](articles/1562_orderwave_forecast_window_3_7_28) |
+| 1563 | 足りないと卸が注文の割合で配ると知る店が多めに頼むと、卸から見える注文はどれだけふくらむのか？ | [1563_orderwave_rationing_inflated_orders](articles/1563_orderwave_rationing_inflated_orders) |
+| 1564 | 安全分を毎週の売れ方の振れから決め直すと、注文の振れの倍率はさらに大きくなるのか？ | [1564_orderwave_safety_weekly_reset_swing](articles/1564_orderwave_safety_weekly_reset_swing) |
+| 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
+| 1566 | 売れ方が1日0.2%ずつ伸びるとき、メーカーが受けた注文から伸びを読むとどれだけずれ、伸びない年にも伸びて見える日はどれだけ出るのか？ | [1566_orderwave_growth_read_upstream](articles/1566_orderwave_growth_read_upstream) |
+| 1567 | 売れ方に1年の山（±30%）があるとき、段をさかのぼるほど、注文の山はどれだけ早く、どれだけ高く出るのか？ | [1567_orderwave_season_peak_earlier](articles/1567_orderwave_season_peak_earlier) |
+| 1568 | 同じ記録の注文の振れの倍率を、1日の数で数えるか1週間の合計で数えるかで、倍率はどれだけ違って見えるのか？ | [1568_orderwave_daily_vs_weekly_ratio](articles/1568_orderwave_daily_vs_weekly_ratio) |
+| 1585 | 次の注文まで4週あくと、戻った分を入れずに見込んだ日数はどれだけ短く出るのか？ | [1585_learning_gap_4weeks_restart](articles/1585_learning_gap_4weeks_restart) |
+| 1586 | 2つの品を交互に作り、もう片方の慣れが半分入ると、品ごとの記録で当てた減り方はどれだけ違って見えるのか？ | [1586_learning_two_items_shared_practice](articles/1586_learning_two_items_shared_practice) |
+| 1589 | 100個の注文の日数を「最初の10個の平均の時間×100個」で見込むと、何日長く出るのか？ | [1589_learning_first10_mean_days](articles/1589_learning_first10_mean_days) |
+| 1592 | 大きさの違う注文の記録を注文の回で並べると、慣れはどう見えるのか？ | [1592_learning_order_sizes_cum_vs_order](articles/1592_learning_order_sizes_cum_vs_order) |
 
 </details>
 
-<details><summary><b>マーケティング・広告</b>（36本）</summary>
+<details><summary><b>マーケティング・広告</b>（37本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2759,6 +2843,7 @@
 | 1243 | 付ける件数を付け手に均等に配るか、早い人に多く配るかで、全体のまちがいはどう変わるのか？ | [1243_label_assign_equal_vs_fast](articles/1243_label_assign_equal_vs_fast) |
 | 1318 | 割り当てのあとに参加する人どうしで講座を交換してよいことにすると、第1希望に入れた人はどれだけ増え、割り当ての決まりによる違いはどれだけ縮まるのか？ | [1318_assign_swap_after_allocation](articles/1318_assign_swap_after_allocation) |
 | 1488 | 配る割合を1%→10%→50%と上げて累計で落ちる率を見ると、50%の段で初めて入る端末の不具合はどれだけ薄まるのか？ | [1488_rollout_cumulative_late_device](articles/1488_rollout_cumulative_late_device) |
+| 1563 | 足りないと卸が注文の割合で配ると知る店が多めに頼むと、卸から見える注文はどれだけふくらむのか？ | [1563_orderwave_rationing_inflated_orders](articles/1563_orderwave_rationing_inflated_orders) |
 
 </details>
 
