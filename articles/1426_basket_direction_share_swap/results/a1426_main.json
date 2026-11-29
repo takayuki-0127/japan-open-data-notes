@@ -1,0 +1,106 @@
+{
+ "seed": 1426,
+ "n_items": 200,
+ "n_directed": 39800,
+ "n_pairs": 19900,
+ "baskets": 10000,
+ "reps": 50,
+ "top": 20,
+ "min_together": 5,
+ "one_run": {
+  "dir_true": 1,
+  "dir_placed": 0,
+  "dir_share_b_top5": 1.0,
+  "dir_share_a_top5": 0.05,
+  "dir_share_b_top1": 1.0,
+  "frombig_true": 12,
+  "fromsmall_true": 1,
+  "boost_true": 9,
+  "overlap_big_small": 1,
+  "overlap_small_boost": 0,
+  "overlap_big_boost": 9,
+  "fromsmall_share_partner_top5": 1.0,
+  "frombig_share_partner_top5": 0.5,
+  "true_larger_is_placed": 2,
+  "top_item": "牛乳",
+  "top_item_share_of_baskets": 0.4955,
+  "true_pairs_larger_over_smaller": {
+   "min": 1.028,
+   "max": 2.454,
+   "median": 1.414
+  },
+  "max_abs_diff_ratio_vs_count_ratio": 0.0,
+  "pairs_min5": {
+   "n_pairs": 2464,
+   "median_larger_over_smaller": 8.724,
+   "share_ge2": 0.8482,
+   "share_ge10": 0.4671
+  }
+ },
+ "reps50": {
+  "dir_true": 1.04,
+  "dir_placed": 0.0,
+  "dir_share_b_top5": 1.0,
+  "dir_share_a_top5": 0.05,
+  "dir_share_b_top1": 0.997,
+  "frombig_true": 11.58,
+  "fromsmall_true": 1.04,
+  "boost_true": 9.54,
+  "overlap_big_small": 1.04,
+  "overlap_small_boost": 0.0,
+  "overlap_big_boost": 9.14,
+  "fromsmall_share_partner_top5": 1.0,
+  "frombig_share_partner_top5": 0.521,
+  "true_larger_is_placed": 1.46,
+  "dir_true_range": [
+   1,
+   2
+  ],
+  "overlap_big_small_range": [
+   1,
+   2
+  ]
+ },
+ "reps50_reversed": {
+  "dir_true": 0.9,
+  "dir_placed": 0.9,
+  "dir_share_b_top5": 1.0,
+  "dir_share_a_top5": 0.0,
+  "dir_share_b_top1": 1.0,
+  "frombig_true": 7.12,
+  "fromsmall_true": 0.9,
+  "boost_true": 8.04,
+  "overlap_big_small": 0.9,
+  "overlap_small_boost": 0.0,
+  "overlap_big_boost": 6.06,
+  "fromsmall_share_partner_top5": 1.0,
+  "frombig_share_partner_top5": 0.69,
+  "true_larger_is_placed": 11.96
+ },
+ "grid27": {
+  "dir_true_range": [
+   0.0,
+   20.0
+  ],
+  "dir_share_b_top5_range": [
+   0.16,
+   1.0
+  ],
+  "overlap_big_small_range": [
+   0.0,
+   12.0
+  ],
+  "frombig_true_range": [
+   5.4,
+   12.0
+  ],
+  "fromsmall_true_range": [
+   0.0,
+   12.0
+  ],
+  "true_larger_is_placed_range": [
+   0.5,
+   7.6
+  ]
+ }
+}
