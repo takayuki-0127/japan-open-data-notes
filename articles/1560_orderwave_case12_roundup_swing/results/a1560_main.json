@@ -1,0 +1,49 @@
+{
+ "runs": 200,
+ "days_counted": 305,
+ "case1": {
+  "store_ratio_mean": 2.766,
+  "total_ratio_mean": 2.784,
+  "wholesaler_ratio_mean": 9.425,
+  "store_order_cv_pct": 41.51,
+  "total_order_cv_pct": 13.17
+ },
+ "case12": {
+  "store_ratio_mean": 3.713,
+  "store_ratio_p10": 3.416,
+  "store_ratio_p90": 4.026,
+  "total_ratio_mean": 3.722,
+  "total_ratio_p10": 3.381,
+  "total_ratio_p90": 4.045,
+  "wholesaler_ratio_mean": 12.072,
+  "store_extra": 0.947,
+  "total_extra": 0.938,
+  "total_extra_share_of_store_extra_pct": 99.0,
+  "guide_extra_case2_over6": 0.961,
+  "store_order_cv_pct": 48.06,
+  "total_order_cv_pct": 15.21,
+  "store_zero_order_day_pct": 6.13
+ },
+ "case12_added_part": {
+  "store_var": 23.59,
+  "total_var": 236.31,
+  "total_over_10x_store_pct": 100.2,
+  "mean_corr_between_stores": 0.0002
+ },
+ "case12_vs_case1": {
+  "wholesaler_ratio_extra": 2.647,
+  "store_order_cv_extra_pt": 6.55,
+  "total_order_cv_extra_pt": 2.04,
+  "all_store_orders_multiple_of_12": true,
+  "store_order_mean": 20.01,
+  "store_sales_mean": 20.01
+ },
+ "checks_case12_total_extra": {
+  "stores_stores1_cv0.25": 0.966,
+  "stores_stores10_cv0.25": 0.938,
+  "stores_stores50_cv0.25": 0.949,
+  "cv_stores10_cv0.125": 3.916,
+  "cv_stores10_cv0.25": 0.938,
+  "cv_stores10_cv0.5": 0.221
+ }
+}
