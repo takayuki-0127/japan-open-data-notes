@@ -1,0 +1,139 @@
+{
+ "setup": {
+  "customers_per_hour": [
+   12.0,
+   25.0,
+   45.0,
+   70.0,
+   90.0,
+   65.0,
+   35.0,
+   50.0,
+   80.0,
+   60.0,
+   30.0,
+   15.0
+  ],
+  "service_mean_min": 3.0,
+  "service_sd_min": 2.0,
+  "days": 400,
+  "customers": 231439,
+  "capacity_per_person_hour": 20.0,
+  "record_day_staff": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   4,
+   3,
+   3,
+   5,
+   4,
+   2,
+   2
+  ],
+  "target": "その時間帯に来た客の平均の待ち3分以内"
+ },
+ "base": {
+  "need_staff_hours": 38,
+  "quiet_slot": "20時",
+  "quiet_per_person": 7.57,
+  "quiet_busy_share_pct": 38.09,
+  "day_per_person": 15.23,
+  "busy_day_pct": 76.16,
+  "max_per_person": 17.96,
+  "min_per_person": 7.57,
+  "per_vs_busyxcap_max_abs_diff": 0.047
+ },
+ "ways": [
+  {
+   "way": "記録：いちばん手が空いた時間帯（20時）",
+   "per_person_per_hour": 7.57,
+   "staff_hours": 80,
+   "peak_staff": 12,
+   "vs_need_staff_hours": 42,
+   "slots_more": 11,
+   "slots_less": 0,
+   "max_slot_mean_wait": 0.342,
+   "slot_of_max_wait": "20時",
+   "mean_wait_all": 0.023,
+   "plan": "2 4 6 10 12 9 5 7 11 8 4 2"
+  },
+  {
+   "way": "記録：客がいちばん少ない時間帯（9時）",
+   "per_person_per_hour": 11.81,
+   "staff_hours": 55,
+   "peak_staff": 8,
+   "vs_need_staff_hours": 17,
+   "slots_more": 10,
+   "slots_less": 0,
+   "max_slot_mean_wait": 0.54,
+   "slot_of_max_wait": "15時",
+   "mean_wait_all": 0.163,
+   "plan": "2 3 4 6 8 6 3 5 7 6 3 2"
+  },
+  {
+   "way": "記録：1日の合計（受けた客÷人・時間）",
+   "per_person_per_hour": 15.23,
+   "staff_hours": 42,
+   "peak_staff": 6,
+   "vs_need_staff_hours": 4,
+   "slots_more": 5,
+   "slots_less": 1,
+   "max_slot_mean_wait": 4.318,
+   "slot_of_max_wait": "20時",
+   "mean_wait_all": 0.797,
+   "plan": "1 2 3 5 6 5 3 4 6 4 2 1"
+  },
+  {
+   "way": "記録：いちばん混む時間帯（13時）",
+   "per_person_per_hour": 17.96,
+   "staff_hours": 37,
+   "peak_staff": 6,
+   "vs_need_staff_hours": -1,
+   "slots_more": 1,
+   "slots_less": 2,
+   "max_slot_mean_wait": 4.318,
+   "slot_of_max_wait": "20時",
+   "mean_wait_all": 1.468,
+   "plan": "1 2 3 4 6 4 2 3 5 4 2 1"
+  },
+  {
+   "way": "受ける時間から（60分÷平均3分）",
+   "per_person_per_hour": 20.0,
+   "staff_hours": 34,
+   "peak_staff": 5,
+   "vs_need_staff_hours": -4,
+   "slots_more": 0,
+   "slots_less": 4,
+   "max_slot_mean_wait": 4.318,
+   "slot_of_max_wait": "20時",
+   "mean_wait_all": 2.317,
+   "plan": "1 2 3 4 5 4 2 3 4 3 2 1"
+  },
+  {
+   "way": "平均の待ち3分以内になる人数（記録した日の人数）",
+   "per_person_per_hour": NaN,
+   "staff_hours": 38,
+   "peak_staff": 5,
+   "vs_need_staff_hours": 0,
+   "slots_more": 0,
+   "slots_less": 0,
+   "max_slot_mean_wait": 2.481,
+   "slot_of_max_wait": "9時",
+   "mean_wait_all": 1.37,
+   "plan": "1 2 3 4 5 4 3 3 5 4 2 2"
+  }
+ ],
+ "each_slot_summary": {
+  "vs_need_pct_min": -2.63,
+  "vs_need_pct_max": 110.53
+ },
+ "robust_summary": {
+  "quiet_over_pct_min": 110.53,
+  "quiet_over_pct_max": 289.74,
+  "day_over_pct_min": 10.53,
+  "day_over_pct_max": 51.43
+ }
+}

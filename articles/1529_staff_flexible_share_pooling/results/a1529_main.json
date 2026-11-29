@@ -1,0 +1,212 @@
+{
+ "setting": {
+  "service_mean_min": {
+   "reception": 3.0,
+   "guide": 2.0
+  },
+  "mix_guide": 0.4,
+  "target_mean_wait_min": 2.0,
+  "bands": [
+   {
+    "band": "quiet",
+    "rate_per_min": 1.0,
+    "hours": 4
+   },
+   {
+    "band": "normal",
+    "rate_per_min": 2.0,
+    "hours": 5
+   },
+   {
+    "band": "busy",
+    "rate_per_min": 4.0,
+    "hours": 3
+   }
+  ],
+  "customers_per_run": 100000,
+  "warmup": 5000,
+  "seed": 1529
+ },
+ "base": {
+  "quiet": {
+   "n_separate": 5,
+   "n_all_flexible": 4,
+   "n_min": 4,
+   "first_reach_min_flex": 1,
+   "first_reach_min_share_pct": 25.0,
+   "share20_flex": 1,
+   "share20_share_pct": 25.0,
+   "share20_total": 4,
+   "saved_full": 1,
+   "saved_min": 1,
+   "saved_share20": 1,
+   "rate_per_min": 1.0,
+   "hours": 4,
+   "load_reception": 1.802,
+   "load_guide": 0.805,
+   "fixed_sep_flex0_worse_wait": 0.9145,
+   "fixed_sep_all_flex_worse_wait": 0.176,
+   "fixed_sep_share20_flex": 1,
+   "fixed_sep_share20_share_pct": 20.0,
+   "fixed_sep_share20_worse_wait": 0.6303,
+   "fixed_sep_share20_reach_pct": 38.48
+  },
+  "normal": {
+   "n_separate": 8,
+   "n_all_flexible": 7,
+   "n_min": 7,
+   "first_reach_min_flex": 1,
+   "first_reach_min_share_pct": 14.29,
+   "share20_flex": 2,
+   "share20_share_pct": 28.57,
+   "share20_total": 7,
+   "saved_full": 1,
+   "saved_min": 1,
+   "saved_share20": 1,
+   "rate_per_min": 2.0,
+   "hours": 5,
+   "load_reception": 3.602,
+   "load_guide": 1.63,
+   "fixed_sep_flex0_worse_wait": 0.844,
+   "fixed_sep_all_flex_worse_wait": 0.1851,
+   "fixed_sep_share20_flex": 2,
+   "fixed_sep_share20_share_pct": 25.0,
+   "fixed_sep_share20_worse_wait": 0.3418,
+   "fixed_sep_share20_reach_pct": 76.22
+  },
+  "busy": {
+   "n_separate": 13,
+   "n_all_flexible": 12,
+   "n_min": 12,
+   "first_reach_min_flex": 2,
+   "first_reach_min_share_pct": 16.67,
+   "share20_flex": 3,
+   "share20_share_pct": 25.0,
+   "share20_total": 12,
+   "saved_full": 1,
+   "saved_min": 1,
+   "saved_share20": 1,
+   "rate_per_min": 4.0,
+   "hours": 3,
+   "load_reception": 7.253,
+   "load_guide": 3.213,
+   "fixed_sep_flex0_worse_wait": 1.4877,
+   "fixed_sep_all_flex_worse_wait": 0.3773,
+   "fixed_sep_share20_flex": 3,
+   "fixed_sep_share20_share_pct": 23.08,
+   "fixed_sep_share20_worse_wait": 0.5419,
+   "fixed_sep_share20_reach_pct": 85.18
+  }
+ },
+ "day_staff_hours": {
+  "separate": 99,
+  "share20": 87,
+  "all_flexible": 87
+ },
+ "day_saved_people_hours": {
+  "share20": 12,
+  "all_flexible": 12
+ },
+ "day_saved_vs_separate_pct": {
+  "share20": 12.12,
+  "all_flexible": 12.12
+ },
+ "grid_summary": {
+  "n": 27,
+  "saved_full_range": [
+   0,
+   2
+  ],
+  "saved_full_zero_count": 1,
+  "share20_people_reach_full_count": 17,
+  "n_saved_full_pos": 26,
+  "share20_people_reach_pct_range": [
+   0.0,
+   100.0
+  ],
+  "first_reach_min_share_pct_range": [
+   0.0,
+   100.0
+  ],
+  "first_reach_min_flex_range": [
+   0,
+   9
+  ],
+  "first_reach_min_flex_le2_count": 20,
+  "first_reach_min_flex_ge4": [
+   {
+    "mix_guide": 0.2,
+    "target_min": 1.0,
+    "band": "busy",
+    "first_reach_min_flex": 9,
+    "n_min": 13,
+    "all_flex_min_worse_wait": 0.9077
+   },
+   {
+    "mix_guide": 0.4,
+    "target_min": 1.0,
+    "band": "busy",
+    "first_reach_min_flex": 8,
+    "n_min": 12,
+    "all_flex_min_worse_wait": 0.9239
+   },
+   {
+    "mix_guide": 0.4,
+    "target_min": 4.0,
+    "band": "busy",
+    "first_reach_min_flex": 4,
+    "n_min": 11,
+    "all_flex_min_worse_wait": 3.4231
+   }
+  ],
+  "n_min_below_full_count": 0,
+  "fixed_share20_reach_pct_range": [
+   1.51,
+   88.38
+  ],
+  "by_band": {
+   "busy": {
+    "saved_full_range": [
+     1,
+     2
+    ],
+    "n_separate_range": [
+     12,
+     15
+    ],
+    "fixed_share20_reach_pct_range": [
+     63.06,
+     88.38
+    ]
+   },
+   "normal": {
+    "saved_full_range": [
+     1,
+     1
+    ],
+    "n_separate_range": [
+     7,
+     9
+    ],
+    "fixed_share20_reach_pct_range": [
+     57.46,
+     85.49
+    ]
+   },
+   "quiet": {
+    "saved_full_range": [
+     0,
+     1
+    ],
+    "n_separate_range": [
+     4,
+     6
+    ],
+    "fixed_share20_reach_pct_range": [
+     1.51,
+     84.14
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "setup": {
+  "customers_per_hour": [
+   40.0,
+   60.0,
+   90.0,
+   120.0,
+   140.0,
+   100.0,
+   70.0,
+   80.0,
+   110.0,
+   130.0,
+   90.0,
+   50.0
+  ],
+  "service_mean_min": 2.5,
+  "service_sd_min": 1.5,
+  "days": 300,
+  "customers": 323995,
+  "leave_rule": "並んでいる人が3人以上なら（並んでいる人数−2）÷10 の確率で帰る",
+  "recording_staff": 4,
+  "target": "その時間帯に来た客の平均の待ち3分以内（帰る客がいないとして決める）"
+ },
+ "base": {
+  "came_total": 1080.0,
+  "recorded_total": 948.6,
+  "recorded_share_all_pct": 87.83,
+  "peak_slot": "13時",
+  "peak_recorded_share_pct": 72.25,
+  "min_recorded_share_pct": 72.25,
+  "corr_rate_vs_share": -0.95,
+  "staff_hours_came": 51,
+  "staff_hours_record": 46,
+  "short_staff_hours": 5,
+  "short_slots": 5,
+  "short_slots_names": [
+   "13時",
+   "14時",
+   "15時",
+   "17時",
+   "18時"
+  ],
+  "record_plan_left_all_pct": 8.6,
+  "came_plan_left_all_pct": 4.85,
+  "record_plan_mean_wait_all": 1.272,
+  "came_plan_mean_wait_all": 0.842,
+  "record_plan_peak_left_pct": 15.02,
+  "came_plan_peak_left_pct": 6.96
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "recorded_by": "1日じゅう4人",
+   "recorded_total": 948.6,
+   "staff_hours": 46,
+   "short_staff_hours": 5,
+   "short_slots": 5,
+   "left_all_pct": 8.6,
+   "mean_wait_all": 1.272,
+   "plan": "2 3 4 5 5 4 3 4 4 5 4 3"
+  },
+  {
+   "round": 2,
+   "recorded_by": "1回目に決めた人数",
+   "recorded_total": 987.1,
+   "staff_hours": 46,
+   "short_staff_hours": 5,
+   "short_slots": 5,
+   "left_all_pct": 8.6,
+   "mean_wait_all": 1.272,
+   "plan": "2 3 4 5 5 4 3 4 4 5 4 3"
+  },
+  {
+   "round": 3,
+   "recorded_by": "2回目に決めた人数",
+   "recorded_total": 987.1,
+   "staff_hours": 46,
+   "short_staff_hours": 5,
+   "short_slots": 5,
+   "left_all_pct": 8.6,
+   "mean_wait_all": 1.272,
+   "plan": "2 3 4 5 5 4 3 4 4 5 4 3"
+  },
+  {
+   "round": 4,
+   "recorded_by": "3回目に決めた人数",
+   "recorded_total": 987.1,
+   "staff_hours": 46,
+   "short_staff_hours": 5,
+   "short_slots": 5,
+   "left_all_pct": 8.6,
+   "mean_wait_all": 1.272,
+   "plan": "2 3 4 5 5 4 3 4 4 5 4 3"
+  }
+ ],
+ "robust_summary": {
+  "short_staff_hours_min": 2,
+  "short_staff_hours_max": 8,
+  "cases_short": 9,
+  "peak_share_min": 55.08,
+  "peak_share_max": 86.95
+ }
+}

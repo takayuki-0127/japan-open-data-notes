@@ -1,0 +1,191 @@
+{
+ "setting": {
+  "hours": "9-21",
+  "hourly_rate_per_min": [
+   0.5,
+   0.8,
+   1.1,
+   1.5,
+   1.7,
+   1.2,
+   0.9,
+   0.9,
+   1.1,
+   1.4,
+   1.2,
+   0.7
+  ],
+  "wave_A": 0.5,
+  "service_mean_min": 3.0,
+  "target_mean_wait_min": 2.0,
+  "days": 100,
+  "seed": 1527,
+  "quarter_multipliers": [
+   1.4502,
+   1.0,
+   0.5498,
+   1.0
+  ],
+  "quarters_per_day": 48,
+  "customers_per_day": 778.62
+ },
+ "base": {
+  "h60": {
+   "staff_hours": 57.0,
+   "short_minutes": 260,
+   "short_person_min": 322,
+   "mean_wait": 1.392,
+   "share_ge5": 8.425,
+   "share_ge10": 1.271,
+   "mean_wait_q1": 1.815,
+   "mean_wait_other": 1.151,
+   "share_ge5_q1": 10.561,
+   "worst_hour_mean": 1.924,
+   "worst_quarter_mean": 3.166,
+   "quarters_over_target": 14,
+   "customers": 77862
+  },
+  "h30": {
+   "staff_hours": 55.0,
+   "short_minutes": 234,
+   "short_person_min": 279,
+   "mean_wait": 1.089,
+   "share_ge5": 5.552,
+   "share_ge10": 0.53,
+   "mean_wait_q1": 1.348,
+   "mean_wait_other": 0.941,
+   "share_ge5_q1": 6.943,
+   "worst_hour_mean": 1.596,
+   "worst_quarter_mean": 2.375,
+   "quarters_over_target": 2,
+   "customers": 77862
+  },
+  "h15": {
+   "staff_hours": 56.0,
+   "short_minutes": 106,
+   "short_person_min": 106,
+   "mean_wait": 0.731,
+   "share_ge5": 3.09,
+   "share_ge10": 0.446,
+   "mean_wait_q1": 0.624,
+   "mean_wait_other": 0.792,
+   "share_ge5_q1": 1.783,
+   "worst_hour_mean": 1.222,
+   "worst_quarter_mean": 1.828,
+   "quarters_over_target": 0,
+   "customers": 77862
+  },
+  "h60peak": {
+   "staff_hours": 73.0,
+   "short_minutes": 10,
+   "short_person_min": 10,
+   "mean_wait": 0.316,
+   "share_ge5": 0.673,
+   "share_ge10": 0.015,
+   "mean_wait_q1": 0.49,
+   "mean_wait_other": 0.217,
+   "share_ge5_q1": 0.849,
+   "worst_hour_mean": 0.54,
+   "worst_quarter_mean": 0.916,
+   "quarters_over_target": 0,
+   "customers": 77862
+  }
+ },
+ "base_compare": {
+  "h15_minus_h60_staff_hours": -1.0,
+  "h15_vs_h60_staff_pct": -1.75,
+  "peak_minus_h15_staff_hours": 17.0,
+  "peak_vs_h15_staff_pct": 30.36,
+  "h60_vs_h15_wait_ratio": 1.905,
+  "h60_q1_vs_other_wait_ratio": 1.576,
+  "need_1min_person_min": 3300,
+  "need_1min_staff_hours": 55.0
+ },
+ "grid_summary": {
+  "n": 36,
+  "wave_on_h15_vs_h60_staff_pct_range": [
+   -2.19,
+   2.0
+  ],
+  "wave_on_peak_vs_h15_staff_pct_range": [
+   12.64,
+   57.92
+  ],
+  "wave_on_h60_short_minutes_range": [
+   88,
+   336
+  ],
+  "wave_on_h15_short_minutes_range": [
+   28,
+   227
+  ],
+  "wave_on_h60_vs_h15_wait_ratio_range": [
+   1.176,
+   4.531
+  ],
+  "wave_on_h60_wait_longer_count": 27,
+  "wave_on_n": 27,
+  "wave_off_h15_vs_h60_staff_pct_range": [
+   0.0,
+   0.0
+  ],
+  "wave_off_h60_vs_h15_wait_ratio_range": [
+   1.0,
+   1.0
+  ],
+  "by_A": {
+   "0.0": {
+    "h15_vs_h60_staff_pct_mean": 0.0,
+    "h60_short_minutes_mean": 0.0,
+    "h15_short_minutes_mean": 0.0,
+    "h60_vs_h15_wait_ratio_range": [
+     1.0,
+     1.0
+    ],
+    "peak_vs_h15_staff_pct_range": [
+     0.0,
+     0.0
+    ]
+   },
+   "0.25": {
+    "h15_vs_h60_staff_pct_mean": 0.07,
+    "h60_short_minutes_mean": 177.6,
+    "h15_short_minutes_mean": 67.4,
+    "h60_vs_h15_wait_ratio_range": [
+     1.176,
+     1.56
+    ],
+    "peak_vs_h15_staff_pct_range": [
+     12.64,
+     21.91
+    ]
+   },
+   "0.5": {
+    "h15_vs_h60_staff_pct_mean": -0.34,
+    "h60_short_minutes_mean": 257.4,
+    "h15_short_minutes_mean": 120.9,
+    "h60_vs_h15_wait_ratio_range": [
+     1.495,
+     2.892
+    ],
+    "peak_vs_h15_staff_pct_range": [
+     26.62,
+     38.4
+    ]
+   },
+   "0.75": {
+    "h15_vs_h60_staff_pct_mean": -0.6,
+    "h60_short_minutes_mean": 293.0,
+    "h15_short_minutes_mean": 152.3,
+    "h60_vs_h15_wait_ratio_range": [
+     2.054,
+     4.531
+    ],
+    "peak_vs_h15_staff_pct_range": [
+     38.13,
+     57.92
+    ]
+   }
+  }
+ }
+}

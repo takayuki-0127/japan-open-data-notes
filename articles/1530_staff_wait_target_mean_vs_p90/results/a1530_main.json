@@ -1,0 +1,95 @@
+{
+ "setup": {
+  "slots": "9時〜21時の1時間ずつ12",
+  "customers_per_hour": [
+   30.0,
+   45.0,
+   60.0,
+   80.0,
+   95.0,
+   70.0,
+   55.0,
+   60.0,
+   75.0,
+   90.0,
+   65.0,
+   40.0
+  ],
+  "service_mean_min": 4.0,
+  "service_sd_min": 3.0,
+  "days": 400,
+  "customers": 306722
+ },
+ "base": {
+  "staff_hours_mean3": 60,
+  "staff_hours_p90_5": 65,
+  "slots_B_more": 5,
+  "slots_A_more": 0,
+  "slots_same": 7,
+  "A_all_mean_wait": 1.701,
+  "A_all_within5_pct": 89.19,
+  "B_all_mean_wait": 0.995,
+  "B_all_within5_pct": 95.25,
+  "A_slots_within5_below90": 5,
+  "A_min_within5_pct": 79.35,
+  "B_max_mean_wait": 1.527,
+  "A_max_mean_wait": 2.815
+ },
+ "targets": [
+  {
+   "target": "平均2分以内",
+   "staff_hours": 63,
+   "peak_staff": 7,
+   "plan": "3 4 5 6 7 6 5 5 6 7 5 4"
+  },
+  {
+   "target": "平均3分以内",
+   "staff_hours": 60,
+   "peak_staff": 7,
+   "plan": "3 4 5 6 7 5 4 5 6 6 5 4"
+  },
+  {
+   "target": "平均4分以内",
+   "staff_hours": 55,
+   "peak_staff": 6,
+   "plan": "3 4 4 6 6 5 4 4 5 6 5 3"
+  },
+  {
+   "target": "90%の客が3分以内",
+   "staff_hours": 72,
+   "peak_staff": 8,
+   "plan": "4 5 6 7 8 6 5 6 7 8 6 4"
+  },
+  {
+   "target": "90%の客が5分以内",
+   "staff_hours": 65,
+   "peak_staff": 7,
+   "plan": "3 4 5 7 7 6 5 5 6 7 6 4"
+  },
+  {
+   "target": "90%の客が8分以内",
+   "staff_hours": 61,
+   "peak_staff": 7,
+   "plan": "3 4 5 6 7 5 5 5 6 6 5 4"
+  },
+  {
+   "target": "95%の客が5分以内",
+   "staff_hours": 71,
+   "peak_staff": 8,
+   "plan": "4 5 6 7 8 6 5 6 7 7 6 4"
+  },
+  {
+   "target": "80%の客が5分以内",
+   "staff_hours": 62,
+   "peak_staff": 7,
+   "plan": "3 4 5 6 7 5 5 5 6 7 5 4"
+  }
+ ],
+ "robust_summary": {
+  "diff_min": 3,
+  "diff_max": 8,
+  "cases_B_more_hours": 9,
+  "cases_A_more_hours": 0,
+  "cases_same_hours": 0
+ }
+}

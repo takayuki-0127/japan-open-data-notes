@@ -1,0 +1,143 @@
+{
+ "setting": {
+  "hours": "10-22",
+  "forecast_per_min": [
+   0.8,
+   1.2,
+   2.0,
+   2.4,
+   1.6,
+   1.2,
+   1.2,
+   1.6,
+   2.4,
+   2.8,
+   2.0,
+   1.2
+  ],
+  "service_mean_min": 2.0,
+  "target_mean_wait_min": 1.0,
+  "error": 0.2,
+  "days": 150,
+  "staff_by_hour": [
+   3,
+   4,
+   6,
+   6,
+   5,
+   4,
+   4,
+   5,
+   6,
+   7,
+   6,
+   4
+  ],
+  "staff_hours": 60,
+  "seed": 1528
+ },
+ "base": {
+  "minus20": {
+   "mean_wait": 0.154,
+   "share_ge5": 0.099,
+   "share_ge10": 0.0,
+   "customers_per_day": 981.233,
+   "day_mean_max": 0.623
+  },
+  "exact": {
+   "mean_wait": 0.469,
+   "share_ge5": 0.748,
+   "share_ge10": 0.023,
+   "customers_per_day": 1224.833,
+   "day_mean_max": 1.516
+  },
+  "plus20": {
+   "mean_wait": 1.693,
+   "share_ge5": 10.281,
+   "share_ge10": 1.884,
+   "customers_per_day": 1469.273,
+   "day_mean_max": 4.997
+  },
+  "pm20_mean_wait": 1.077,
+  "pm20_vs_exact_ratio": 2.298,
+  "pm20_minus_exact_min": 0.608,
+  "pm20_day_avg_mean_wait": 0.924,
+  "pm20_day_avg_vs_exact_ratio": 1.971,
+  "plus_increase_min": 1.224,
+  "minus_decrease_min": 0.314,
+  "plus_increase_vs_minus_decrease": 3.896,
+  "pm20_share_ge5": 6.204,
+  "plus20_share_of_wait_total_pct": 94.265,
+  "max_load_plus20": 0.96,
+  "max_load_exact": 0.8,
+  "hours_load_plus20_ge_095": 3
+ },
+ "uniform": {
+  "mean_wait": 0.664,
+  "vs_exact_ratio": 1.416,
+  "share_ge5": 2.494
+ },
+ "uplift": {
+  "first_reaching_exact_pct": 25,
+  "staff_hours_at_reach": 74
+ },
+ "grid_summary": {
+  "n": 27,
+  "pm_vs_exact_ratio_range": [
+   1.034,
+   29.345
+  ],
+  "pm_longer_count": 27,
+  "pm_day_avg_vs_exact_ratio_range": [
+   0.998,
+   22.593
+  ],
+  "pm_day_avg_longer_count": 26,
+  "by_err_day_avg": {
+   "10": [
+    0.998,
+    1.707
+   ],
+   "20": [
+    1.068,
+    5.885
+   ],
+   "30": [
+    1.572,
+    22.593
+   ]
+  },
+  "by_scale": {
+   "0.5": [
+    1.034,
+    2.511
+   ],
+   "1.0": [
+    1.164,
+    7.092
+   ],
+   "2.0": [
+    1.525,
+    29.345
+   ]
+  },
+  "plus_vs_minus_range": [
+   0.988,
+   48.57
+  ],
+  "by_err": {
+   "10": [
+    1.034,
+    1.836
+   ],
+   "20": [
+    1.187,
+    7.032
+   ],
+   "30": [
+    1.941,
+    29.345
+   ]
+  }
+ }
+}
