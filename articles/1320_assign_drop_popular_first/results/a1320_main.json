@@ -1,0 +1,153 @@
+{
+ "base": {
+  "people": 600,
+  "cap_each": 100,
+  "share_rewrite_among_a_first": 0.3,
+  "reps": 2000,
+  "n_a_first_mean": 210.1,
+  "n_strat_mean": 62.9,
+  "n_honest_a_first_mean": 147.2,
+  "announced_ratio": {
+   "A": 2.1,
+   "B": 1.2,
+   "C": 0.9,
+   "D": 0.72,
+   "E": 0.6,
+   "F": 0.48
+  },
+  "honest": {
+   "rank1": 68.31,
+   "rank2": 14.22,
+   "rank3": 7.42,
+   "rank4": 0.0,
+   "none": 10.05,
+   "top2": 82.53
+  },
+  "strat": {
+   "rank1": 0.0,
+   "rank2": 90.0,
+   "rank3": 6.21,
+   "rank4": 2.37,
+   "none": 1.42,
+   "top2": 90.0
+  },
+  "allhonest_a_first": {
+   "rank1": 47.76,
+   "rank2": 28.51,
+   "rank3": 11.29,
+   "rank4": 0.0,
+   "none": 12.44,
+   "top2": 76.27
+  },
+  "none_total_mean": 31.35,
+  "none_total_allhonest_mean": 34.01,
+  "top2_gap_pt": 7.47,
+  "share_trials_strat_top2_higher": 89.5,
+  "top2_gap_p10": -0.28,
+  "top2_gap_p90": 14.99
+ },
+ "by_second_choice": [
+  {
+   "group": "honest",
+   "second": "second_B",
+   "n": 90743,
+   "top2": 61639,
+   "none": 16011,
+   "top2_pct": 67.93,
+   "none_pct": 17.64,
+   "n_per_trial": 45.37
+  },
+  {
+   "group": "honest",
+   "second": "second_other",
+   "n": 203605,
+   "top2": 180825,
+   "none": 13789,
+   "top2_pct": 88.81,
+   "none_pct": 6.77,
+   "n_per_trial": 101.8
+  },
+  {
+   "group": "strat",
+   "second": "second_B",
+   "n": 38605,
+   "top2": 27662,
+   "none": 1481,
+   "top2_pct": 71.65,
+   "none_pct": 3.84,
+   "n_per_trial": 19.3
+  },
+  {
+   "group": "strat",
+   "second": "second_other",
+   "n": 87188,
+   "top2": 85530,
+   "none": 307,
+   "top2_pct": 98.1,
+   "none_pct": 0.35,
+   "n_per_trial": 43.59
+  }
+ ],
+ "top2_gain_by_second_pt": {
+  "second_B": 3.72,
+  "second_other": 9.29
+ },
+ "others": {
+  "worse": 19.6,
+  "better": 0.16,
+  "lost_first": 18.42,
+  "worse_B_first": 14.93,
+  "honest_afirst_got_A": 68.31,
+  "allhonest_afirst_got_A": 47.76
+ },
+ "check_number_order_rule": {
+  "honest_top2": 86.07,
+  "strat_top2": 85.54,
+  "honest_none": 5.31,
+  "strat_none": 1.76,
+  "top2_gap_pt": -0.53
+ },
+ "grid_summary": {
+  "gap_min": -22.49,
+  "gap_max": 27.54,
+  "n_positive": 15,
+  "n_total": 27,
+  "gap_by_share": [
+   {
+    "share_rewrite": 0.1,
+    "min": 0.78,
+    "max": 27.54,
+    "n_positive": 9
+   },
+   {
+    "share_rewrite": 0.3,
+    "min": -9.03,
+    "max": 20.54,
+    "n_positive": 6
+   },
+   {
+    "share_rewrite": 0.6,
+    "min": -22.49,
+    "max": -5.28,
+    "n_positive": 0
+   }
+  ],
+  "gap_by_weight_A_at_share_0_3": [
+   {
+    "weight_A": 0.25,
+    "min": -9.03,
+    "max": -7.38
+   },
+   {
+    "weight_A": 0.35,
+    "min": 4.46,
+    "max": 11.54
+   },
+   {
+    "weight_A": 0.45,
+    "min": 11.33,
+    "max": 20.54
+   }
+  ]
+ }
+}
