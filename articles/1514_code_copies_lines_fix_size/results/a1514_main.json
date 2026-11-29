@@ -1,0 +1,282 @@
+{
+ "setup": {
+  "unique_lines": {
+   "A": 9000,
+   "B": 5000,
+   "C": 7000,
+   "D": 6000,
+   "E": 4000,
+   "F": 5500,
+   "G": 8000,
+   "H": 3000
+  },
+  "copy_weight": {
+   "A": 1.0,
+   "B": 4.0,
+   "C": 1.0,
+   "D": 1.5,
+   "E": 1.0,
+   "F": 3.5,
+   "G": 0.5,
+   "H": 2.0
+  },
+  "families": 60,
+  "family_lines_median": 35.0,
+  "family_lines_logsd": 0.7,
+  "copies_rule": "2 + failures before success (p=0.35), cap 20",
+  "drift_prob": 0.4,
+  "drift_lines": "1-3",
+  "fixes_per_year": 400,
+  "fix_lines_median": 3.0,
+  "fix_lines_logsd": 0.6,
+  "fix_place": "proportional to content lines (a family counted once)"
+ },
+ "base": {
+  "raw_total": 57091,
+  "exact_total": 52891,
+  "family_total": 50204,
+  "raw_over_family": 1.137,
+  "exact_over_family": 1.054,
+  "copied_share_raw_pct": 16.799,
+  "fix_recorded_over_content": 1.15,
+  "fix_share_in_copied_pct": 6.25,
+  "fix_recorded_over_content_copied": 3.663,
+  "recorded_share_from_copies_pct": 13.02,
+  "copies_missed_by_exact_text_pct": 29.348,
+  "formula_copied_ratio": 3.547,
+  "rank_moves": 3,
+  "copies_total": 223,
+  "copies_mean": 3.717,
+  "copies_max": 8,
+  "largest_part_raw": "A",
+  "largest_part_family": "A",
+  "by_part": {
+   "A": {
+    "raw": 10156,
+    "family": 9704,
+    "ratio": 1.047,
+    "rank_raw": 1,
+    "rank_family": 1
+   },
+   "B": {
+    "raw": 7613,
+    "family": 5225,
+    "ratio": 1.457,
+    "rank_raw": 4,
+    "rank_family": 6
+   },
+   "C": {
+    "raw": 7781,
+    "family": 7518,
+    "ratio": 1.035,
+    "rank_raw": 3,
+    "rank_family": 3
+   },
+   "D": {
+    "raw": 7267,
+    "family": 6340,
+    "ratio": 1.146,
+    "rank_raw": 5,
+    "rank_family": 4
+   },
+   "E": {
+    "raw": 4700,
+    "family": 4369,
+    "ratio": 1.076,
+    "rank_raw": 7,
+    "rank_family": 7
+   },
+   "F": {
+    "raw": 7213,
+    "family": 5710,
+    "ratio": 1.263,
+    "rank_raw": 6,
+    "rank_family": 5
+   },
+   "G": {
+    "raw": 8264,
+    "family": 8186,
+    "ratio": 1.01,
+    "rank_raw": 2,
+    "rank_family": 2
+   },
+   "H": {
+    "raw": 4097,
+    "family": 3152,
+    "ratio": 1.3,
+    "rank_raw": 8,
+    "rank_family": 8
+   }
+  },
+  "fix_content_mean": 3.558,
+  "fix_recorded_mean": 4.09
+ },
+ "fix_by_copies": {
+  "1（写しなし）": {
+   "fixes": 375,
+   "content_mean": 3.581,
+   "recorded_mean": 3.581
+  },
+  "2": {
+   "fixes": 13,
+   "content_mean": 3.154,
+   "recorded_mean": 6.308
+  },
+  "3": {
+   "fixes": 1,
+   "content_mean": 4.0,
+   "recorded_mean": 12.0
+  },
+  "4〜5": {
+   "fixes": 6,
+   "content_mean": 2.833,
+   "recorded_mean": 13.167
+  },
+  "6〜9": {
+   "fixes": 5,
+   "content_mean": 3.6,
+   "recorded_mean": 24.0
+  },
+  "10以上": {
+   "fixes": 0,
+   "content_mean": null,
+   "recorded_mean": null
+  }
+ },
+ "fix_by_copies_300": {
+  "1（写しなし）": {
+   "fixes": 113551,
+   "share_pct": 94.626,
+   "copies_mean": 1.0,
+   "content_mean": 3.598,
+   "recorded_mean": 3.598
+  },
+  "2": {
+   "fixes": 2209,
+   "share_pct": 1.841,
+   "copies_mean": 2.0,
+   "content_mean": 3.585,
+   "recorded_mean": 7.17
+  },
+  "3": {
+   "fixes": 1464,
+   "share_pct": 1.22,
+   "copies_mean": 3.0,
+   "content_mean": 3.558,
+   "recorded_mean": 10.674
+  },
+  "4〜5": {
+   "fixes": 1627,
+   "share_pct": 1.356,
+   "copies_mean": 4.414,
+   "content_mean": 3.574,
+   "recorded_mean": 15.79
+  },
+  "6〜9": {
+   "fixes": 942,
+   "share_pct": 0.785,
+   "copies_mean": 6.949,
+   "content_mean": 3.632,
+   "recorded_mean": 25.185
+  },
+  "10以上": {
+   "fixes": 207,
+   "share_pct": 0.172,
+   "copies_mean": 11.986,
+   "content_mean": 3.638,
+   "recorded_mean": 43.734
+  }
+ },
+ "reps": {
+  "n": 300,
+  "raw_over_family": {
+   "mean": 1.154,
+   "p05": 1.114,
+   "p95": 1.204
+  },
+  "exact_over_family": {
+   "mean": 1.062,
+   "p05": 1.043,
+   "p95": 1.086
+  },
+  "fix_recorded_over_content": {
+   "mean": 1.155,
+   "p05": 1.078,
+   "p95": 1.27
+  },
+  "fix_recorded_over_content_copied": {
+   "mean": 3.884,
+   "p05": 2.88,
+   "p95": 5.244
+  },
+  "recorded_share_from_copies_pct": {
+   "mean": 13.159,
+   "p05": 7.216,
+   "p95": 21.237
+  },
+  "copied_share_raw_pct": {
+   "mean": 17.945,
+   "p05": 14.795,
+   "p95": 21.955
+  },
+  "rank_moves_mean": 3.143
+ },
+ "grid_summary": {
+  "n": 27,
+  "raw_over_family_min": 1.045,
+  "raw_over_family_max": 1.52,
+  "exact_over_family_min": 1.005,
+  "exact_over_family_max": 1.362,
+  "fix_recorded_over_content_min": 1.043,
+  "fix_recorded_over_content_max": 1.54,
+  "fix_recorded_over_content_copied_min": 2.548,
+  "fix_recorded_over_content_copied_max": 6.323,
+  "recorded_share_from_copies_pct_min": 4.069,
+  "recorded_share_from_copies_pct_max": 34.565,
+  "by_drift": {
+   "0.1": {
+    "raw_over_family_min": 1.046,
+    "raw_over_family_max": 1.511,
+    "exact_over_family_min": 1.005,
+    "exact_over_family_max": 1.048
+   },
+   "0.4": {
+    "raw_over_family_min": 1.047,
+    "raw_over_family_max": 1.496,
+    "exact_over_family_min": 1.018,
+    "exact_over_family_max": 1.199
+   },
+   "0.7": {
+    "raw_over_family_min": 1.045,
+    "raw_over_family_max": 1.52,
+    "exact_over_family_min": 1.031,
+    "exact_over_family_max": 1.362
+   }
+  },
+  "by_copies_mean": {
+   "2.667": {
+    "fix_copied_min": 2.548,
+    "fix_copied_max": 2.774
+   },
+   "3.857": {
+    "fix_copied_min": 3.663,
+    "fix_copied_max": 4.023
+   },
+   "6": {
+    "fix_copied_min": 5.832,
+    "fix_copied_max": 6.323
+   }
+  },
+  "recorded_share_by_families_copies": {
+   "30_2.667": 4.338,
+   "30_3.857": 6.892,
+   "30_6": 12.424,
+   "60_2.667": 7.859,
+   "60_3.857": 13.322,
+   "60_6": 20.999,
+   "120_2.667": 14.419,
+   "120_3.857": 21.371,
+   "120_6": 33.5
+  }
+ }
+}

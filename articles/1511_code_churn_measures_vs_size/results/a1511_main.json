@@ -1,0 +1,390 @@
+{
+ "base_setting": {
+  "median_lines": 300,
+  "sigma_lines": 1.0,
+  "min_lines": 20,
+  "max_lines": 20000,
+  "c0": 8.0,
+  "alpha": 0.8,
+  "cv_u": 0.7,
+  "b0_per_kloc": 3.0,
+  "add_median": 15.0,
+  "add_size_pow": 0.2,
+  "add_sd": 1.0,
+  "fix_add_median": 4.0,
+  "fix_add_sd": 0.7,
+  "fix_del_share": 0.8,
+  "move_prob": 0.15,
+  "branch_prob": 0.3
+ },
+ "reps": 300,
+ "grid_reps": 100,
+ "base": {
+  "0.0": {
+   "① 変更の回数（直しも入る）": {
+    "spearman_raw": 0.5867,
+    "top20_bug_share_pct": 49.63,
+    "top20_line_share_pct": 47.58,
+    "std_coef_with_lines": 0.0949,
+    "std_coef_p10": 0.0139,
+    "std_coef_p90": 0.1771,
+    "clear_effect_pct": 33.67
+   },
+   "② 足した行＋消した行": {
+    "spearman_raw": 0.5149,
+    "top20_bug_share_pct": 47.7,
+    "top20_line_share_pct": 47.33,
+    "std_coef_with_lines": 0.0259,
+    "std_coef_p10": -0.0607,
+    "std_coef_p90": 0.1146,
+    "clear_effect_pct": 7.67
+   },
+   "③ 足した行−消した行": {
+    "spearman_raw": 0.4827,
+    "top20_bug_share_pct": 46.71,
+    "top20_line_share_pct": 46.62,
+    "std_coef_with_lines": 0.0118,
+    "std_coef_p10": -0.0684,
+    "std_coef_p90": 0.1024,
+    "clear_effect_pct": 4.67
+   },
+   "④ ②で、移動・名前の変更を全部消して全部足したと数える": {
+    "spearman_raw": 0.4957,
+    "top20_bug_share_pct": 46.74,
+    "top20_line_share_pct": 46.45,
+    "std_coef_with_lines": 0.022,
+    "std_coef_p10": -0.0685,
+    "std_coef_p90": 0.106,
+    "clear_effect_pct": 8.0
+   },
+   "⑤ ②で、枝分かれの取りこみを2回数える": {
+    "spearman_raw": 0.5028,
+    "top20_bug_share_pct": 46.76,
+    "top20_line_share_pct": 46.38,
+    "std_coef_with_lines": 0.0165,
+    "std_coef_p10": -0.0644,
+    "std_coef_p90": 0.1009,
+    "clear_effect_pct": 6.33
+   },
+   "⑥ 機能の変更の回数だけ（直しを除く）": {
+    "spearman_raw": 0.4535,
+    "top20_bug_share_pct": 45.37,
+    "top20_line_share_pct": 45.38,
+    "std_coef_with_lines": 0.005,
+    "std_coef_p10": -0.0691,
+    "std_coef_p90": 0.081,
+    "clear_effect_pct": 3.67
+   }
+  },
+  "0.02": {
+   "① 変更の回数（直しも入る）": {
+    "spearman_raw": 0.6488,
+    "top20_bug_share_pct": 51.16,
+    "top20_line_share_pct": 47.49,
+    "std_coef_with_lines": 0.2213,
+    "std_coef_p10": 0.1384,
+    "std_coef_p90": 0.2982,
+    "clear_effect_pct": 92.67
+   },
+   "② 足した行＋消した行": {
+    "spearman_raw": 0.5734,
+    "top20_bug_share_pct": 49.1,
+    "top20_line_share_pct": 47.24,
+    "std_coef_with_lines": 0.1394,
+    "std_coef_p10": 0.046,
+    "std_coef_p90": 0.2379,
+    "clear_effect_pct": 57.33
+   },
+   "③ 足した行−消した行": {
+    "spearman_raw": 0.5404,
+    "top20_bug_share_pct": 48.22,
+    "top20_line_share_pct": 46.62,
+    "std_coef_with_lines": 0.119,
+    "std_coef_p10": 0.0349,
+    "std_coef_p90": 0.2105,
+    "clear_effect_pct": 51.0
+   },
+   "④ ②で、移動・名前の変更を全部消して全部足したと数える": {
+    "spearman_raw": 0.5473,
+    "top20_bug_share_pct": 47.72,
+    "top20_line_share_pct": 46.38,
+    "std_coef_with_lines": 0.101,
+    "std_coef_p10": 0.0089,
+    "std_coef_p90": 0.1934,
+    "clear_effect_pct": 42.0
+   },
+   "⑤ ②で、枝分かれの取りこみを2回数える": {
+    "spearman_raw": 0.5598,
+    "top20_bug_share_pct": 48.1,
+    "top20_line_share_pct": 46.34,
+    "std_coef_with_lines": 0.1129,
+    "std_coef_p10": 0.0314,
+    "std_coef_p90": 0.1976,
+    "clear_effect_pct": 51.0
+   },
+   "⑥ 機能の変更の回数だけ（直しを除く）": {
+    "spearman_raw": 0.5178,
+    "top20_bug_share_pct": 47.2,
+    "top20_line_share_pct": 45.31,
+    "std_coef_with_lines": 0.1204,
+    "std_coef_p10": 0.0486,
+    "std_coef_p90": 0.1989,
+    "clear_effect_pct": 56.0
+   }
+  }
+ },
+ "base_extra_b1_0": {
+  "moved_share_in_top_m4": 36.19,
+  "moved_share_in_top_m2": 15.03,
+  "moved_share_all": 14.96,
+  "m4_total_over_m2": 1.2864,
+  "m5_total_over_m2": 1.3037,
+  "net_le0_share": 4.96,
+  "kloc_bugs_top_m1": 3.1324,
+  "kloc_bugs_rest_m1": 2.8851
+ },
+ "one_run_b1_0": {
+  "spearman_m2_bugs": 0.4935,
+  "spearman_lines_bugs": 0.6561,
+  "files": 500,
+  "bugs_total": 725
+ },
+ "grid_summary": {
+  "m1_count_recorded": {
+   "spearman_raw_b0": [
+    0.5105,
+    0.6289
+   ],
+   "top20_bug_share_b0": [
+    46.4,
+    51.9
+   ],
+   "clear_effect_b0": [
+    20.0,
+    64.0
+   ],
+   "clear_effect_b002": [
+    89.0,
+    98.0
+   ],
+   "clear_effect_b005": [
+    99.0,
+    100.0
+   ],
+   "std_coef_b0": [
+    0.0656,
+    0.1096
+   ],
+   "std_coef_b002": [
+    0.192,
+    0.287
+   ]
+  },
+  "m2_lines_add_plus_del": {
+   "spearman_raw_b0": [
+    0.4311,
+    0.5689
+   ],
+   "top20_bug_share_b0": [
+    43.07,
+    50.42
+   ],
+   "clear_effect_b0": [
+    4.0,
+    11.0
+   ],
+   "clear_effect_b002": [
+    45.0,
+    76.0
+   ],
+   "clear_effect_b005": [
+    94.0,
+    100.0
+   ],
+   "std_coef_b0": [
+    0.0105,
+    0.0246
+   ],
+   "std_coef_b002": [
+    0.0957,
+    0.2214
+   ]
+  },
+  "m3_lines_add_minus_del": {
+   "spearman_raw_b0": [
+    0.3915,
+    0.544
+   ],
+   "top20_bug_share_b0": [
+    41.49,
+    50.03
+   ],
+   "clear_effect_b0": [
+    1.0,
+    9.0
+   ],
+   "clear_effect_b002": [
+    36.0,
+    71.0
+   ],
+   "clear_effect_b005": [
+    92.0,
+    100.0
+   ],
+   "std_coef_b0": [
+    0.001,
+    0.0126
+   ],
+   "std_coef_b002": [
+    0.0749,
+    0.2096
+   ]
+  },
+  "m4_move_as_full": {
+   "spearman_raw_b0": [
+    0.4211,
+    0.5689
+   ],
+   "top20_bug_share_b0": [
+    42.31,
+    50.42
+   ],
+   "clear_effect_b0": [
+    4.0,
+    10.0
+   ],
+   "clear_effect_b002": [
+    17.0,
+    73.0
+   ],
+   "clear_effect_b005": [
+    44.0,
+    100.0
+   ],
+   "std_coef_b0": [
+    -0.0022,
+    0.0246
+   ],
+   "std_coef_b002": [
+    0.0539,
+    0.2091
+   ]
+  },
+  "m5_branch_twice": {
+   "spearman_raw_b0": [
+    0.4184,
+    0.5597
+   ],
+   "top20_bug_share_b0": [
+    41.98,
+    49.86
+   ],
+   "clear_effect_b0": [
+    3.0,
+    10.0
+   ],
+   "clear_effect_b002": [
+    38.0,
+    71.0
+   ],
+   "clear_effect_b005": [
+    90.0,
+    97.0
+   ],
+   "std_coef_b0": [
+    0.0034,
+    0.0219
+   ],
+   "std_coef_b002": [
+    0.0822,
+    0.1853
+   ]
+  },
+  "m6_feature_count_only": {
+   "spearman_raw_b0": [
+    0.3289,
+    0.5244
+   ],
+   "top20_bug_share_b0": [
+    38.44,
+    49.41
+   ],
+   "clear_effect_b0": [
+    1.0,
+    8.0
+   ],
+   "clear_effect_b002": [
+    42.0,
+    79.0
+   ],
+   "clear_effect_b005": [
+    97.0,
+    100.0
+   ],
+   "std_coef_b0": [
+    -0.0037,
+    0.0111
+   ],
+   "std_coef_b002": [
+    0.0749,
+    0.218
+   ]
+  },
+  "top20_bug_minus_line_b0_all": [
+   -0.11,
+   3.14
+  ],
+  "spearman_raw_b0_all": [
+   0.3289,
+   0.6289
+  ],
+  "top20_bug_share_b0_all": [
+   38.44,
+   51.9
+  ],
+  "m4_clear_b0.02_by_move": {
+   "0.0": [
+    45.0,
+    73.0
+   ],
+   "0.15": [
+    31.0,
+    70.0
+   ],
+   "0.4": [
+    17.0,
+    59.0
+   ]
+  },
+  "m4_clear_b0.05_by_move": {
+   "0.0": [
+    95.0,
+    100.0
+   ],
+   "0.15": [
+    59.0,
+    93.0
+   ],
+   "0.4": [
+    44.0,
+    91.0
+   ]
+  },
+  "m1_clear_b0_by_alpha": {
+   "0.5": [
+    62.0,
+    64.0
+   ],
+   "0.8": [
+    31.0,
+    36.0
+   ],
+   "1.1": [
+    20.0,
+    23.0
+   ]
+  },
+  "m1_ge_others_b0_count": 9
+ },
+ "note": "b1_true は置いた「機能の変更1回あたりのバグ」。clear_effect_pct は、行数もいっしょに入れて当てはめたとき、変更の量の係数が標準誤差の2倍を超えた回の割合。std_coef は係数×変更の量の標準偏差÷バグの数の標準偏差。top20 は変更の量の上位20%のファイル"
+}

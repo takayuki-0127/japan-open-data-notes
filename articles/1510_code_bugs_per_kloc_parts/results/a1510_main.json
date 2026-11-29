@@ -1,0 +1,425 @@
+{
+ "base_setting": {
+  "part_median_lines": 8000,
+  "part_size_sd": 1.0,
+  "part_min": 500,
+  "part_max": 200000,
+  "blank_lo": 0.1,
+  "blank_hi": 0.25,
+  "comment_lo": 0.05,
+  "comment_hi": 0.6,
+  "gen_prob": 0.35,
+  "gen_lo": 0.5,
+  "gen_hi": 4.0,
+  "bugs_per_kloc": 2.0,
+  "beta": 1.0,
+  "quality_sd": 0.3,
+  "find_prob": 0.7,
+  "shrink_kloc": 5.0
+ },
+ "reps": 4000,
+ "grid_reps": 600,
+ "one_draw": [
+  {
+   "part": "A",
+   "code_lines": 8608,
+   "all_lines": 11141,
+   "quality_set": 0.8862,
+   "true_bugs": 17,
+   "found_bugs": 12,
+   "m1_per_kloc_all_lines": 1.0771,
+   "m2_per_kloc_code_lines": 1.3941,
+   "m3_shrunk": 1.3837,
+   "m4_true_bugs_per_kloc": 1.9749,
+   "rank_quality": 3,
+   "rank_m1": 5,
+   "rank_m2": 5,
+   "rank_m3": 5
+  },
+  {
+   "part": "B",
+   "code_lines": 7336,
+   "all_lines": 9020,
+   "quality_set": 1.1509,
+   "true_bugs": 22,
+   "found_bugs": 15,
+   "m1_per_kloc_all_lines": 1.663,
+   "m2_per_kloc_code_lines": 2.0447,
+   "m3_shrunk": 1.7696,
+   "m4_true_bugs_per_kloc": 2.9989,
+   "rank_quality": 6,
+   "rank_m1": 6,
+   "rank_m2": 6,
+   "rank_m3": 7
+  },
+  {
+   "part": "C",
+   "code_lines": 2500,
+   "all_lines": 3457,
+   "quality_set": 1.1835,
+   "true_bugs": 8,
+   "found_bugs": 6,
+   "m1_per_kloc_all_lines": 1.7356,
+   "m2_per_kloc_code_lines": 2.4,
+   "m3_shrunk": 1.7107,
+   "m4_true_bugs_per_kloc": 3.2,
+   "rank_quality": 7,
+   "rank_m1": 8,
+   "rank_m2": 7,
+   "rank_m3": 6
+  },
+  {
+   "part": "D",
+   "code_lines": 9564,
+   "all_lines": 14240,
+   "quality_set": 1.3939,
+   "true_bugs": 32,
+   "found_bugs": 24,
+   "m1_per_kloc_all_lines": 1.6854,
+   "m2_per_kloc_code_lines": 2.5094,
+   "m3_shrunk": 2.1169,
+   "m4_true_bugs_per_kloc": 3.3459,
+   "rank_quality": 8,
+   "rank_m1": 7,
+   "rank_m2": 8,
+   "rank_m3": 8
+  },
+  {
+   "part": "E",
+   "code_lines": 16185,
+   "all_lines": 61642,
+   "quality_set": 0.9856,
+   "true_bugs": 36,
+   "found_bugs": 21,
+   "m1_per_kloc_all_lines": 0.3407,
+   "m2_per_kloc_code_lines": 1.2975,
+   "m3_shrunk": 1.3137,
+   "m4_true_bugs_per_kloc": 2.2243,
+   "rank_quality": 4,
+   "rank_m1": 3,
+   "rank_m2": 3,
+   "rank_m3": 3
+  },
+  {
+   "part": "F",
+   "code_lines": 3705,
+   "all_lines": 14479,
+   "quality_set": 1.0855,
+   "true_bugs": 11,
+   "found_bugs": 5,
+   "m1_per_kloc_all_lines": 0.3453,
+   "m2_per_kloc_code_lines": 1.3495,
+   "m3_shrunk": 1.359,
+   "m4_true_bugs_per_kloc": 2.969,
+   "rank_quality": 5,
+   "rank_m1": 4,
+   "rank_m2": 4,
+   "rank_m3": 4
+  },
+  {
+   "part": "G",
+   "code_lines": 15619,
+   "all_lines": 24546,
+   "quality_set": 0.5183,
+   "true_bugs": 15,
+   "found_bugs": 7,
+   "m1_per_kloc_all_lines": 0.2852,
+   "m2_per_kloc_code_lines": 0.4482,
+   "m3_shrunk": 0.6707,
+   "m4_true_bugs_per_kloc": 0.9604,
+   "rank_quality": 1,
+   "rank_m1": 2,
+   "rank_m2": 2,
+   "rank_m3": 1
+  },
+  {
+   "part": "H",
+   "code_lines": 3102,
+   "all_lines": 14691,
+   "quality_set": 0.6769,
+   "true_bugs": 3,
+   "found_bugs": 1,
+   "m1_per_kloc_all_lines": 0.0681,
+   "m2_per_kloc_code_lines": 0.3224,
+   "m3_shrunk": 0.9664,
+   "m4_true_bugs_per_kloc": 0.9671,
+   "rank_quality": 2,
+   "rank_m1": 1,
+   "rank_m2": 1,
+   "rank_m3": 2
+  }
+ ],
+ "base": {
+  "m1_per_kloc_all_lines": {
+   "best_hit_pct": 25.77,
+   "spearman": 0.3933,
+   "pairs_agree_pct": 65.16,
+   "best_is_2_smallest_pct": 38.27,
+   "worst_is_2_smallest_pct": 29.88
+  },
+  "m2_per_kloc_code_lines": {
+   "best_hit_pct": 36.72,
+   "spearman": 0.583,
+   "pairs_agree_pct": 73.23,
+   "best_is_2_smallest_pct": 41.33,
+   "worst_is_2_smallest_pct": 33.61
+  },
+  "m3_shrunk": {
+   "best_hit_pct": 42.98,
+   "spearman": 0.6126,
+   "pairs_agree_pct": 74.42,
+   "best_is_2_smallest_pct": 13.65,
+   "worst_is_2_smallest_pct": 16.86
+  },
+  "m4_true_bugs_per_kloc": {
+   "best_hit_pct": 41.42,
+   "spearman": 0.641,
+   "pairs_agree_pct": 75.98,
+   "best_is_2_smallest_pct": 40.08,
+   "worst_is_2_smallest_pct": 33.5
+  }
+ },
+ "base_size_rank_of_best_m2_pct": [
+  25.04,
+  16.28,
+  13.64,
+  11.96,
+  10.27,
+  9.12,
+  7.6,
+  6.08
+ ],
+ "base_size_rank_of_worst_m2_pct": [
+  19.21,
+  14.4,
+  14.35,
+  11.94,
+  10.7,
+  10.53,
+  9.83,
+  9.05
+ ],
+ "base_size_rank_of_true_best_pct": [
+  12.15,
+  12.15,
+  11.28,
+  13.48,
+  12.45,
+  12.03,
+  13.45,
+  13.03
+ ],
+ "base_true_best_is_2_smallest_pct": 24.3,
+ "base_found_zero_part_pct": 2.07,
+ "base_m1_vs_m2_best_differs_pct": 47.33,
+ "base_m1_m2_spearman": 0.6449,
+ "equal_quality": {
+  "m2_best_is_2_smallest_pct": 47.61,
+  "m2_worst_is_2_smallest_pct": 43.7,
+  "m3_best_is_2_smallest_pct": 25.42,
+  "m3_worst_is_2_smallest_pct": 26.35,
+  "m2_min_zero_pct": 13.0,
+  "m2_max_over_min_median": 2.666,
+  "m2_max_over_min_ge2_pct_of_nonzero": 79.74,
+  "even_share_pct": 25.0
+ },
+ "shrink_weight": [
+  {
+   "shrink_kloc": 0,
+   "best_hit_pct": 36.72,
+   "spearman": 0.583,
+   "best_is_2_smallest_pct": 41.33
+  },
+  {
+   "shrink_kloc": 1,
+   "best_hit_pct": 38.65,
+   "spearman": 0.5958,
+   "best_is_2_smallest_pct": 30.97
+  },
+  {
+   "shrink_kloc": 2,
+   "best_hit_pct": 40.75,
+   "spearman": 0.6034,
+   "best_is_2_smallest_pct": 23.78
+  },
+  {
+   "shrink_kloc": 5,
+   "best_hit_pct": 42.98,
+   "spearman": 0.6126,
+   "best_is_2_smallest_pct": 13.65
+  },
+  {
+   "shrink_kloc": 10,
+   "best_hit_pct": 42.89,
+   "spearman": 0.6138,
+   "best_is_2_smallest_pct": 8.12
+  },
+  {
+   "shrink_kloc": 20,
+   "best_hit_pct": 41.75,
+   "spearman": 0.6103,
+   "best_is_2_smallest_pct": 5.08
+  },
+  {
+   "shrink_kloc": 50,
+   "best_hit_pct": 40.15,
+   "spearman": 0.605,
+   "best_is_2_smallest_pct": 3.23
+  },
+  {
+   "shrink_kloc": 200,
+   "best_hit_pct": 38.39,
+   "spearman": 0.5993,
+   "best_is_2_smallest_pct": 2.43
+  }
+ ],
+ "grid_summary": {
+  "m1_per_kloc_all_lines": {
+   "best_hit_pct": [
+    15.83,
+    42.08
+   ],
+   "spearman": [
+    0.1789,
+    0.6379
+   ],
+   "best_is_2_smallest_pct": [
+    23.17,
+    62.75
+   ]
+  },
+  "m2_per_kloc_code_lines": {
+   "best_hit_pct": [
+    18.14,
+    59.0
+   ],
+   "spearman": [
+    0.2611,
+    0.8114
+   ],
+   "best_is_2_smallest_pct": [
+    23.25,
+    66.58
+   ]
+  },
+  "m3_shrunk": {
+   "best_hit_pct": [
+    23.83,
+    57.17
+   ],
+   "spearman": [
+    0.3154,
+    0.8103
+   ],
+   "best_is_2_smallest_pct": [
+    2.67,
+    37.0
+   ]
+  },
+  "m4_true_bugs_per_kloc": {
+   "best_hit_pct": [
+    19.72,
+    63.5
+   ],
+   "spearman": [
+    0.2853,
+    0.8461
+   ],
+   "best_is_2_smallest_pct": [
+    20.5,
+    66.89
+   ]
+  },
+  "m3_minus_m2_spearman": [
+   -0.0011,
+   0.0543
+  ],
+  "m3_over_m2_spearman_count": 26,
+  "m2_over_m1_spearman_count": 27,
+  "by_beta_m2_best_is_2_smallest": {
+   "0.8": [
+    23.25,
+    30.75
+   ],
+   "1.0": [
+    32.5,
+    52.83
+   ],
+   "1.2": [
+    33.92,
+    66.58
+   ]
+  },
+  "by_beta_m3_best_is_2_smallest": {
+   "0.8": [
+    2.67,
+    15.17
+   ],
+   "1.0": [
+    4.83,
+    24.17
+   ],
+   "1.2": [
+    5.67,
+    37.0
+   ]
+  },
+  "by_beta_m2_spearman": {
+   "0.8": [
+    0.2907,
+    0.8114
+   ],
+   "1.0": [
+    0.337,
+    0.7974
+   ],
+   "1.2": [
+    0.2611,
+    0.7861
+   ]
+  },
+  "by_beta_m4_spearman": {
+   "0.8": [
+    0.3092,
+    0.8461
+   ],
+   "1.0": [
+    0.3911,
+    0.843
+   ],
+   "1.2": [
+    0.2853,
+    0.8243
+   ]
+  },
+  "by_size_m2_best_hit": {
+   "0.5": [
+    21.83,
+    59.0
+   ],
+   "1.0": [
+    18.14,
+    54.25
+   ],
+   "1.5": [
+    19.47,
+    47.83
+   ]
+  },
+  "by_q_m2_best_hit": {
+   "0.15": [
+    18.14,
+    30.42
+   ],
+   "0.3": [
+    23.35,
+    41.75
+   ],
+   "0.6": [
+    37.94,
+    59.0
+   ]
+  }
+ },
+ "note": "best_hit はいちばん確かな部分を当てた割合（でたらめなら12.5%）。spearman は置いた確かさの順との順位相関。best_is_2_smallest は「いちばん確か」と出た部分が大きさで小さい方の2つだった割合（大きさと関係なければ25%）。size_rank は1がいちばん小さい部分"
+}

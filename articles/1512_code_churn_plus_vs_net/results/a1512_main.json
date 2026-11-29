@@ -1,0 +1,172 @@
+{
+ "setup": {
+  "months": 12,
+  "month_type": [
+   "書き足し中心",
+   "書き足し中心",
+   "書き足し中心",
+   "書き直し中心",
+   "書き直し中心",
+   "整理（削る）中心",
+   "書き足し中心",
+   "書き足し中心",
+   "書き直し中心",
+   "書き直し中心",
+   "書き足し中心",
+   "整理（削る）中心"
+  ],
+  "mix_add_rewrite_delete": {
+   "書き足し中心": [
+    0.75,
+    0.2,
+    0.05
+   ],
+   "書き直し中心": [
+    0.2,
+    0.7,
+    0.1
+   ],
+   "整理（削る）中心": [
+    0.15,
+    0.35,
+    0.5
+   ]
+  },
+  "changes_per_month_mean": 80,
+  "spots_per_change_mean": 2.5,
+  "add_delete_size_median": 12.0,
+  "add_delete_size_logsd": 0.9,
+  "rewrite_before_median": 12.0,
+  "rewrite_before_logsd": 0.8,
+  "rewrite_after_over_before_median": 1.0,
+  "rewrite_after_over_before_logsd": 0.3
+ },
+ "base_year": {
+  "changes": 969,
+  "truth_total": 47384,
+  "plus_total": 62680,
+  "net_total": 16334,
+  "added_total": 39507,
+  "bigger_total": 44868
+ },
+ "base_type_mean": {
+  "整理（削る）中心": {
+   "truth": 3102.5,
+   "plus": 3868.5,
+   "net": -991.5,
+   "added": 1438.5,
+   "bigger": 2884.0
+  },
+  "書き直し中心": {
+   "truth": 4166.8,
+   "plus": 6494.5,
+   "net": 430.0,
+   "added": 3462.2,
+   "bigger": 3900.8
+  },
+  "書き足し中心": {
+   "truth": 4085.3,
+   "plus": 4827.5,
+   "net": 2766.2,
+   "added": 3796.8,
+   "bigger": 3916.2
+  }
+ },
+ "base_type_ratio_rewrite_over_add": {
+  "truth": 1.02,
+  "plus": 1.345,
+  "net": 0.155,
+  "added": 0.912,
+  "bigger": 0.996
+ },
+ "base_rank_corr_vs_truth": {
+  "plus": 0.818,
+  "net": 0.431,
+  "added": 0.601,
+  "bigger": 0.965
+ },
+ "base_top_month": {
+  "truth": 1,
+  "plus": 10,
+  "net": 7,
+  "added": 1,
+  "bigger": 1
+ },
+ "base_top_month_type": {
+  "truth": "書き足し中心",
+  "plus": "書き直し中心",
+  "net": "書き足し中心",
+  "added": "書き足し中心",
+  "bigger": "書き足し中心"
+ },
+ "formula_pure_rewrite_same_size": {
+  "plus_over_truth": 2.0,
+  "net_over_truth": 0.0
+ },
+ "bigger_over_truth_by_spots": {
+  "spots1": 1.0,
+  "spots3plus": 0.939
+ },
+ "reps": {
+  "n": 300,
+  "ratio_mean": {
+   "truth": 1.037,
+   "plus": 1.39,
+   "net": 0.182,
+   "added": 0.935,
+   "bigger": 1.023
+  },
+  "ratio_p05": {
+   "truth": 0.88,
+   "plus": 1.184,
+   "net": 0.113,
+   "added": 0.794,
+   "bigger": 0.867
+  },
+  "ratio_p95": {
+   "truth": 1.212,
+   "plus": 1.633,
+   "net": 0.254,
+   "added": 1.093,
+   "bigger": 1.196
+  },
+  "rewrite_bigger_pct": {
+   "truth": 63.333,
+   "plus": 100.0,
+   "net": 0.0,
+   "added": 26.333,
+   "bigger": 58.0
+  },
+  "rho_mean": {
+   "plus": 0.683,
+   "net": 0.153,
+   "added": 0.625,
+   "bigger": 0.971
+  },
+  "top_month_is_rewrite_pct": {
+   "truth": 41.333,
+   "plus": 96.0,
+   "net": 0.0,
+   "added": 20.333,
+   "bigger": 41.667
+  }
+ },
+ "grid_summary": {
+  "n": 27,
+  "ratio_truth_min": 0.933,
+  "ratio_plus_min": 1.167,
+  "ratio_net_min": -0.295,
+  "ratio_added_min": 0.743,
+  "ratio_bigger_min": 0.917,
+  "ratio_truth_max": 1.254,
+  "ratio_plus_max": 1.726,
+  "ratio_net_max": 0.541,
+  "ratio_added_max": 1.271,
+  "ratio_bigger_max": 1.263,
+  "plus_over_truth_ratio_min": 1.18,
+  "plus_over_truth_ratio_max": 1.47,
+  "n_plus_rewrite_bigger": 27,
+  "n_truth_rewrite_bigger": 19,
+  "n_net_rewrite_bigger": 0
+ }
+}

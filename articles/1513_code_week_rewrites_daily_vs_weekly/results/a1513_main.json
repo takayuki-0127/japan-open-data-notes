@@ -1,0 +1,202 @@
+{
+ "setup": {
+  "parts": {
+   "A": {
+    "changes_per_day": 4,
+    "lines_per_change_mean": 6,
+    "mix_rewrite_add_delete": [
+     0.3,
+     0.6,
+     0.1
+    ],
+    "repeat_prob": 0.1
+   },
+   "B": {
+    "changes_per_day": 3,
+    "lines_per_change_mean": 8,
+    "mix_rewrite_add_delete": [
+     0.5,
+     0.4,
+     0.1
+    ],
+    "repeat_prob": 0.3
+   },
+   "C": {
+    "changes_per_day": 6,
+    "lines_per_change_mean": 5,
+    "mix_rewrite_add_delete": [
+     0.7,
+     0.2,
+     0.1
+    ],
+    "repeat_prob": 0.8
+   },
+   "D": {
+    "changes_per_day": 2,
+    "lines_per_change_mean": 10,
+    "mix_rewrite_add_delete": [
+     0.3,
+     0.5,
+     0.2
+    ],
+    "repeat_prob": 0.2
+   },
+   "E": {
+    "changes_per_day": 5,
+    "lines_per_change_mean": 4,
+    "mix_rewrite_add_delete": [
+     0.6,
+     0.25,
+     0.15
+    ],
+    "repeat_prob": 0.6
+   },
+   "F": {
+    "changes_per_day": 3,
+    "lines_per_change_mean": 6,
+    "mix_rewrite_add_delete": [
+     0.4,
+     0.5,
+     0.1
+    ],
+    "repeat_prob": 0.4
+   },
+   "G": {
+    "changes_per_day": 1,
+    "lines_per_change_mean": 12,
+    "mix_rewrite_add_delete": [
+     0.2,
+     0.7,
+     0.1
+    ],
+    "repeat_prob": 0.05
+   },
+   "H": {
+    "changes_per_day": 6,
+    "lines_per_change_mean": 3,
+    "mix_rewrite_add_delete": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "repeat_prob": 0.7
+   }
+  },
+  "start_lines_per_part": 3000,
+  "weeks": 8,
+  "days_per_week": 5
+ },
+ "base": {
+  "per_change_over_week": 1.549,
+  "per_day_over_week": 1.305,
+  "rho_day_vs_week": 0.524,
+  "rho_change_vs_week": -0.071,
+  "top_change": "C",
+  "top_day": "B",
+  "top_week": "A",
+  "part_ratio_change_over_week_min": 1.029,
+  "part_ratio_change_over_week_max": 3.394,
+  "part_ratio_day_over_week_min": 1.029,
+  "part_ratio_day_over_week_max": 2.11,
+  "weekly_mean_all_parts": {
+   "per_change": 1121.0,
+   "per_day": 944.5,
+   "week_diff": 723.5,
+   "distinct_lines": 577.9
+  },
+  "rank_moves_day_vs_week": 8,
+  "excess_day_minus_week_per_week": 221.0,
+  "added_then_deleted_per_week": 24.2,
+  "share_lines_touched_2plus_days_pct": 15.488
+ },
+ "formula": {
+  "existing_line_rewritten_on_m_days": "per_day=2m, week_diff=2, ratio=m",
+  "added_then_deleted_in_week": "per_day>=2, week_diff=0"
+ },
+ "by_part": {
+  "A": {
+   "per_change": 146.875,
+   "per_day": 144.125,
+   "week_diff": 139.125,
+   "distinct_lines": 110.625,
+   "day_over_week": 1.036
+  },
+  "B": {
+   "per_change": 169.875,
+   "per_day": 155.875,
+   "week_diff": 130.625,
+   "distinct_lines": 94.25,
+   "day_over_week": 1.193
+  },
+  "C": {
+   "per_change": 215.5,
+   "per_day": 134.0,
+   "week_diff": 63.5,
+   "distinct_lines": 51.875,
+   "day_over_week": 2.11
+  },
+  "D": {
+   "per_change": 123.875,
+   "per_day": 117.625,
+   "week_diff": 105.875,
+   "distinct_lines": 86.25,
+   "day_over_week": 1.111
+  },
+  "E": {
+   "per_change": 152.25,
+   "per_day": 119.5,
+   "week_diff": 74.5,
+   "distinct_lines": 55.875,
+   "day_over_week": 1.604
+  },
+  "F": {
+   "per_change": 106.625,
+   "per_day": 99.625,
+   "week_diff": 79.625,
+   "distinct_lines": 63.625,
+   "day_over_week": 1.251
+  },
+  "G": {
+   "per_change": 80.0,
+   "per_day": 80.0,
+   "week_diff": 77.75,
+   "distinct_lines": 66.75,
+   "day_over_week": 1.029
+  },
+  "H": {
+   "per_change": 126.0,
+   "per_day": 93.75,
+   "week_diff": 52.5,
+   "distinct_lines": 48.625,
+   "day_over_week": 1.786
+  }
+ },
+ "reps": {
+  "n": 40,
+  "per_day_over_week_min": 1.281,
+  "per_day_over_week_max": 1.352,
+  "per_change_over_week_min": 1.517,
+  "per_change_over_week_max": 1.601,
+  "rho_day_vs_week_min": 0.381,
+  "rho_day_vs_week_max": 0.857,
+  "top_change_C_pct": 95.0,
+  "top_day_C_pct": 5.0,
+  "top_week_C_pct": 0.0,
+  "top_same_pct": 52.5,
+  "rho_change_vs_week_min": -0.071,
+  "rho_change_vs_week_max": 0.714
+ },
+ "grid_summary": {
+  "n": 27,
+  "per_day_over_week_min": 1.139,
+  "per_day_over_week_max": 1.458,
+  "per_change_over_week_min": 1.204,
+  "per_change_over_week_max": 1.977,
+  "rho_day_vs_week_min": 0.476,
+  "rho_day_vs_week_max": 0.976,
+  "n_top_differs": 10,
+  "rho_change_vs_week_min": 0.048,
+  "rho_change_vs_week_max": 0.976,
+  "n_top_change_differs": 21
+ }
+}

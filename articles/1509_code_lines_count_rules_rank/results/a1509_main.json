@@ -1,0 +1,442 @@
+{
+ "base_setting": {
+  "part_median_lines": 8000,
+  "part_size_sd": 0.8,
+  "part_min": 800,
+  "part_max": 80000,
+  "file_median_lines": 150,
+  "file_sd": 0.7,
+  "blank_lo": 0.1,
+  "blank_hi": 0.25,
+  "comment_lo": 0.05,
+  "comment_hi": 0.6,
+  "comment_file_cv": 0.5,
+  "gen_prob": 0.35,
+  "gen_lo": 0.5,
+  "gen_hi": 4.0,
+  "gen_blank": 0.03,
+  "gen_comment": 0.02
+ },
+ "reps": 1000,
+ "grid_reps": 300,
+ "one_app": {
+  "totals": {
+   "全部の行": 170642,
+   "自動の分を除く": 96488,
+   "説明の行を除く": 146656,
+   "説明の行・自動の分を除く": 73922,
+   "空いた行を除く": 158200,
+   "空いた行・自動の分を除く": 86178,
+   "空いた行・説明の行を除く": 134214,
+   "中身だけ（3つとも除く）": 63612
+  },
+  "compare_to_code_only": {
+   "全部の行": {
+    "spearman": 0.9048,
+    "top_differs": 1.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 2.0,
+    "pairs_flipped": 0.1071,
+    "total_ratio": 2.6825
+   },
+   "自動の分を除く": {
+    "spearman": 0.9762,
+    "top_differs": 0.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 1.0,
+    "pairs_flipped": 0.0357,
+    "total_ratio": 1.5168
+   },
+   "説明の行を除く": {
+    "spearman": 0.9048,
+    "top_differs": 1.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 2.0,
+    "pairs_flipped": 0.1071,
+    "total_ratio": 2.3055
+   },
+   "説明の行・自動の分を除く": {
+    "spearman": 1.0,
+    "top_differs": 0.0,
+    "parts_rank_changed": 0.0,
+    "max_rank_shift": 0.0,
+    "pairs_flipped": 0.0,
+    "total_ratio": 1.1621
+   },
+   "空いた行を除く": {
+    "spearman": 0.9048,
+    "top_differs": 1.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 2.0,
+    "pairs_flipped": 0.1071,
+    "total_ratio": 2.487
+   },
+   "空いた行・自動の分を除く": {
+    "spearman": 0.9762,
+    "top_differs": 0.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 1.0,
+    "pairs_flipped": 0.0357,
+    "total_ratio": 1.3547
+   },
+   "空いた行・説明の行を除く": {
+    "spearman": 0.9048,
+    "top_differs": 1.0,
+    "parts_rank_changed": 2.0,
+    "max_rank_shift": 2.0,
+    "pairs_flipped": 0.1071,
+    "total_ratio": 2.1099
+   },
+   "中身だけ（3つとも除く）": {
+    "spearman": 1.0,
+    "top_differs": 0.0,
+    "parts_rank_changed": 0.0,
+    "max_rank_shift": 0.0,
+    "pairs_flipped": 0.0,
+    "total_ratio": 1.0
+   }
+  }
+ },
+ "expected_total_ratio": {
+  "all_lines": 2.3269,
+  "no_generated": 1.5,
+  "note": "置いた割合の平均からの見込み（部分の大きさの重みは入れていない）"
+ },
+ "base": {
+  "全部の行": {
+   "blank_in": 1,
+   "comment_in": 1,
+   "generated_in": 1,
+   "total_ratio_mean": 2.3011,
+   "total_ratio_p10": 1.6061,
+   "total_ratio_p90": 3.0753,
+   "spearman_mean": 0.8035,
+   "spearman_p10": 0.5952,
+   "top_differs_pct": 43.2,
+   "parts_rank_changed_mean": 4.856,
+   "max_rank_shift_mean": 2.488,
+   "max_rank_shift_ge2_pct": 81.5,
+   "pairs_flipped_pct": 15.47,
+   "no_change_pct": 3.1
+  },
+  "自動の分を除く": {
+   "blank_in": 1,
+   "comment_in": 1,
+   "generated_in": 0,
+   "total_ratio_mean": 1.4957,
+   "total_ratio_p10": 1.401,
+   "total_ratio_p90": 1.591,
+   "spearman_mean": 0.9647,
+   "spearman_p10": 0.9048,
+   "top_differs_pct": 12.0,
+   "parts_rank_changed_mean": 2.084,
+   "max_rank_shift_mean": 0.922,
+   "max_rank_shift_ge2_pct": 19.6,
+   "pairs_flipped_pct": 4.39,
+   "no_change_pct": 29.1
+  },
+  "説明の行を除く": {
+   "blank_in": 1,
+   "comment_in": 0,
+   "generated_in": 1,
+   "total_ratio_mean": 1.9648,
+   "total_ratio_p10": 1.2957,
+   "total_ratio_p90": 2.7241,
+   "spearman_mean": 0.7852,
+   "spearman_p10": 0.5476,
+   "top_differs_pct": 45.7,
+   "parts_rank_changed_mean": 4.883,
+   "max_rank_shift_mean": 2.622,
+   "max_rank_shift_ge2_pct": 83.1,
+   "pairs_flipped_pct": 15.67,
+   "no_change_pct": 5.9
+  },
+  "説明の行・自動の分を除く": {
+   "blank_in": 1,
+   "comment_in": 0,
+   "generated_in": 0,
+   "total_ratio_mean": 1.1747,
+   "total_ratio_p10": 1.1498,
+   "total_ratio_p90": 1.1988,
+   "spearman_mean": 0.9901,
+   "spearman_p10": 0.9762,
+   "top_differs_pct": 3.4,
+   "parts_rank_changed_mean": 0.745,
+   "max_rank_shift_mean": 0.35,
+   "max_rank_shift_ge2_pct": 2.1,
+   "pairs_flipped_pct": 1.39,
+   "no_change_pct": 67.2
+  },
+  "空いた行を除く": {
+   "blank_in": 0,
+   "comment_in": 1,
+   "generated_in": 1,
+   "total_ratio_mean": 2.1034,
+   "total_ratio_p10": 1.426,
+   "total_ratio_p90": 2.8622,
+   "spearman_mean": 0.7888,
+   "spearman_p10": 0.5714,
+   "top_differs_pct": 45.4,
+   "parts_rank_changed_mean": 4.976,
+   "max_rank_shift_mean": 2.584,
+   "max_rank_shift_ge2_pct": 83.4,
+   "pairs_flipped_pct": 16.29,
+   "no_change_pct": 2.6
+  },
+  "空いた行・自動の分を除く": {
+   "blank_in": 0,
+   "comment_in": 1,
+   "generated_in": 0,
+   "total_ratio_mean": 1.321,
+   "total_ratio_p10": 1.2269,
+   "total_ratio_p90": 1.4153,
+   "spearman_mean": 0.9612,
+   "spearman_p10": 0.9048,
+   "top_differs_pct": 12.5,
+   "parts_rank_changed_mean": 2.218,
+   "max_rank_shift_mean": 0.976,
+   "max_rank_shift_ge2_pct": 21.3,
+   "pairs_flipped_pct": 4.76,
+   "no_change_pct": 26.0
+  },
+  "空いた行・説明の行を除く": {
+   "blank_in": 0,
+   "comment_in": 0,
+   "generated_in": 1,
+   "total_ratio_mean": 1.7671,
+   "total_ratio_p10": 1.1248,
+   "total_ratio_p90": 2.5129,
+   "spearman_mean": 0.7697,
+   "spearman_p10": 0.5238,
+   "top_differs_pct": 48.0,
+   "parts_rank_changed_mean": 4.907,
+   "max_rank_shift_mean": 2.721,
+   "max_rank_shift_ge2_pct": 84.1,
+   "pairs_flipped_pct": 15.95,
+   "no_change_pct": 7.5
+  },
+  "中身だけ（3つとも除く）": {
+   "blank_in": 0,
+   "comment_in": 0,
+   "generated_in": 0,
+   "total_ratio_mean": 1.0,
+   "total_ratio_p10": 1.0,
+   "total_ratio_p90": 1.0,
+   "spearman_mean": 1.0,
+   "spearman_p10": 1.0,
+   "top_differs_pct": 0.0,
+   "parts_rank_changed_mean": 0.0,
+   "max_rank_shift_mean": 0.0,
+   "max_rank_shift_ge2_pct": 0.0,
+   "pairs_flipped_pct": 0.0,
+   "no_change_pct": 100.0
+  }
+ },
+ "grid_summary": {
+  "全部の行": {
+   "top_differs_pct": [
+    4.0,
+    67.0
+   ],
+   "spearman_mean": [
+    0.5615,
+    0.991
+   ],
+   "pairs_flipped_pct": [
+    1.29,
+    27.57
+   ],
+   "total_ratio_mean": [
+    1.4974,
+    3.3801
+   ],
+   "parts_rank_changed_mean": [
+    0.68,
+    6.087
+   ]
+  },
+  "空いた行・説明の行を除く": {
+   "top_differs_pct": [
+    0.0,
+    68.0
+   ],
+   "spearman_mean": [
+    0.4893,
+    1.0
+   ],
+   "pairs_flipped_pct": [
+    0.0,
+    29.8
+   ],
+   "total_ratio_mean": [
+    1.0,
+    2.6194
+   ],
+   "parts_rank_changed_mean": [
+    0.0,
+    6.243
+   ]
+  },
+  "自動の分を除く": {
+   "top_differs_pct": [
+    2.67,
+    34.0
+   ],
+   "spearman_mean": [
+    0.852,
+    0.991
+   ],
+   "pairs_flipped_pct": [
+    1.29,
+    13.36
+   ],
+   "total_ratio_mean": [
+    1.4974,
+    1.685
+   ],
+   "parts_rank_changed_mean": [
+    0.68,
+    4.45
+   ]
+  }
+ },
+ "grid_all_lines_by_gen_prob": {
+  "0.0": {
+   "top_differs_pct": [
+    4.0,
+    34.0
+   ],
+   "pairs_flipped_pct": [
+    1.29,
+    13.36
+   ]
+  },
+  "0.35": {
+   "top_differs_pct": [
+    29.67,
+    67.0
+   ],
+   "pairs_flipped_pct": [
+    10.35,
+    25.89
+   ]
+  },
+  "0.7": {
+   "top_differs_pct": [
+    28.33,
+    55.33
+   ],
+   "pairs_flipped_pct": [
+    11.42,
+    27.57
+   ]
+  }
+ },
+ "grid_all_lines_by_size_sd": {
+  "0.4": {
+   "top_differs_pct": [
+    8.0,
+    67.0
+   ],
+   "pairs_flipped_pct": [
+    3.39,
+    27.57
+   ]
+  },
+  "0.8": {
+   "top_differs_pct": [
+    4.67,
+    45.67
+   ],
+   "pairs_flipped_pct": [
+    1.9,
+    17.18
+   ]
+  },
+  "1.2": {
+   "top_differs_pct": [
+    4.0,
+    33.0
+   ],
+   "pairs_flipped_pct": [
+    1.29,
+    12.3
+   ]
+  }
+ },
+ "grid_no_blank_comment_by_comment_range": {
+  "narrow": {
+   "top_differs_pct": [
+    0.0,
+    68.0
+   ],
+   "pairs_flipped_pct": [
+    0.0,
+    29.8
+   ]
+  },
+  "base": {
+   "top_differs_pct": [
+    0.0,
+    66.67
+   ],
+   "pairs_flipped_pct": [
+    0.0,
+    28.71
+   ]
+  },
+  "wide": {
+   "top_differs_pct": [
+    0.0,
+    66.33
+   ],
+   "pairs_flipped_pct": [
+    0.0,
+    29.71
+   ]
+  }
+ },
+ "grid_no_generated_by_comment_range": {
+  "narrow": {
+   "top_differs_pct": [
+    2.67,
+    10.67
+   ],
+   "pairs_flipped_pct": [
+    1.29,
+    3.67
+   ]
+  },
+  "base": {
+   "top_differs_pct": [
+    5.0,
+    24.33
+   ],
+   "pairs_flipped_pct": [
+    2.71,
+    8.86
+   ]
+  },
+  "wide": {
+   "top_differs_pct": [
+    11.33,
+    34.0
+   ],
+   "pairs_flipped_pct": [
+    4.81,
+    13.36
+   ]
+  }
+ },
+ "grid_no_blank_comment_gen0": {
+  "top_differs_pct": [
+   0.0,
+   0.0
+  ],
+  "pairs_flipped_pct": [
+   0.0,
+   0.0
+  ]
+ },
+ "note": "比べる相手はどれも「中身だけ（3つとも除く）」の数え方。top_differs は、いちばん大きい部分がちがった割合。pairs_flipped は、部分の28組のうち上下が入れかわった組の割合。total_ratio は合計の行数の比"
+}
