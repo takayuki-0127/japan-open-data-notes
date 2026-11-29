@@ -1,0 +1,87 @@
+{
+ "setup": {
+  "users": 200000,
+  "early_share_pct": 3.0,
+  "days": 7,
+  "reps": 200,
+  "device_tilt": 1.0,
+  "use_tilt": 0.8,
+  "heavy_use_crash_power": 0.3
+ },
+ "full": {
+  "expected_per10k": 4.423,
+  "simulated_once_per10k": 4.422,
+  "launches": 4193035,
+  "crashes": 1854
+ },
+ "early_expected": {
+  "rate_per10k": 3.029,
+  "over_full": 0.6849,
+  "diff_per10k": -1.394,
+  "device_adjusted_per10k": 4.828,
+  "device_adjusted_over_full": 1.0917,
+  "device_use_adjusted_per10k": 4.511,
+  "device_use_adjusted_over_full": 1.0198
+ },
+ "early_reps": {
+  "users_mean": 5997.3,
+  "launches_mean": 204355.0,
+  "crashes_mean": 62.6,
+  "rate_mean_per10k": 3.066,
+  "rate_p5_p95": [
+   2.5,
+   3.67
+  ],
+  "device_adjusted_mean": 4.874,
+  "device_adjusted_p5_p95": [
+   3.782,
+   6.153
+  ],
+  "device_use_adjusted_mean": 4.567,
+  "device_use_adjusted_p5_p95": [
+   3.518,
+   5.797
+  ],
+  "share_reps_below_full_pct": 100.0
+ },
+ "use": {
+  "launch_mean_all": 2.996,
+  "launch_mean_early": 4.868,
+  "launch_median_all": 1.876
+ },
+ "device_ab_share_launches_pct": {
+  "all": 41.79,
+  "early": 65.9
+ },
+ "p5_p95_width": {
+  "raw": 1.17,
+  "device_adjusted": 2.372,
+  "ratio_device_adjusted_to_raw": 2.026
+ },
+ "grid_range": {
+  "early_over_full": [
+   0.4503,
+   1.3117
+  ],
+  "device_adjusted_over_full": [
+   1.0,
+   1.3334
+  ],
+  "device_use_adjusted_over_full": [
+   1.0,
+   1.0936
+  ]
+ },
+ "grid_counts": {
+  "early_below_full": 20,
+  "early_above_full": 4,
+  "device_adjusted_within_5pct": 15,
+  "device_use_adjusted_within_5pct": 24,
+  "use_and_power_cases": 12,
+  "use_and_power_device_adjusted_above_1": 12
+ },
+ "use_and_power_device_use_adjusted_range": [
+  1.0193,
+  1.0936
+ ]
+}

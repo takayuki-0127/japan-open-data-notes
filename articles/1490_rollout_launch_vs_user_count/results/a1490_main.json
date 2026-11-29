@@ -1,0 +1,129 @@
+{
+ "settings": {
+  "users_in_10pct_stage": 100000,
+  "mean_launch_per_day": 3.0,
+  "x_users_pct": 0.5,
+  "x_prob_per_launch": 0.4,
+  "y_prob_first_launch": 0.03,
+  "other_per10k": 3.0
+ },
+ "x_users_n": 539,
+ "x_users_launch_share_7days_pct": 0.531,
+ "base": {
+  "1days": {
+   "launches": 299760,
+   "users_opened": 83865,
+   "X_crashes": 665,
+   "X_per10k_launches": 22.184,
+   "X_users_pct": 0.333,
+   "X_users_pct_of_opened": 0.397,
+   "X_crashes_per_hit_user": 1.997,
+   "Y_crashes": 2504,
+   "Y_per10k_launches": 83.533,
+   "Y_users_pct": 2.504,
+   "Y_users_pct_of_opened": 2.986,
+   "Y_crashes_per_hit_user": 1.0,
+   "other_crashes": 94,
+   "other_per10k_launches": 3.136,
+   "other_users_pct": 0.094,
+   "other_users_pct_of_opened": 0.112,
+   "other_crashes_per_hit_user": 1.0,
+   "worse_by_launch": "Y",
+   "worse_by_user": "Y"
+  },
+  "3days": {
+   "launches": 896997,
+   "users_opened": 96591,
+   "X_crashes": 1865,
+   "X_per10k_launches": 20.792,
+   "X_users_pct": 0.469,
+   "X_users_pct_of_opened": 0.486,
+   "X_crashes_per_hit_user": 3.977,
+   "Y_crashes": 2842,
+   "Y_per10k_launches": 31.683,
+   "Y_users_pct": 2.842,
+   "Y_users_pct_of_opened": 2.942,
+   "Y_crashes_per_hit_user": 1.0,
+   "other_crashes": 273,
+   "other_per10k_launches": 3.043,
+   "other_users_pct": 0.273,
+   "other_users_pct_of_opened": 0.283,
+   "other_crashes_per_hit_user": 1.0,
+   "worse_by_launch": "Y",
+   "worse_by_user": "Y"
+  },
+  "7days": {
+   "launches": 2094751,
+   "users_opened": 99186,
+   "X_crashes": 4368,
+   "X_per10k_launches": 20.852,
+   "X_users_pct": 0.524,
+   "X_users_pct_of_opened": 0.528,
+   "X_crashes_per_hit_user": 8.336,
+   "Y_crashes": 2922,
+   "Y_per10k_launches": 13.949,
+   "Y_users_pct": 2.922,
+   "Y_users_pct_of_opened": 2.946,
+   "Y_crashes_per_hit_user": 1.0,
+   "other_crashes": 630,
+   "other_per10k_launches": 3.008,
+   "other_users_pct": 0.627,
+   "other_users_pct_of_opened": 0.632,
+   "other_crashes_per_hit_user": 1.005,
+   "worse_by_launch": "X",
+   "worse_by_user": "Y"
+  },
+  "14days": {
+   "launches": 4186510,
+   "users_opened": 99787,
+   "X_crashes": 8831,
+   "X_per10k_launches": 21.094,
+   "X_users_pct": 0.536,
+   "X_users_pct_of_opened": 0.537,
+   "X_crashes_per_hit_user": 16.476,
+   "Y_crashes": 2935,
+   "Y_per10k_launches": 7.011,
+   "Y_users_pct": 2.935,
+   "Y_users_pct_of_opened": 2.941,
+   "Y_crashes_per_hit_user": 1.0,
+   "other_crashes": 1251,
+   "other_per10k_launches": 2.988,
+   "other_users_pct": 1.241,
+   "other_users_pct_of_opened": 1.244,
+   "other_crashes_per_hit_user": 1.008,
+   "worse_by_launch": "X",
+   "worse_by_user": "Y"
+  }
+ },
+ "expect": {
+  "X_per10k_launches": 20.0,
+  "Y_per10k_launches": {
+   "1days": 83.932,
+   "3days": 32.305,
+   "7days": 14.205,
+   "14days": 7.151
+  },
+  "crossover_days_note": "Y の起動あたりは、見る日数が延びるほど分母だけ増える"
+ },
+ "launch_view_X_worse_from_day": 5,
+ "grid_summary": {
+  "rows": 108,
+  "combos": 27,
+  "disagree_rows": 46,
+  "disagree_by_days": {
+   "1": 4,
+   "3": 8,
+   "7": 15,
+   "14": 19
+  },
+  "worse_by_user_Y_rows": 105,
+  "worse_by_launch_X_rows_by_days": {
+   "1": 4,
+   "3": 9,
+   "7": 16,
+   "14": 20
+  },
+  "combos_launch_verdict_changes_with_days": 16,
+  "combos_user_verdict_changes_with_days": 1
+ }
+}

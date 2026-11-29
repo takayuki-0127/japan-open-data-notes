@@ -1,0 +1,75 @@
+{
+ "setup": {
+  "users": 1000000,
+  "imm_per10k": 2.0,
+  "late_per10k": 6.0,
+  "threshold_median_launches": 30.0,
+  "threshold_log_spread": 0.8,
+  "stages": "1%:1日目, 10%:4日目, 50%:7日目, 全員:10日目",
+  "after_all_window": "10〜39日目",
+  "launch_mean": 2.999
+ },
+ "early3": {
+  "launches": 89709,
+  "crashes": 21,
+  "observed_per10k": 2.341,
+  "expected_per10k": 2.624,
+  "imm_per10k": 2.0,
+  "late_per10k": 0.624,
+  "observed_p5_p95_200": [
+   1.889,
+   3.567
+  ]
+ },
+ "after_all": {
+  "launches": 89998455,
+  "crashes": 56984,
+  "observed_per10k": 6.332,
+  "expected_per10k": 6.334,
+  "imm_per10k": 2.0,
+  "late_per10k": 4.334,
+  "late_share_pct": 68.42
+ },
+ "missed_share_pct": 58.57,
+ "missed_share_observed_pct": 63.03,
+ "late_bug_seen_share_pct": 14.4,
+ "early_over_after": 0.4143,
+ "reach_threshold_1pct_users": {
+  "reached_by_day3_pct": 9.74,
+  "reached_by_day7_pct": 27.25,
+  "reached_by_day14_pct": 46.31,
+  "reached_by_day30_pct": 66.72
+ },
+ "curve": {
+  "day1_per10k": 2.101,
+  "day3_per10k": 3.239,
+  "day14_per10k": 6.497,
+  "day30_per10k": 7.432
+ },
+ "grid_range": {
+  "missed_share_pct": [
+   9.26,
+   69.02
+  ],
+  "late_bug_share_after_all_pct": [
+   38.56,
+   84.38
+  ],
+  "late_bug_seen_share_pct": [
+   2.7,
+   83.88
+  ]
+ },
+ "grid_range_window3": {
+  "missed_share_pct": [
+   33.4,
+   69.02
+  ]
+ },
+ "grid_range_window14": {
+  "missed_share_pct": [
+   9.26,
+   38.56
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "setup": {
+  "users": 50000,
+  "stage_users": 500,
+  "stage_days": 2,
+  "start": "火",
+  "versions": 2000,
+  "base_rate_per10k": 0.5,
+  "added_bug_version_share_pct": 30.0,
+  "one_device_share_of_bugs_pct": 50.0,
+  "weekday_launch_mean_all": 6.003,
+  "weekend_factor": 0.1
+ },
+ "formula": {
+  "upper_at_6000_per10k": 4.992,
+  "three_over_6000_per10k": 5.0
+ },
+ "base": {
+  "launches_median": 6001.0,
+  "launches_p5": 5601.0,
+  "launches_p95": 6391.0,
+  "upper_per10k_at_median": 4.99,
+  "share_versions_zero_pct": 59.75,
+  "share_zero_with_added_bug_pct": 9.21,
+  "share_bug_versions_passed_zero_pct": 19.3,
+  "zero_true_rate_mean_per10k": 0.591,
+  "zero_true_rate_p90_per10k": 0.5,
+  "zero_true_above_upper_pct": 0.25,
+  "zero_worst_device_above_overall_upper_pct": 2.76,
+  "zero_worst_device_above_device_upper_pct": 0.0,
+  "zero_worst_device_rate_p90_per10k": 0.5,
+  "zero_share_of_all_full_crashes_pct": 8.76,
+  "zero_bug_one_device_share_pct": 85.45,
+  "zero_bug_rate_median_per10k": 2.74,
+  "zero_bug_rate_max_per10k": 90.6,
+  "one_device_bug_passed_zero_pct": 31.02,
+  "all_device_bug_passed_zero_pct": 5.99,
+  "zero_added_bug_share_of_true_rate_pct": 15.38
+ },
+ "start_tue_2days_expected": {
+  "start": "火",
+  "days": 2.0,
+  "launches_expected": 6003.0,
+  "upper95_per10k": 4.99
+ },
+ "start_sat_2days_expected": {
+  "start": "土",
+  "days": 2.0,
+  "launches_expected": 600.0,
+  "upper95_per10k": 49.78
+ },
+ "start_fri_2days_expected": {
+  "start": "金",
+  "days": 2.0,
+  "launches_expected": 3302.0,
+  "upper95_per10k": 9.07
+ },
+ "grid_stage_range": {
+  "launches_median": [
+   150.0,
+   17982.0
+  ],
+  "upper_per10k_at_median": [
+   1.67,
+   197.73
+  ],
+  "share_versions_zero_pct": [
+   28.0,
+   95.0
+  ],
+  "share_zero_with_added_bug_pct": [
+   5.36,
+   26.21
+  ],
+  "zero_true_rate_mean_per10k": [
+   0.528,
+   2.687
+  ],
+  "zero_true_above_upper_pct": [
+   0.0,
+   0.54
+  ],
+  "zero_worst_device_above_overall_upper_pct": [
+   0.0,
+   4.64
+  ],
+  "zero_worst_device_above_device_upper_pct": [
+   0.0,
+   0.23
+  ],
+  "one_device_bug_passed_zero_pct": [
+   9.73,
+   91.75
+  ],
+  "all_device_bug_passed_zero_pct": [
+   0.34,
+   77.74
+  ],
+  "share_bug_versions_passed_zero_pct": [
+   5.08,
+   84.98
+  ]
+ },
+ "grid_versions_range": {
+  "share_zero_with_added_bug_pct": [
+   1.19,
+   33.2
+  ],
+  "zero_true_rate_mean_per10k": [
+   0.526,
+   0.729
+  ],
+  "zero_true_above_upper_pct": [
+   0.0,
+   0.39
+  ],
+  "zero_worst_device_above_overall_upper_pct": [
+   0.15,
+   12.41
+  ],
+  "zero_worst_device_above_device_upper_pct": [
+   0.0,
+   0.3
+  ]
+ }
+}

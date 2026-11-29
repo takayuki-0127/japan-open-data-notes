@@ -1,0 +1,227 @@
+{
+ "n_users": 1000000,
+ "stage_days": {
+  "1pct": 3,
+  "10pct": 3,
+  "50pct": 5
+ },
+ "F_entry_day": 7,
+ "true_rates_per10k": {
+  "old": {
+   "A": 2.0,
+   "B": 2.5,
+   "C": 3.0,
+   "D": 3.5,
+   "E": 4.5,
+   "F": 5.0
+  },
+  "new_F": 25.0
+ },
+ "base": {
+  "day7": {
+   "observed": {
+    "new_daily": 4.911,
+    "new_cum": 4.264,
+    "old_daily": 3.15,
+    "old_cum": 3.115,
+    "ratio_daily": 1.5593,
+    "ratio_cum": 1.3686
+   },
+   "expected": {
+    "new_daily": 5.085,
+    "new_cum": 4.261,
+    "old_daily": 3.079,
+    "old_cum": 3.09,
+    "ratio_daily": 1.6515,
+    "ratio_cum": 1.3789,
+    "excess_daily": 2.006,
+    "excess_cum": 1.171,
+    "cum_over_daily_pct": 58.37
+   }
+  },
+  "day8": {
+   "observed": {
+    "new_daily": 5.036,
+    "new_cum": 4.561,
+    "old_daily": 2.985,
+    "old_cum": 3.105,
+    "ratio_daily": 1.6874,
+    "ratio_cum": 1.4688
+   },
+   "expected": {
+    "new_daily": 5.086,
+    "new_cum": 4.579,
+    "old_daily": 3.08,
+    "old_cum": 3.089,
+    "ratio_daily": 1.6511,
+    "ratio_cum": 1.4822,
+    "excess_daily": 2.006,
+    "excess_cum": 1.49,
+    "cum_over_daily_pct": 74.28
+   }
+  },
+  "day9": {
+   "observed": {
+    "new_daily": 5.307,
+    "new_cum": 4.769,
+    "old_daily": 3.139,
+    "old_cum": 3.108,
+    "ratio_daily": 1.6904,
+    "ratio_cum": 1.5345
+   },
+   "expected": {
+    "new_daily": 5.092,
+    "new_cum": 4.722,
+    "old_daily": 3.08,
+    "old_cum": 3.089,
+    "ratio_daily": 1.6534,
+    "ratio_cum": 1.5288,
+    "excess_daily": 2.012,
+    "excess_cum": 1.633,
+    "cum_over_daily_pct": 81.17
+   }
+  },
+  "day10": {
+   "observed": {
+    "new_daily": 5.201,
+    "new_cum": 4.863,
+    "old_daily": 2.855,
+    "old_cum": 3.091,
+    "ratio_daily": 1.8218,
+    "ratio_cum": 1.5731
+   },
+   "expected": {
+    "new_daily": 5.088,
+    "new_cum": 4.802,
+    "old_daily": 3.079,
+    "old_cum": 3.088,
+    "ratio_daily": 1.6524,
+    "ratio_cum": 1.5549,
+    "excess_daily": 2.009,
+    "excess_cum": 1.714,
+    "cum_over_daily_pct": 85.3
+   }
+  },
+  "day11": {
+   "observed": {
+    "new_daily": 4.953,
+    "new_cum": 4.879,
+    "old_daily": 3.113,
+    "old_cum": 3.093,
+    "ratio_daily": 1.5913,
+    "ratio_cum": 1.5776
+   },
+   "expected": {
+    "new_daily": 5.088,
+    "new_cum": 4.853,
+    "old_daily": 3.079,
+    "old_cum": 3.088,
+    "ratio_daily": 1.6525,
+    "ratio_cum": 1.5718,
+    "excess_daily": 2.009,
+    "excess_cum": 1.765,
+    "cum_over_daily_pct": 87.87
+   }
+  }
+ },
+ "F_share_of_new_launches": {
+  "day7": {
+   "F_share_day_pct": 10.02,
+   "F_share_cum_pct": 6.3,
+   "cum_over_day_pct": 62.91
+  },
+  "day8": {
+   "F_share_day_pct": 10.03,
+   "F_share_cum_pct": 7.74,
+   "cum_over_day_pct": 77.19
+  },
+  "day9": {
+   "F_share_day_pct": 10.06,
+   "F_share_cum_pct": 8.38,
+   "cum_over_day_pct": 83.38
+  },
+  "day10": {
+   "F_share_day_pct": 10.04,
+   "F_share_cum_pct": 8.75,
+   "cum_over_day_pct": 87.12
+  },
+  "day11": {
+   "F_share_day_pct": 10.04,
+   "F_share_cum_pct": 8.98,
+   "cum_over_day_pct": 89.41
+  }
+ },
+ "new_launches_cum_before_F_entry": 884688,
+ "new_launches_day_F_entry": 1500666,
+ "alarm_1p5": {
+  "observed_daily_first_day": 7,
+  "observed_cum_first_day": 9,
+  "expected_daily_first_day": 7,
+  "expected_cum_first_day": 9
+ },
+ "before_F_entry_observed": {
+  "new_daily_min": 2.757,
+  "new_daily_max": 5.949,
+  "ratio_daily_max": 1.9182,
+  "days_ratio_daily_over_1p5": 2
+ },
+ "control_bug_on_A_expected": {
+  "day1": {
+   "excess_daily": 4.807,
+   "excess_cum": 4.807,
+   "cum_over_daily_pct": 100.0
+  },
+  "day4": {
+   "excess_daily": 4.835,
+   "excess_cum": 4.837,
+   "cum_over_daily_pct": 100.04
+  },
+  "day7": {
+   "excess_daily": 4.815,
+   "excess_cum": 4.826,
+   "cum_over_daily_pct": 100.22
+  },
+  "day11": {
+   "excess_daily": 4.816,
+   "excess_cum": 4.82,
+   "cum_over_daily_pct": 100.09
+  }
+ },
+ "grid_summary": {
+  "n": 27,
+  "cum_over_daily_day1_pct_range": [
+   28.16,
+   81.64
+  ],
+  "cum_over_daily_day5_pct_range": [
+   72.49,
+   95.99
+  ],
+  "day1_pct_range_by_days_at_10pct": {
+   "1": [
+    75.2,
+    81.64
+   ],
+   "3": [
+    52.68,
+    63.16
+   ],
+   "7": [
+    28.16,
+    43.13
+   ]
+  },
+  "daily_alarm_n": 18,
+  "daily_alarm_on_day1_n": 18,
+  "cum_alarm_n": 16,
+  "cum_alarm_on_day1_n": 10,
+  "daily_yes_cum_never_n": 2,
+  "both_alarm_n": 16,
+  "both_alarm_cum_later_n": 6,
+  "both_alarm_delay_days_range": [
+   0,
+   4
+  ],
+  "note": "grid は利用者30万人、落ちる件数は起動の数×置いた率（振れなし）"
+ }
+}

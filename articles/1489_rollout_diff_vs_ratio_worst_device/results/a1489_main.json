@@ -1,0 +1,200 @@
+{
+ "true": {
+  "worst_by_diff": "F",
+  "worst_by_ratio": "A",
+  "rank_ratio_of_worst_by_diff": 5,
+  "rank_diff_of_worst_by_ratio": 3,
+  "old_mix_per10k": 3.35,
+  "new_mix_per10k": 5.19
+ },
+ "stages_3days": [
+  {
+   "stage_pct": 1,
+   "new_launches_median": {
+    "A": 26985,
+    "B": 17982,
+    "C": 13499,
+    "D": 13494,
+    "E": 8994,
+    "F": 9002
+   },
+   "new_crashes_median": {
+    "A": 8,
+    "B": 5,
+    "C": 6,
+    "D": 7,
+    "E": 7,
+    "F": 12
+   },
+   "obs_worst_diff_is_F_pct": 43.35,
+   "obs_worst_ratio_is_A_pct": 77.03,
+   "obs_two_worsts_differ_pct": 79.88,
+   "obs_worst_diff_share_pct": {
+    "A": 8.5,
+    "B": 2.88,
+    "C": 11.58,
+    "D": 7.58,
+    "E": 26.12,
+    "F": 43.35
+   },
+   "obs_worst_ratio_share_pct": {
+    "A": 77.03,
+    "B": 6.45,
+    "C": 8.5,
+    "D": 2.57,
+    "E": 3.72,
+    "F": 1.73
+   },
+   "ratio_A_p10_p90": [
+    1.695,
+    4.449
+   ],
+   "ratio_F_p10_p90": [
+    0.862,
+    1.876
+   ],
+   "diff_A_p10_p90": [
+    0.738,
+    3.424
+   ],
+   "diff_F_p10_p90": [
+    -1.394,
+    8.714
+   ]
+  },
+  {
+   "stage_pct": 10,
+   "new_launches_median": {
+    "A": 269988,
+    "B": 179978,
+    "C": 134955,
+    "D": 135015,
+    "E": 89980,
+    "F": 90015
+   },
+   "new_crashes_median": {
+    "A": 81,
+    "B": 54,
+    "C": 65,
+    "D": 70,
+    "E": 75,
+    "F": 121
+   },
+   "obs_worst_diff_is_F_pct": 69.88,
+   "obs_worst_ratio_is_A_pct": 99.95,
+   "obs_two_worsts_differ_pct": 96.35,
+   "obs_worst_diff_share_pct": {
+    "A": 3.6,
+    "B": 0.05,
+    "C": 4.23,
+    "D": 0.85,
+    "E": 21.4,
+    "F": 69.88
+   },
+   "obs_worst_ratio_share_pct": {
+    "A": 99.95,
+    "B": 0.0,
+    "C": 0.03,
+    "D": 0.0,
+    "E": 0.03,
+    "F": 0.0
+   },
+   "ratio_A_p10_p90": [
+    2.524,
+    3.537
+   ],
+   "ratio_F_p10_p90": [
+    1.188,
+    1.523
+   ],
+   "diff_A_p10_p90": [
+    1.569,
+    2.444
+   ],
+   "diff_F_p10_p90": [
+    1.902,
+    5.138
+   ]
+  },
+  {
+   "stage_pct": 50,
+   "new_launches_median": {
+    "A": 1350008,
+    "B": 900018,
+    "C": 674930,
+    "D": 674992,
+    "E": 450028,
+    "F": 450045
+   },
+   "new_crashes_median": {
+    "A": 406,
+    "B": 270,
+    "C": 324,
+    "D": 351,
+    "E": 378,
+    "F": 608
+   },
+   "obs_worst_diff_is_F_pct": 88.28,
+   "obs_worst_ratio_is_A_pct": 100.0,
+   "obs_two_worsts_differ_pct": 99.38,
+   "obs_worst_diff_share_pct": {
+    "A": 0.62,
+    "B": 0.0,
+    "C": 0.27,
+    "D": 0.05,
+    "E": 10.78,
+    "F": 88.28
+   },
+   "obs_worst_ratio_share_pct": {
+    "A": 100.0,
+    "B": 0.0,
+    "C": 0.0,
+    "D": 0.0,
+    "E": 0.0,
+    "F": 0.0
+   },
+   "ratio_A_p10_p90": [
+    2.649,
+    3.422
+   ],
+   "ratio_F_p10_p90": [
+    1.245,
+    1.463
+   ],
+   "diff_A_p10_p90": [
+    1.778,
+    2.223
+   ],
+   "diff_F_p10_p90": [
+    2.565,
+    4.445
+   ]
+  }
+ ],
+ "grid_summary": {
+  "worst_differs_pct_range": [
+   15.59,
+   72.77
+  ],
+  "by_effect": {
+   "both": [
+    21.68,
+    72.77
+   ],
+   "diff": [
+    15.59,
+    51.09
+   ],
+   "ratio": [
+    17.6,
+    51.65
+   ]
+  }
+ },
+ "settings": {
+  "n_users": 1000000,
+  "days": 3,
+  "reps": 4000,
+  "mean_launch": 3.0
+ }
+}
