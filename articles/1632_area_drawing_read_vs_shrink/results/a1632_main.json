@@ -1,0 +1,232 @@
+{
+ "booths": {
+  "n": 40,
+  "total_m2": 588.73,
+  "area_min": 9.3,
+  "area_max": 22.62,
+  "area_median": 14.295
+ },
+ "formula": {
+  "read_sd_real_m": 0.03,
+  "shrink_area_pct": -3.96,
+  "shrink_area_over_length": 1.98,
+  "read_area_sd_pct": {
+   "3x3": 1.4142,
+   "6x4": 0.9014,
+   "floorB": 0.4941,
+   "total40": 0.179
+  },
+  "read_len_sd_pct": {
+   "3m": 1.0,
+   "4m": 0.75,
+   "6m": 0.5,
+   "12m": 0.25
+  },
+  "read_area_over_len_square": 1.4142,
+  "bar_read_sd_pct": 0.3061,
+  "shrink_area_pct_by_s": {
+   "0.99": -1.99,
+   "0.98": -3.96,
+   "0.97": -5.91,
+   "0.95": -9.75
+  },
+  "bar_area_sd_pct_approx": 0.6122
+ },
+ "main": [
+  {
+   "case": "読みの誤差だけ",
+   "target": "区画 3m×3m（9㎡）",
+   "true_m2": 9.0,
+   "mean_pct": -0.004,
+   "sd_pct": 1.4163,
+   "p10_pct": -1.8158,
+   "p90_pct": 1.8123,
+   "over1pct_share_pct": 47.967
+  },
+  {
+   "case": "読みの誤差だけ",
+   "target": "区画 6m×4m（24㎡）",
+   "true_m2": 24.0,
+   "mean_pct": -0.0027,
+   "sd_pct": 0.9,
+   "p10_pct": -1.1559,
+   "p90_pct": 1.1495,
+   "over1pct_share_pct": 26.571
+  },
+  {
+   "case": "読みの誤差だけ",
+   "target": "床B（L字 96㎡）",
+   "true_m2": 96.0,
+   "mean_pct": -0.0003,
+   "sd_pct": 0.4946,
+   "p10_pct": -0.635,
+   "p90_pct": 0.6336,
+   "over1pct_share_pct": 4.349
+  },
+  {
+   "case": "読みの誤差だけ",
+   "target": "区画40個の合計",
+   "true_m2": 588.73,
+   "mean_pct": -0.0012,
+   "sd_pct": 0.1782,
+   "p10_pct": -0.2291,
+   "p90_pct": 0.2284,
+   "over1pct_share_pct": 0.0
+  },
+  {
+   "case": "縮みだけ（98%）",
+   "target": "区画 3m×3m（9㎡）",
+   "true_m2": 9.0,
+   "mean_pct": -3.96,
+   "sd_pct": 0.0,
+   "p10_pct": -3.96,
+   "p90_pct": -3.96,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "縮みだけ（98%）",
+   "target": "区画 6m×4m（24㎡）",
+   "true_m2": 24.0,
+   "mean_pct": -3.96,
+   "sd_pct": 0.0,
+   "p10_pct": -3.96,
+   "p90_pct": -3.96,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "縮みだけ（98%）",
+   "target": "床B（L字 96㎡）",
+   "true_m2": 96.0,
+   "mean_pct": -3.96,
+   "sd_pct": 0.0,
+   "p10_pct": -3.96,
+   "p90_pct": -3.96,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "縮みだけ（98%）",
+   "target": "区画40個の合計",
+   "true_m2": 588.73,
+   "mean_pct": -3.96,
+   "sd_pct": 0.0,
+   "p10_pct": -3.96,
+   "p90_pct": -3.96,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "読みの誤差と縮み",
+   "target": "区画 3m×3m（9㎡）",
+   "true_m2": 9.0,
+   "mean_pct": -3.9586,
+   "sd_pct": 1.3842,
+   "p10_pct": -5.7266,
+   "p90_pct": -2.18,
+   "over1pct_share_pct": 98.371
+  },
+  {
+   "case": "読みの誤差と縮み",
+   "target": "区画 6m×4m（24㎡）",
+   "true_m2": 24.0,
+   "mean_pct": -3.9593,
+   "sd_pct": 0.8841,
+   "p10_pct": -5.0912,
+   "p90_pct": -2.8241,
+   "over1pct_share_pct": 99.959
+  },
+  {
+   "case": "読みの誤差と縮み",
+   "target": "床B（L字 96㎡）",
+   "true_m2": 96.0,
+   "mean_pct": -3.9597,
+   "sd_pct": 0.4835,
+   "p10_pct": -4.581,
+   "p90_pct": -3.3411,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "読みの誤差と縮み",
+   "target": "区画40個の合計",
+   "true_m2": 588.73,
+   "mean_pct": -3.9606,
+   "sd_pct": 0.1751,
+   "p10_pct": -4.1841,
+   "p90_pct": -3.7362,
+   "over1pct_share_pct": 100.0
+  },
+  {
+   "case": "読みの誤差と縮み、縮尺の棒で割り戻す",
+   "target": "区画 3m×3m（9㎡）",
+   "true_m2": 9.0,
+   "mean_pct": -0.0002,
+   "sd_pct": 1.5645,
+   "p10_pct": -1.9982,
+   "p90_pct": 2.0157,
+   "over1pct_share_pct": 52.243
+  },
+  {
+   "case": "読みの誤差と縮み、縮尺の棒で割り戻す",
+   "target": "区画 6m×4m（24㎡）",
+   "true_m2": 24.0,
+   "mean_pct": 0.0022,
+   "sd_pct": 1.1066,
+   "p10_pct": -1.4147,
+   "p90_pct": 1.4174,
+   "over1pct_share_pct": 36.59
+  },
+  {
+   "case": "読みの誤差と縮み、縮尺の棒で割り戻す",
+   "target": "床B（L字 96㎡）",
+   "true_m2": 96.0,
+   "mean_pct": 0.005,
+   "sd_pct": 0.7912,
+   "p10_pct": -1.0071,
+   "p90_pct": 1.0205,
+   "over1pct_share_pct": 20.616
+  },
+  {
+   "case": "読みの誤差と縮み、縮尺の棒で割り戻す",
+   "target": "区画40個の合計",
+   "true_m2": 588.73,
+   "mean_pct": 0.0029,
+   "sd_pct": 0.64,
+   "p10_pct": -0.8113,
+   "p90_pct": 0.8292,
+   "over1pct_share_pct": 11.768
+  }
+ ],
+ "per_booth": {
+  "read_sd_min_pct": 0.9304,
+  "read_sd_max_pct": 1.3931,
+  "read_sd_max_booth": "A08",
+  "read_sd_min_booth": "A30",
+  "max_abs_diff_vs_formula": 0.0072,
+  "shrink_pct_all": [
+   -3.96
+  ]
+ },
+ "robust": {
+  "b33_sd_range_pct": [
+   0.4474,
+   4.6883
+  ],
+  "b64_sd_range_pct": [
+   0.2847,
+   2.983
+  ],
+  "floorB_sd_range_pct": [
+   0.1563,
+   1.6265
+  ],
+  "shrink_mean_by_s_b33": {
+   "0.99": -1.9872,
+   "0.98": -3.9617,
+   "0.97": -5.907,
+   "0.95": -9.7546
+  }
+ },
+ "one_copy": {
+  "err_min_pct": -7.1333,
+  "err_max_pct": -1.5304,
+  "err_mean_pct": -3.7776
+ }
+}
