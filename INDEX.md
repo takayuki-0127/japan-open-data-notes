@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1075本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1123本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -10,22 +10,22 @@
 
 | 手法 | 本数 |
 |---|---|
-| 予測・時系列 | 145 |
-| 因果推論・効果検証 | 83 |
+| 予測・時系列 | 146 |
+| 因果推論・効果検証 | 95 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 336 |
+| 統計の考え方（検定・区間・回帰） | 340 |
 | 機械学習・モデル評価 | 105 |
 | 顧客分析・生存分析 | 78 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
-| 集計の定義・KPI | 177 |
-| 可視化・報告・BI | 48 |
+| 集計の定義・KPI | 182 |
+| 可視化・報告・BI | 49 |
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 720 |
+| その他（記述・要因分解など） | 747 |
 
-<details><summary><b>予測・時系列</b>（145本）</summary>
+<details><summary><b>予測・時系列</b>（146本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -174,10 +174,11 @@
 | 1249 | 新しい本を出したあと、シリーズの前の本の売れ方がどれだけ押し上げられたかは分かるのか？ | [1249_ebook_series_prev_book_lift](articles/1249_ebook_series_prev_book_lift) |
 | 1267 | 見込みの良し悪しを、期の合計の外れで見るか、1件ずつの確度の当たりで見るかで、良い付け方は入れかわるのか？ | [1267_deal_forecast_total_vs_per_deal](articles/1267_deal_forecast_total_vs_per_deal) |
 | 1268 | 週ごとに見直した見込みが期の終わりほど当たって見えるのは、見込みが良くなったからか、決まった分が増えたからか？ | [1268_deal_weekly_forecast_late_accuracy](articles/1268_deal_weekly_forecast_late_accuracy) |
+| 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
 
 </details>
 
-<details><summary><b>因果推論・効果検証</b>（83本）</summary>
+<details><summary><b>因果推論・効果検証</b>（95本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -264,6 +265,18 @@
 | 1314 | 1台が止まって、輪の上で次の台がその分をまるごと受け持つと、受け持つ台の量は平均の何倍になるのか？ | [1314_shard_ring_failover_successor](articles/1314_shard_ring_failover_successor) |
 | 1315 | 写しを3台ずつに置いても、3台が同時に止まったときに読めなくなるデータの割合は、写しの置き方でどれだけ違うのか？ | [1315_shard_replica_placement_loss](articles/1315_shard_replica_placement_loss) |
 | 1316 | 容量の大きい台と小さい台がまざるとき、件数で均等に振り分けると、全体の何割が埋まった時点で最初の1台がいっぱいになるのか？ | [1316_shard_mixed_capacity_first_full](articles/1316_shard_mixed_capacity_first_full) |
+| 1365 | 毎年同じ力・同じばらつきの数字でも、「過去最高」は20年のうち何回出て、何年目に出やすいのか？ | [1365_record_count_20years](articles/1365_record_count_20years) |
+| 1366 | 10年続けて記録が出ていないのは、力が落ちたからなのか、力が同じでもどれくらい起きることなのか？ | [1366_record_drought_10years](articles/1366_record_drought_10years) |
+| 1367 | 全社の売上が過去最高の年に、店ごとに見て過去最高だった店は何割あり、全社が過去最高でない年にも過去最高の店はどれだけ出るのか？ | [1367_record_company_vs_stores](articles/1367_record_company_vs_stores) |
+| 1368 | 毎年少しずつ伸びる流れがあると、20年の「過去最高」の回数は伸びのない場合の何倍になるのか？ | [1368_record_trend_count_multiple](articles/1368_record_trend_count_multiple) |
+| 1369 | 平均が同じでも、ばらつきが年を追って広がると「過去最高」はどれだけ増えるのか？ | [1369_record_spread_widening](articles/1369_record_spread_widening) |
+| 1370 | 記録の伸び幅は回を追ってどれだけ小さくなり、小さな伸び幅は頭打ちの印と読めるのか？ | [1370_record_margin_shrink](articles/1370_record_margin_shrink) |
+| 1371 | 過去最高を次の年の目標にすると、力が同じとき、目標に届く年は何年に1回になるのか？ | [1371_record_best_as_next_target](articles/1371_record_best_as_next_target) |
+| 1372 | 社内の大会で参加する人が年ごとに増えると、一人ひとりの力の分布が同じでも、大会の最高得点の記録はどれだけ多く出るのか？ | [1372_record_more_entrants_top_score](articles/1372_record_more_entrants_top_score) |
+| 1373 | 「過去10年で最高」と「過去最高」では、20年のあいだに出る回数がどれだけ違うのか？ | [1373_record_10year_vs_alltime](articles/1373_record_10year_vs_alltime) |
+| 1374 | 記録を丸めた単位で数えると、「更新」の回数はどれだけ減り、「タイ記録」はどれだけ出るのか？ | [1374_record_rounded_unit_ties](articles/1374_record_rounded_unit_ties) |
+| 1375 | 「3年連続で過去最高」は、伸びの流れがないときとあるときで、20年のうちどれだけ起きるのか？ | [1375_record_three_years_row](articles/1375_record_three_years_row) |
+| 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
 
 </details>
 
@@ -301,7 +314,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（336本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（340本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -641,6 +654,10 @@
 | 1186 | 平均の対応時間が短い担当は、手早い担当なのか、易しい問い合わせを受けた担当なのか？ | [1186_inquiry_handle_time_mix](articles/1186_inquiry_handle_time_mix) |
 | 1191 | 「24時間以内に返事」の目標を置くと、返事までの時間の分布はどう形を変えるのか？ | [1191_inquiry_24h_target_shape](articles/1191_inquiry_24h_target_shape) |
 | 1285 | 部品の寸法が正規分布でないとき、何段重ねると外れの割合は正規と見た見込みに近づくのか？ | [1285_stack_non_normal_parts](articles/1285_stack_non_normal_parts) |
+| 1372 | 社内の大会で参加する人が年ごとに増えると、一人ひとりの力の分布が同じでも、大会の最高得点の記録はどれだけ多く出るのか？ | [1372_record_more_entrants_top_score](articles/1372_record_more_entrants_top_score) |
+| 1393 | 時間切れで届かない人がいると、無回答を誤りにした後ろの問題の正答率と見分ける力はどれだけずれるのか？ | [1393_difficulty_timeout_back_items](articles/1393_difficulty_timeout_back_items) |
+| 1394 | ほとんど同じことを聞く問題が入っていると、点のそろい方はどれだけ高く見えるのか？ | [1394_difficulty_duplicate_items_consistency](articles/1394_difficulty_duplicate_items_consistency) |
+| 1397 | 正答率がとても高い問題やとても低い問題は、見分ける力の値が小さく出るのか、その上限はどこにあるのか？ | [1397_item_extreme_p_disc_cap](articles/1397_item_extreme_p_disc_cap) |
 
 </details>
 
@@ -962,7 +979,7 @@
 
 </details>
 
-<details><summary><b>集計の定義・KPI</b>（177本）</summary>
+<details><summary><b>集計の定義・KPI</b>（182本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1143,10 +1160,15 @@
 | 1198 | 届かなかったアドレスを分母に残すか除くかで、開封率はどう変わるのか？ | [1198_mail_bounce_denominator_open_rate](articles/1198_mail_bounce_denominator_open_rate) |
 | 1208 | 送ってから何日目で開封率を締めるかで、遅く開く人の多い配信はどれだけ低く出るのか？ | [1208_mail_close_day_late_openers](articles/1208_mail_close_day_late_openers) |
 | 1252 | 本ごとの売れ方を出した月で比べると、月の途中で出した本はどう見えるのか？ | [1252_ebook_release_month_mid_month](articles/1252_ebook_release_month_mid_month) |
+| 1379 | 締め切りの近い順は、遅れた仕事の件数も小さくするのか？ | [1379_order_deadline_max_vs_count](articles/1379_order_deadline_max_vs_count) |
+| 1383 | 前の仕事と似た仕事を続けて準備の時間を最小にすると、締め切りに遅れる仕事は何件増えるのか？ | [1383_order_setup_min_vs_deadline_late](articles/1383_order_setup_min_vs_deadline_late) |
+| 1384 | 締め切りまでの余裕の少ない順と締め切りの近い順は、どれだけ同じ順番になり、遅れはどちらが小さいのか？ | [1384_order_slack_vs_deadline_same](articles/1384_order_slack_vs_deadline_same) |
+| 1385 | 新しい仕事が来るたびに並べ直すのと朝に1回だけ並べるのとで、平均の終わる時刻と遅れる件数はどれだけ違うのか？ | [1385_order_resort_each_arrival_vs_morning](articles/1385_order_resort_each_arrival_vs_morning) |
+| 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
 
 </details>
 
-<details><summary><b>可視化・報告・BI</b>（48本）</summary>
+<details><summary><b>可視化・報告・BI</b>（49本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1198,6 +1220,7 @@
 | 822 | 積み上げ棒グラフで、真ん中の項目の増減は読めるのか？ | [822_graph_stacked_middle_item](articles/822_graph_stacked_middle_item) |
 | 1089 | 見つかったバグが減ったのは、品質が上がったからか、テストが減ったからか？ | [1089_bugs_fewer_found_quality_or_testing](articles/1089_bugs_fewer_found_quality_or_testing) |
 | 1219 | 珍しい種の報告が増えたのは、種が増えたからか、探す人が増えたからか？ | [1219_wildlife_rare_reports_more_searchers](articles/1219_wildlife_rare_reports_more_searchers) |
+| 1399 | 問題文の長い問題ほど正答率が低いとき、それは長さのせいなのか、長い問題ほど中身も難しいからなのか？ | [1399_difficulty_long_text_vs_content](articles/1399_difficulty_long_text_vs_content) |
 
 </details>
 
@@ -1413,7 +1436,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（720本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（747本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2137,6 +2160,33 @@
 | 1349 | 最初に来た条件の値の見込みで決めた手順を、ほかの値の問い合わせにも使い回すと、件数の多い値では、その値に合った手順より読む行がどれだけ増えるのか？ | [1349_rows_reused_plan_heavy_value](articles/1349_rows_reused_plan_heavy_value) |
 | 1350 | 「文字の途中に〜を含む」のように見込みの手がかりがない条件に、決め打ちの割合を当てると、実際の件数は何倍外れるのか？ | [1350_rows_contains_fixed_guess](articles/1350_rows_contains_fixed_guess) |
 | 1351 | 条件に当てはまる行が表の後ろの方に集まっていると、最初の10件を見つけるまでに読む行の見込みはどれだけ少なく出るのか？ | [1351_rows_first10_matches_at_end](articles/1351_rows_first10_matches_at_end) |
+| 1353 | 設備の総合効率が同じ72%の台は何が違うのか？ | [1353_equip_eff_same_72pct_breakdown](articles/1353_equip_eff_same_72pct_breakdown) |
+| 1354 | 点検を延ばすと、計画した停止を外した稼働率は上がり続けるのに、良品がいちばん多い点検の長さはどこか？ | [1354_equip_eff_maintenance_length_peak](articles/1354_equip_eff_maintenance_length_peak) |
+| 1355 | 注文がなくて止めた時間を稼働の損失に数えると、設備の調子が同じでも月の効率は何ポイント動くのか？ | [1355_equip_eff_idle_no_orders_month](articles/1355_equip_eff_idle_no_orders_month) |
+| 1356 | 5分未満の短い停止を記録しないと、稼働率・速さの率・設備の総合効率はどう動くのか？ | [1356_equip_eff_short_stops_unrecorded](articles/1356_equip_eff_short_stops_unrecorded) |
+| 1357 | 速さの率の基準を、仕様の速さ・過去にいちばん速かった速さ・ふだんの速さのどれにするかで、速さの率はどれだけ違うのか？ | [1357_equip_eff_speed_baseline](articles/1357_equip_eff_speed_baseline) |
+| 1358 | 手直しして通した品を良品に数えると、台どうしの差はどれだけ隠れるのか？ | [1358_equip_eff_rework_counted_good](articles/1358_equip_eff_rework_counted_good) |
+| 1359 | 置き場をはさんだ2台の点検を同じ時刻にそろえるのとずらすのとで、ラインの作れる数はどれだけ違い、置き場の大きさで入れかわるのか？ | [1359_equip_eff_line_check_timing_buffer](articles/1359_equip_eff_line_check_timing_buffer) |
+| 1360 | 速さを上げると不良と短い停止が増える設備で、1つの率をいちばん高くする設定は、効率の山からどれだけ離れているのか？ | [1360_equip_eff_speed_setting_single_rate](articles/1360_equip_eff_speed_setting_single_rate) |
+| 1361 | 速さの率を良品の数から出すと、効率は本当よりどれだけ低く出るのか？ | [1361_equip_eff_speed_from_good_count](articles/1361_equip_eff_speed_from_good_count) |
+| 1362 | 直列のラインで材料待ちを後ろの台の停止に数えると、効率の最も低い台は流れを本当に止めている台と合うのか？ | [1362_equip_eff_line_starved_bottleneck](articles/1362_equip_eff_line_starved_bottleneck) |
+| 1363 | 停止の合計が同じでも、短い停止がたびたび起きる台と長い停止がたまに起きる台では、直列のラインの作れる数はどれだけ違うのか？ | [1363_equip_eff_short_vs_long_stops_line](articles/1363_equip_eff_short_vs_long_stops_line) |
+| 1364 | 直列の2台のラインの効率を1台ずつの効率の掛け算で見込むと、実際とどれだけずれるのか？ | [1364_equip_eff_line_product_vs_buffer](articles/1364_equip_eff_line_product_vs_buffer) |
+| 1377 | たまった仕事を来た順と短い順で片づけると、平均の終わる時刻と全部が終わる時刻はどう違うのか？ | [1377_order_arrival_vs_shortest_finish](articles/1377_order_arrival_vs_shortest_finish) |
+| 1378 | 短い順に片づけると、いちばん長い仕事はどれだけ後回しになるのか？ | [1378_order_shortest_long_job_wait](articles/1378_order_shortest_long_job_wait) |
+| 1380 | 仕事がばらばらに来るとき、今ある中で短い仕事から始めるのと、あとの短い仕事を待つのとで、平均の終わる時刻はどれだけ違うのか？ | [1380_order_wait_for_short_job](articles/1380_order_wait_for_short_job) |
+| 1381 | 作業の時間の見込みが外れると、短い順に並べた良さはどれだけ残るのか？ | [1381_order_estimate_error_shortest](articles/1381_order_estimate_error_shortest) |
+| 1382 | 印刷してから製本する仕事を、印刷の短い順に流すだけで、全部が終わる時刻はどこまで縮むのか？ | [1382_order_two_stage_print_bind](articles/1382_order_two_stage_print_bind) |
+| 1386 | 並べ方どうしの差は、空いた日と混んだ日とでどれだけ違うのか？ | [1386_order_quiet_vs_busy_days](articles/1386_order_quiet_vs_busy_days) |
+| 1387 | たまった仕事を上から10件ずつ取って短い順に並べると、全部を見て並べたときの良さにどれだけ近づくのか？ | [1387_order_top10_batches_vs_all](articles/1387_order_top10_batches_vs_all) |
+| 1389 | 2択と4択の問題の正答率を並べると、どちらが難しいかはどれだけ入れかわるのか？ | [1389_quiz_two_vs_four_choice_guess](articles/1389_quiz_two_vs_four_choice_guess) |
+| 1390 | 答える人が50人だと、問題の見分ける力は同じ問題でもどれだけ振れるのか？ | [1390_quiz_discrimination_50people](articles/1390_quiz_discrimination_50people) |
+| 1391 | 4択の問題で、選ばれた割合が5%に満たない誤りの選択肢は何問に出て、実際には何択なのか？ | [1391_quiz_weak_wrong_options](articles/1391_quiz_weak_wrong_options) |
+| 1392 | 正答率が25%を下回る4択の問題は、難しいのか、点の高い人ほど選ぶ誤りがあるのか、正答の登録まちがいか？ | [1392_difficulty_below_chance_reasons](articles/1392_difficulty_below_chance_reasons) |
+| 1395 | 1問ごとの見分ける力を、その問題自身も含めた合計の点と比べて出すと、問題の少ないテストではどれだけ高く出るのか？ | [1395_item_disc_self_in_total](articles/1395_item_disc_self_in_total) |
+| 1396 | ほぼ全員が正解する易しい問題の多いテストで研修の前と後を比べると、前後の伸びはどれだけ小さく見えるのか？ | [1396_item_easy_test_pre_post](articles/1396_item_easy_test_pre_post) |
+| 1398 | 部分点のある問題の「正答率」を、満点の人の割合で出すか、平均の得点の割合で出すかで、問題の難しさの順番はどれだけ違うのか？ | [1398_difficulty_partial_credit_full_vs_mean](articles/1398_difficulty_partial_credit_full_vs_mean) |
+| 1400 | 同じことを聞く問題で、誤りの選択肢を1つだけ紛らわしいものに入れかえると、正答率は何ポイント動くのか？ | [1400_difficulty_swap_one_wrong_option](articles/1400_difficulty_swap_one_wrong_option) |
 
 </details>
 
@@ -2145,16 +2195,16 @@
 
 | 場面 | 本数 |
 |---|---|
-| 小売・店舗 | 231 |
-| EC・会員・Web | 122 |
+| 小売・店舗 | 232 |
+| EC・会員・Web | 124 |
 | マーケティング・広告 | 35 |
 | 需要予測・在庫 | 31 |
-| 業務の集計・報告 | 143 |
+| 業務の集計・報告 | 149 |
 | 作業時間・処理件数 | 6 |
 | 保険 | 72 |
 | 公的統計・地域・人口 | 437 |
 
-<details><summary><b>小売・店舗</b>（231本）</summary>
+<details><summary><b>小売・店舗</b>（232本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2389,10 +2439,11 @@
 | 1270 | 分けた仕事の大きさがばらつくと、全体の時間はいちばん遅い1つでどれだけ延びるのか？ | [1270_parallel_part_size_slowest](articles/1270_parallel_part_size_slowest) |
 | 1312 | 値の種類が台数の数倍しかない項目（店の番号など）で振り分けると、いちばん多い1台は平均の何倍になるのか？ | [1312_shard_few_key_values](articles/1312_shard_few_key_values) |
 | 1349 | 最初に来た条件の値の見込みで決めた手順を、ほかの値の問い合わせにも使い回すと、件数の多い値では、その値に合った手順より読む行がどれだけ増えるのか？ | [1349_rows_reused_plan_heavy_value](articles/1349_rows_reused_plan_heavy_value) |
+| 1367 | 全社の売上が過去最高の年に、店ごとに見て過去最高だった店は何割あり、全社が過去最高でない年にも過去最高の店はどれだけ出るのか？ | [1367_record_company_vs_stores](articles/1367_record_company_vs_stores) |
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（122本）</summary>
+<details><summary><b>EC・会員・Web</b>（124本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2518,6 +2569,8 @@
 | 1344 | 統計を「行の1割が変わったとき」に取り直すと、取り直す直前の見込みの件数はどれだけずれているのか？ | [1344_rows_stale_stats_10pct](articles/1344_rows_stale_stats_10pct) |
 | 1345 | 統計のあとに入った新しい日付を範囲で絞ると、見込みの件数は実際の何分の1か？ | [1345_rows_new_dates_after_stats](articles/1345_rows_new_dates_after_stats) |
 | 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
+| 1355 | 注文がなくて止めた時間を稼働の損失に数えると、設備の調子が同じでも月の効率は何ポイント動くのか？ | [1355_equip_eff_idle_no_orders_month](articles/1355_equip_eff_idle_no_orders_month) |
+| 1392 | 正答率が25%を下回る4択の問題は、難しいのか、点の高い人ほど選ぶ誤りがあるのか、正答の登録まちがいか？ | [1392_difficulty_below_chance_reasons](articles/1392_difficulty_below_chance_reasons) |
 
 </details>
 
@@ -2601,7 +2654,7 @@
 
 </details>
 
-<details><summary><b>業務の集計・報告</b>（143本）</summary>
+<details><summary><b>業務の集計・報告</b>（149本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2748,6 +2801,12 @@
 | 1191 | 「24時間以内に返事」の目標を置くと、返事までの時間の分布はどう形を変えるのか？ | [1191_inquiry_24h_target_shape](articles/1191_inquiry_24h_target_shape) |
 | 1208 | 送ってから何日目で開封率を締めるかで、遅く開く人の多い配信はどれだけ低く出るのか？ | [1208_mail_close_day_late_openers](articles/1208_mail_close_day_late_openers) |
 | 1219 | 珍しい種の報告が増えたのは、種が増えたからか、探す人が増えたからか？ | [1219_wildlife_rare_reports_more_searchers](articles/1219_wildlife_rare_reports_more_searchers) |
+| 1371 | 過去最高を次の年の目標にすると、力が同じとき、目標に届く年は何年に1回になるのか？ | [1371_record_best_as_next_target](articles/1371_record_best_as_next_target) |
+| 1379 | 締め切りの近い順は、遅れた仕事の件数も小さくするのか？ | [1379_order_deadline_max_vs_count](articles/1379_order_deadline_max_vs_count) |
+| 1383 | 前の仕事と似た仕事を続けて準備の時間を最小にすると、締め切りに遅れる仕事は何件増えるのか？ | [1383_order_setup_min_vs_deadline_late](articles/1383_order_setup_min_vs_deadline_late) |
+| 1384 | 締め切りまでの余裕の少ない順と締め切りの近い順は、どれだけ同じ順番になり、遅れはどちらが小さいのか？ | [1384_order_slack_vs_deadline_same](articles/1384_order_slack_vs_deadline_same) |
+| 1385 | 新しい仕事が来るたびに並べ直すのと朝に1回だけ並べるのとで、平均の終わる時刻と遅れる件数はどれだけ違うのか？ | [1385_order_resort_each_arrival_vs_morning](articles/1385_order_resort_each_arrival_vs_morning) |
+| 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
 
 </details>
 
