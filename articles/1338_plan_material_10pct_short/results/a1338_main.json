@@ -1,0 +1,224 @@
+{
+ "base": {
+  "short": 0.1,
+  "n_mat": 4,
+  "T": 1.5,
+  "n_factories": 400,
+  "best": {
+   "tight_mean": 2.777,
+   "used_pct_mean": 94.49,
+   "all_viol_mean": 3.248,
+   "one_viol_share_pct": 81.19,
+   "planned_made_pct_of_orders": 71.76,
+   "all_scaled_drop_pct": 10.0,
+   "one_scaled_drop_pct": 7.55,
+   "planned_vs_best_planned_pct": 0.0,
+   "all_scaled_vs_best_planned_pct": 10.0,
+   "one_scaled_vs_best_planned_pct": 7.55,
+   "all_replan_drop_pct": 7.54,
+   "one_replan_drop_pct": 2.13,
+   "all_replan_drop_min_max_pct": [
+    3.28,
+    9.95
+   ],
+   "one_replan_drop_min_max_pct": [
+    0.97,
+    3.76
+   ]
+  },
+  "ratio": {
+   "tight_mean": 1.0,
+   "used_pct_mean": 89.14,
+   "all_viol_mean": 2.053,
+   "one_viol_share_pct": 51.31,
+   "planned_made_pct_of_orders": 58.99,
+   "all_scaled_drop_pct": 10.0,
+   "one_scaled_drop_pct": 3.81,
+   "planned_vs_best_planned_pct": 17.61,
+   "all_scaled_vs_best_planned_pct": 25.85,
+   "one_scaled_vs_best_planned_pct": 20.78
+  },
+  "best_all_scaled_vs_ratio_planned_pct": 9.24,
+  "tight_dist_pct": {
+   "best": {
+    "0": 0.0,
+    "1": 6.25,
+    "2": 27.25,
+    "3": 49.0,
+    "4": 17.5
+   },
+   "ratio": {
+    "0": 0.0,
+    "1": 100.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0
+   }
+  },
+  "all_viol_dist_pct": {
+   "best": {
+    "0": 0.0,
+    "1": 1.5,
+    "2": 11.75,
+    "3": 47.25,
+    "4": 39.5
+   },
+   "ratio": {
+    "0": 0.0,
+    "1": 28.5,
+    "2": 43.25,
+    "3": 22.75,
+    "4": 5.5
+   }
+  }
+ },
+ "example_factory1": {
+  "orders": 2579.0,
+  "best_planned": 1970.0,
+  "ratio_planned": 1559.91,
+  "best_tight": 2,
+  "best_used_pct_mean": 96.18,
+  "best_all_viol": 3,
+  "best_all_scaled": 1773.0,
+  "best_one_viol": 0.75,
+  "best_one_scaled": 1838.65,
+  "ratio_tight": 1,
+  "ratio_used_pct_mean": 86.26,
+  "ratio_all_viol": 1,
+  "ratio_all_scaled": 1403.92,
+  "ratio_one_viol": 0.25,
+  "ratio_one_scaled": 1520.92,
+  "replan_all": 1805.57,
+  "replan_one": 1913.98
+ },
+ "grid_summary": {
+  "n_configs": 27,
+  "best_tight_mean_range": [
+   1.55,
+   3.95
+  ],
+  "ratio_tight_mean_range": [
+   0.97,
+   1.0
+  ],
+  "best_one_viol_share_range": [
+   61.67,
+   98.75
+  ],
+  "ratio_one_viol_share_range": [
+   27.92,
+   90.0
+  ],
+  "best_all_replan_drop_range": [
+   3.01,
+   17.81
+  ],
+  "best_one_replan_drop_range": [
+   0.72,
+   8.09
+  ],
+  "best_one_scaled_drop_range": [
+   2.79,
+   19.04
+  ],
+  "by_short_best_all_replan_drop": {
+   "5": [
+    3.01,
+    4.37
+   ],
+   "10": [
+    6.43,
+    8.7
+   ],
+   "20": [
+    13.3,
+    17.81
+   ]
+  },
+  "by_short_best_one_replan_drop": {
+   "5": [
+    0.72,
+    1.74
+   ],
+   "10": [
+    1.67,
+    3.73
+   ],
+   "20": [
+    3.99,
+    8.09
+   ]
+  },
+  "by_short_best_one_scaled_drop": {
+   "5": [
+    2.79,
+    4.71
+   ],
+   "10": [
+    6.2,
+    9.25
+   ],
+   "20": [
+    14.85,
+    19.04
+   ]
+  },
+  "configs_one_replan_less_than_scaled": 27,
+  "configs_best_tight_more_than_ratio": 27,
+  "best_all_viol_mean_range": [
+   1.7,
+   5.42
+  ],
+  "ratio_all_viol_mean_range": [
+   1.15,
+   4.65
+  ],
+  "ratio_planned_vs_best_range": [
+   9.93,
+   25.25
+  ],
+  "by_short_best_all_scaled_vs_ratio_planned": {
+   "5": [
+    5.47,
+    24.49
+   ],
+   "10": [
+    0.12,
+    19.78
+   ],
+   "20": [
+    -10.51,
+    7.02
+   ]
+  },
+  "by_short_best_all_viol_mean": {
+   "5": [
+    1.7,
+    4.35
+   ],
+   "10": [
+    1.88,
+    4.53
+   ],
+   "20": [
+    1.93,
+    5.42
+   ]
+  },
+  "by_short_ratio_all_viol_mean": {
+   "5": [
+    1.15,
+    2.0
+   ],
+   "10": [
+    1.38,
+    2.65
+   ],
+   "20": [
+    1.73,
+    4.65
+   ]
+  },
+  "configs_best_all_viol_more_than_ratio": 27
+ }
+}

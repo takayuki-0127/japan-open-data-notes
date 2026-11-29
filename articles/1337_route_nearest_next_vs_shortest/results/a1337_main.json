@@ -1,0 +1,153 @@
+{
+ "setting": {
+  "area_km": "10×10",
+  "base_stops": 12,
+  "base_layout": "等しく散らばる",
+  "base_distance": "まっすぐの距離",
+  "base_depot": "真ん中",
+  "base_days": 300,
+  "grid_days": 100,
+  "seed": 1337
+ },
+ "base": {
+  "days": 300,
+  "nearest_km_mean": 35.043,
+  "shortest_km_mean": 31.928,
+  "longer_pct_of_means": 9.76,
+  "longer_pct_mean": 9.73,
+  "longer_pct_median": 8.31,
+  "longer_pct_p90": 20.85,
+  "longer_pct_max": 32.0,
+  "same_as_shortest_pct": 4.33,
+  "over_20pct_days_pct": 10.67,
+  "nearest_last_leg_km_mean": 4.919,
+  "shortest_last_leg_km_mean": 2.309,
+  "nearest_last_leg_share_pct": 14.07,
+  "shortest_last_leg_share_pct": 7.28,
+  "nearest_over_shortest_last_leg_ratio": 2.13,
+  "nearest_longest_leg_km_mean": 6.673,
+  "shortest_longest_leg_km_mean": 5.331
+ },
+ "check_shortest_equals_all_orders_7stops_50days": true,
+ "grid_all": {
+  "longer_pct_mean_range": [
+   2.83,
+   14.43
+  ],
+  "longer_pct_p90_range": [
+   7.11,
+   29.31
+  ],
+  "longer_pct_max_range": [
+   14.55,
+   45.83
+  ],
+  "same_as_shortest_pct_range": [
+   0.0,
+   39.0
+  ]
+ },
+ "grid_last_leg_share": {
+  "nearest_range": [
+   13.01,
+   41.03
+  ],
+  "shortest_range": [
+   5.61,
+   32.61
+  ],
+  "nearest_larger_all": true
+ },
+ "grid_by_n": {
+  "5": {
+   "longer_pct_mean_range": [
+    2.83,
+    6.02
+   ],
+   "same_as_shortest_pct_range": [
+    26.0,
+    39.0
+   ]
+  },
+  "8": {
+   "longer_pct_mean_range": [
+    6.24,
+    9.81
+   ],
+   "same_as_shortest_pct_range": [
+    7.0,
+    19.0
+   ]
+  },
+  "12": {
+   "longer_pct_mean_range": [
+    9.3,
+    13.3
+   ],
+   "same_as_shortest_pct_range": [
+    3.0,
+    6.0
+   ]
+  },
+  "14": {
+   "longer_pct_mean_range": [
+    9.61,
+    14.43
+   ],
+   "same_as_shortest_pct_range": [
+    0.0,
+    5.0
+   ]
+  }
+ },
+ "grid_by_layout": {
+  "cluster": {
+   "longer_pct_mean_range": [
+    2.83,
+    14.43
+   ]
+  },
+  "even": {
+   "longer_pct_mean_range": [
+    4.28,
+    14.21
+   ]
+  }
+ },
+ "grid_by_distance": {
+  "grid": {
+   "longer_pct_mean_range": [
+    4.24,
+    14.21
+   ]
+  },
+  "straight": {
+   "longer_pct_mean_range": [
+    2.83,
+    14.43
+   ]
+  }
+ },
+ "grid_by_depot": {
+  "center": {
+   "longer_pct_mean_range": [
+    4.28,
+    14.43
+   ]
+  },
+  "corner": {
+   "longer_pct_mean_range": [
+    2.83,
+    14.21
+   ]
+  }
+ },
+ "example_day": {
+  "day": 234,
+  "nearest_km": 40.237,
+  "shortest_km": 37.135,
+  "longer_pct": 8.35,
+  "nearest_last_leg_km": 6.471,
+  "shortest_last_leg_km": 5.619
+ }
+}

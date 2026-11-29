@@ -1,0 +1,208 @@
+{
+ "base": {
+  "high": 1.5,
+  "p_high": 0.25,
+  "low": 0.7,
+  "p_low": 0.25,
+  "K": 1.1,
+  "noise": 0.15,
+  "n_factories": 300,
+  "avg": {
+   "miss_mean": 650.01,
+   "short_mean": 429.35,
+   "over_mean": 220.66,
+   "made_mean": 2378.88,
+   "miss_by_scenario": {
+    "多い": 1326.41,
+    "ふつう": 292.12,
+    "少ない": 689.39
+   },
+   "worse_than_joint_pct_mean": 26.09,
+   "worse_than_joint_pct_p10_p90": [
+    17.56,
+    35.36
+   ],
+   "worse_than_joint_units_mean": 134.14,
+   "share_worse_by_1pct_or_more": 100.0,
+   "min_gap_units": 30.524
+  },
+  "avg_equal": {
+   "miss_mean": 701.85,
+   "short_mean": 466.41,
+   "over_mean": 235.44,
+   "made_mean": 2356.6,
+   "miss_by_scenario": {
+    "多い": 1347.76,
+    "ふつう": 382.34,
+    "少ない": 694.96
+   },
+   "worse_than_joint_pct_mean": 36.16,
+   "worse_than_joint_pct_p10_p90": [
+    23.65,
+    49.94
+   ],
+   "worse_than_joint_units_mean": 185.97,
+   "share_worse_by_1pct_or_more": 100.0,
+   "min_gap_units": 40.6987
+  },
+  "joint": {
+   "miss_mean": 515.87,
+   "short_mean": 328.95,
+   "over_mean": 186.92,
+   "made_mean": 2445.54,
+   "miss_by_scenario": {
+    "多い": 1258.82,
+    "ふつう": 33.24,
+    "少ない": 738.19
+   }
+  },
+  "normal": {
+   "miss_mean": 516.52,
+   "short_mean": 329.18,
+   "over_mean": 187.33,
+   "made_mean": 2445.72,
+   "miss_by_scenario": {
+    "多い": 1271.89,
+    "ふつう": 22.06,
+    "少ない": 750.07
+   },
+   "worse_than_joint_pct_mean": 0.13,
+   "worse_than_joint_pct_p10_p90": [
+    -0.0,
+    0.0
+   ],
+   "worse_than_joint_units_mean": 0.65,
+   "share_worse_by_1pct_or_more": 3.67,
+   "min_gap_units": -0.0
+  },
+  "orders_exp_mean": 2587.57,
+  "avg_tight_mean": 0.0,
+  "joint_tight_mean": 0.387
+ },
+ "example_factory1": {
+  "orders_exp": 2921.71,
+  "avg_miss": 738.43,
+  "avg_short": 488.56,
+  "avg_over": 249.87,
+  "avg_made": 2683.02,
+  "avg_miss_s0": 1672.27,
+  "avg_miss_s1": 271.51,
+  "avg_miss_s2": 738.42,
+  "avg_equal_miss": 797.22,
+  "avg_equal_short": 505.73,
+  "avg_equal_over": 291.48,
+  "avg_equal_made": 2707.46,
+  "avg_equal_miss_s0": 1647.83,
+  "avg_equal_miss_s1": 362.01,
+  "avg_equal_miss_s2": 817.01,
+  "joint_miss": 566.21,
+  "joint_short": 437.83,
+  "joint_over": 128.37,
+  "joint_made": 2612.25,
+  "joint_miss_s0": 1743.05,
+  "joint_miss_s1": 2.54,
+  "joint_miss_s2": 516.69,
+  "normal_miss": 566.21,
+  "normal_short": 439.1,
+  "normal_over": 127.1,
+  "normal_made": 2609.7,
+  "normal_miss_s0": 1745.59,
+  "normal_miss_s1": 0.0,
+  "normal_miss_s2": 519.23,
+  "avg_tight": 0.0,
+  "joint_tight": 0.0
+ },
+ "grid_summary": {
+  "n_configs": 27,
+  "avg_worse_pct_range": [
+   11.99,
+   31.07
+  ],
+  "avg_equal_worse_pct_range": [
+   12.73,
+   89.88
+  ],
+  "normal_worse_pct_range": [
+   -0.0,
+   8.08
+  ],
+  "by_high_avg_worse": {
+   "1.2": [
+    13.59,
+    31.07
+   ],
+   "1.5": [
+    11.99,
+    27.86
+   ],
+   "2.0": [
+    16.86,
+    27.91
+   ]
+  },
+  "by_K_avg_worse": {
+   "0.9": [
+    19.21,
+    24.03
+   ],
+   "1.1": [
+    18.71,
+    31.07
+   ],
+   "1.4": [
+    11.99,
+    28.43
+   ]
+  },
+  "by_p_high_avg_worse": {
+   "10": [
+    19.21,
+    31.07
+   ],
+   "25": [
+    17.11,
+    27.91
+   ],
+   "40": [
+    11.99,
+    22.73
+   ]
+  },
+  "configs_avg_over_more_than_joint": 21,
+  "configs_avg_worse_than_normal": 27
+ },
+ "short_weight": [
+  {
+   "short_weight": 0.5,
+   "joint_miss": 343.6,
+   "avg_miss": 428.91,
+   "avg_worse_pct": 25.59,
+   "normal_worse_pct": 0.79,
+   "avg_equal_worse_pct": 35.26
+  },
+  {
+   "short_weight": 1.0,
+   "joint_miss": 494.4,
+   "avg_miss": 615.12,
+   "avg_worse_pct": 24.25,
+   "normal_worse_pct": 0.0,
+   "avg_equal_worse_pct": 33.51
+  },
+  {
+   "short_weight": 2.0,
+   "joint_miss": 807.57,
+   "avg_miss": 1038.73,
+   "avg_worse_pct": 29.6,
+   "normal_worse_pct": 0.41,
+   "avg_equal_worse_pct": 40.93
+  },
+  {
+   "short_weight": 3.0,
+   "joint_miss": 1119.58,
+   "avg_miss": 1450.62,
+   "avg_worse_pct": 30.19,
+   "normal_worse_pct": 0.59,
+   "avg_equal_worse_pct": 41.56
+  }
+ ]
+}

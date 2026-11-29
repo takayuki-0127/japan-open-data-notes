@@ -1,0 +1,144 @@
+{
+ "setting": {
+  "orders": 60,
+  "units_per_order": "5〜40個（等しい確率）",
+  "kg_per_unit": "計画ごとに3〜8kg",
+  "setup_kg": 30,
+  "material_cap": "全部の注文に要る材料の50%（切り捨て）",
+  "plans": 200,
+  "checks_branches": [
+   1,
+   100,
+   1000,
+   10000,
+   100000
+  ],
+  "seed": 1335
+ },
+ "base_scale": {
+  "orders_units_mean": 1351.84,
+  "best_short_mean_units": 626.88,
+  "best_short_min_units": 524,
+  "best_short_max_units": 724
+ },
+ "base_by_branches": [
+  {
+   "branches": 1,
+   "finished_share_pct": 13.0,
+   "already_best_share_pct": 76.0,
+   "true_gap_mean_units": 0.515,
+   "shown_gap_mean_units": 2.685,
+   "shown_gap_p90_units": 6.0,
+   "shown_gap_max_units": 10,
+   "best_but_shown_gt0_pct": 63.0,
+   "shown_over_true_ratio": 5.214,
+   "true_gap_pct_of_best_short": 0.082,
+   "shown_gap_pct_of_best_short": 0.428,
+   "shown_ge_true_all": true
+  },
+  {
+   "branches": 100,
+   "finished_share_pct": 25.5,
+   "already_best_share_pct": 84.5,
+   "true_gap_mean_units": 0.35,
+   "shown_gap_mean_units": 2.245,
+   "shown_gap_p90_units": 5.0,
+   "shown_gap_max_units": 9,
+   "best_but_shown_gt0_pct": 59.0,
+   "shown_over_true_ratio": 6.414,
+   "true_gap_pct_of_best_short": 0.056,
+   "shown_gap_pct_of_best_short": 0.358,
+   "shown_ge_true_all": true
+  },
+  {
+   "branches": 1000,
+   "finished_share_pct": 41.5,
+   "already_best_share_pct": 100.0,
+   "true_gap_mean_units": 0.0,
+   "shown_gap_mean_units": 1.615,
+   "shown_gap_p90_units": 4.0,
+   "shown_gap_max_units": 6,
+   "best_but_shown_gt0_pct": 58.5,
+   "shown_over_true_ratio": null,
+   "true_gap_pct_of_best_short": 0.0,
+   "shown_gap_pct_of_best_short": 0.258,
+   "shown_ge_true_all": true
+  },
+  {
+   "branches": 10000,
+   "finished_share_pct": 61.0,
+   "already_best_share_pct": 100.0,
+   "true_gap_mean_units": 0.0,
+   "shown_gap_mean_units": 1.135,
+   "shown_gap_p90_units": 3.0,
+   "shown_gap_max_units": 6,
+   "best_but_shown_gt0_pct": 39.0,
+   "shown_over_true_ratio": null,
+   "true_gap_pct_of_best_short": 0.0,
+   "shown_gap_pct_of_best_short": 0.181,
+   "shown_ge_true_all": true
+  },
+  {
+   "branches": 100000,
+   "finished_share_pct": 81.5,
+   "already_best_share_pct": 100.0,
+   "true_gap_mean_units": 0.0,
+   "shown_gap_mean_units": 0.6,
+   "shown_gap_p90_units": 3.0,
+   "shown_gap_max_units": 6,
+   "best_but_shown_gt0_pct": 18.5,
+   "shown_over_true_ratio": null,
+   "true_gap_pct_of_best_short": 0.0,
+   "shown_gap_pct_of_best_short": 0.096,
+   "shown_ge_true_all": true
+  }
+ ],
+ "base_finish": {
+  "finished_within_100000_count": 163,
+  "finished_within_100000_pct": 81.5,
+  "branches_to_finish_median": 831.0,
+  "branches_to_finish_max": 90741,
+  "finished_equal_table_best": true
+ },
+ "grid_at_1": {
+  "already_best_pct_range": [
+   63.0,
+   82.0
+  ],
+  "true_gap_mean_range": [
+   0.34,
+   0.75
+  ],
+  "shown_gap_mean_range": [
+   2.43,
+   3.27
+  ],
+  "shown_over_true_ratio_range": [
+   3.985,
+   7.147
+  ]
+ },
+ "grid_at_1000": {
+  "already_best_pct_range": [
+   99.0,
+   100.0
+  ],
+  "true_gap_mean_range": [
+   0.0,
+   0.02
+  ],
+  "shown_gap_mean_range": [
+   0.8,
+   1.96
+  ],
+  "best_but_shown_gt0_pct_range": [
+   26.0,
+   65.0
+  ],
+  "finished_pct_range": [
+   35.0,
+   74.0
+  ],
+  "shown_ge_true_all": true
+ }
+}
