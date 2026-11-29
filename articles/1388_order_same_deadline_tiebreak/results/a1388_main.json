@@ -1,0 +1,238 @@
+{
+ "setting": {
+  "week_min": 2400,
+  "day_min": 480,
+  "median_min": 30.0,
+  "log_sd": 0.8,
+  "work_mean_min": 41.34,
+  "base_load": 1.1,
+  "base_slots": 5,
+  "weeks": 5000
+ },
+ "data_check_100weeks_late_jobs": {
+  "arrival": 24.1,
+  "shortest": 15.54,
+  "longest": 33.46
+ },
+ "base": {
+  "load": 1.1,
+  "slots": "5",
+  "log_sd": 0.8,
+  "jobs": 64,
+  "jobs_per_deadline": 12.8,
+  "late_jobs_arrival": 21.612,
+  "max_late_arrival_min": 355.6,
+  "total_late_arrival_min": 5107.8,
+  "late_jobs_shortest": 13.776,
+  "max_late_shortest_min": 355.6,
+  "total_late_shortest_min": 3026.6,
+  "late_jobs_longest": 30.771,
+  "max_late_longest_min": 355.6,
+  "total_late_longest_min": 7814.0,
+  "late_jobs_fewest": 2.827,
+  "shortest_minus_arrival_late_jobs": -7.836,
+  "shortest_cut_vs_arrival_pct": 36.26,
+  "possible_cut_jobs": 18.785,
+  "shortest_share_of_possible_cut_pct": 41.71,
+  "max_late_same_all_weeks": true,
+  "weeks_shortest_more_late_pct": 0.0
+ },
+ "by_slots_base_load": [
+  {
+   "slots": "1",
+   "jobs_per_deadline": 64.0,
+   "late_jobs_arrival": 6.529,
+   "late_jobs_shortest": 1.803,
+   "late_jobs_fewest": 1.803,
+   "shortest_cut_vs_arrival_pct": 72.38
+  },
+  {
+   "slots": "5",
+   "jobs_per_deadline": 12.8,
+   "late_jobs_arrival": 21.612,
+   "late_jobs_shortest": 13.776,
+   "late_jobs_fewest": 2.827,
+   "shortest_cut_vs_arrival_pct": 36.26
+  },
+  {
+   "slots": "10",
+   "jobs_per_deadline": 6.4,
+   "late_jobs_arrival": 30.966,
+   "late_jobs_shortest": 25.47,
+   "late_jobs_fewest": 3.213,
+   "shortest_cut_vs_arrival_pct": 17.75
+  },
+  {
+   "slots": "20",
+   "jobs_per_deadline": 3.2,
+   "late_jobs_arrival": 36.695,
+   "late_jobs_shortest": 33.565,
+   "late_jobs_fewest": 3.515,
+   "shortest_cut_vs_arrival_pct": 8.53
+  },
+  {
+   "slots": "40",
+   "jobs_per_deadline": 1.6,
+   "late_jobs_arrival": 40.661,
+   "late_jobs_shortest": 38.946,
+   "late_jobs_fewest": 3.782,
+   "shortest_cut_vs_arrival_pct": 4.22
+  },
+  {
+   "slots": "ばらばら",
+   "jobs_per_deadline": 1.0,
+   "late_jobs_arrival": 44.423,
+   "late_jobs_shortest": 44.393,
+   "late_jobs_fewest": 4.304,
+   "shortest_cut_vs_arrival_pct": 0.07
+  }
+ ],
+ "grid": {
+  "cases": 30,
+  "max_late_same_all_cases": true,
+  "cut_pct_range_tied": [
+   3.09,
+   73.27
+  ],
+  "cut_jobs_range_tied": [
+   0.1,
+   10.06
+  ],
+  "scattered_cut_jobs": [
+   {
+    "load": 0.8,
+    "shortest_minus_arrival_late_jobs": -0.013
+   },
+   {
+    "load": 0.9,
+    "shortest_minus_arrival_late_jobs": -0.019
+   },
+   {
+    "load": 1.0,
+    "shortest_minus_arrival_late_jobs": -0.024
+   },
+   {
+    "load": 1.1,
+    "shortest_minus_arrival_late_jobs": -0.03
+   },
+   {
+    "load": 1.2,
+    "shortest_minus_arrival_late_jobs": -0.025
+   }
+  ],
+  "share_of_possible_range": [
+   3.43,
+   100.0
+  ],
+  "weeks_shortest_more_late_pct_max": 0.0,
+  "cut_pct_by_slots": {
+   "1": [
+    69.93,
+    73.27
+   ],
+   "10": [
+    14.02,
+    29.7
+   ],
+   "20": [
+    6.42,
+    16.42
+   ],
+   "40": [
+    3.09,
+    8.14
+   ],
+   "5": [
+    29.25,
+    48.51
+   ],
+   "ばらばら": [
+    0.04,
+    0.15
+   ]
+  }
+ },
+ "robustness_log_sd": [
+  {
+   "log_sd": 0.4,
+   "slots": "1",
+   "late_jobs_arrival": 7.591,
+   "late_jobs_shortest": 3.853,
+   "late_jobs_fewest": 3.853,
+   "shortest_cut_vs_arrival_pct": 49.24,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 0.4,
+   "slots": "5",
+   "late_jobs_arrival": 26.08,
+   "late_jobs_shortest": 18.904,
+   "late_jobs_fewest": 5.193,
+   "shortest_cut_vs_arrival_pct": 27.52,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 0.4,
+   "slots": "20",
+   "late_jobs_arrival": 52.384,
+   "late_jobs_shortest": 49.346,
+   "late_jobs_fewest": 5.958,
+   "shortest_cut_vs_arrival_pct": 5.8,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 0.8,
+   "slots": "1",
+   "late_jobs_arrival": 7.055,
+   "late_jobs_shortest": 1.899,
+   "late_jobs_fewest": 1.899,
+   "shortest_cut_vs_arrival_pct": 73.08,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 0.8,
+   "slots": "5",
+   "late_jobs_arrival": 21.653,
+   "late_jobs_shortest": 13.818,
+   "late_jobs_fewest": 2.804,
+   "shortest_cut_vs_arrival_pct": 36.18,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 0.8,
+   "slots": "20",
+   "late_jobs_arrival": 36.364,
+   "late_jobs_shortest": 33.131,
+   "late_jobs_fewest": 3.424,
+   "shortest_cut_vs_arrival_pct": 8.89,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 1.2,
+   "slots": "1",
+   "late_jobs_arrival": 5.806,
+   "late_jobs_shortest": 1.015,
+   "late_jobs_fewest": 1.015,
+   "shortest_cut_vs_arrival_pct": 82.52,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 1.2,
+   "slots": "5",
+   "late_jobs_arrival": 15.069,
+   "late_jobs_shortest": 10.184,
+   "late_jobs_fewest": 1.726,
+   "shortest_cut_vs_arrival_pct": 32.42,
+   "max_late_same_all_weeks": true
+  },
+  {
+   "log_sd": 1.2,
+   "slots": "20",
+   "late_jobs_arrival": 20.895,
+   "late_jobs_shortest": 19.082,
+   "late_jobs_fewest": 2.201,
+   "shortest_cut_vs_arrival_pct": 8.68,
+   "max_late_same_all_weeks": true
+  }
+ ]
+}

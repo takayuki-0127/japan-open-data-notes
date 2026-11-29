@@ -1,0 +1,124 @@
+{
+ "setting": {
+  "open_min": 480,
+  "median_min": 30.0,
+  "log_sd": 0.8,
+  "work_mean_min": 41.34,
+  "allow_min": [
+   30,
+   480
+  ],
+  "days_per_case": 3000,
+  "quiet": {
+   "load": 0.5,
+   "backlog": 0
+  },
+  "busy": {
+   "load": 1.0,
+   "backlog": 10
+  }
+ },
+ "quiet": {
+  "load": 0.5,
+  "backlog": 0,
+  "log_sd": 0.8,
+  "allow_min": "30-480",
+  "jobs_per_day": 5.8,
+  "mean_flow_arrival_min": 67.4,
+  "late_pct_arrival": 9.62,
+  "max_flow_arrival_min_mean": 111.8,
+  "mean_flow_shortest_min": 61.8,
+  "late_pct_shortest": 8.33,
+  "max_flow_shortest_min_mean": 118.9,
+  "mean_flow_deadline_min": 67.6,
+  "late_pct_deadline": 8.55,
+  "max_flow_deadline_min_mean": 118.8,
+  "shortest_cut_vs_arrival_pct": 8.31,
+  "shortest_cut_min_per_day": 32.7,
+  "deadline_minus_arrival_late_pt": -1.07,
+  "shortest_minus_arrival_max_flow_min": 7.1,
+  "fewest_late_rule": "短い順",
+  "days_with_no_diff_pct": 72.07
+ },
+ "busy": {
+  "load": 1.0,
+  "backlog": 10,
+  "log_sd": 0.8,
+  "allow_min": "30-480",
+  "jobs_per_day": 21.63,
+  "mean_flow_arrival_min": 346.8,
+  "late_pct_arrival": 62.7,
+  "max_flow_arrival_min_mean": 543.5,
+  "mean_flow_shortest_min": 193.8,
+  "late_pct_shortest": 29.94,
+  "max_flow_shortest_min_mean": 796.9,
+  "mean_flow_deadline_min": 347.6,
+  "late_pct_deadline": 66.12,
+  "max_flow_deadline_min_mean": 654.0,
+  "shortest_cut_vs_arrival_pct": 44.12,
+  "shortest_cut_min_per_day": 3309.4,
+  "deadline_minus_arrival_late_pt": 3.42,
+  "shortest_minus_arrival_max_flow_min": 253.4,
+  "fewest_late_rule": "短い順",
+  "days_with_no_diff_pct": 0.0
+ },
+ "month_15quiet_5busy": {
+  "cut_quiet_min": 490.5,
+  "cut_busy_min": 16547.0,
+  "busy_share_pct": 97.12
+ },
+ "robustness": {
+  "cases": 18,
+  "quiet_cut_pct_range": [
+   4.28,
+   8.98
+  ],
+  "busy_cut_pct_range": [
+   25.34,
+   56.97
+  ],
+  "quiet_fewest_late": {
+   "短い順": 6,
+   "締め切りの近い順": 3
+  },
+  "busy_fewest_late": {
+   "短い順": 7,
+   "締め切りの近い順": 2
+  },
+  "quiet_deadline_better_than_arrival_cases": 8,
+  "busy_deadline_better_than_arrival_cases": 3,
+  "quiet_max_flow_up_range": [
+   3.4,
+   8.7
+  ],
+  "busy_max_flow_up_range": [
+   186.6,
+   321.7
+  ]
+ },
+ "grid_summary": {
+  "cut_pct_range": [
+   3.07,
+   45.01
+  ],
+  "fewest_late_counts": {
+   "短い順": 17,
+   "締め切りの近い順": 1
+  },
+  "deadline_better_than_arrival_cases": 15,
+  "deadline_worse_than_arrival": [
+   {
+    "load": 0.85,
+    "backlog": 10
+   },
+   {
+    "load": 1.0,
+    "backlog": 10
+   },
+   {
+    "load": 1.15,
+    "backlog": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "setting": {
+  "jobs_per_day": 30,
+  "p_mean_min": 12.0,
+  "p_cv": 0.5,
+  "s0_min": 2.0,
+  "s1": 3.0,
+  "dmax": 600.0,
+  "k": 5,
+  "deadline_from_min": 30.0,
+  "days": 2000
+ },
+ "base": {
+  "deadline": {
+   "setup_total_min": 205.57,
+   "late_jobs": 9.488,
+   "late_jobs_p90": 23.0,
+   "zero_late_day_pct": 20.55,
+   "max_late_min": 40.54,
+   "tardy_total_min": 332.8,
+   "mean_finish_min": 292.58,
+   "all_finish_min": 564.65
+  },
+  "min_setup": {
+   "setup_total_min": 72.0,
+   "late_jobs": 9.512,
+   "late_jobs_p90": 13.0,
+   "zero_late_day_pct": 0.0,
+   "max_late_min": 257.92,
+   "tardy_total_min": 1179.2,
+   "mean_finish_min": 222.66,
+   "all_finish_min": 431.08
+  },
+  "late_diff_mean": 0.025,
+  "late_more_day_pct": 55.45,
+  "late_same_day_pct": 3.95,
+  "late_fewer_day_pct": 40.6,
+  "setup_saved_min": 133.57,
+  "all_finish_saved_min": 133.57,
+  "all_finish_diff_equals_setup_diff": true,
+  "max_late_diff_mean": 217.38,
+  "work_total_min": 359.08,
+  "min_setup_formula_match": true,
+  "min_setup_formula_mean": 72.0,
+  "deadline_setup_formula_mean": 205.2
+ },
+ "by_window": [
+  {
+   "window_min": 0,
+   "setup_total_min": 205.57,
+   "late_jobs": 9.488,
+   "late_jobs_p90": 23.0,
+   "zero_late_day_pct": 20.55,
+   "max_late_min": 40.54,
+   "tardy_total_min": 332.8,
+   "mean_finish_min": 292.58,
+   "all_finish_min": 564.65
+  },
+  {
+   "window_min": 10,
+   "setup_total_min": 183.57,
+   "late_jobs": 7.04,
+   "late_jobs_p90": 20.0,
+   "zero_late_day_pct": 28.45,
+   "max_late_min": 29.98,
+   "tardy_total_min": 214.4,
+   "mean_finish_min": 280.58,
+   "all_finish_min": 542.65
+  },
+  {
+   "window_min": 20,
+   "setup_total_min": 167.77,
+   "late_jobs": 5.712,
+   "late_jobs_p90": 17.0,
+   "zero_late_day_pct": 32.1,
+   "max_late_min": 25.68,
+   "tardy_total_min": 156.3,
+   "mean_finish_min": 271.96,
+   "all_finish_min": 526.85
+  },
+  {
+   "window_min": 30,
+   "setup_total_min": 155.5,
+   "late_jobs": 4.902,
+   "late_jobs_p90": 14.0,
+   "zero_late_day_pct": 32.05,
+   "max_late_min": 24.48,
+   "tardy_total_min": 129.1,
+   "mean_finish_min": 265.33,
+   "all_finish_min": 514.58
+  },
+  {
+   "window_min": 60,
+   "setup_total_min": 131.17,
+   "late_jobs": 4.075,
+   "late_jobs_p90": 11.0,
+   "zero_late_day_pct": 26.1,
+   "max_late_min": 27.84,
+   "tardy_total_min": 109.6,
+   "mean_finish_min": 252.05,
+   "all_finish_min": 490.25
+  },
+  {
+   "window_min": 120,
+   "setup_total_min": 107.3,
+   "late_jobs": 4.553,
+   "late_jobs_p90": 10.0,
+   "zero_late_day_pct": 11.0,
+   "max_late_min": 48.0,
+   "tardy_total_min": 158.8,
+   "mean_finish_min": 239.55,
+   "all_finish_min": 466.38
+  },
+  {
+   "window_min": 240,
+   "setup_total_min": 89.79,
+   "late_jobs": 6.349,
+   "late_jobs_p90": 11.0,
+   "zero_late_day_pct": 1.05,
+   "max_late_min": 104.4,
+   "tardy_total_min": 363.8,
+   "mean_finish_min": 229.65,
+   "all_finish_min": 448.87
+  },
+  {
+   "window_min": "inf",
+   "setup_total_min": 72.0,
+   "late_jobs": 9.512,
+   "late_jobs_p90": 13.0,
+   "zero_late_day_pct": 0.0,
+   "max_late_min": 257.92,
+   "tardy_total_min": 1179.2,
+   "mean_finish_min": 222.66,
+   "all_finish_min": 431.08
+  }
+ ],
+ "best_window_base": 60,
+ "by_tightness": [
+  {
+   "third": "ゆとりのある日",
+   "days": 667,
+   "deadline_late": 4.507,
+   "min_setup_late": 8.433,
+   "late_diff": 3.927,
+   "fewer_day_pct": 17.99,
+   "more_day_pct": 79.31
+  },
+  {
+   "third": "ふつうの日",
+   "days": 666,
+   "deadline_late": 8.155,
+   "min_setup_late": 9.535,
+   "late_diff": 1.38,
+   "fewer_day_pct": 33.63,
+   "more_day_pct": 62.76
+  },
+  {
+   "third": "詰まった日",
+   "days": 667,
+   "deadline_late": 15.801,
+   "min_setup_late": 10.57,
+   "late_diff": -5.231,
+   "fewer_day_pct": 70.16,
+   "more_day_pct": 24.29
+  }
+ ],
+ "settings": {
+  "n": 27,
+  "late_diff_min": -16.108,
+  "late_diff_max": 6.534,
+  "min_setup_more_late_n": 12,
+  "min_setup_fewer_late_n": 15,
+  "best_is_deadline_n": 0,
+  "best_is_min_setup_n": 2,
+  "best_between_n": 25,
+  "deadline_minus_best_max": 18.988
+ },
+ "example": {
+  "deadline_late": 1,
+  "min_setup_late": 6,
+  "deadline_setup": 231.0,
+  "min_setup_setup": 72.0,
+  "deadline_all_finish": 565.38,
+  "min_setup_all_finish": 406.38
+ }
+}

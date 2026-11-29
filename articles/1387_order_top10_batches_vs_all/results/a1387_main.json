@@ -1,0 +1,197 @@
+{
+ "setting": {
+  "jobs": 40,
+  "take": 10,
+  "median_min": 30.0,
+  "log_sd": 0.8,
+  "days": 20000
+ },
+ "base": {
+  "jobs": 40,
+  "take": 10,
+  "log_sd": 0.8,
+  "days": 20000,
+  "mean_finish_arrival_min": 845.9,
+  "mean_finish_batch_min": 766.5,
+  "mean_finish_window_min": 553.5,
+  "mean_finish_full_min": 501.3,
+  "share_batch_pct": 23.04,
+  "share_window_pct": 84.85,
+  "share_batch_formula_pct": 23.08,
+  "share_window_day_p10_pct": 78.06,
+  "share_window_day_p90_pct": 90.43,
+  "longest_job_finish_arrival_min": 913.9,
+  "longest_job_finish_batch_min": 1088.4,
+  "longest_job_finish_window_min": 1650.6,
+  "longest_job_finish_full_min": 1650.6,
+  "total_work_min": 1650.6
+ },
+ "pairs": {
+  "pairs_total": 780,
+  "pairs_same_batch": 180,
+  "seen_share_pct": 25.0
+ },
+ "data_check_200days_share_batch_pct": 23.4,
+ "by_take": [
+  {
+   "take": 1,
+   "share_batch_pct": 0.0,
+   "share_batch_formula_pct": 0.0,
+   "share_window_pct": 0.0
+  },
+  {
+   "take": 2,
+   "share_batch_pct": 2.55,
+   "share_batch_formula_pct": 2.56,
+   "share_window_pct": 28.23
+  },
+  {
+   "take": 3,
+   "share_batch_pct": 5.0,
+   "share_batch_formula_pct": 5.0,
+   "share_window_pct": 43.95
+  },
+  {
+   "take": 5,
+   "share_batch_pct": 10.21,
+   "share_batch_formula_pct": 10.26,
+   "share_window_pct": 62.95
+  },
+  {
+   "take": 10,
+   "share_batch_pct": 23.12,
+   "share_batch_formula_pct": 23.08,
+   "share_window_pct": 84.82
+  },
+  {
+   "take": 20,
+   "share_batch_pct": 48.68,
+   "share_batch_formula_pct": 48.72,
+   "share_window_pct": 97.61
+  },
+  {
+   "take": 40,
+   "share_batch_pct": 100.0,
+   "share_batch_formula_pct": 100.0,
+   "share_window_pct": 100.0
+  }
+ ],
+ "grid": {
+  "cases": 36,
+  "batch_minus_formula_pt_range": [
+   -0.2,
+   0.37
+  ],
+  "window_share_pct_range": [
+   22.25,
+   100.0
+  ],
+  "take10_batch_pct": [
+   {
+    "jobs": 20,
+    "log_sd": 0.4,
+    "share_batch_pct": 47.74,
+    "share_batch_formula_pct": 47.37
+   },
+   {
+    "jobs": 20,
+    "log_sd": 0.8,
+    "share_batch_pct": 47.45,
+    "share_batch_formula_pct": 47.37
+   },
+   {
+    "jobs": 20,
+    "log_sd": 1.2,
+    "share_batch_pct": 47.45,
+    "share_batch_formula_pct": 47.37
+   },
+   {
+    "jobs": 40,
+    "log_sd": 0.4,
+    "share_batch_pct": 23.06,
+    "share_batch_formula_pct": 23.08
+   },
+   {
+    "jobs": 40,
+    "log_sd": 0.8,
+    "share_batch_pct": 23.05,
+    "share_batch_formula_pct": 23.08
+   },
+   {
+    "jobs": 40,
+    "log_sd": 1.2,
+    "share_batch_pct": 23.36,
+    "share_batch_formula_pct": 23.08
+   },
+   {
+    "jobs": 80,
+    "log_sd": 0.4,
+    "share_batch_pct": 11.32,
+    "share_batch_formula_pct": 11.39
+   },
+   {
+    "jobs": 80,
+    "log_sd": 0.8,
+    "share_batch_pct": 11.42,
+    "share_batch_formula_pct": 11.39
+   },
+   {
+    "jobs": 80,
+    "log_sd": 1.2,
+    "share_batch_pct": 11.46,
+    "share_batch_formula_pct": 11.39
+   }
+  ],
+  "take10_window_pct": [
+   {
+    "jobs": 20,
+    "log_sd": 0.4,
+    "share_window_pct": 94.67
+   },
+   {
+    "jobs": 20,
+    "log_sd": 0.8,
+    "share_window_pct": 96.78
+   },
+   {
+    "jobs": 20,
+    "log_sd": 1.2,
+    "share_window_pct": 98.27
+   },
+   {
+    "jobs": 40,
+    "log_sd": 0.4,
+    "share_window_pct": 78.52
+   },
+   {
+    "jobs": 40,
+    "log_sd": 0.8,
+    "share_window_pct": 84.78
+   },
+   {
+    "jobs": 40,
+    "log_sd": 1.2,
+    "share_window_pct": 90.07
+   },
+   {
+    "jobs": 80,
+    "log_sd": 0.4,
+    "share_window_pct": 57.8
+   },
+   {
+    "jobs": 80,
+    "log_sd": 0.8,
+    "share_window_pct": 67.3
+   },
+   {
+    "jobs": 80,
+    "log_sd": 1.2,
+    "share_window_pct": 76.16
+   }
+  ],
+  "window_minus_batch_pt_range": [
+   0.0,
+   67.32
+  ]
+ }
+}

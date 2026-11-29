@@ -1,0 +1,74 @@
+{
+ "setting": {
+  "jobs_per_day": 20,
+  "p_mean_min": 30.0,
+  "cv": 0.8,
+  "center": 0.7,
+  "width": 0.8,
+  "days": 4000,
+  "pairs_per_day": 190,
+  "deadline": "その日の作業の時間の合計×一様（center−width/2〜center+width/2）"
+ },
+ "base": {
+  "pair_same_pct": 95.54,
+  "pair_same_pct_p10": 93.16,
+  "pair_same_pct_p90": 97.37,
+  "same_position_pct": 47.9,
+  "identical_day_pct": 0.03,
+  "first_job_same_pct": 64.0,
+  "deadline": {
+   "late_jobs": 1.387,
+   "zero_late_day_pct": 63.22,
+   "max_late_min": 13.03,
+   "tardy_total_min": 41.9,
+   "mean_finish_min": 314.84
+  },
+  "slack": {
+   "late_jobs": 2.207,
+   "zero_late_day_pct": 50.45,
+   "max_late_min": 20.13,
+   "tardy_total_min": 74.3,
+   "mean_finish_min": 334.45
+  },
+  "min_late": {
+   "late_jobs": 0.394,
+   "zero_late_day_pct": 63.22,
+   "max_late_min": 93.19,
+   "tardy_total_min": 98.8,
+   "mean_finish_min": 299.6
+  },
+  "slack_more_late_day_pct": 40.8,
+  "slack_fewer_late_day_pct": 0.0,
+  "same_late_day_pct": 59.2,
+  "deadline_max_le_slack_all_days": true,
+  "slack_max_larger_day_pct": 39.57,
+  "slack_tardy_smaller_day_pct": 0.0,
+  "slack_finish_smaller_day_pct": 0.0,
+  "min_late_le_both_all_days": true,
+  "moved_forward_mean_min": 54.97,
+  "moved_back_mean_min": 17.52,
+  "not_moved_mean_min": 25.81,
+  "work_total_min": 599.0
+ },
+ "equal_times_identical_day_pct": 100.0,
+ "settings": {
+  "n": 27,
+  "pair_same_min": 81.55,
+  "pair_same_max": 98.0,
+  "slack_more_late_n": 27,
+  "slack_fewer_late_n": 0,
+  "late_diff_min": 0.097,
+  "late_diff_max": 6.159,
+  "slack_max_late_larger_n": 27,
+  "slack_tardy_smaller_n": 0,
+  "days_total": 27000,
+  "slack_better_days_any_metric": 0
+ },
+ "example": {
+  "pair_same_pct": 95.79,
+  "deadline_late": 5,
+  "slack_late": 6,
+  "deadline_max_late": 35.7,
+  "slack_max_late": 44.0
+ }
+}
