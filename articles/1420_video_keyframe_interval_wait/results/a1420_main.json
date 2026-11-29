@@ -1,0 +1,331 @@
+{
+ "settings": {
+  "fps": 30,
+  "frames": 120,
+  "seconds": 4.0,
+  "pixels": "64x64",
+  "videos_per_kind": 3,
+  "step": 4.0,
+  "search_range_px": 4,
+  "base_interval_frames": 60,
+  "grain_sd": {
+   "still": 0.0,
+   "normal": 1.0,
+   "busy": 1.0
+  }
+ },
+ "key_vs_diff_at_interval60": {
+  "still": {
+   "key_bytes_mean": 1233.5,
+   "diff_bytes_mean": 72.7,
+   "key_over_diff": 16.97
+  },
+  "normal": {
+   "key_bytes_mean": 566.7,
+   "diff_bytes_mean": 201.1,
+   "key_over_diff": 2.82
+  },
+  "busy": {
+   "key_bytes_mean": 885.5,
+   "diff_bytes_mean": 443.5,
+   "key_over_diff": 2.0
+  }
+ },
+ "by_kind_interval": [
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 4,
+   "interval_sec": 0.133,
+   "size_vs_interval60": 3.9673,
+   "size_increase_pct": 296.7,
+   "size_increase_pct_formula": 294.3,
+   "kbytes_per_sec": 10.87,
+   "wait_mean_sec": 0.05,
+   "wait_max_sec": 0.1,
+   "rms": 3.034
+  },
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 8,
+   "interval_sec": 0.267,
+   "size_vs_interval60": 2.3822,
+   "size_increase_pct": 138.2,
+   "size_increase_pct_formula": 136.6,
+   "kbytes_per_sec": 6.54,
+   "wait_mean_sec": 0.117,
+   "wait_max_sec": 0.233,
+   "rms": 3.048
+  },
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 15,
+   "interval_sec": 0.5,
+   "size_vs_interval60": 1.6385,
+   "size_increase_pct": 63.8,
+   "size_increase_pct_formula": 63.1,
+   "kbytes_per_sec": 4.51,
+   "wait_mean_sec": 0.233,
+   "wait_max_sec": 0.467,
+   "rms": 3.061
+  },
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 30,
+   "interval_sec": 1.0,
+   "size_vs_interval60": 1.208,
+   "size_increase_pct": 20.8,
+   "size_increase_pct_formula": 21.0,
+   "kbytes_per_sec": 3.33,
+   "wait_mean_sec": 0.483,
+   "wait_max_sec": 0.967,
+   "rms": 3.087
+  },
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 60,
+   "interval_sec": 2.0,
+   "size_vs_interval60": 1.0,
+   "size_increase_pct": 0.0,
+   "size_increase_pct_formula": 0.0,
+   "kbytes_per_sec": 2.76,
+   "wait_mean_sec": 0.983,
+   "wait_max_sec": 1.967,
+   "rms": 3.154
+  },
+  {
+   "kind": "still",
+   "kind_ja": "止まった説明の画面",
+   "interval_frames": 120,
+   "interval_sec": 4.0,
+   "size_vs_interval60": 0.8987,
+   "size_increase_pct": -10.1,
+   "size_increase_pct_formula": -10.5,
+   "kbytes_per_sec": 2.48,
+   "wait_mean_sec": 1.983,
+   "wait_max_sec": 3.967,
+   "rms": 3.283
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 4,
+   "interval_sec": 0.133,
+   "size_vs_interval60": 1.3127,
+   "size_increase_pct": 31.3,
+   "size_increase_pct_formula": 41.2,
+   "kbytes_per_sec": 8.17,
+   "wait_mean_sec": 0.05,
+   "wait_max_sec": 0.1,
+   "rms": 1.841
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 8,
+   "interval_sec": 0.267,
+   "size_vs_interval60": 1.1485,
+   "size_increase_pct": 14.8,
+   "size_increase_pct_formula": 19.1,
+   "kbytes_per_sec": 7.14,
+   "wait_mean_sec": 0.117,
+   "wait_max_sec": 0.233,
+   "rms": 1.845
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 15,
+   "interval_sec": 0.5,
+   "size_vs_interval60": 1.0665,
+   "size_increase_pct": 6.7,
+   "size_increase_pct_formula": 8.8,
+   "kbytes_per_sec": 6.63,
+   "wait_mean_sec": 0.233,
+   "wait_max_sec": 0.467,
+   "rms": 1.845
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 30,
+   "interval_sec": 1.0,
+   "size_vs_interval60": 1.0191,
+   "size_increase_pct": 1.9,
+   "size_increase_pct_formula": 2.9,
+   "kbytes_per_sec": 6.33,
+   "wait_mean_sec": 0.483,
+   "wait_max_sec": 0.967,
+   "rms": 1.849
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 60,
+   "interval_sec": 2.0,
+   "size_vs_interval60": 1.0,
+   "size_increase_pct": 0.0,
+   "size_increase_pct_formula": 0.0,
+   "kbytes_per_sec": 6.21,
+   "wait_mean_sec": 0.983,
+   "wait_max_sec": 1.967,
+   "rms": 1.85
+  },
+  {
+   "kind": "normal",
+   "kind_ja": "ふつうの場面",
+   "interval_frames": 120,
+   "interval_sec": 4.0,
+   "size_vs_interval60": 0.9919,
+   "size_increase_pct": -0.8,
+   "size_increase_pct_formula": -1.5,
+   "kbytes_per_sec": 6.16,
+   "wait_mean_sec": 1.983,
+   "wait_max_sec": 3.967,
+   "rms": 1.852
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 4,
+   "interval_sec": 0.133,
+   "size_vs_interval60": 1.1898,
+   "size_increase_pct": 19.0,
+   "size_increase_pct_formula": 22.9,
+   "kbytes_per_sec": 16.1,
+   "wait_mean_sec": 0.05,
+   "wait_max_sec": 0.1,
+   "rms": 2.773
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 8,
+   "interval_sec": 0.267,
+   "size_vs_interval60": 1.0886,
+   "size_increase_pct": 8.9,
+   "size_increase_pct_formula": 10.6,
+   "kbytes_per_sec": 14.73,
+   "wait_mean_sec": 0.117,
+   "wait_max_sec": 0.233,
+   "rms": 2.854
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 15,
+   "interval_sec": 0.5,
+   "size_vs_interval60": 1.0423,
+   "size_increase_pct": 4.2,
+   "size_increase_pct_formula": 4.9,
+   "kbytes_per_sec": 14.1,
+   "wait_mean_sec": 0.233,
+   "wait_max_sec": 0.467,
+   "rms": 2.884
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 30,
+   "interval_sec": 1.0,
+   "size_vs_interval60": 1.0165,
+   "size_increase_pct": 1.6,
+   "size_increase_pct_formula": 1.6,
+   "kbytes_per_sec": 13.75,
+   "wait_mean_sec": 0.483,
+   "wait_max_sec": 0.967,
+   "rms": 2.913
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 60,
+   "interval_sec": 2.0,
+   "size_vs_interval60": 1.0,
+   "size_increase_pct": 0.0,
+   "size_increase_pct_formula": 0.0,
+   "kbytes_per_sec": 13.52,
+   "wait_mean_sec": 0.983,
+   "wait_max_sec": 1.967,
+   "rms": 2.924
+  },
+  {
+   "kind": "busy",
+   "kind_ja": "動きと細かさの多い場面",
+   "interval_frames": 120,
+   "interval_sec": 4.0,
+   "size_vs_interval60": 0.9932,
+   "size_increase_pct": -0.7,
+   "size_increase_pct_formula": -0.8,
+   "kbytes_per_sec": 13.43,
+   "wait_mean_sec": 1.983,
+   "wait_max_sec": 3.967,
+   "rms": 2.932
+  }
+ ],
+ "wait_formula_note": "でたらめな所から見始めたときの待ちの平均＝（間隔−1）÷2コマ（式どおり）",
+ "grid_summary": {
+  "inc_60_to_30_pct_by_kind": {
+   "止まった説明の画面": [
+    12.8,
+    25.7
+   ],
+   "ふつうの場面": [
+    1.2,
+    2.9
+   ],
+   "動きと細かさの多い場面": [
+    0.8,
+    1.9
+   ]
+  },
+  "inc_60_to_15_pct_by_kind": {
+   "止まった説明の画面": [
+    34.3,
+    73.1
+   ],
+   "ふつうの場面": [
+    3.4,
+    7.7
+   ],
+   "動きと細かさの多い場面": [
+    2.3,
+    4.5
+   ]
+  },
+  "inc_60_to_30_pct_by_cuts": {
+   "0": [
+    1.2,
+    24.5
+   ],
+   "2": [
+    0.8,
+    25.7
+   ],
+   "4": [
+    0.8,
+    18.5
+   ]
+  },
+  "inc_60_to_30_pct_by_step": {
+   "2.0": [
+    0.8,
+    15.8
+   ],
+   "4.0": [
+    0.9,
+    25.7
+   ],
+   "8.0": [
+    1.4,
+    17.3
+   ]
+  },
+  "rms_change_60_to_15_max_abs": 1.664,
+  "still_over_busy_inc_60_to_30_min_ratio": 9.56
+ }
+}

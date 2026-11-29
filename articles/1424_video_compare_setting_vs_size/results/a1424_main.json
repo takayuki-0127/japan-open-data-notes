@@ -1,0 +1,229 @@
+{
+ "settings": {
+  "frames": 12,
+  "size": [
+   64,
+   64
+  ],
+  "methods": {
+   "A": {
+    "R": 12,
+    "halfpel": false
+   },
+   "B": {
+    "R": 4,
+    "halfpel": true
+   }
+  },
+  "qs": [
+   90,
+   85,
+   80,
+   75,
+   70,
+   65,
+   60,
+   55,
+   50,
+   45,
+   40,
+   35,
+   30
+  ],
+  "offsets": [
+   -2,
+   -1,
+   0,
+   1,
+   2
+  ],
+  "base_offset": 2,
+  "kinds": [
+   "止まった場面",
+   "ゆっくり流れる",
+   "手持ちの揺れ",
+   "速く流れる"
+  ],
+  "scenes": 2,
+  "steps": [
+   0.5,
+   0.7071,
+   1.0,
+   1.4142,
+   2.0,
+   2.8284,
+   4.0,
+   5.6569,
+   8.0,
+   11.3137,
+   16.0,
+   22.6274,
+   32.0,
+   45.2548,
+   64.0,
+   90.5097,
+   128.0
+  ]
+ },
+ "base": {
+  "n": 104,
+  "n_same_size_valid": 99,
+  "same_q_B_better_quality_share": 1.0,
+  "same_q_B_smaller_share": 0.0,
+  "same_size_B_better_share": 0.7172,
+  "flip_quality_share": 0.2828,
+  "same_q_size_ratio_B_A_all": 1.5748
+ },
+ "by_kind": {
+  "止まった場面": {
+   "n": 26,
+   "n_same_size": 23,
+   "same_q_size_ratio_B_A": 1.6164,
+   "same_q_rms_A": 7.4411,
+   "same_q_rms_B": 5.0466,
+   "same_q_B_better_quality_share": 1.0,
+   "same_size_rms_A": 6.2668,
+   "same_size_rms_B": 6.0577,
+   "same_size_B_better_share": 0.8696,
+   "same_rms_size_ratio_B_A": 0.9402,
+   "flip_quality_share": 0.1304
+  },
+  "ゆっくり流れる": {
+   "n": 26,
+   "n_same_size": 26,
+   "same_q_size_ratio_B_A": 1.3748,
+   "same_q_rms_A": 7.8291,
+   "same_q_rms_B": 5.0049,
+   "same_q_B_better_quality_share": 1.0,
+   "same_size_rms_A": 7.8291,
+   "same_size_rms_B": 6.7314,
+   "same_size_B_better_share": 0.9615,
+   "same_rms_size_ratio_B_A": 0.7438,
+   "flip_quality_share": 0.0385
+  },
+  "手持ちの揺れ": {
+   "n": 26,
+   "n_same_size": 26,
+   "same_q_size_ratio_B_A": 1.3243,
+   "same_q_rms_A": 9.9612,
+   "same_q_rms_B": 5.9685,
+   "same_q_B_better_quality_share": 1.0,
+   "same_size_rms_A": 9.9612,
+   "same_size_rms_B": 7.4497,
+   "same_size_B_better_share": 1.0,
+   "same_rms_size_ratio_B_A": 0.6703,
+   "flip_quality_share": 0.0
+  },
+  "速く流れる": {
+   "n": 26,
+   "n_same_size": 24,
+   "same_q_size_ratio_B_A": 2.0897,
+   "same_q_rms_A": 9.8452,
+   "same_q_rms_B": 6.4671,
+   "same_q_B_better_quality_share": 1.0,
+   "same_size_rms_A": 8.8662,
+   "same_size_rms_B": 11.3634,
+   "same_size_B_better_share": 0.0,
+   "same_rms_size_ratio_B_A": 1.3868,
+   "flip_quality_share": 1.0
+  }
+ },
+ "by_offset": {
+  "-2": {
+   "same_q_B_better_quality_share": 0.0,
+   "same_q_B_smaller_share": 0.9231,
+   "same_size_B_better_share": 0.7172,
+   "flip_quality_share": 0.7172,
+   "flip_by_kind": {
+    "止まった場面": 0.8696,
+    "ゆっくり流れる": 0.9615,
+    "手持ちの揺れ": 1.0,
+    "速く流れる": 0.0
+   }
+  },
+  "-1": {
+   "same_q_B_better_quality_share": 0.0865,
+   "same_q_B_smaller_share": 0.7019,
+   "same_size_B_better_share": 0.7172,
+   "flip_quality_share": 0.6263,
+   "flip_by_kind": {
+    "止まった場面": 0.8261,
+    "ゆっくり流れる": 0.6923,
+    "手持ちの揺れ": 0.9615,
+    "速く流れる": 0.0
+   }
+  },
+  "0": {
+   "same_q_B_better_quality_share": 0.9327,
+   "same_q_B_smaller_share": 0.6346,
+   "same_size_B_better_share": 0.7172,
+   "flip_quality_share": 0.2727,
+   "flip_by_kind": {
+    "止まった場面": 0.1304,
+    "ゆっくり流れる": 0.1154,
+    "手持ちの揺れ": 0.0,
+    "速く流れる": 0.875
+   }
+  },
+  "1": {
+   "same_q_B_better_quality_share": 1.0,
+   "same_q_B_smaller_share": 0.1731,
+   "same_size_B_better_share": 0.7172,
+   "flip_quality_share": 0.2828,
+   "flip_by_kind": {
+    "止まった場面": 0.1304,
+    "ゆっくり流れる": 0.0385,
+    "手持ちの揺れ": 0.0,
+    "速く流れる": 1.0
+   }
+  },
+  "2": {
+   "same_q_B_better_quality_share": 1.0,
+   "same_q_B_smaller_share": 0.0,
+   "same_size_B_better_share": 0.7172,
+   "flip_quality_share": 0.2828,
+   "flip_by_kind": {
+    "止まった場面": 0.1304,
+    "ゆっくり流れる": 0.0385,
+    "手持ちの揺れ": 0.0,
+    "速く流れる": 1.0
+   }
+  }
+ },
+ "example_q50_scene1": {
+  "止まった場面": {
+   "bytes_A": 1604.75,
+   "bytes_B": 2922.0,
+   "rms_A": 12.3623,
+   "rms_B": 7.4326,
+   "rms_B_at_A_size": 11.7485
+  },
+  "ゆっくり流れる": {
+   "bytes_A": 1988.25,
+   "bytes_B": 2775.125,
+   "rms_A": 7.9986,
+   "rms_B": 4.9864,
+   "rms_B_at_A_size": 5.8019
+  },
+  "手持ちの揺れ": {
+   "bytes_A": 5621.625,
+   "bytes_B": 7187.875,
+   "rms_A": 14.0175,
+   "rms_B": 7.3354,
+   "rms_B_at_A_size": 8.9881
+  },
+  "速く流れる": {
+   "bytes_A": 6887.375,
+   "bytes_B": 14921.625,
+   "rms_A": 15.0203,
+   "rms_B": 8.2162,
+   "rms_B_at_A_size": 18.2671
+  }
+ },
+ "same_size_answer_by_kind_all_offsets": {
+  "止まった場面": 0.8696,
+  "ゆっくり流れる": 0.9615,
+  "手持ちの揺れ": 1.0,
+  "速く流れる": 0.0
+ }
+}
