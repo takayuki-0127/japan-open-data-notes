@@ -1,0 +1,223 @@
+{
+ "setting": {
+  "products": [
+   "品A",
+   "品B",
+   "品C",
+   "品D",
+   "品E"
+  ],
+  "use_per_unit": {
+   "X": [
+    3,
+    2,
+    4,
+    1,
+    2
+   ],
+   "Y": [
+    1,
+    3,
+    2,
+    4,
+    2
+   ]
+  },
+  "limit": [
+   1200,
+   1200
+  ],
+  "make_steps": "0〜200個を25個きざみ",
+  "feasible_plans": 22900,
+  "true_yield": "品ごとに0.80〜0.95の一様（毎回引き直す）",
+  "trial_units_base": 50,
+  "reps": 2000
+ },
+ "base_all_plans": {
+  "est_mean": 487.07,
+  "true_mean": 483.76,
+  "upward_mean": 3.31,
+  "upward_p10": -13.68,
+  "upward_p90": 19.5,
+  "upward_pct_of_true": 0.68,
+  "share_est_above_true_pct": 62.4,
+  "shortfall_vs_true_best_mean": 1.35,
+  "chose_true_best_pct": 52.65,
+  "retrial_minus_true_mean": -0.08
+ },
+ "fixed_one_plan": {
+  "est_mean": 319.27,
+  "true_mean": 319.32,
+  "upward_mean": -0.04,
+  "upward_p10": -12.57,
+  "upward_p90": 11.61,
+  "upward_pct_of_true": -0.01,
+  "share_est_above_true_pct": 52.0,
+  "shortfall_vs_true_best_mean": 0.0,
+  "chose_true_best_pct": 100.0,
+  "retrial_minus_true_mean": 0.17
+ },
+ "by_candidates": [
+  {
+   "candidates": 1,
+   "est_mean": 319.27,
+   "true_mean": 319.32,
+   "upward_mean": -0.04,
+   "upward_p10": -12.57,
+   "upward_p90": 11.61,
+   "upward_pct_of_true": -0.01,
+   "share_est_above_true_pct": 52.0,
+   "shortfall_vs_true_best_mean": 0.0,
+   "chose_true_best_pct": 100.0,
+   "retrial_minus_true_mean": 0.17
+  },
+  {
+   "candidates": 10,
+   "est_mean": 413.32,
+   "true_mean": 412.32,
+   "upward_mean": 1.0,
+   "upward_p10": -13.41,
+   "upward_p90": 14.32,
+   "upward_pct_of_true": 0.24,
+   "share_est_above_true_pct": 56.65,
+   "shortfall_vs_true_best_mean": 0.52,
+   "chose_true_best_pct": 89.45,
+   "retrial_minus_true_mean": -0.29
+  },
+  {
+   "candidates": 100,
+   "est_mean": 453.04,
+   "true_mean": 450.92,
+   "upward_mean": 2.12,
+   "upward_p10": -13.28,
+   "upward_p90": 16.97,
+   "upward_pct_of_true": 0.47,
+   "share_est_above_true_pct": 58.55,
+   "shortfall_vs_true_best_mean": 0.8,
+   "chose_true_best_pct": 81.3,
+   "retrial_minus_true_mean": -0.04
+  },
+  {
+   "candidates": 1000,
+   "est_mean": 473.01,
+   "true_mean": 470.38,
+   "upward_mean": 2.62,
+   "upward_p10": -13.45,
+   "upward_p90": 17.96,
+   "upward_pct_of_true": 0.56,
+   "share_est_above_true_pct": 60.3,
+   "shortfall_vs_true_best_mean": 1.13,
+   "chose_true_best_pct": 68.6,
+   "retrial_minus_true_mean": -0.07
+  },
+  {
+   "candidates": 10000,
+   "est_mean": 485.49,
+   "true_mean": 482.86,
+   "upward_mean": 2.63,
+   "upward_p10": -13.56,
+   "upward_p90": 18.62,
+   "upward_pct_of_true": 0.54,
+   "share_est_above_true_pct": 60.45,
+   "shortfall_vs_true_best_mean": 1.13,
+   "chose_true_best_pct": 57.4,
+   "retrial_minus_true_mean": -0.09
+  },
+  {
+   "candidates": 22900,
+   "est_mean": 487.07,
+   "true_mean": 483.76,
+   "upward_mean": 3.31,
+   "upward_p10": -13.68,
+   "upward_p90": 19.5,
+   "upward_pct_of_true": 0.68,
+   "share_est_above_true_pct": 62.4,
+   "shortfall_vs_true_best_mean": 1.35,
+   "chose_true_best_pct": 52.65,
+   "retrial_minus_true_mean": -0.08
+  }
+ ],
+ "by_trial_size": [
+  {
+   "trial_units": 20,
+   "yield_estimate_sd_guide": 0.074,
+   "est_mean": 488.51,
+   "true_mean": 482.31,
+   "upward_mean": 6.2,
+   "upward_p10": -21.26,
+   "upward_p90": 32.23,
+   "upward_pct_of_true": 1.29,
+   "share_est_above_true_pct": 62.75,
+   "shortfall_vs_true_best_mean": 2.64,
+   "chose_true_best_pct": 42.9,
+   "retrial_minus_true_mean": -0.26
+  },
+  {
+   "trial_units": 50,
+   "yield_estimate_sd_guide": 0.0468,
+   "est_mean": 486.97,
+   "true_mean": 483.82,
+   "upward_mean": 3.15,
+   "upward_p10": -13.7,
+   "upward_p90": 19.34,
+   "upward_pct_of_true": 0.65,
+   "share_est_above_true_pct": 60.8,
+   "shortfall_vs_true_best_mean": 1.24,
+   "chose_true_best_pct": 53.95,
+   "retrial_minus_true_mean": 0.08
+  },
+  {
+   "trial_units": 200,
+   "yield_estimate_sd_guide": 0.0234,
+   "est_mean": 485.25,
+   "true_mean": 484.32,
+   "upward_mean": 0.94,
+   "upward_p10": -7.82,
+   "upward_p90": 9.75,
+   "upward_pct_of_true": 0.19,
+   "share_est_above_true_pct": 56.3,
+   "shortfall_vs_true_best_mean": 0.46,
+   "chose_true_best_pct": 69.75,
+   "retrial_minus_true_mean": 0.34
+  },
+  {
+   "trial_units": 1000,
+   "yield_estimate_sd_guide": 0.0105,
+   "est_mean": 485.4,
+   "true_mean": 485.09,
+   "upward_mean": 0.3,
+   "upward_p10": -3.55,
+   "upward_p90": 4.25,
+   "upward_pct_of_true": 0.06,
+   "share_est_above_true_pct": 54.3,
+   "shortfall_vs_true_best_mean": 0.08,
+   "chose_true_best_pct": 85.4,
+   "retrial_minus_true_mean": -0.03
+  },
+  {
+   "trial_units": "誤差なし",
+   "yield_estimate_sd_guide": null,
+   "est_mean": 485.39,
+   "true_mean": 485.39,
+   "upward_mean": 0.0,
+   "upward_p10": 0.0,
+   "upward_p90": 0.0,
+   "upward_pct_of_true": 0.0,
+   "share_est_above_true_pct": 0.0,
+   "shortfall_vs_true_best_mean": 0.0,
+   "chose_true_best_pct": 100.0,
+   "retrial_minus_true_mean": 0.0
+  }
+ ],
+ "grid_summary": {
+  "settings": 24,
+  "upward_min": 0.12,
+  "upward_max": 23.8,
+  "upward_pct_min": 0.03,
+  "upward_pct_max": 5.43,
+  "chose_true_best_pct_min": 5.4,
+  "chose_true_best_pct_max": 90.8,
+  "retrial_abs_max": 1.3
+ },
+ "run_sec_note": "実行時間は環境で変わるため results には入れない"
+}

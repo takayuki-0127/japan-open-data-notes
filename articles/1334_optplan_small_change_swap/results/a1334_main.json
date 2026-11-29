@@ -1,0 +1,99 @@
+{
+ "base": {
+  "factories": 100,
+  "skipped_not_unique_factories": 0,
+  "numbers_per_factory_mean": 23.52,
+  "pm1": {
+   "changes": 4704,
+   "excluded_not_unique": 0,
+   "switched_count": 69,
+   "switched_pct": 1.47,
+   "moved_over_good_median_switched": 2.7,
+   "moved_pct_median_switched": 0.37,
+   "moved_pct_p90_switched": 6.36,
+   "moved_pct_max_switched": 36.54,
+   "absgood_pct_median_switched": 0.118,
+   "absgood_pct_max_switched": 0.523,
+   "moved_pct_median_not_switched": 0.01,
+   "absgood_pct_median_not_switched": 0.003,
+   "moved_ge10_pct_of_switched": 4.3
+  },
+  "pm5": {
+   "changes": 4704,
+   "excluded_not_unique": 0,
+   "switched_count": 337,
+   "switched_pct": 7.16,
+   "moved_over_good_median_switched": 4.8,
+   "moved_pct_median_switched": 2.47,
+   "moved_pct_p90_switched": 23.95,
+   "moved_pct_max_switched": 37.18,
+   "absgood_pct_median_switched": 0.528,
+   "absgood_pct_max_switched": 3.583,
+   "moved_pct_median_not_switched": 0.0,
+   "absgood_pct_median_not_switched": 0.001,
+   "moved_ge10_pct_of_switched": 21.7
+  },
+  "pm1_by_kind": {
+   "1個に要る材料の量": {
+    "changes": 3904,
+    "excluded_not_unique": 0,
+    "switched_count": 45,
+    "switched_pct": 1.15,
+    "moved_over_good_median_switched": 4.3,
+    "moved_pct_median_switched": 0.26,
+    "moved_pct_p90_switched": 6.65,
+    "moved_pct_max_switched": 36.54,
+    "absgood_pct_median_switched": 0.092,
+    "absgood_pct_max_switched": 0.341,
+    "moved_pct_median_not_switched": 0.0,
+    "absgood_pct_median_not_switched": 0.0,
+    "moved_ge10_pct_of_switched": 6.7
+   },
+   "届く材料の量": {
+    "changes": 800,
+    "excluded_not_unique": 0,
+    "switched_count": 24,
+    "switched_pct": 3.0,
+    "moved_over_good_median_switched": 1.8,
+    "moved_pct_median_switched": 0.41,
+    "moved_pct_p90_switched": 0.9,
+    "moved_pct_max_switched": 1.61,
+    "absgood_pct_median_switched": 0.216,
+    "absgood_pct_max_switched": 0.523,
+    "moved_pct_median_not_switched": 0.25,
+    "absgood_pct_median_not_switched": 0.176,
+    "moved_ge10_pct_of_switched": 0.0
+   }
+  },
+  "pm1_switched_count": 69
+ },
+ "example": {
+  "factory": 1,
+  "kind": "1個に要る材料の量",
+  "material": 1,
+  "product": "G",
+  "change_pct": -5.0,
+  "moved_pct": 30.03,
+  "good_change_pct": 1.194,
+  "made_before": 203.85,
+  "made_after": 206.29,
+  "orders_total": 591.0,
+  "types_before": 5,
+  "types_after": 4,
+  "products_changed": 3
+ },
+ "grid_summary": {
+  "pm1_switched_pct_min": 0.0,
+  "pm1_switched_pct_max": 3.93,
+  "pm1_switched_count_total": 74,
+  "pm1_absgood_max_switched_max": 0.599,
+  "pm5_switched_pct_min": 4.74,
+  "pm5_switched_pct_max": 9.0,
+  "pm5_moved_p90_switched_min": 6.08,
+  "pm5_moved_p90_switched_max": 42.43,
+  "pm5_moved_max_switched_max": 52.19,
+  "pm5_absgood_median_switched_min": 0.322,
+  "pm5_absgood_median_switched_max": 1.221,
+  "pm5_absgood_max_switched_max": 3.227
+ }
+}

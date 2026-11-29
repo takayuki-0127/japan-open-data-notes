@@ -1,0 +1,89 @@
+{
+ "setting": {
+  "products": [
+   "品A",
+   "品B",
+   "品C",
+   "品D",
+   "品E"
+  ],
+  "use_per_unit": {
+   "X": [
+    3,
+    2,
+    4,
+    1,
+    2
+   ],
+   "Y": [
+    1,
+    3,
+    2,
+    4,
+    2
+   ]
+  },
+  "mean_orders": [
+   120,
+   100,
+   80,
+   60,
+   40
+  ],
+  "material_need_at_mean": {
+   "X": 1020,
+   "Y": 900
+  },
+  "guide_factor_short_if_make_equals_mean": 0.3989,
+  "material_vs_need_base": 0.9,
+  "swing_vs_mean_base": 0.2,
+  "shape_base": "左右対称",
+  "months": 20000
+ },
+ "base": {
+  "plan_make": {
+   "品A": 120,
+   "品B": 100,
+   "品C": 57,
+   "品D": 49,
+   "品E": 40
+  },
+  "material_limit": {
+   "X": 918,
+   "Y": 810
+  },
+  "material_use_of_plan": {
+   "X": 917,
+   "Y": 810
+  },
+  "mean_orders_total": 400,
+  "make_total": 366,
+  "predicted_short": 34,
+  "predicted_leftover": 0,
+  "predicted_filled": 366,
+  "actual_short_mean": 56.13,
+  "actual_short_p10": 24.0,
+  "actual_short_p90": 91.0,
+  "actual_leftover_mean": 22.27,
+  "actual_leftover_p10": 0.0,
+  "actual_leftover_p90": 49.0,
+  "actual_filled_mean": 343.73,
+  "short_over_prediction": 22.13,
+  "short_over_prediction_pct": 65.09,
+  "months_short_above_prediction_pct": 78.5,
+  "months_with_leftover_pct": 89.45,
+  "months_both_short_and_leftover_pct": 89.2,
+  "guide_short_uncut_products": 20.74,
+  "guide_leftover_uncut_products": 20.74,
+  "months": 20000
+ },
+ "grid_summary": {
+  "settings": 32,
+  "short_over_prediction_min": 10.24,
+  "short_over_prediction_max": 64.38,
+  "leftover_min": 10.33,
+  "leftover_max": 64.21,
+  "filled_below_prediction_pct_min": 2.84,
+  "filled_below_prediction_pct_max": 16.05
+ }
+}
