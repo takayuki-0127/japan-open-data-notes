@@ -1,0 +1,165 @@
+{
+ "base": {
+  "products": 40,
+  "reps": 200,
+  "size_split": 4,
+  "spread_c": 20,
+  "returns_per_product": "100-1000",
+  "answer_error": 0.08,
+  "answer_other": 0.05,
+  "group_base": {
+   "大きさ": 0.36,
+   "見た目": 0.22,
+   "品質": 0.14,
+   "届き方": 0.1,
+   "気持ち": 0.18
+  }
+ },
+ "reps200": {
+  "fine_vs_coarse": 0.5754,
+  "mixed_vs_coarse": 0.628,
+  "fine_vs_mixed": 0.3856,
+  "any_of_three": 0.71,
+  "redraw_coarse": 0.154,
+  "coarse_vs_true_group": 0.1118,
+  "fine_vs_true_reason": 0.2086,
+  "fine_top_is_changed_mind": 0.505,
+  "true_group_is_feeling": 0.0869,
+  "coarse_top_is_feeling": 0.092,
+  "fine_top_is_size": 0.1941,
+  "coarse_top_is_size": 0.6835,
+  "true_group_is_size": 0.6994,
+  "mixed_top_is_size": 0.0686,
+  "fine_vs_coarse_p5": 0.4488,
+  "fine_vs_coarse_p95": 0.725,
+  "mixed_vs_coarse_p5": 0.4988,
+  "mixed_vs_coarse_p95": 0.775,
+  "redraw_coarse_p5": 0.075,
+  "redraw_coarse_p95": 0.2512
+ },
+ "store_top": {
+  "①細かい": [
+   {
+    "option_list": "①細かい",
+    "option": "気が変わった",
+    "share": 0.1631
+   },
+   {
+    "option_list": "①細かい",
+    "option": "形が思っていたのと違う",
+    "share": 0.1024
+   },
+   {
+    "option_list": "①細かい",
+    "option": "色が写真と違う",
+    "share": 0.102
+   }
+  ],
+  "②まとめた": [
+   {
+    "option_list": "②まとめた",
+    "option": "大きさ",
+    "share": 0.3253
+   },
+   {
+    "option_list": "②まとめた",
+    "option": "見た目",
+    "share": 0.2072
+   },
+   {
+    "option_list": "②まとめた",
+    "option": "気持ち",
+    "share": 0.1736
+   }
+  ],
+  "③まぜた": [
+   {
+    "option_list": "③まぜた",
+    "option": "見た目",
+    "share": 0.2005
+   },
+   {
+    "option_list": "③まぜた",
+    "option": "気持ち",
+    "share": 0.1665
+   },
+   {
+    "option_list": "③まぜた",
+    "option": "品質",
+    "share": 0.132
+   }
+  ]
+ },
+ "one_run": {
+  "fine_vs_coarse": 0.6,
+  "mixed_vs_coarse": 0.675,
+  "n_fine_changed_mind": 27,
+  "n_coarse_size": 29,
+  "n_true_size": 32
+ },
+ "grid27": {
+  "fine_vs_coarse_min": 0.1812,
+  "fine_vs_coarse_max": 0.9437,
+  "mixed_vs_coarse_min": 0.19,
+  "mixed_vs_coarse_max": 0.9287,
+  "redraw_min": 0.0313,
+  "redraw_max": 0.3575,
+  "n_fine_above_redraw": 24,
+  "split2": {
+   "fine_vs_coarse_min": 0.1812,
+   "fine_vs_coarse_max": 0.3387,
+   "mixed_vs_coarse_min": 0.19,
+   "mixed_vs_coarse_max": 0.585
+  },
+  "split4": {
+   "fine_vs_coarse_min": 0.3125,
+   "fine_vs_coarse_max": 0.8713,
+   "mixed_vs_coarse_min": 0.3288,
+   "mixed_vs_coarse_max": 0.9225
+  },
+  "split6": {
+   "fine_vs_coarse_min": 0.3887,
+   "fine_vs_coarse_max": 0.9437,
+   "mixed_vs_coarse_min": 0.3912,
+   "mixed_vs_coarse_max": 0.9287
+  },
+  "n50": {
+   "redraw_min": 0.21,
+   "redraw_max": 0.3575,
+   "fine_vs_coarse_min": 0.1812,
+   "fine_vs_coarse_max": 0.7275
+  },
+  "n200": {
+   "redraw_min": 0.0988,
+   "redraw_max": 0.1875,
+   "fine_vs_coarse_min": 0.1925,
+   "fine_vs_coarse_max": 0.91
+  },
+  "n1000": {
+   "redraw_min": 0.0313,
+   "redraw_max": 0.0937,
+   "fine_vs_coarse_min": 0.19,
+   "fine_vs_coarse_max": 0.9437
+  }
+ },
+ "by_answer_error": [
+  {
+   "answer_error": 0.0,
+   "fine_vs_coarse": 0.5813,
+   "mixed_vs_coarse": 0.6169,
+   "redraw_coarse": 0.1469
+  },
+  {
+   "answer_error": 0.08,
+   "fine_vs_coarse": 0.5925,
+   "mixed_vs_coarse": 0.6469,
+   "redraw_coarse": 0.1444
+  },
+  {
+   "answer_error": 0.2,
+   "fine_vs_coarse": 0.56,
+   "mixed_vs_coarse": 0.6144,
+   "redraw_coarse": 0.1881
+  }
+ ]
+}

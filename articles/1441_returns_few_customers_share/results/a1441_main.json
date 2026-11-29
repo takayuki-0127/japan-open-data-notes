@@ -1,0 +1,235 @@
+{
+ "base": {
+  "customers": 20000,
+  "reps": 100,
+  "sigma": 0.8,
+  "tau": 0.5,
+  "mean_items": 5,
+  "products": 30,
+  "group_A": [
+   "品03",
+   "品08",
+   "品13",
+   "品18",
+   "品23",
+   "品28"
+  ],
+  "product_p_min": 0.05,
+  "product_p_max": 0.25
+ },
+ "reps100": {
+  "top1_return_share": 0.0756,
+  "top1_purchase_share": 0.0152,
+  "top1_mean_m": 4.1867,
+  "top5_return_share": 0.2598,
+  "top5_purchase_share": 0.0661,
+  "top5_mean_m": 2.8656,
+  "top10_return_share": 0.4175,
+  "top10_purchase_share": 0.1244,
+  "top10_mean_m": 2.3176,
+  "zero_return_customers": 0.5448,
+  "true_top5_return_share": 0.1883,
+  "top5_in_true_top5": 0.4327,
+  "ratio_A": 1.3219,
+  "ratio_notA": 0.9121,
+  "ratio_A_over_notA": 1.4496,
+  "excl_ratio_A": 0.9801,
+  "excl_ratio_notA": 0.7415,
+  "excl_ratio_A_over_notA": 1.3219,
+  "heavy_share_of_A_returns": 0.3359,
+  "heavy_share_of_notA_returns": 0.2303,
+  "A_sales_share": 0.2112,
+  "A_sales_share_heavy": 0.344,
+  "top5_overlap_obs": 3.06,
+  "top5_overlap_excl": 3.67,
+  "top5_A_count_obs": 2.94,
+  "top5_A_count_own": 1.0,
+  "top5_A_count_excl": 2.23,
+  "p23_obs_above_p30": 1.0,
+  "overall_rate": 0.1477,
+  "top5_return_share_p5": 0.2562,
+  "top5_return_share_p95": 0.2637,
+  "ratio_A_over_notA_p5": 1.4007,
+  "ratio_A_over_notA_p95": 1.5001,
+  "excl_ratio_A_over_notA_p5": 1.2723,
+  "excl_ratio_A_over_notA_p95": 1.3765,
+  "formula_ratio_A_over_notA_no_cap": 1.4661,
+  "share_runs_top5_overlap_5": 0.0,
+  "share_runs_top5_has_A_beyond_own": 1.0
+ },
+ "sigma0": {
+  "top1_return_share": 0.0498,
+  "top5_return_share": 0.1936,
+  "top10_return_share": 0.3271,
+  "top5_purchase_share": 0.0684,
+  "zero_return_customers": 0.4668,
+  "ratio_A_over_notA": 1.0002,
+  "excl_ratio_A_over_notA": 1.0005,
+  "top5_overlap_obs": 4.66
+ },
+ "products_A_rows": [
+  {
+   "product": "品03",
+   "p_placed": 0.0638,
+   "own_rate": 0.0637,
+   "observed_rate": 0.0848,
+   "observed_over_own": 1.3312,
+   "excl_over_own": 0.9529
+  },
+  {
+   "product": "品08",
+   "p_placed": 0.0983,
+   "own_rate": 0.098,
+   "observed_rate": 0.1307,
+   "observed_over_own": 1.3337,
+   "excl_over_own": 0.9735
+  },
+  {
+   "product": "品13",
+   "p_placed": 0.1328,
+   "own_rate": 0.132,
+   "observed_rate": 0.1752,
+   "observed_over_own": 1.3273,
+   "excl_over_own": 0.972
+  },
+  {
+   "product": "品18",
+   "p_placed": 0.1672,
+   "own_rate": 0.1654,
+   "observed_rate": 0.2191,
+   "observed_over_own": 1.3247,
+   "excl_over_own": 0.9909
+  },
+  {
+   "product": "品23",
+   "p_placed": 0.2017,
+   "own_rate": 0.1982,
+   "observed_rate": 0.2601,
+   "observed_over_own": 1.3123,
+   "excl_over_own": 0.9904
+  },
+  {
+   "product": "品28",
+   "p_placed": 0.2362,
+   "own_rate": 0.2301,
+   "observed_rate": 0.3,
+   "observed_over_own": 1.3038,
+   "excl_over_own": 1.0017
+  }
+ ],
+ "products_pick": {
+  "品23": {
+   "product": "品23",
+   "group_A": 1.0,
+   "p_placed": 0.2017,
+   "sold_mean": 3525.5,
+   "own_rate": 0.1982,
+   "observed_rate": 0.2601,
+   "observed_excl_top5_customers": 0.1963,
+   "observed_over_own": 1.3123,
+   "excl_over_own": 0.9904
+  },
+  "品26": {
+   "product": "品26",
+   "group_A": 0.0,
+   "p_placed": 0.2224,
+   "sold_mean": 3289.3,
+   "own_rate": 0.2174,
+   "observed_rate": 0.1993,
+   "observed_excl_top5_customers": 0.164,
+   "observed_over_own": 0.9167,
+   "excl_over_own": 0.7544
+  },
+  "品28": {
+   "product": "品28",
+   "group_A": 1.0,
+   "p_placed": 0.2362,
+   "sold_mean": 3525.7,
+   "own_rate": 0.2301,
+   "observed_rate": 0.3,
+   "observed_excl_top5_customers": 0.2305,
+   "observed_over_own": 1.3038,
+   "excl_over_own": 1.0017
+  },
+  "品30": {
+   "product": "品30",
+   "group_A": 0.0,
+   "p_placed": 0.25,
+   "sold_mean": 3291.0,
+   "own_rate": 0.2425,
+   "observed_rate": 0.2229,
+   "observed_excl_top5_customers": 0.1849,
+   "observed_over_own": 0.9192,
+   "excl_over_own": 0.7625
+  }
+ },
+ "products_rank_100mean_A": [
+  {
+   "product": "品03",
+   "own_rank": 28,
+   "observed_rank": 24
+  },
+  {
+   "product": "品08",
+   "own_rank": 23,
+   "observed_rank": 18
+  },
+  {
+   "product": "品13",
+   "own_rank": 18,
+   "observed_rank": 10
+  },
+  {
+   "product": "品18",
+   "own_rank": 13,
+   "observed_rank": 4
+  },
+  {
+   "product": "品23",
+   "own_rank": 8,
+   "observed_rank": 2
+  },
+  {
+   "product": "品28",
+   "own_rank": 3,
+   "observed_rank": 1
+  }
+ ],
+ "grid27": {
+  "top5_share_min": 0.1602,
+  "top5_share_max": 0.3926,
+  "ratio_min": 0.9916,
+  "ratio_max": 2.458,
+  "excl_ratio_min": 0.9803,
+  "excl_ratio_max": 2.0229,
+  "tau0_ratio_min": 0.9916,
+  "tau0_ratio_max": 1.0059,
+  "tau_pos_excl_min": 1.1558,
+  "tau_pos_excl_max": 2.0229,
+  "n_excl_closer_to_1": 22,
+  "items2": {
+   "top5_share_min": 0.2862,
+   "top5_share_max": 0.3926
+  },
+  "items5": {
+   "top5_share_min": 0.215,
+   "top5_share_max": 0.3238
+  },
+  "items12": {
+   "top5_share_min": 0.1602,
+   "top5_share_max": 0.2916
+  },
+  "sigma0.4_tau_pos": {
+   "ratio_min": 1.1994,
+   "ratio_max": 1.4067
+  },
+  "sigma0.8_tau_pos": {
+   "ratio_min": 1.4486,
+   "ratio_max": 1.9557
+  },
+  "sigma1.2_tau_pos": {
+   "ratio_min": 1.6557,
+   "ratio_max": 2.458
+  }
+ }
+}
