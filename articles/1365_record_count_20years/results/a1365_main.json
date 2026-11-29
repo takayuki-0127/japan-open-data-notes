@@ -1,0 +1,302 @@
+{
+ "base": {
+  "years": 20,
+  "sims": 200000,
+  "records_mean_incl_year1": 3.5947,
+  "formula_incl_year1": 3.5977,
+  "updates_mean_year2plus": 2.5947,
+  "formula_updates": 2.5977,
+  "records_median": 3.0,
+  "records_p10": 2.0,
+  "records_p90": 5.0,
+  "only_year1_pct": 5.078,
+  "formula_only_year1_pct": 5.0,
+  "records_2_to_5_pct": 85.486,
+  "records_6plus_pct": 9.437,
+  "formula_6plus_pct": 9.437,
+  "updates_years2_5_mean": 1.2816,
+  "formula_years2_5": 1.2833,
+  "updates_years11_20_mean": 0.6667,
+  "formula_years11_20": 0.6688,
+  "share_of_updates_in_years2_5_pct": 49.393,
+  "no_record_years11_20_pct": 50.06,
+  "year20_record_pct": 4.901,
+  "last_record_year_share_pct_min": 4.901,
+  "last_record_year_share_pct_max": 5.128,
+  "last_record_year_formula_pct": 5.0,
+  "last_record_in_years1_10_pct": 50.06
+ },
+ "shapes": [
+  {
+   "shape": "正規分布（基本）",
+   "records_mean": 3.5966,
+   "year2_5_updates": 1.2811,
+   "year11_20_updates": 0.6686,
+   "formula": 3.5977
+  },
+  {
+   "shape": "右に長い（大きい年がまれに大きく出る）",
+   "records_mean": 3.5968,
+   "year2_5_updates": 1.2851,
+   "year11_20_updates": 0.67,
+   "formula": 3.5977
+  },
+  {
+   "shape": "まれに大きく外れる（5%の年だけばらつき5倍）",
+   "records_mean": 3.5941,
+   "year2_5_updates": 1.2827,
+   "year11_20_updates": 0.6661,
+   "formula": 3.5977
+  },
+  {
+   "shape": "一様（決まった幅のどこでも同じ）",
+   "records_mean": 3.5941,
+   "year2_5_updates": 1.2836,
+   "year11_20_updates": 0.6656,
+   "formula": 3.5977
+  }
+ ],
+ "carryover": [
+  {
+   "carryover": 0.0,
+   "records_mean": 3.5948,
+   "records_p90": 5.0,
+   "year2_5_updates": 1.2811,
+   "year11_20_updates": 0.6672,
+   "no_record_years11_20_pct": 50.025,
+   "formula_independent": 3.5977
+  },
+  {
+   "carryover": 0.3,
+   "records_mean": 3.743,
+   "records_p90": 6.0,
+   "year2_5_updates": 1.3232,
+   "year11_20_updates": 0.7233,
+   "no_record_years11_20_pct": 49.896,
+   "formula_independent": 3.5977
+  },
+  {
+   "carryover": 0.6,
+   "records_mean": 4.0259,
+   "records_p90": 6.0,
+   "year2_5_updates": 1.3796,
+   "year11_20_updates": 0.8501,
+   "no_record_years11_20_pct": 50.029,
+   "formula_independent": 3.5977
+  },
+  {
+   "carryover": 0.8,
+   "records_mean": 4.3811,
+   "records_p90": 7.0,
+   "year2_5_updates": 1.4199,
+   "year11_20_updates": 1.0513,
+   "no_record_years11_20_pct": 49.658,
+   "formula_independent": 3.5977
+  },
+  {
+   "carryover": 0.95,
+   "records_mean": 4.7999,
+   "records_p90": 9.0,
+   "year2_5_updates": 1.4493,
+   "year11_20_updates": 1.3335,
+   "no_record_years11_20_pct": 50.203,
+   "formula_independent": 3.5977
+  }
+ ],
+ "horizon": [
+  {
+   "years": 10,
+   "records_mean": 2.9416,
+   "formula": 2.929,
+   "last_half_updates": 0.6509,
+   "formula_last_half": 0.6456
+  },
+  {
+   "years": 20,
+   "records_mean": 3.5973,
+   "formula": 3.5977,
+   "last_half_updates": 0.6713,
+   "formula_last_half": 0.6688
+  },
+  {
+   "years": 30,
+   "records_mean": 3.9922,
+   "formula": 3.995,
+   "last_half_updates": 0.6715,
+   "formula_last_half": 0.6768
+  },
+  {
+   "years": 50,
+   "records_mean": 4.5063,
+   "formula": 4.4992,
+   "last_half_updates": 0.6862,
+   "formula_last_half": 0.6832
+  },
+  {
+   "years": 100,
+   "records_mean": 5.1999,
+   "formula": 5.1874,
+   "last_half_updates": 0.6885,
+   "formula_last_half": 0.6882
+  }
+ ],
+ "by_year": [
+  {
+   "year": 1,
+   "record_pct": 100.0,
+   "formula_pct": 100.0
+  },
+  {
+   "year": 2,
+   "record_pct": 49.944,
+   "formula_pct": 50.0
+  },
+  {
+   "year": 3,
+   "record_pct": 33.25,
+   "formula_pct": 33.333
+  },
+  {
+   "year": 4,
+   "record_pct": 25.053,
+   "formula_pct": 25.0
+  },
+  {
+   "year": 5,
+   "record_pct": 19.912,
+   "formula_pct": 20.0
+  },
+  {
+   "year": 6,
+   "record_pct": 16.64,
+   "formula_pct": 16.667
+  },
+  {
+   "year": 7,
+   "record_pct": 14.406,
+   "formula_pct": 14.286
+  },
+  {
+   "year": 8,
+   "record_pct": 12.418,
+   "formula_pct": 12.5
+  },
+  {
+   "year": 9,
+   "record_pct": 11.292,
+   "formula_pct": 11.111
+  },
+  {
+   "year": 10,
+   "record_pct": 9.884,
+   "formula_pct": 10.0
+  },
+  {
+   "year": 11,
+   "record_pct": 9.172,
+   "formula_pct": 9.091
+  },
+  {
+   "year": 12,
+   "record_pct": 8.278,
+   "formula_pct": 8.333
+  },
+  {
+   "year": 13,
+   "record_pct": 7.721,
+   "formula_pct": 7.692
+  },
+  {
+   "year": 14,
+   "record_pct": 7.172,
+   "formula_pct": 7.143
+  },
+  {
+   "year": 15,
+   "record_pct": 6.615,
+   "formula_pct": 6.667
+  },
+  {
+   "year": 16,
+   "record_pct": 6.177,
+   "formula_pct": 6.25
+  },
+  {
+   "year": 17,
+   "record_pct": 5.829,
+   "formula_pct": 5.882
+  },
+  {
+   "year": 18,
+   "record_pct": 5.619,
+   "formula_pct": 5.556
+  },
+  {
+   "year": 19,
+   "record_pct": 5.187,
+   "formula_pct": 5.263
+  },
+  {
+   "year": 20,
+   "record_pct": 4.9,
+   "formula_pct": 5.0
+  }
+ ],
+ "count_dist": [
+  {
+   "records": 1,
+   "share_pct": 5.078,
+   "formula_pct": 5.0
+  },
+  {
+   "records": 2,
+   "share_pct": 17.872,
+   "formula_pct": 17.739
+  },
+  {
+   "records": 3,
+   "share_pct": 27.284,
+   "formula_pct": 27.482
+  },
+  {
+   "records": 4,
+   "share_pct": 25.046,
+   "formula_pct": 25.078
+  },
+  {
+   "records": 5,
+   "share_pct": 15.284,
+   "formula_pct": 15.265
+  },
+  {
+   "records": 6,
+   "share_pct": 6.656,
+   "formula_pct": 6.635
+  },
+  {
+   "records": 7,
+   "share_pct": 2.128,
+   "formula_pct": 2.148
+  },
+  {
+   "records": 8,
+   "share_pct": 0.529,
+   "formula_pct": 0.532
+  },
+  {
+   "records": 9,
+   "share_pct": 0.104,
+   "formula_pct": 0.103
+  }
+ ],
+ "example": {
+  "records": 5,
+  "record_years": [
+   1,
+   2,
+   4,
+   6,
+   18
+  ]
+ }
+}

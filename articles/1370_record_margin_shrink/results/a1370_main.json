@@ -1,0 +1,103 @@
+{
+ "setting": {
+  "mean": 10000.0,
+  "sd": 400.0,
+  "months": 240,
+  "runs": 100000,
+  "small_rule_sd": 0.1,
+  "window_months": [
+   181,
+   240
+  ]
+ },
+ "harmonic_240": 6.06,
+ "checks": {
+  "normal_records_mean": 6.062,
+  "normal_inc_mean_sim_sd": 0.5542,
+  "normal_inc_mean_formula_sd": 0.5541,
+  "expo_records_mean": 6.06,
+  "expo_inc_mean_sim_sd": 0.9995,
+  "expo_inc_mean_formula_sd": 1.0,
+  "logn_records_mean": 6.069
+ },
+ "trend_kinds": [
+  {
+   "kind": "flat",
+   "records_all_mean": 6.06,
+   "records_window_mean": 0.287,
+   "any_record_window_pct": 24.95,
+   "window_inc_mean_sd": 0.332,
+   "window_inc_mean_units": 133.0,
+   "window_inc_median_sd": 0.242,
+   "last_inc_median_sd": 0.264,
+   "last_small_pct_of_with_record": 22.26,
+   "last_small_pct_of_all": 5.55,
+   "no_record_window_pct": 75.05
+  },
+  {
+   "kind": "grow",
+   "records_all_mean": 9.93,
+   "records_window_mean": 1.501,
+   "any_record_window_pct": 80.8,
+   "window_inc_mean_sd": 0.401,
+   "window_inc_mean_units": 160.0,
+   "window_inc_median_sd": 0.299,
+   "last_inc_median_sd": 0.406,
+   "last_small_pct_of_with_record": 14.11,
+   "last_small_pct_of_all": 11.4,
+   "no_record_window_pct": 19.2
+  },
+  {
+   "kind": "stop",
+   "records_all_mean": 8.38,
+   "records_window_mean": 0.493,
+   "any_record_window_pct": 39.23,
+   "window_inc_mean_sd": 0.35,
+   "window_inc_mean_units": 140.0,
+   "window_inc_median_sd": 0.258,
+   "last_inc_median_sd": 0.296,
+   "last_small_pct_of_with_record": 19.87,
+   "last_small_pct_of_all": 7.79,
+   "no_record_window_pct": 60.77
+  }
+ ],
+ "stop_minus_grow_small_pct_by_threshold_units": {
+  "20": 3.29,
+  "40": 5.76,
+  "80": 9.61,
+  "200": 12.62
+ },
+ "grid_summary": {
+  "flat_last_small_pct": [
+   4.72,
+   22.44
+  ],
+  "flat_any_record_pct": [
+   24.86,
+   25.17
+  ],
+  "grow_last_small_pct": [
+   4.95,
+   19.62
+  ],
+  "grow_any_record_pct": [
+   27.98,
+   96.36
+  ],
+  "stop_last_small_pct": [
+   4.95,
+   22.16
+  ],
+  "stop_any_record_pct": [
+   26.14,
+   44.32
+  ],
+  "grow_minus_stop_last_small": [
+   -7.96,
+   0.79
+  ],
+  "grow_small_ge_stop_small_cases": 3,
+  "grow_any_gt_stop_any_cases": 12,
+  "cases": 12
+ }
+}
