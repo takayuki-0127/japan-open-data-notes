@@ -1,0 +1,107 @@
+{
+ "setting": {
+  "teams": 16,
+  "groups": 4,
+  "per_group": 4,
+  "advance_per_group": 2,
+  "sd_strength": 0.4,
+  "rho_prev_year": 0.7,
+  "rounds_in_group": 1,
+  "tournaments": 20000,
+  "seed": 1408
+ },
+ "prev_year_rank_corr_with_true": 0.4827,
+ "prev_top4_still_true_top4": 1.9498,
+ "random_draw_2plus_top4_formula": 0.8593,
+ "base_diff": {
+  "pot_minus_random_top8": 0.05,
+  "oracle_minus_random_top8": 0.29,
+  "pot_minus_random_best_points": 1.16,
+  "pot_minus_random_2plus_top4_points": -4.32
+ },
+ "by_method": {
+  "くじ": {
+   "top8_in_final": 5.18,
+   "best_in_final": 0.8174,
+   "top4_all_in_final": 0.2414,
+   "final_strength_mean": 0.1388,
+   "final_strength_gap_to_best8": 0.1648,
+   "tourn_group_with_2plus_top4": 0.8628,
+   "tourn_group_with_3plus_top4": 0.1045,
+   "groups_with_2plus_top4": 0.2457,
+   "tourn_group_with_3plus_top8": 0.8988,
+   "top4_out_count": 1.09
+  },
+  "前の年の順位で4つに分けてから": {
+   "top8_in_final": 5.23,
+   "best_in_final": 0.8289,
+   "top4_all_in_final": 0.2649,
+   "final_strength_mean": 0.1453,
+   "final_strength_gap_to_best8": 0.1582,
+   "tourn_group_with_2plus_top4": 0.8196,
+   "tourn_group_with_3plus_top4": 0.0681,
+   "groups_with_2plus_top4": 0.229,
+   "tourn_group_with_3plus_top8": 0.8643,
+   "top4_out_count": 1.04
+  },
+  "本当の強さで4つに分けてから（使えない）": {
+   "top8_in_final": 5.47,
+   "best_in_final": 0.8531,
+   "top4_all_in_final": 0.3671,
+   "final_strength_mean": 0.165,
+   "final_strength_gap_to_best8": 0.1386,
+   "tourn_group_with_2plus_top4": 0.0,
+   "tourn_group_with_3plus_top4": 0.0,
+   "groups_with_2plus_top4": 0.0,
+   "tourn_group_with_3plus_top8": 0.0,
+   "top4_out_count": 0.88
+  }
+ },
+ "grid": {
+  "conditions": 30,
+  "pot_minus_random_top8_min": -0.03,
+  "pot_minus_random_top8_max": 0.29,
+  "by_rho": {
+   "0.0": {
+    "pot_minus_random_top8_min": -0.03,
+    "pot_minus_random_top8_max": 0.04,
+    "pot_minus_random_best_min_points": -1.95,
+    "pot_minus_random_best_max_points": 1.16
+   },
+   "0.4": {
+    "pot_minus_random_top8_min": -0.01,
+    "pot_minus_random_top8_max": 0.06,
+    "pot_minus_random_best_min_points": 0.0,
+    "pot_minus_random_best_max_points": 0.72
+   },
+   "0.7": {
+    "pot_minus_random_top8_min": 0.0,
+    "pot_minus_random_top8_max": 0.12,
+    "pot_minus_random_best_min_points": -1.5,
+    "pot_minus_random_best_max_points": 1.92
+   },
+   "0.9": {
+    "pot_minus_random_top8_min": -0.02,
+    "pot_minus_random_top8_max": 0.22,
+    "pot_minus_random_best_min_points": 0.3,
+    "pot_minus_random_best_max_points": 3.26
+   },
+   "1.0": {
+    "pot_minus_random_top8_min": 0.02,
+    "pot_minus_random_top8_max": 0.29,
+    "pot_minus_random_best_min_points": 0.63,
+    "pot_minus_random_best_max_points": 3.45
+   }
+  },
+  "pot_minus_random_best_min_points": -1.95,
+  "pot_minus_random_best_max_points": 3.45,
+  "random_2plus_top4_min": 0.8515,
+  "random_2plus_top4_max": 0.8728,
+  "pot_2plus_top4_min": 0.6512,
+  "pot_2plus_top4_max": 0.863,
+  "random_top8_min": 4.6,
+  "random_top8_max": 5.88,
+  "oracle_top8_min": 4.77,
+  "oracle_top8_max": 6.42
+ }
+}
