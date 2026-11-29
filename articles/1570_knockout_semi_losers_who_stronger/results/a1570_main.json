@@ -1,0 +1,48 @@
+{
+ "setup": {
+  "teams": 16,
+  "strength_sd": 0.6,
+  "reps": 20000,
+  "bracket": "くじ",
+  "seed": 1570
+ },
+ "base": {
+  "rule_correct_pct": 51.14,
+  "third_place_match_correct_pct": 64.0,
+  "third_place_match_correct_formula_pct": 64.1,
+  "rule_agrees_with_match_pct": 50.65,
+  "champion_is_stronger_finalist_pct": 64.05,
+  "champion_is_weaker_finalist_pct": 35.95,
+  "rule_correct_when_champion_stronger_pct": 52.79,
+  "rule_correct_when_champion_weaker_pct": 48.21,
+  "A_true_rank_mean": 7.1,
+  "B_true_rank_mean": 7.27,
+  "A_strength_mean": 0.18,
+  "B_strength_mean": 0.16,
+  "gap_abs_mean": 0.61,
+  "gap_abs_median": 0.52,
+  "gap_lt_0_2_pct": 20.54,
+  "A_in_true_top4_pct": 34.09,
+  "B_in_true_top4_pct": 32.27,
+  "true_rank3_is_A_pct": 8.71,
+  "true_rank3_is_B_pct": 8.22,
+  "stronger_loser_is_true_top3_pct": 45.66,
+  "ab_rank_le4_both_pct": 8.75
+ },
+ "coin_pct": 50.0,
+ "ref_1569_runnerup_is_rank2_pct": 11.43,
+ "base_rule_95pct_range": {
+  "low": 50.45,
+  "high": 51.83,
+  "half_width_pt": 0.69
+ },
+ "check_200k": {
+  "reps": 200000,
+  "rule_correct_pct": 50.83,
+  "rule_correct_95pct_low": 50.61,
+  "rule_correct_95pct_high": 51.05,
+  "third_place_match_correct_pct": 64.08,
+  "rule_correct_when_champion_stronger_pct": 52.1,
+  "rule_correct_when_champion_weaker_pct": 48.56
+ }
+}

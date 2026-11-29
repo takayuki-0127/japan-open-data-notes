@@ -1,0 +1,163 @@
+{
+ "setup": {
+  "teams": 16,
+  "strength_sd": 0.6,
+  "prev_noise_sd": 0.6,
+  "reps": 20000,
+  "seed": 1571
+ },
+ "by_method": {
+  "draw": {
+   "rank1_champion_pct": 25.7,
+   "rank1_reach_final_pct": 37.55,
+   "rank1_reach_sf_pct": 53.195,
+   "top4_in_sf_mean": 1.724,
+   "top4_all_in_sf_pct": 0.79,
+   "final_rank1_vs_rank2_pct": 6.75,
+   "champion_true_rank_mean": 4.255,
+   "exact_rank1_champion_pct": 25.559,
+   "exact_rank1_reach_final_pct": 37.358,
+   "exact_rank1_reach_sf_pct": 53.258,
+   "exact_top4_in_sf_mean": 1.721,
+   "exact_top4_all_in_sf_pct": 0.855,
+   "exact_final_rank1_vs_rank2_pct": 6.818,
+   "exact_champion_true_rank_mean": 4.276
+  },
+  "prev_noise": {
+   "rank1_champion_pct": 26.235,
+   "rank1_reach_final_pct": 38.375,
+   "rank1_reach_sf_pct": 55.52,
+   "top4_in_sf_mean": 1.791,
+   "top4_all_in_sf_pct": 1.43,
+   "final_rank1_vs_rank2_pct": 7.945,
+   "champion_true_rank_mean": 4.234,
+   "exact_rank1_champion_pct": 26.196,
+   "exact_rank1_reach_final_pct": 38.702,
+   "exact_rank1_reach_sf_pct": 55.505,
+   "exact_top4_in_sf_mean": 1.792,
+   "exact_top4_all_in_sf_pct": 1.458,
+   "exact_final_rank1_vs_rank2_pct": 8.033,
+   "exact_champion_true_rank_mean": 4.182,
+   "seed1_is_true_rank1_pct": 36.89,
+   "seeds1to4_true_top4_mean": 2.367
+  },
+  "prev_tour": {
+   "rank1_champion_pct": 26.165,
+   "rank1_reach_final_pct": 38.06,
+   "rank1_reach_sf_pct": 54.355,
+   "top4_in_sf_mean": 1.75,
+   "top4_all_in_sf_pct": 0.975,
+   "final_rank1_vs_rank2_pct": 6.935,
+   "champion_true_rank_mean": 4.201,
+   "exact_rank1_champion_pct": 25.704,
+   "exact_rank1_reach_final_pct": 37.651,
+   "exact_rank1_reach_sf_pct": 53.779,
+   "exact_top4_in_sf_mean": 1.739,
+   "exact_top4_all_in_sf_pct": 0.945,
+   "exact_final_rank1_vs_rank2_pct": 7.02,
+   "exact_champion_true_rank_mean": 4.251,
+   "seed1_is_true_rank1_pct": 25.26,
+   "seeds1to4_true_top4_mean": 1.717
+  },
+  "true4": {
+   "rank1_champion_pct": 26.98,
+   "rank1_reach_final_pct": 40.655,
+   "rank1_reach_sf_pct": 58.49,
+   "top4_in_sf_mean": 1.977,
+   "top4_all_in_sf_pct": 6.155,
+   "final_rank1_vs_rank2_pct": 13.38,
+   "champion_true_rank_mean": 4.014,
+   "exact_rank1_champion_pct": 27.018,
+   "exact_rank1_reach_final_pct": 40.9,
+   "exact_rank1_reach_sf_pct": 58.694,
+   "exact_top4_in_sf_mean": 1.985,
+   "exact_top4_all_in_sf_pct": 6.037,
+   "exact_final_rank1_vs_rank2_pct": 13.51,
+   "exact_champion_true_rank_mean": 4.016
+  },
+  "true16": {
+   "rank1_champion_pct": 29.535,
+   "rank1_reach_final_pct": 45.53,
+   "rank1_reach_sf_pct": 65.485,
+   "top4_in_sf_mean": 2.102,
+   "top4_all_in_sf_pct": 7.67,
+   "final_rank1_vs_rank2_pct": 15.64,
+   "champion_true_rank_mean": 3.753,
+   "exact_rank1_champion_pct": 29.41,
+   "exact_rank1_reach_final_pct": 45.267,
+   "exact_rank1_reach_sf_pct": 65.379,
+   "exact_top4_in_sf_mean": 2.103,
+   "exact_top4_all_in_sf_pct": 7.535,
+   "exact_final_rank1_vs_rank2_pct": 15.752,
+   "exact_champion_true_rank_mean": 3.746
+  }
+ },
+ "diff_exact_minus_draw": {
+  "prev_noise": {
+   "rank1_champion_pt": 0.636,
+   "rank1_reach_final_pt": 1.344,
+   "top4_in_sf": 0.071,
+   "final_rank1_vs_rank2_pt": 1.215
+  },
+  "prev_tour": {
+   "rank1_champion_pt": 0.144,
+   "rank1_reach_final_pt": 0.293,
+   "top4_in_sf": 0.018,
+   "final_rank1_vs_rank2_pt": 0.202
+  },
+  "true4": {
+   "rank1_champion_pt": 1.458,
+   "rank1_reach_final_pt": 3.541,
+   "top4_in_sf": 0.264,
+   "final_rank1_vs_rank2_pt": 6.692
+  },
+  "true16": {
+   "rank1_champion_pt": 3.851,
+   "rank1_reach_final_pt": 7.909,
+   "top4_in_sf": 0.382,
+   "final_rank1_vs_rank2_pt": 8.934
+  }
+ },
+ "diff_sim_minus_draw": {
+  "prev_noise": {
+   "rank1_champion_pt": 0.535,
+   "top4_in_sf": 0.067
+  },
+  "prev_tour": {
+   "rank1_champion_pt": 0.465,
+   "top4_in_sf": 0.027
+  },
+  "true4": {
+   "rank1_champion_pt": 1.28,
+   "top4_in_sf": 0.253
+  },
+  "true16": {
+   "rank1_champion_pt": 3.835,
+   "top4_in_sf": 0.378
+  }
+ },
+ "sim_minus_exact_rank1_champion_pt": {
+  "draw": 0.141,
+  "prev_noise": 0.039,
+  "prev_tour": 0.461,
+  "true4": -0.038,
+  "true16": 0.125
+ },
+ "sim_se_pt_for_25pct": 0.306,
+ "grid_range": {
+  "diff_rank1_champion_pt_min": -0.004,
+  "diff_rank1_champion_pt_max": 2.04,
+  "diff_top4_in_sf_min": 0.0,
+  "diff_top4_in_sf_max": 0.437
+ },
+ "ref_829": {
+  "draw_rank1_champion_pct": 25.4,
+  "true_seed_rank1_champion_pct": 29.1
+ },
+ "ref_1408": {
+  "draw_top8_in_final": 5.18,
+  "prev_year_top8_in_final": 5.23,
+  "prev_year_minus_draw": 0.05,
+  "true_strength_top8_in_final": 5.47
+ }
+}
