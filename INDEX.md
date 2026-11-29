@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1123本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1195本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -10,22 +10,22 @@
 
 | 手法 | 本数 |
 |---|---|
-| 予測・時系列 | 146 |
+| 予測・時系列 | 147 |
 | 因果推論・効果検証 | 95 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 340 |
+| 統計の考え方（検定・区間・回帰） | 343 |
 | 機械学習・モデル評価 | 105 |
 | 顧客分析・生存分析 | 78 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
-| 集計の定義・KPI | 182 |
+| 集計の定義・KPI | 184 |
 | 可視化・報告・BI | 49 |
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 747 |
+| その他（記述・要因分解など） | 813 |
 
-<details><summary><b>予測・時系列</b>（146本）</summary>
+<details><summary><b>予測・時系列</b>（147本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -175,6 +175,7 @@
 | 1267 | 見込みの良し悪しを、期の合計の外れで見るか、1件ずつの確度の当たりで見るかで、良い付け方は入れかわるのか？ | [1267_deal_forecast_total_vs_per_deal](articles/1267_deal_forecast_total_vs_per_deal) |
 | 1268 | 週ごとに見直した見込みが期の終わりほど当たって見えるのは、見込みが良くなったからか、決まった分が増えたからか？ | [1268_deal_weekly_forecast_late_accuracy](articles/1268_deal_weekly_forecast_late_accuracy) |
 | 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
+| 1429 | 夏に両方よく売れる2つの商品は、同じ月の中では結びつきがなくても、1年分をまとめて数えると、どれだけ一緒に買われて見えるのか？ | [1429_basket_season_both_summer](articles/1429_basket_season_both_summer) |
 
 </details>
 
@@ -314,7 +315,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（340本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（343本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -658,6 +659,9 @@
 | 1393 | 時間切れで届かない人がいると、無回答を誤りにした後ろの問題の正答率と見分ける力はどれだけずれるのか？ | [1393_difficulty_timeout_back_items](articles/1393_difficulty_timeout_back_items) |
 | 1394 | ほとんど同じことを聞く問題が入っていると、点のそろい方はどれだけ高く見えるのか？ | [1394_difficulty_duplicate_items_consistency](articles/1394_difficulty_duplicate_items_consistency) |
 | 1397 | 正答率がとても高い問題やとても低い問題は、見分ける力の値が小さく出るのか、その上限はどこにあるのか？ | [1397_item_extreme_p_disc_cap](articles/1397_item_extreme_p_disc_cap) |
+| 1448 | 不良に気づいても返品しない人がいると、返品から数えた不良の割合は本当の何割になり、手間の大きい品ほどどれだけ少なく出るのか？ | [1448_returns_defect_not_returned](articles/1448_returns_defect_not_returned) |
+| 1457 | 保管の期限を7日から5日にすると、送り主に戻る荷物は何%増えるのか？ | [1457_absence_storage_days_return](articles/1457_absence_storage_days_return) |
+| 1471 | 数量の欄で「1」と「7」の読み違えが片方の向きに寄ると、数量の合計はどちらにどれだけずれるのか？ | [1471_docread_qty_1_7_direction_sum](articles/1471_docread_qty_1_7_direction_sum) |
 
 </details>
 
@@ -979,7 +983,7 @@
 
 </details>
 
-<details><summary><b>集計の定義・KPI</b>（182本）</summary>
+<details><summary><b>集計の定義・KPI</b>（184本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1165,6 +1169,8 @@
 | 1384 | 締め切りまでの余裕の少ない順と締め切りの近い順は、どれだけ同じ順番になり、遅れはどちらが小さいのか？ | [1384_order_slack_vs_deadline_same](articles/1384_order_slack_vs_deadline_same) |
 | 1385 | 新しい仕事が来るたびに並べ直すのと朝に1回だけ並べるのとで、平均の終わる時刻と遅れる件数はどれだけ違うのか？ | [1385_order_resort_each_arrival_vs_morning](articles/1385_order_resort_each_arrival_vs_morning) |
 | 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
+| 1428 | 1品だけのかごを分母に入れるか除くかで、「Aを買ったかごのうちBも」の割合と持ち上げの度合いはどれだけ動くのか？ | [1428_basket_single_item_denominator](articles/1428_basket_single_item_denominator) |
+| 1455 | 再配達の依頼の締め切りを1時間ずらすと、当日に届く割合はどれだけ動くのか？ | [1455_absence_request_time_cutoff](articles/1455_absence_request_time_cutoff) |
 
 </details>
 
@@ -1436,7 +1442,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（747本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（813本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2187,6 +2193,72 @@
 | 1396 | ほぼ全員が正解する易しい問題の多いテストで研修の前と後を比べると、前後の伸びはどれだけ小さく見えるのか？ | [1396_item_easy_test_pre_post](articles/1396_item_easy_test_pre_post) |
 | 1398 | 部分点のある問題の「正答率」を、満点の人の割合で出すか、平均の得点の割合で出すかで、問題の難しさの順番はどれだけ違うのか？ | [1398_difficulty_partial_credit_full_vs_mean](articles/1398_difficulty_partial_credit_full_vs_mean) |
 | 1400 | 同じことを聞く問題で、誤りの選択肢を1つだけ紛らわしいものに入れかえると、正答率は何ポイント動くのか？ | [1400_difficulty_swap_one_wrong_option](articles/1400_difficulty_swap_one_wrong_option) |
+| 1401 | 勝ち点で並んだ2チームを得失点差で決めるか直接の対戦で決めるかで、順はどれだけ入れかわり、どちらが本当の強さに近いのか？ | [1401_league_tie_goal_diff_vs_direct](articles/1401_league_tie_goal_diff_vs_direct) |
+| 1402 | 3チームが勝ち点で並んだとき、直接の対戦で決める決まりは何割で決まりきらないのか？ | [1402_league_three_way_tie_direct](articles/1402_league_three_way_tie_direct) |
+| 1403 | 強い相手と先に多く当たったチームは、途中の順位表でどれだけ下に出て、何節目で戻るのか？ | [1403_league_early_strong_opponents](articles/1403_league_early_strong_opponents) |
+| 1404 | 2回総当たりを1回半に減らすと、本拠地で戦う試合の多いチームと少ないチームで、勝ち点と順位はどれだけ違うのか？ | [1404_league_home_games_one_and_half](articles/1404_league_home_games_one_and_half) |
+| 1405 | 中止で行えなかった試合を、引き分けと数えるか、1試合あたりの勝ち点で並べるかで、順位はどれだけ違うのか？ | [1405_league_cancelled_draw_vs_per_game](articles/1405_league_cancelled_draw_vs_per_game) |
+| 1406 | 途中で抜けたチームの記録を全部消すか、それまでの試合を残すかで、ほかのチームの順位はどれだけ動くのか？ | [1406_league_withdrawn_team_records](articles/1406_league_withdrawn_team_records) |
+| 1407 | 1試合の点差を3点までと数えると、得失点差で決まる順位はどれだけ動き、本当の強さの順に近づくのか？ | [1407_league_goal_diff_cap](articles/1407_league_goal_diff_cap) |
+| 1408 | 予選の組をくじで分けるか前の年の順位で分けるかで、決勝に残るチームはどれだけ違うのか？ | [1408_league_group_draw_vs_seed](articles/1408_league_group_draw_vs_seed) |
+| 1409 | 前半の順位で上位と下位の組に分ける方式で、たまたま下位に入った強いチームはどこまで上がれるのか？ | [1409_league_split_upper_lower](articles/1409_league_split_upper_lower) |
+| 1410 | リーグ戦で、数の上で優勝が決まる節と、首位がそのあと入れかわらなくなった節は、どれだけ離れているのか？ | [1410_league_clinch_vs_leader_fixed](articles/1410_league_clinch_vs_leader_fixed) |
+| 1411 | 力の近いチームどうしのリーグで、首位は1シーズンに何回入れかわり、優勝したチームは何節目から首位にいたのか？ | [1411_league_leader_changes_close_teams](articles/1411_league_leader_changes_close_teams) |
+| 1412 | 前の年の優勝に要った勝ち点を今年の目安にすると、目安はどれだけ外れるのか？ | [1412_league_last_year_champion_points](articles/1412_league_last_year_champion_points) |
+| 1413 | 1秒あたりの量を一定にする圧縮と画質を一定にする圧縮は、同じ平均の量で何が違うのか？ | [1413_video_rate_vs_quality](articles/1413_video_rate_vs_quality) |
+| 1414 | 縦横の画素を2倍にすると、画質を一定にした圧縮で大きさは4倍になるのか？ | [1414_video_double_pixels_size](articles/1414_video_double_pixels_size) |
+| 1415 | 1秒あたりのコマの数を半分にすると、大きさは半分になるのか？ | [1415_video_half_fps_size](articles/1415_video_half_fps_size) |
+| 1416 | 止まった場面の多い動画で測った1分あたりの量から、動きの多い動画の大きさを見込むと、何倍外れるのか？ | [1416_video_static_minute_rate_to_motion](articles/1416_video_static_minute_rate_to_motion) |
+| 1417 | 動画の画質の点数を全部のコマの平均で出すと、場面が切りかわった直後の短い悪い場面は、平均にどれだけ表れるのか？ | [1417_video_quality_mean_after_cut](articles/1417_video_quality_mean_after_cut) |
+| 1418 | 画質の設定を下げて映像を小さくしていくと、全体の大きさは映像の減り方ほど縮まないのか？ | [1418_video_audio_share_total_size](articles/1418_video_audio_share_total_size) |
+| 1419 | 大きさの違う版を何段か用意すると、段を増やしたとき保存する合計はどれだけ増えるのか？ | [1419_video_ladder_rungs_total](articles/1419_video_ladder_rungs_total) |
+| 1420 | 全体を持つコマの間隔を2秒から1秒にすると、動画の大きさは何%増えるのか？ | [1420_video_keyframe_interval_wait](articles/1420_video_keyframe_interval_wait) |
+| 1421 | 暗い所で撮った粒の多い映像は、粒のない映像の何倍になるのか？ | [1421_video_grain_denoise_size](articles/1421_video_grain_denoise_size) |
+| 1422 | 手持ちで揺れる動画は、止めて撮った同じ場面の何倍の量になるのか？ | [1422_video_handheld_shake_size](articles/1422_video_handheld_shake_size) |
+| 1423 | 似た所を探す広さを2倍ずつ広げると、動画の大きさはどれだけ減るのか？ | [1423_video_search_range_size](articles/1423_video_search_range_size) |
+| 1424 | 2つの圧縮のやり方を、同じ「画質の設定の数字」で比べるのと同じ大きさで比べるのとで、答えは入れかわるのか？ | [1424_video_compare_setting_vs_size](articles/1424_video_compare_setting_vs_size) |
+| 1425 | 一緒に買われた件数で並べるか、持ち上げの度合いで並べるかで、本当に結びついた組は上位20組にどれだけ入るのか？ | [1425_basket_count_vs_boost_top](articles/1425_basket_count_vs_boost_top) |
+| 1426 | 「Aを買ったかごのうちBも」と逆向きの割合は、同じ組でどれだけ違い、向きで上位はどう入れかわるのか？ | [1426_basket_direction_share_swap](articles/1426_basket_direction_share_swap) |
+| 1427 | 1回の買い物で数えるか1人の30日分で数えるかで、組の強さはどれだけ変わるのか？ | [1427_basket_trip_vs_customer_days](articles/1427_basket_trip_vs_customer_days) |
+| 1430 | 片方の商品が売り切れていた日をまぜて数えると、本当は強く結びついた組の強さはどれだけ弱く見えるのか？ | [1430_basket_stockout_days_pair](articles/1430_basket_stockout_days_pair) |
+| 1431 | 色違いをまとめて数えるか分けて数えるかで、一緒に買われる組の上位はどう入れかわるのか？ | [1431_basket_variant_merge_pairs](articles/1431_basket_variant_merge_pairs) |
+| 1432 | 何十品もまとめて買う客が少しまざると、一緒に買われる組の上位はどれだけ入れかわるのか？ | [1432_basket_bulk_buyer_pairs](articles/1432_basket_bulk_buyer_pairs) |
+| 1433 | 売り始めて日の浅い商品の組は、件数の足切りでどれだけ上位から消えるのか？ | [1433_basket_new_item_days_cutoff](articles/1433_basket_new_item_days_cutoff) |
+| 1434 | 詰め合わせを売り始めると、ばらで一緒に買われる組の強さはどれだけ弱く見えるのか？ | [1434_basket_bundle_launch_weaker](articles/1434_basket_bundle_launch_weaker) |
+| 1435 | どちらか1つを買う品の組は、持ち上げの度合いで1をどれだけ下回り、偶然の振れと見分けられるのか？ | [1435_basket_substitute_below_one](articles/1435_basket_substitute_below_one) |
+| 1436 | かごの中の個数で数えるか、入っていたかどうかで数えるかで、何個も買われる品の組の強さと順位はどれだけ違うのか？ | [1436_basket_quantity_vs_presence](articles/1436_basket_quantity_vs_presence) |
+| 1437 | 返品率を注文の数・品の数・金額のどれで割るかで、返品率の高い商品の順位はどれだけ入れかわるのか？ | [1437_returns_denominator_order_piece_amount](articles/1437_returns_denominator_order_piece_amount) |
+| 1438 | 返品を売れた月に戻すか返ってきた月で数えるかで、月ごとの返品率はどれだけ違うのか？ | [1438_returns_sold_vs_returned_month_rate](articles/1438_returns_sold_vs_returned_month_rate) |
+| 1439 | 大きさ違いの交換を返品1件と売上1件と数えるか交換1件と数えるかで、返品率と売れた数はどれだけ動くのか？ | [1439_returns_exchange_count_two_records](articles/1439_returns_exchange_count_two_records) |
+| 1440 | 大きさ違いを2つ頼む注文が3割に広がると、品の数で数えた返品率はどれだけ上がり、何割がこの頼み方の分か？ | [1440_returns_bracket_two_sizes](articles/1440_returns_bracket_two_sizes) |
+| 1441 | 返品の多い少しの客は返品の何割を占め、その客が多く買う商品の返品率をどれだけ押し上げるのか？ | [1441_returns_few_customers_share](articles/1441_returns_few_customers_share) |
+| 1442 | 返品の理由の選択肢を細かく分けるかまとめるかで、「いちばん多い理由」はどれだけ入れかわるのか？ | [1442_returns_reason_options_top](articles/1442_returns_reason_options_top) |
+| 1443 | 客が選んだ返品の理由で数えた「不良」の割合は、倉庫で確かめた結果とどれだけ違うのか？ | [1443_returns_reason_customer_vs_warehouse](articles/1443_returns_reason_customer_vs_warehouse) |
+| 1444 | 品を返さずお金だけ返す分を返品に数えるか除くかで、返品率と売り直せる数の見込みはどれだけずれるのか？ | [1444_returns_refund_only_resell_estimate](articles/1444_returns_refund_only_resell_estimate) |
+| 1445 | 売り直した品が2回目・3回目に返ってくる分で、返品の件数と返品率はどれだけ押し上げられるのか？ | [1445_returns_resold_repeat_returns](articles/1445_returns_resold_repeat_returns) |
+| 1446 | 交換先の大きさに売上を付けると、大きさごとの返品率はどれだけずれ、合わない大きさの読みは入れかわるのか？ | [1446_returns_exchange_size_attribution](articles/1446_returns_exchange_size_attribution) |
+| 1447 | 返品した客のほうが次の月も買う割合が高いのは、返品したからか、よく買う客ほど返品の機会が多いからか？ | [1447_returns_returners_buy_again](articles/1447_returns_returners_buy_again) |
+| 1449 | 2回目・3回目の訪問の不在率が1回目より高いのは、配り方が悪いからか、家にいないことの多い届け先が残るからか？ | [1449_absence_revisit_remaining_mix](articles/1449_absence_revisit_remaining_mix) |
+| 1450 | 時間を指定した荷物の不在率が低いのは、指定したからか、家にいる時間の決まった人ほど指定するからか？ | [1450_absence_time_slot_selection](articles/1450_absence_time_slot_selection) |
+| 1451 | 不在と、受け取りの断り・宛先の誤りを合わせて「届かなかった率」として数えると、何を読み違え、分けて数えるとどう見えるのか？ | [1451_undelivered_rate_split_types](articles/1451_undelivered_rate_split_types) |
+| 1452 | 不在で持ち帰った荷物を同じ日の夕方に回るのと次の日に回るのとで、2回目の不在率はどれだけ違うのか？ | [1452_absence_same_evening_vs_next_day](articles/1452_absence_same_evening_vs_next_day) |
+| 1453 | 何個口かの荷物を個数で数えると、不在と再配達の数は訪問の何倍に見えるのか？ | [1453_absence_count_pieces_vs_visits](articles/1453_absence_count_pieces_vs_visits) |
+| 1454 | 不在率が2割の時期は、訪問の数が荷物の数の何倍になり、1台の回れる数の見込みはどれだけ外れるのか？ | [1454_absence_visits_per_parcel_capacity](articles/1454_absence_visits_per_parcel_capacity) |
+| 1456 | 不在の数を、入れた知らせの紙の枚数で数えるか、訪問の記録で数えるかで、何件ずれるのか？ | [1456_absence_notice_slips_vs_visits](articles/1456_absence_notice_slips_vs_visits) |
+| 1458 | 時間帯ごとの不在率の差は、家にいる割合の違いか、回る順で変わる会社宛て・家宛ての顔ぶれか？ | [1458_absence_slot_rate_recipient_mix](articles/1458_absence_slot_rate_recipient_mix) |
+| 1459 | 荷物の多い日ほど不在率が低く見えるのは、受け取られやすいからか、夕方の訪問が増えるからか？ | [1459_absence_busy_day_evening_visits](articles/1459_absence_busy_day_evening_visits) |
+| 1460 | 不在率が1日だけ高かった日のあと、元の荷物の量に戻るまで何日かかるのか？ | [1460_absence_spike_carryover_recovery](articles/1460_absence_spike_carryover_recovery) |
+| 1461 | 1文字を99%正しく読む仕組みで、20欄・120文字の伝票が1枚まるごと正しい割合は、0.99の120乗で見込めるのか？ | [1461_docread_slip_all_correct_power](articles/1461_docread_slip_all_correct_power) |
+| 1462 | 自信の値が低い欄を人に回す線を上げ下げすると、人が見る欄の数と、人に回らずに残る誤りの数は、どう引きかわるのか？ | [1462_docread_confidence_threshold_tradeoff](articles/1462_docread_confidence_threshold_tradeoff) |
+| 1463 | 人が直したあとの正しさを「読み取りの正しさ」と書くと、仕組みだけの正しさとどれだけ違い、人の手間をどれだけ隠すのか？ | [1463_docread_after_human_accuracy](articles/1463_docread_after_human_accuracy) |
+| 1464 | 試しに用意したきれいな書類で測った正しさは、本番の書類（かすれ・折れ・手書きのまざり）でどれだけ下がるのか？ | [1464_docread_clean_test_vs_real](articles/1464_docread_clean_test_vs_real) |
+| 1465 | 空欄の多い書類で、空欄を空欄と読んだ欄も正しさに入れると、書いてある欄の読み取りの正しさはどれだけ高く見えるのか？ | [1465_docread_blank_fields_accuracy](articles/1465_docread_blank_fields_accuracy) |
+| 1466 | 読み取った品番を、決まった品番の一覧のいちばん近いものに寄せて直すと、誤りはどれだけ減り、一覧にない新しい品番はどれだけ別の品番に化けるのか？ | [1466_docread_part_number_snap_list](articles/1466_docread_part_number_snap_list) |
+| 1467 | 明細の金額の合計と書かれた合計を照合すると、読み取りの誤りの何割が見つかるのか？ | [1467_docread_total_check_misses](articles/1467_docread_total_check_misses) |
+| 1468 | 枠からはみ出た字が隣の欄に入る誤りは、文字ごとの正しさで見えるのか？ | [1468_docread_box_overflow_field_swap](articles/1468_docread_box_overflow_field_swap) |
+| 1469 | 人の手間を「人に回った欄の数」で見込むのと「回った書類の枚数」で見込むのとで、何倍違うのか？ | [1469_docread_review_fields_vs_sheets](articles/1469_docread_review_fields_vs_sheets) |
+| 1470 | 2つの読み取りの仕組みを別々の書類の束で測るのと同じ束で測るのとで、どちらが良いかの答えはどれだけ入れかわるのか？ | [1470_docread_compare_same_vs_separate_batches](articles/1470_docread_compare_same_vs_separate_batches) |
+| 1472 | 確かめのぬき取りを100枚に1枚にすると、調子が落ちたことに気づくまでに何枚の書類が通り、誤りはいくつ残るのか？ | [1472_docread_spot_check_interval_drift](articles/1472_docread_spot_check_interval_drift) |
 
 </details>
 
@@ -2195,16 +2267,16 @@
 
 | 場面 | 本数 |
 |---|---|
-| 小売・店舗 | 232 |
-| EC・会員・Web | 124 |
+| 小売・店舗 | 241 |
+| EC・会員・Web | 127 |
 | マーケティング・広告 | 35 |
 | 需要予測・在庫 | 31 |
-| 業務の集計・報告 | 149 |
+| 業務の集計・報告 | 150 |
 | 作業時間・処理件数 | 6 |
 | 保険 | 72 |
 | 公的統計・地域・人口 | 437 |
 
-<details><summary><b>小売・店舗</b>（232本）</summary>
+<details><summary><b>小売・店舗</b>（241本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2440,10 +2512,19 @@
 | 1312 | 値の種類が台数の数倍しかない項目（店の番号など）で振り分けると、いちばん多い1台は平均の何倍になるのか？ | [1312_shard_few_key_values](articles/1312_shard_few_key_values) |
 | 1349 | 最初に来た条件の値の見込みで決めた手順を、ほかの値の問い合わせにも使い回すと、件数の多い値では、その値に合った手順より読む行がどれだけ増えるのか？ | [1349_rows_reused_plan_heavy_value](articles/1349_rows_reused_plan_heavy_value) |
 | 1367 | 全社の売上が過去最高の年に、店ごとに見て過去最高だった店は何割あり、全社が過去最高でない年にも過去最高の店はどれだけ出るのか？ | [1367_record_company_vs_stores](articles/1367_record_company_vs_stores) |
+| 1429 | 夏に両方よく売れる2つの商品は、同じ月の中では結びつきがなくても、1年分をまとめて数えると、どれだけ一緒に買われて見えるのか？ | [1429_basket_season_both_summer](articles/1429_basket_season_both_summer) |
+| 1430 | 片方の商品が売り切れていた日をまぜて数えると、本当は強く結びついた組の強さはどれだけ弱く見えるのか？ | [1430_basket_stockout_days_pair](articles/1430_basket_stockout_days_pair) |
+| 1433 | 売り始めて日の浅い商品の組は、件数の足切りでどれだけ上位から消えるのか？ | [1433_basket_new_item_days_cutoff](articles/1433_basket_new_item_days_cutoff) |
+| 1437 | 返品率を注文の数・品の数・金額のどれで割るかで、返品率の高い商品の順位はどれだけ入れかわるのか？ | [1437_returns_denominator_order_piece_amount](articles/1437_returns_denominator_order_piece_amount) |
+| 1439 | 大きさ違いの交換を返品1件と売上1件と数えるか交換1件と数えるかで、返品率と売れた数はどれだけ動くのか？ | [1439_returns_exchange_count_two_records](articles/1439_returns_exchange_count_two_records) |
+| 1441 | 返品の多い少しの客は返品の何割を占め、その客が多く買う商品の返品率をどれだけ押し上げるのか？ | [1441_returns_few_customers_share](articles/1441_returns_few_customers_share) |
+| 1442 | 返品の理由の選択肢を細かく分けるかまとめるかで、「いちばん多い理由」はどれだけ入れかわるのか？ | [1442_returns_reason_options_top](articles/1442_returns_reason_options_top) |
+| 1443 | 客が選んだ返品の理由で数えた「不良」の割合は、倉庫で確かめた結果とどれだけ違うのか？ | [1443_returns_reason_customer_vs_warehouse](articles/1443_returns_reason_customer_vs_warehouse) |
+| 1446 | 交換先の大きさに売上を付けると、大きさごとの返品率はどれだけずれ、合わない大きさの読みは入れかわるのか？ | [1446_returns_exchange_size_attribution](articles/1446_returns_exchange_size_attribution) |
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（124本）</summary>
+<details><summary><b>EC・会員・Web</b>（127本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2571,6 +2652,9 @@
 | 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
 | 1355 | 注文がなくて止めた時間を稼働の損失に数えると、設備の調子が同じでも月の効率は何ポイント動くのか？ | [1355_equip_eff_idle_no_orders_month](articles/1355_equip_eff_idle_no_orders_month) |
 | 1392 | 正答率が25%を下回る4択の問題は、難しいのか、点の高い人ほど選ぶ誤りがあるのか、正答の登録まちがいか？ | [1392_difficulty_below_chance_reasons](articles/1392_difficulty_below_chance_reasons) |
+| 1437 | 返品率を注文の数・品の数・金額のどれで割るかで、返品率の高い商品の順位はどれだけ入れかわるのか？ | [1437_returns_denominator_order_piece_amount](articles/1437_returns_denominator_order_piece_amount) |
+| 1440 | 大きさ違いを2つ頼む注文が3割に広がると、品の数で数えた返品率はどれだけ上がり、何割がこの頼み方の分か？ | [1440_returns_bracket_two_sizes](articles/1440_returns_bracket_two_sizes) |
+| 1447 | 返品した客のほうが次の月も買う割合が高いのは、返品したからか、よく買う客ほど返品の機会が多いからか？ | [1447_returns_returners_buy_again](articles/1447_returns_returners_buy_again) |
 
 </details>
 
@@ -2654,7 +2738,7 @@
 
 </details>
 
-<details><summary><b>業務の集計・報告</b>（149本）</summary>
+<details><summary><b>業務の集計・報告</b>（150本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2807,6 +2891,7 @@
 | 1384 | 締め切りまでの余裕の少ない順と締め切りの近い順は、どれだけ同じ順番になり、遅れはどちらが小さいのか？ | [1384_order_slack_vs_deadline_same](articles/1384_order_slack_vs_deadline_same) |
 | 1385 | 新しい仕事が来るたびに並べ直すのと朝に1回だけ並べるのとで、平均の終わる時刻と遅れる件数はどれだけ違うのか？ | [1385_order_resort_each_arrival_vs_morning](articles/1385_order_resort_each_arrival_vs_morning) |
 | 1388 | 同じ日に締め切りの仕事が何件も重なるとき、中を来た順に並べるか短い順に並べるかで、遅れた件数はどれだけ違うのか？ | [1388_order_same_deadline_tiebreak](articles/1388_order_same_deadline_tiebreak) |
+| 1455 | 再配達の依頼の締め切りを1時間ずらすと、当日に届く割合はどれだけ動くのか？ | [1455_absence_request_time_cutoff](articles/1455_absence_request_time_cutoff) |
 
 </details>
 
