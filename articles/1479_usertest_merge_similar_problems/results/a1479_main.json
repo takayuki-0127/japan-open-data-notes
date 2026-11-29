@@ -1,0 +1,66 @@
+{
+ "setup": {
+  "causes": 16,
+  "symptoms": 33,
+  "coarse_groups": 8,
+  "rho": 0.5,
+  "person_spread_log_sd": 0.3,
+  "mean_meet_prob": 0.1818,
+  "trials": 20000
+ },
+ "people5": {
+  "people": 5.0,
+  "separate_found": 17.48,
+  "separate_share_pct": 52.97,
+  "by_cause_found": 11.53,
+  "by_cause_share_pct": 72.08,
+  "too_coarse_found": 7.48,
+  "too_coarse_share_pct": 93.45
+ },
+ "people_for_80pct": {
+  "separate": 17,
+  "by_cause": 8,
+  "too_coarse": 3
+ },
+ "first_test_5people": {
+  "separate_found": 16,
+  "by_cause_found": 12,
+  "too_coarse_found": 8,
+  "separate_share_pct": 48.48,
+  "by_cause_share_pct": 75.0,
+  "too_coarse_share_pct": 100.0
+ },
+ "formula_check_5people": {
+  "rho0": {
+   "sim_separate_share_pct": 52.97,
+   "formula_separate_share_pct": 53.01,
+   "sim_by_cause_share_pct": 73.39,
+   "formula_by_cause_share_pct": 73.51
+  },
+  "rho1": {
+   "sim_separate_share_pct": 53.04,
+   "formula_separate_share_pct": 53.01,
+   "sim_by_cause_share_pct": 67.73,
+   "formula_by_cause_share_pct": 67.65
+  }
+ },
+ "grid_range": {
+  "separate_share5_pct": [
+   34.07,
+   67.62
+  ],
+  "by_cause_share5_pct": [
+   42.57,
+   96.18
+  ],
+  "by_cause_minus_separate_pts": [
+   8.3,
+   36.57
+  ],
+  "found_ratio_separate_to_cause": [
+   1.11,
+   2.212
+  ],
+  "combos_by_cause_higher": 27
+ }
+}

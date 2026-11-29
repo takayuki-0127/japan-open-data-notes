@@ -1,0 +1,78 @@
+{
+ "setting": {
+  "A_p0_q": [
+   0.55,
+   0.85
+  ],
+  "B_p0_q": [
+   0.7,
+   0.35
+  ],
+  "person_sd_logodds": 0.8,
+  "people_big": 400000,
+  "reps_test8": 4000,
+  "people_per_test": 8
+ },
+ "rates_pct": {
+  "strict": {
+   "A": 54.39,
+   "B": 67.82
+  },
+  "hint": {
+   "A": 90.1,
+   "B": 77.14
+  },
+  "half": {
+   "A": 72.24,
+   "B": 72.48
+  }
+ },
+ "rates_formula_pct": {
+  "strict": {
+   "A": 55.0,
+   "B": 70.0
+  },
+  "hint": {
+   "A": 93.25,
+   "B": 80.5
+  },
+  "half": {
+   "A": 74.12,
+   "B": 75.25
+  }
+ },
+ "max_abs_formula_minus_sim_no_sd_pt": 0.19,
+ "max_abs_exact_minus_sim_pt": 0.09,
+ "test8_B_by_strict_and_A_by_hint_pct": 32.23,
+ "test8_opposite_winners_pct": 32.38,
+ "test8_same_winner_pct": 29.65,
+ "grid": [
+  {
+   "person_sd": 0.0,
+   "n": 81,
+   "strict_vs_hint_differ": 52,
+   "B_by_strict_A_by_hint": 41,
+   "A_by_strict_B_by_hint": 2,
+   "strict_vs_half_differ": 23,
+   "hint_vs_half_differ": 29
+  },
+  {
+   "person_sd": 0.8,
+   "n": 81,
+   "strict_vs_hint_differ": 52,
+   "B_by_strict_A_by_hint": 41,
+   "A_by_strict_B_by_hint": 2,
+   "strict_vs_half_differ": 24,
+   "hint_vs_half_differ": 28
+  },
+  {
+   "person_sd": 1.5,
+   "n": 81,
+   "strict_vs_hint_differ": 52,
+   "B_by_strict_A_by_hint": 41,
+   "A_by_strict_B_by_hint": 2,
+   "strict_vs_half_differ": 26,
+   "hint_vs_half_differ": 26
+  }
+ ]
+}

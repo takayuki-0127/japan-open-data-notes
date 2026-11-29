@@ -1,0 +1,102 @@
+{
+ "setup": {
+  "problems": 30,
+  "tasks": 5,
+  "steps_per_task": 6,
+  "mean_meet_prob": 0.1709,
+  "mean_stop_share": 0.256,
+  "fix_success": 0.8,
+  "person_spread_log_sd": 0.3,
+  "trials": 20000
+ },
+ "base": {
+  "remain_A": 11.671,
+  "remain_B": 8.595,
+  "remain_C": 18.298,
+  "A_minus_B": 3.076,
+  "B_fewer_pct": 78.86,
+  "B_more_pct": 13.36,
+  "same_pct": 7.78,
+  "found_A": 22.934,
+  "found_B": 23.422,
+  "found_B_minus_A": 0.488,
+  "B_new_found_by_round": [
+   14.598,
+   5.944,
+   2.88
+  ],
+  "remain_A_p10_p90": [
+   9,
+   15
+  ],
+  "remain_B_p10_p90": [
+   6,
+   11
+  ]
+ },
+ "no_stop_fix1": {
+  "remain_A": 6.084,
+  "remain_B": 6.072,
+  "remain_C": 14.038,
+  "A_minus_B": 0.012,
+  "B_fewer_pct": 42.71,
+  "B_more_pct": 42.33,
+  "same_pct": 14.96
+ },
+ "stop_fix1": {
+  "remain_A": 7.084,
+  "remain_B": 6.527,
+  "remain_C": 15.425,
+  "A_minus_B": 0.557,
+  "B_fewer_pct": 51.1,
+  "B_more_pct": 34.83,
+  "same_pct": 14.07
+ },
+ "no_stop_fix08": {
+  "remain_A": 10.863,
+  "remain_B": 8.043,
+  "remain_C": 17.235,
+  "A_minus_B": 2.819,
+  "B_fewer_pct": 76.19,
+  "B_more_pct": 15.38,
+  "same_pct": 8.43
+ },
+ "steps_1_2_vs_5_6": {
+  "hiding_only_steps1_2": 0.015,
+  "hiding_only_steps5_6": 0.269,
+  "fixmiss_only_steps1_2": 1.253,
+  "fixmiss_only_steps5_6": 0.887
+ },
+ "grid_range": {
+  "A_minus_B_all": [
+   -0.005,
+   6.023
+  ],
+  "A_minus_B_no_stop": [
+   -0.005,
+   6.023
+  ],
+  "A_minus_B_with_stop": [
+   0.106,
+   5.999
+  ],
+  "A_minus_B_hiding_only": [
+   0.106,
+   1.441
+  ],
+  "A_minus_B_fixmiss_only": [
+   1.497,
+   6.023
+  ],
+  "other33_B_fewer": 33,
+  "other33_A_minus_B": [
+   0.106,
+   6.023
+  ],
+  "no_stop_fix1_A_minus_B": [
+   0.008,
+   -0.005,
+   0.001
+  ]
+ }
+}
