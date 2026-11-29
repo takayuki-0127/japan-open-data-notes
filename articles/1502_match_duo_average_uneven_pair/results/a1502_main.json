@@ -1,0 +1,116 @@
+{
+ "base_setting": {
+  "rho": 0.5,
+  "width": 50,
+  "weight": 0.65
+ },
+ "base": {
+  "duo_share_gap400plus_pct": 5.77,
+  "duo_share_gap300plus_pct": 15.81,
+  "mean_true_gap_400plus": 426.3,
+  "mean_true_gap_solo_pair": 63.1,
+  "①平均どおり": {
+   "0〜100点": 50.13,
+   "100〜200点": 49.94,
+   "200〜300点": 50.03,
+   "300〜400点": 49.98,
+   "400点以上": 49.76,
+   "1人ずつ2人（くらべ）": 49.91,
+   "2人組の全体": 50.02
+  },
+  "①平均どおり_winning_record_400plus_pct": 44.89,
+  "①平均どおり_winning_record_solo_pct": 45.02,
+  "①平均どおり_le40_400plus_pct": 15.08,
+  "①平均どおり_le40_solo_pct": 15.93,
+  "①平均どおり_ge60_400plus_pct": 13.95,
+  "①平均どおり_ge60_solo_pct": 15.48,
+  "①平均どおり_400plus_minus_solo_pt": -0.15,
+  "①平均どおり_not_winning_record_400plus_pct": 55.11,
+  "②強い方に寄る": {
+   "0〜100点": 50.21,
+   "100〜200点": 51.38,
+   "200〜300点": 53.36,
+   "300〜400点": 54.92,
+   "400点以上": 57.22,
+   "1人ずつ2人（くらべ）": 49.92,
+   "2人組の全体": 52.02
+  },
+  "②強い方に寄る_winning_record_400plus_pct": 76.08,
+  "②強い方に寄る_winning_record_solo_pct": 45.17,
+  "②強い方に寄る_le40_400plus_pct": 2.86,
+  "②強い方に寄る_le40_solo_pct": 16.14,
+  "②強い方に寄る_ge60_400plus_pct": 41.85,
+  "②強い方に寄る_ge60_solo_pct": 15.72,
+  "②強い方に寄る_400plus_minus_solo_pt": 7.3,
+  "②強い方に寄る_not_winning_record_400plus_pct": 23.92,
+  "③弱い方に寄る": {
+   "0〜100点": 50.03,
+   "100〜200点": 48.45,
+   "200〜300点": 46.7,
+   "300〜400点": 44.91,
+   "400点以上": 42.0,
+   "1人ずつ2人（くらべ）": 49.9,
+   "2人組の全体": 47.96
+  },
+  "③弱い方に寄る_winning_record_400plus_pct": 13.6,
+  "③弱い方に寄る_winning_record_solo_pct": 45.16,
+  "③弱い方に寄る_le40_400plus_pct": 46.36,
+  "③弱い方に寄る_le40_solo_pct": 16.12,
+  "③弱い方に寄る_ge60_400plus_pct": 2.77,
+  "③弱い方に寄る_ge60_solo_pct": 15.35,
+  "③弱い方に寄る_400plus_minus_solo_pt": -7.9,
+  "③弱い方に寄る_not_winning_record_400plus_pct": 86.4,
+  "strong_overall_bias_pt": 2.02,
+  "strong_400plus_bias_pt": 7.22,
+  "strong_bias_from_300plus_pct": 45.02
+ },
+ "formula": {
+  "gap100_strong_winrate_pct": 52.16,
+  "gap100_weak_winrate_pct": 47.84,
+  "gap200_strong_winrate_pct": 54.31,
+  "gap200_weak_winrate_pct": 45.69,
+  "gap300_strong_winrate_pct": 56.44,
+  "gap300_weak_winrate_pct": 43.56,
+  "gap400_strong_winrate_pct": 58.55,
+  "gap400_weak_winrate_pct": 41.45,
+  "gap500_strong_winrate_pct": 60.63,
+  "gap500_weak_winrate_pct": 39.37,
+  "luck_sd_50games_pt": 7.07,
+  "games_for_bias_2sd_400plus": 192.0
+ },
+ "grid_summary": {
+  "gap400_winrate_range": [
+   51.52,
+   65.19
+  ],
+  "all_duos_winrate_range": [
+   50.23,
+   55.86
+  ],
+  "solo_pair_winrate_range": [
+   49.76,
+   50.11
+  ],
+  "share_gap400_range": [
+   0.49,
+   17.57
+  ],
+  "w055_gap400_range": [
+   51.52,
+   53.48
+  ],
+  "w075_gap400_range": [
+   59.22,
+   65.19
+  ],
+  "rho08_all_duos_range": [
+   50.23,
+   51.55
+  ],
+  "rho0_all_duos_range": [
+   51.12,
+   55.86
+  ]
+ },
+ "note": "勝率は%。差は力の点数の差（組む側に見える値）。①は作りどおり50%のまわり、②③の向きと大きさは置いた重みからの式どおり"
+}

@@ -1,0 +1,119 @@
+{
+ "base_setting": {
+  "w": 100,
+  "a": 0.6,
+  "sd": 200
+ },
+ "base": {
+  "people": 263726,
+  "mean_wait_sec": 30.001,
+  "median_wait_sec": 0.99,
+  "share_within_1sec_pct": 50.73,
+  "share_ge_60sec_pct": 11.65,
+  "share_ge_120sec_pct": 4.86,
+  "share_ge_300sec_pct": 1.31,
+  "p90_wait_sec": 68.6,
+  "p99_wait_sec": 361.1,
+  "max_wait_sec": 9691.2,
+  "mean_wait_of_over1sec": 60.38,
+  "arrivals_per_sec_mean": 0.1089,
+  "arrivals_per_day_mean": 9410.0,
+  "calibration_runs": 4,
+  "unmatched_at_end": 3,
+  "formula_exp_same_mean_ge120_pct": 1.83,
+  "ge120_vs_exp_ratio": 2.65,
+  "quiet6_hours": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "quiet6_arrivals_share_pct": 11.41,
+  "quiet6_share_of_ge120_pct": 32.38,
+  "ends20_share_of_ge120_pct": 68.17,
+  "mid40_busy_ge120_pct": 0.47,
+  "top10_quiet_ge120_pct": 31.64,
+  "max_hour_ge120": {
+   "hour": 9,
+   "share_ge_120sec_pct": 16.42
+  },
+  "min_hour_ge120": {
+   "hour": 21,
+   "share_ge_120sec_pct": 2.25
+  },
+  "daily_ge120_min_pct": 4.56,
+  "daily_ge120_max_pct": 5.37,
+  "share_ge_600sec_pct": 0.48,
+  "share_ge_3600sec_pct": 0.017,
+  "wait_sum_share_from_ge600_pct": 21.08,
+  "mean_wait_if_capped600_sec": 26.58
+ },
+ "formula": {
+  "exp_mean30_ge120_pct": 1.83,
+  "exp_mean30_ge60_pct": 13.53,
+  "exp_mean30_median_sec": 20.79
+ },
+ "grid_summary": {
+  "ge120_min_pct": 4.41,
+  "ge120_max_pct": 5.39,
+  "median_min_sec": 0.98,
+  "median_max_sec": 0.99,
+  "within1_min_pct": 50.56,
+  "within1_max_pct": 50.9,
+  "ge300_min_pct": 1.05,
+  "ge300_max_pct": 1.54,
+  "mean_wait_min": 29.98,
+  "mean_wait_max": 30.02,
+  "top_over_mid_all": true,
+  "ratio_top_mid_min": 7.38,
+  "ratio_top_mid_max": 45.32,
+  "flat_ge120_min_pct": 4.41,
+  "flat_ge120_max_pct": 5.29,
+  "strong_ge120_min_pct": 4.49,
+  "strong_ge120_max_pct": 4.98,
+  "hour_max_ge120_by_peak": {
+   "0.0": [
+    4.72,
+    6.09
+   ],
+   "0.6": [
+    15.03,
+    18.6
+   ],
+   "0.85": [
+    30.45,
+    33.95
+   ]
+  },
+  "hour_min_ge120_by_peak": {
+   "0.0": [
+    3.72,
+    4.27
+   ],
+   "0.6": [
+    1.95,
+    2.24
+   ],
+   "0.85": [
+    1.44,
+    1.89
+   ]
+  },
+  "mid40_ge120_range": [
+   0.38,
+   1.92
+  ],
+  "top10_ge120_range": [
+   14.17,
+   17.6
+  ],
+  "bottom10_ge120_range": [
+   14.48,
+   18.41
+  ],
+  "max_wait_max_sec": 23982.9
+ },
+ "note": "待ちの単位は秒。share_ は全員のうちの割合。band は力の点数の順位（その回の人の中）"
+}

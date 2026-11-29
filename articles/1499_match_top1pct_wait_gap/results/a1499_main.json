@@ -1,0 +1,134 @@
+{
+ "setting": {
+  "peak_per_hour": 1200,
+  "trough_per_hour": 96.0,
+  "width": 100,
+  "sd_true": 200.0,
+  "err_sd": 60.0,
+  "guard_s": 600.0,
+  "days": 8,
+  "measured_days": 7
+ },
+ "groups": [
+  {
+   "group": "いちばん上の1%",
+   "people": 1023,
+   "rating_min": 1981.5,
+   "rating_max": 2418.9,
+   "wait_mean_s": 192.03,
+   "wait_median_s": 82.67,
+   "wait_p90_s": 600.36,
+   "queued_share_pct": 64.13,
+   "fallback_pct": 20.04,
+   "true_gap_mean": 131.36,
+   "true_gap_median": 83.26,
+   "true_gap_mean_within_width": 78.57,
+   "true_gap_mean_by_10min_rule": 341.99,
+   "true_gap_over150_pct": 25.32,
+   "opponent_lower_pct": 65.79,
+   "stronger_win_expected_pct": 64.9,
+   "wait_mean_quiet_s": 426.21,
+   "wait_mean_busy_s": 147.73,
+   "people_quiet": 55,
+   "wait_mean_ratio_to_middle": 20.472,
+   "true_gap_ratio_to_middle": 1.701
+  },
+  {
+   "group": "上の1〜5%",
+   "people": 4091,
+   "rating_min": 1840.5,
+   "rating_max": 1981.3,
+   "wait_mean_s": 50.66,
+   "wait_median_s": 4.68,
+   "wait_p90_s": 148.0,
+   "queued_share_pct": 52.85,
+   "fallback_pct": 2.08,
+   "true_gap_mean": 81.65,
+   "true_gap_median": 66.92,
+   "true_gap_mean_within_width": 77.16,
+   "true_gap_mean_by_10min_rule": 293.32,
+   "true_gap_over150_pct": 13.49,
+   "opponent_lower_pct": 55.59,
+   "stronger_win_expected_pct": 61.0,
+   "wait_mean_quiet_s": 172.82,
+   "wait_mean_busy_s": 26.93,
+   "people_quiet": 252,
+   "wait_mean_ratio_to_middle": 5.401,
+   "true_gap_ratio_to_middle": 1.057
+  },
+  {
+   "group": "真ん中（45〜55%）",
+   "people": 10228,
+   "rating_min": 1473.4,
+   "rating_max": 1526.2,
+   "wait_mean_s": 9.38,
+   "wait_median_s": 0.95,
+   "wait_p90_s": 25.18,
+   "queued_share_pct": 47.66,
+   "fallback_pct": 0.17,
+   "true_gap_mean": 77.22,
+   "true_gap_median": 64.83,
+   "true_gap_mean_within_width": 76.58,
+   "true_gap_mean_by_10min_rule": 456.29,
+   "true_gap_over150_pct": 12.03,
+   "opponent_lower_pct": 49.78,
+   "stronger_win_expected_pct": 60.58,
+   "wait_mean_quiet_s": 37.99,
+   "wait_mean_busy_s": 5.27,
+   "people_quiet": 646,
+   "wait_mean_ratio_to_middle": 1.0,
+   "true_gap_ratio_to_middle": 1.0
+  },
+  {
+   "group": "いちばん下の1%",
+   "people": 1023,
+   "rating_min": 696.2,
+   "rating_max": 1009.6,
+   "wait_mean_s": 197.26,
+   "wait_median_s": 80.85,
+   "wait_p90_s": 600.47,
+   "queued_share_pct": 64.03,
+   "fallback_pct": 21.11,
+   "true_gap_mean": 128.78,
+   "true_gap_median": 80.8,
+   "true_gap_mean_within_width": 77.46,
+   "true_gap_mean_by_10min_rule": 320.54,
+   "true_gap_over150_pct": 25.22,
+   "opponent_lower_pct": 36.07,
+   "stronger_win_expected_pct": 64.64,
+   "wait_mean_quiet_s": 395.96,
+   "wait_mean_busy_s": 147.36,
+   "people_quiet": 71,
+   "wait_mean_ratio_to_middle": 21.03,
+   "true_gap_ratio_to_middle": 1.668
+  }
+ ],
+ "top1_wait_ratio_to_middle": 20.472,
+ "top1_gap_ratio_to_middle": 1.701,
+ "bottom1_wait_ratio_to_middle": 21.03,
+ "top1_quiet_over_busy_wait": 2.885,
+ "grid_wait_ratio_range": [
+  8.957,
+  28.247
+ ],
+ "grid_gap_ratio_range": [
+  1.167,
+  2.596
+ ],
+ "grid_top1_fallback_range_pct": [
+  1.48,
+  65.6
+ ],
+ "guard_wait_ratio_range": [
+  15.971,
+  24.907
+ ],
+ "guard_gap_ratio_range": [
+  1.273,
+  2.032
+ ],
+ "grid_top1_opponent_lower_range_pct": [
+  55.47,
+  82.81
+ ]
+}
