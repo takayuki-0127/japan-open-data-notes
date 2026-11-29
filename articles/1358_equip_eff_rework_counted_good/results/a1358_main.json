@@ -1,0 +1,139 @@
+{
+ "seed": 1358,
+ "planned_min": 480.0,
+ "spec_per_min": 4.0,
+ "days": 250,
+ "fix_rate_base": 0.8,
+ "rework_min_per_item": 3.0,
+ "machines": {
+  "A": {
+   "n_stop": 2.6,
+   "defect": 0.01
+  },
+  "B": {
+   "n_stop": 2.2,
+   "defect": 0.03
+  },
+  "C": {
+   "n_stop": 1.8,
+   "defect": 0.06
+  },
+  "D": {
+   "n_stop": 1.4,
+   "defect": 0.1
+  }
+ },
+ "stop_median_min": 22.0,
+ "stop_len_log_sd": 0.5,
+ "speed_vs_spec": 0.95,
+ "speed_day_sd": 0.01,
+ "per_machine": {
+  "A": {
+   "avail_pct": 87.04,
+   "perf_pct": 95.0,
+   "qual_first_pct": 98.99,
+   "qual_counted_pct": 99.78,
+   "eff_first_pct": 81.86,
+   "eff_counted_pct": 82.52,
+   "reworked_per_day": 16.1,
+   "rework_hours_per_day": 0.8,
+   "scrapped_per_day": 3.4
+  },
+  "B": {
+   "avail_pct": 88.26,
+   "perf_pct": 94.87,
+   "qual_first_pct": 97.01,
+   "qual_counted_pct": 99.39,
+   "eff_first_pct": 81.23,
+   "eff_counted_pct": 83.22,
+   "reworked_per_day": 47.9,
+   "rework_hours_per_day": 2.4,
+   "scrapped_per_day": 9.8
+  },
+  "C": {
+   "avail_pct": 90.08,
+   "perf_pct": 94.98,
+   "qual_first_pct": 94.0,
+   "qual_counted_pct": 98.8,
+   "eff_first_pct": 80.42,
+   "eff_counted_pct": 84.53,
+   "reworked_per_day": 98.5,
+   "rework_hours_per_day": 4.93,
+   "scrapped_per_day": 19.7
+  },
+  "D": {
+   "avail_pct": 93.35,
+   "perf_pct": 94.99,
+   "qual_first_pct": 89.99,
+   "qual_counted_pct": 97.99,
+   "eff_first_pct": 79.8,
+   "eff_counted_pct": 86.89,
+   "reworked_per_day": 170.3,
+   "rework_hours_per_day": 8.52,
+   "scrapped_per_day": 34.2
+  }
+ },
+ "rank_eff_first": "A＞B＞C＞D",
+ "rank_eff_counted": "D＞C＞B＞A",
+ "gap_A_D": {
+  "qual_first_pt": 9.0,
+  "qual_counted_pt": 1.79,
+  "hidden_share_pct": 80.1,
+  "eff_first_pt": 2.06,
+  "eff_counted_pt": -4.37,
+  "qual_range_first_pt": 9.0,
+  "qual_range_counted_pt": 1.79
+ },
+ "days_D_ge_A": {
+  "first_pct": 38.8,
+  "counted_pct": 63.2
+ },
+ "days_top": {
+  "first": {
+   "A": 39.2,
+   "B": 25.2,
+   "C": 22.8,
+   "D": 12.8
+  },
+  "counted": {
+   "A": 21.2,
+   "B": 20.0,
+   "C": 23.6,
+   "D": 35.2
+  }
+ },
+ "grid_summary": {
+  "n": 27,
+  "n_A_top_first": 25,
+  "n_D_top_counted": 18,
+  "n_flip_A_to_D": 16,
+  "n_flip_by_fix": {
+   "0.5": 3,
+   "0.8": 6,
+   "0.95": 7
+  },
+  "n_flip_by_D_stops": {
+   "1.4": 7,
+   "2.0": 7,
+   "2.6": 2
+  },
+  "hidden_share_by_fix": {
+   "0.5": [
+    49.5,
+    50.3
+   ],
+   "0.8": [
+    79.8,
+    80.4
+   ],
+   "0.95": [
+    94.7,
+    95.1
+   ]
+  },
+  "days_D_ge_A_first_min": 12.0,
+  "days_D_ge_A_first_max": 57.2,
+  "days_D_ge_A_counted_min": 29.2,
+  "days_D_ge_A_counted_max": 69.6
+ }
+}

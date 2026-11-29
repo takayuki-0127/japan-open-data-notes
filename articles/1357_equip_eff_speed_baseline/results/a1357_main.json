@@ -1,0 +1,133 @@
+{
+ "seed": 1357,
+ "planned_min": 480.0,
+ "spec_per_min": 100.0,
+ "days_last_year": 250,
+ "days_this_year": 250,
+ "machines": {
+  "A": {
+   "mean": 90.0,
+   "cv": 0.015,
+   "n_stop": 2.0,
+   "defect": 0.015
+  },
+  "B": {
+   "mean": 102.0,
+   "cv": 0.015,
+   "n_stop": 2.5,
+   "defect": 0.02
+  },
+  "C": {
+   "mean": 92.0,
+   "cv": 0.05,
+   "n_stop": 1.5,
+   "defect": 0.01
+  }
+ },
+ "stop_median_min": 20.0,
+ "stop_len_log_sd": 0.6,
+ "speed_and_stops_same_both_years": true,
+ "per_machine": {
+  "A": {
+   "base_spec": 100.0,
+   "base_best": 93.86,
+   "base_usual": 90.03,
+   "true_mean_speed": 89.99,
+   "avail_pct": 89.93,
+   "qual_pct": 98.5,
+   "perf_spec_pct": 89.99,
+   "perf_spec_min_pct": 85.64,
+   "perf_spec_max_pct": 93.35,
+   "days_over100_spec": 0,
+   "eff_spec_pct": 79.71,
+   "days_eff_over100_spec": 0,
+   "perf_best_pct": 95.88,
+   "perf_best_min_pct": 91.25,
+   "perf_best_max_pct": 99.45,
+   "days_over100_best": 0,
+   "eff_best_pct": 84.93,
+   "days_eff_over100_best": 0,
+   "perf_usual_pct": 99.96,
+   "perf_usual_min_pct": 95.13,
+   "perf_usual_max_pct": 103.68,
+   "days_over100_usual": 111,
+   "eff_usual_pct": 88.54,
+   "days_eff_over100_usual": 5
+  },
+  "B": {
+   "base_spec": 100.0,
+   "base_best": 105.64,
+   "base_usual": 101.86,
+   "true_mean_speed": 101.91,
+   "avail_pct": 87.55,
+   "qual_pct": 98.0,
+   "perf_spec_pct": 101.91,
+   "perf_spec_min_pct": 98.29,
+   "perf_spec_max_pct": 107.16,
+   "days_over100_spec": 220,
+   "eff_spec_pct": 87.44,
+   "days_eff_over100_spec": 8,
+   "perf_best_pct": 96.47,
+   "perf_best_min_pct": 93.04,
+   "perf_best_max_pct": 101.44,
+   "days_over100_best": 4,
+   "eff_best_pct": 82.78,
+   "days_eff_over100_best": 0,
+   "perf_usual_pct": 100.04,
+   "perf_usual_min_pct": 96.49,
+   "perf_usual_max_pct": 105.2,
+   "days_over100_usual": 127,
+   "eff_usual_pct": 85.84,
+   "days_eff_over100_usual": 2
+  },
+  "C": {
+   "base_spec": 100.0,
+   "base_best": 107.07,
+   "base_usual": 91.88,
+   "true_mean_speed": 91.81,
+   "avail_pct": 92.1,
+   "qual_pct": 99.0,
+   "perf_spec_pct": 91.81,
+   "perf_spec_min_pct": 79.3,
+   "perf_spec_max_pct": 108.51,
+   "days_over100_spec": 10,
+   "eff_spec_pct": 83.72,
+   "days_eff_over100_spec": 3,
+   "perf_best_pct": 85.75,
+   "perf_best_min_pct": 74.07,
+   "perf_best_max_pct": 101.35,
+   "days_over100_best": 2,
+   "eff_best_pct": 78.19,
+   "days_eff_over100_best": 0,
+   "perf_usual_pct": 99.93,
+   "perf_usual_min_pct": 86.31,
+   "perf_usual_max_pct": 118.11,
+   "days_over100_usual": 122,
+   "eff_usual_pct": 91.12,
+   "days_eff_over100_usual": 36
+  }
+ },
+ "rank_by_eff": {
+  "spec": "B＞C＞A",
+  "best": "A＞B＞C",
+  "usual": "C＞A＞B"
+ },
+ "rank_by_perf": {
+  "spec": "B＞C＞A",
+  "best": "B＞A＞C",
+  "usual": "B＞A＞C"
+ },
+ "perf_spread_pt": {
+  "A": 9.97,
+  "B": 5.44,
+  "C": 14.18
+ },
+ "grid_summary": {
+  "perf_best_min_pct": 81.62,
+  "perf_best_max_pct": 98.13,
+  "perf_usual_min_pct": 99.96,
+  "perf_usual_max_pct": 100.24,
+  "days_over100_usual_min": 123.47,
+  "days_over100_usual_max": 128.31
+ }
+}

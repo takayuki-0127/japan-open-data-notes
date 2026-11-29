@@ -1,0 +1,91 @@
+{
+ "setting": {
+  "plan_min": 480.0,
+  "rate_per_min": 50.0,
+  "speed": 0.9,
+  "good_rate": 0.97,
+  "l0_mean_gap_min": 60,
+  "lmin_mean_gap_min": 600,
+  "tau_min": 30.0,
+  "R_min": 15.0
+ },
+ "base": {
+  "peak_m": 30,
+  "peak_good": 17824.9,
+  "peak_avail_excl_pct": 90.7,
+  "peak_avail_incl_pct": 85.03,
+  "peak_nstop": 2.893,
+  "m0_good": 16853.1,
+  "m0_avail_excl_pct": 80.43,
+  "m0_nstop": 6.441,
+  "m0_vs_peak_pct": -5.45,
+  "m95": 60,
+  "m95_good": 17424.0,
+  "m95_vs_peak_pct": -2.25,
+  "m95_avail_excl_pct": 95.03,
+  "m95_avail_incl_pct": 83.15,
+  "m95_nstop": 1.464,
+  "m120_avail_incl_pct": 72.92,
+  "m0_avail_incl_pct": 80.43,
+  "m120_avail_excl_pct": 97.23,
+  "m120_good": 15280.2,
+  "m120_vs_peak_pct": -14.28,
+  "m120_nstop": 0.692,
+  "avail_excl_drops_between_steps": 1,
+  "formula_peak_m": 35,
+  "formula_peak_good": 17738.0,
+  "max_abs_gap_good_vs_formula_pct": 0.66,
+  "near_peak_m_within_1pct": [
+   20,
+   25,
+   30,
+   35,
+   40,
+   45
+  ],
+  "avail_incl_peak_m": 30
+ },
+ "trials": {
+  "pick_share_pct": {
+   "0": 0.8,
+   "15": 19.8,
+   "30": 46.8,
+   "45": 28.0,
+   "60": 4.6,
+   "75": 0.0,
+   "90": 0.0,
+   "105": 0.0,
+   "120": 0.0
+  },
+  "loss_mean_pct": -0.631,
+  "loss_p90_pct": -1.642,
+  "loss_worst_pct": -5.452,
+  "pick_by_avail_excl_share_pct": {
+   "0": 0.0,
+   "15": 0.0,
+   "30": 0.0,
+   "45": 0.0,
+   "60": 1.6,
+   "75": 5.8,
+   "90": 20.4,
+   "105": 31.6,
+   "120": 40.6
+  },
+  "pick_by_avail_excl_90to120_pct": 92.6,
+  "best_in_try_m": 30
+ },
+ "grid_summary": {
+  "peak_m_min": 0,
+  "peak_m_max": 115,
+  "n_peak_m0": 6,
+  "n_peak_m120": 0,
+  "m120_vs_peak_min": -22.86,
+  "m120_vs_peak_max": -1.32,
+  "n_reach95": 17,
+  "m95_vs_peak_min": -12.46,
+  "m95_vs_peak_max": 0.0,
+  "n_formula_increasing": 27,
+  "n_peak_equal_formula": 11,
+  "max_peak_gap_m": 10
+ }
+}
