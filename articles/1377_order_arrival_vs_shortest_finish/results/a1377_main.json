@@ -1,0 +1,269 @@
+{
+ "base": {
+  "jobs": 20,
+  "days": 20000,
+  "median_min": 30.0,
+  "log_sd": 0.8,
+  "job_time_mean_min": 41.25,
+  "job_time_p90_min": 84.0,
+  "day_total_mean_min": 825.0,
+  "mean_finish_arrival_min": 433.1,
+  "mean_finish_arrival_formula_min": 433.1,
+  "mean_finish_shortest_min": 265.4,
+  "mean_finish_longest_first_min": 600.9,
+  "midpoint_shortest_longest_first_min": 433.1,
+  "shortest_over_arrival_mean": 0.6261,
+  "shortest_over_arrival_p10": 0.5095,
+  "shortest_over_arrival_p90": 0.7391,
+  "shortest_saving_min_mean": 167.7,
+  "shortest_worse_than_arrival_days_pct": 0.0,
+  "all_done_mean_min": 825.0,
+  "all_done_max_abs_diff_min": 0.0,
+  "jobs_earlier_under_shortest_pct": 67.84,
+  "jobs_later_under_shortest_pct": 31.45,
+  "jobs_same_pct": 0.7,
+  "median_finish_arrival_min": 432.9,
+  "median_finish_shortest_min": 198.3
+ },
+ "example": {
+  "total_min": 982,
+  "mean_finish_arrival_min": 527.4,
+  "mean_finish_shortest_min": 353.1
+ },
+ "by_length_group": [
+  {
+   "rank_group": "短いほうから1〜4件目",
+   "job_time_mean_min": 11.2,
+   "finish_arrival_mean_min": 409.2,
+   "finish_shortest_mean_min": 25.0,
+   "shortest_minus_arrival_mean_min": -384.2,
+   "earlier_pct": 93.5
+  },
+  {
+   "rank_group": "5〜8件目",
+   "job_time_mean_min": 20.4,
+   "finish_arrival_mean_min": 423.0,
+   "finish_shortest_mean_min": 93.0,
+   "shortest_minus_arrival_mean_min": -330.0,
+   "earlier_pct": 86.98
+  },
+  {
+   "rank_group": "9〜12件目",
+   "job_time_mean_min": 30.9,
+   "finish_arrival_mean_min": 429.9,
+   "finish_shortest_mean_min": 199.9,
+   "shortest_minus_arrival_mean_min": -229.9,
+   "earlier_pct": 75.7
+  },
+  {
+   "rank_group": "13〜16件目",
+   "job_time_mean_min": 47.3,
+   "finish_arrival_mean_min": 440.3,
+   "finish_shortest_mean_min": 361.7,
+   "shortest_minus_arrival_mean_min": -78.6,
+   "earlier_pct": 58.37
+  },
+  {
+   "rank_group": "17〜20件目（長いほう）",
+   "job_time_mean_min": 96.4,
+   "finish_arrival_mean_min": 463.0,
+   "finish_shortest_mean_min": 647.4,
+   "shortest_minus_arrival_mean_min": 184.4,
+   "earlier_pct": 24.67
+  }
+ ],
+ "spread_jobs_grid": [
+  {
+   "log_sd": 0.0,
+   "jobs": 5,
+   "mean_finish_arrival_min": 90.0,
+   "mean_finish_arrival_formula_min": 90.0,
+   "arrival_minus_formula_min": 0.0,
+   "mean_finish_shortest_min": 90.0,
+   "shortest_over_arrival_mean": 1.0,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.0,
+   "jobs": 10,
+   "mean_finish_arrival_min": 165.0,
+   "mean_finish_arrival_formula_min": 165.0,
+   "arrival_minus_formula_min": 0.0,
+   "mean_finish_shortest_min": 165.0,
+   "shortest_over_arrival_mean": 1.0,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.0,
+   "jobs": 20,
+   "mean_finish_arrival_min": 315.0,
+   "mean_finish_arrival_formula_min": 315.0,
+   "arrival_minus_formula_min": 0.0,
+   "mean_finish_shortest_min": 315.0,
+   "shortest_over_arrival_mean": 1.0,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.0,
+   "jobs": 40,
+   "mean_finish_arrival_min": 615.0,
+   "mean_finish_arrival_formula_min": 615.0,
+   "arrival_minus_formula_min": 0.0,
+   "mean_finish_shortest_min": 615.0,
+   "shortest_over_arrival_mean": 1.0,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.4,
+   "jobs": 5,
+   "mean_finish_arrival_min": 97.3,
+   "mean_finish_arrival_formula_min": 97.3,
+   "arrival_minus_formula_min": -0.0,
+   "mean_finish_shortest_min": 82.8,
+   "shortest_over_arrival_mean": 0.8592,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.4,
+   "jobs": 10,
+   "mean_finish_arrival_min": 178.8,
+   "mean_finish_arrival_formula_min": 179.1,
+   "arrival_minus_formula_min": -0.3,
+   "mean_finish_shortest_min": 146.3,
+   "shortest_over_arrival_mean": 0.8235,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.4,
+   "jobs": 20,
+   "mean_finish_arrival_min": 341.8,
+   "mean_finish_arrival_formula_min": 341.5,
+   "arrival_minus_formula_min": 0.3,
+   "mean_finish_shortest_min": 272.8,
+   "shortest_over_arrival_mean": 0.8008,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.4,
+   "jobs": 40,
+   "mean_finish_arrival_min": 665.9,
+   "mean_finish_arrival_formula_min": 665.8,
+   "arrival_minus_formula_min": 0.1,
+   "mean_finish_shortest_min": 524.7,
+   "shortest_over_arrival_mean": 0.7894,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.8,
+   "jobs": 5,
+   "mean_finish_arrival_min": 123.7,
+   "mean_finish_arrival_formula_min": 123.4,
+   "arrival_minus_formula_min": 0.3,
+   "mean_finish_shortest_min": 88.2,
+   "shortest_over_arrival_mean": 0.7466,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.8,
+   "jobs": 10,
+   "mean_finish_arrival_min": 226.7,
+   "mean_finish_arrival_formula_min": 226.3,
+   "arrival_minus_formula_min": 0.4,
+   "mean_finish_shortest_min": 147.2,
+   "shortest_over_arrival_mean": 0.6728,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.8,
+   "jobs": 20,
+   "mean_finish_arrival_min": 433.8,
+   "mean_finish_arrival_formula_min": 433.2,
+   "arrival_minus_formula_min": 0.5,
+   "mean_finish_shortest_min": 265.4,
+   "shortest_over_arrival_mean": 0.6258,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 0.8,
+   "jobs": 40,
+   "mean_finish_arrival_min": 845.7,
+   "mean_finish_arrival_formula_min": 847.2,
+   "arrival_minus_formula_min": -1.5,
+   "mean_finish_shortest_min": 501.9,
+   "shortest_over_arrival_mean": 0.6012,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 1.2,
+   "jobs": 5,
+   "mean_finish_arrival_min": 184.5,
+   "mean_finish_arrival_formula_min": 186.0,
+   "arrival_minus_formula_min": -1.4,
+   "mean_finish_shortest_min": 110.9,
+   "shortest_over_arrival_mean": 0.6678,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 1.2,
+   "jobs": 10,
+   "mean_finish_arrival_min": 337.2,
+   "mean_finish_arrival_formula_min": 339.0,
+   "arrival_minus_formula_min": -1.7,
+   "mean_finish_shortest_min": 171.7,
+   "shortest_over_arrival_mean": 0.5612,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 1.2,
+   "jobs": 20,
+   "mean_finish_arrival_min": 647.8,
+   "mean_finish_arrival_formula_min": 648.4,
+   "arrival_minus_formula_min": -0.7,
+   "mean_finish_shortest_min": 293.9,
+   "shortest_over_arrival_mean": 0.4865,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "log_sd": 1.2,
+   "jobs": 40,
+   "mean_finish_arrival_min": 1263.6,
+   "mean_finish_arrival_formula_min": 1263.9,
+   "arrival_minus_formula_min": -0.3,
+   "mean_finish_shortest_min": 538.0,
+   "shortest_over_arrival_mean": 0.4466,
+   "all_done_max_abs_diff_min": 0.0
+  }
+ ],
+ "arrivals_spread": [
+  {
+   "load": 0.7,
+   "days": 3000,
+   "flow_arrival_mean_min": 87.1,
+   "flow_shortest_mean_min": 75.4,
+   "shortest_over_arrival_flow": 0.8895,
+   "mean_finish_arrival_min": 674.7,
+   "mean_finish_shortest_min": 663.0,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "load": 0.9,
+   "days": 3000,
+   "flow_arrival_mean_min": 114.3,
+   "flow_shortest_mean_min": 91.3,
+   "shortest_over_arrival_flow": 0.8239,
+   "mean_finish_arrival_min": 577.2,
+   "mean_finish_shortest_min": 554.2,
+   "all_done_max_abs_diff_min": 0.0
+  },
+  {
+   "load": 1.2,
+   "days": 3000,
+   "flow_arrival_mean_min": 160.1,
+   "flow_shortest_mean_min": 112.0,
+   "shortest_over_arrival_flow": 0.7219,
+   "mean_finish_arrival_min": 504.1,
+   "mean_finish_shortest_min": 456.0,
+   "all_done_max_abs_diff_min": 0.0
+  }
+ ]
+}

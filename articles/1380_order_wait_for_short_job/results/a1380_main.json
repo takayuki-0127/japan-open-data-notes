@@ -1,0 +1,275 @@
+{
+ "seed": 1380,
+ "base": {
+  "utilization": 0.8,
+  "work_time_cv": 1.0,
+  "mean_work_min": 20.0,
+  "day_min": 480.0,
+  "days": 4000,
+  "mean_jobs_per_day": 19.205
+ },
+ "example_day": {
+  "jobs": 23,
+  "mean_finish_min": {
+   "arrival": 367.2,
+   "wait0": 350.7,
+   "wait5": 350.8,
+   "wait10": 335.4,
+   "wait20": 355.8,
+   "wait40": 366.5,
+   "wait80": 421.5,
+   "earliest_finish": 347.8
+  }
+ },
+ "by_wait": [
+  {
+   "rule": "来た順",
+   "wait_min": NaN,
+   "mean_finish_min": 294.939,
+   "mean_flow_min": 54.713,
+   "diff_vs_now_min": 12.67,
+   "diff_vs_now_pct_of_flow": 30.135,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 0.0,
+   "p_day_worse_than_now": 88.5,
+   "mean_last_finish_min": 527.913,
+   "mean_max_flow_min": 116.254
+  },
+  {
+   "rule": "待つ幅0分",
+   "wait_min": 0.0,
+   "mean_finish_min": 282.269,
+   "mean_flow_min": 42.043,
+   "diff_vs_now_min": 0.0,
+   "diff_vs_now_pct_of_flow": 0.0,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 0.0,
+   "p_day_worse_than_now": 0.0,
+   "mean_last_finish_min": 527.913,
+   "mean_max_flow_min": 154.836
+  },
+  {
+   "rule": "待つ幅5分",
+   "wait_min": 5.0,
+   "mean_finish_min": 281.15,
+   "mean_flow_min": 40.923,
+   "diff_vs_now_min": -1.119,
+   "diff_vs_now_pct_of_flow": -2.662,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 51.175,
+   "p_day_worse_than_now": 29.1,
+   "mean_last_finish_min": 529.918,
+   "mean_max_flow_min": 162.451
+  },
+  {
+   "rule": "待つ幅10分",
+   "wait_min": 10.0,
+   "mean_finish_min": 282.068,
+   "mean_flow_min": 41.841,
+   "diff_vs_now_min": -0.201,
+   "diff_vs_now_pct_of_flow": -0.479,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 42.3,
+   "p_day_worse_than_now": 52.125,
+   "mean_last_finish_min": 536.152,
+   "mean_max_flow_min": 179.346
+  },
+  {
+   "rule": "待つ幅20分",
+   "wait_min": 20.0,
+   "mean_finish_min": 289.807,
+   "mean_flow_min": 49.58,
+   "diff_vs_now_min": 7.537,
+   "diff_vs_now_pct_of_flow": 17.928,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 15.95,
+   "p_day_worse_than_now": 83.175,
+   "mean_last_finish_min": 561.231,
+   "mean_max_flow_min": 243.05
+  },
+  {
+   "rule": "待つ幅40分",
+   "wait_min": 40.0,
+   "mean_finish_min": 323.539,
+   "mean_flow_min": 83.313,
+   "diff_vs_now_min": 41.27,
+   "diff_vs_now_pct_of_flow": 98.162,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 2.025,
+   "p_day_worse_than_now": 97.9,
+   "mean_last_finish_min": 635.616,
+   "mean_max_flow_min": 397.519
+  },
+  {
+   "rule": "待つ幅80分",
+   "wait_min": 80.0,
+   "mean_finish_min": 394.922,
+   "mean_flow_min": 154.696,
+   "diff_vs_now_min": 112.653,
+   "diff_vs_now_pct_of_flow": 267.948,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 0.25,
+   "p_day_worse_than_now": 99.725,
+   "mean_last_finish_min": 728.059,
+   "mean_max_flow_min": 552.855
+  },
+  {
+   "rule": "待ちを足して早く終わる順",
+   "wait_min": NaN,
+   "mean_finish_min": 286.684,
+   "mean_flow_min": 46.458,
+   "diff_vs_now_min": 4.415,
+   "diff_vs_now_pct_of_flow": 10.502,
+   "flow_diff_equals_finish_diff": true,
+   "p_day_better_than_now": 27.15,
+   "p_day_worse_than_now": 70.45,
+   "mean_last_finish_min": 576.59,
+   "mean_max_flow_min": 293.145
+  }
+ ],
+ "grid_summary": {
+  "n_settings": 9,
+  "best_wait_by_setting": [
+   {
+    "utilization": 0.5,
+    "work_time_cv": 0.5,
+    "wait_min": 5.0,
+    "diff_vs_now_min": -0.159,
+    "diff_vs_now_pct_of_flow": -0.552
+   },
+   {
+    "utilization": 0.5,
+    "work_time_cv": 1.0,
+    "wait_min": 5.0,
+    "diff_vs_now_min": -0.64,
+    "diff_vs_now_pct_of_flow": -2.041
+   },
+   {
+    "utilization": 0.5,
+    "work_time_cv": 2.0,
+    "wait_min": 10.0,
+    "diff_vs_now_min": -1.555,
+    "diff_vs_now_pct_of_flow": -4.099
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 0.5,
+    "wait_min": 5.0,
+    "diff_vs_now_min": -0.111,
+    "diff_vs_now_pct_of_flow": -0.278
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 1.0,
+    "wait_min": 5.0,
+    "diff_vs_now_min": -1.463,
+    "diff_vs_now_pct_of_flow": -3.274
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 2.0,
+    "wait_min": 10.0,
+    "diff_vs_now_min": -3.157,
+    "diff_vs_now_pct_of_flow": -6.174
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 0.5,
+    "wait_min": 5.0,
+    "diff_vs_now_min": 0.276,
+    "diff_vs_now_pct_of_flow": 0.551
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 1.0,
+    "wait_min": 5.0,
+    "diff_vs_now_min": -0.975,
+    "diff_vs_now_pct_of_flow": -1.966
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 2.0,
+    "wait_min": 10.0,
+    "diff_vs_now_min": -3.479,
+    "diff_vs_now_pct_of_flow": -5.847
+   }
+  ],
+  "best_gain_pct_range": [
+   -6.174,
+   0.551
+  ],
+  "settings_where_some_wait_beats_now": 8,
+  "wait5_pct_range": [
+   -3.71,
+   0.551
+  ],
+  "wait80_pct_range": [
+   106.034,
+   316.891
+  ],
+  "earliest_finish_pct_range": [
+   -9.525,
+   12.734
+  ],
+  "earliest_finish_vs_best_wait": [
+   {
+    "utilization": 0.5,
+    "work_time_cv": 0.5,
+    "diff_vs_now_pct_of_flow_bestwait": -0.552,
+    "diff_vs_now_pct_of_flow_earliest_finish": 3.814
+   },
+   {
+    "utilization": 0.5,
+    "work_time_cv": 1.0,
+    "diff_vs_now_pct_of_flow_bestwait": -2.041,
+    "diff_vs_now_pct_of_flow_earliest_finish": 4.393
+   },
+   {
+    "utilization": 0.5,
+    "work_time_cv": 2.0,
+    "diff_vs_now_pct_of_flow_bestwait": -4.099,
+    "diff_vs_now_pct_of_flow_earliest_finish": -8.624
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 0.5,
+    "diff_vs_now_pct_of_flow_bestwait": -0.278,
+    "diff_vs_now_pct_of_flow_earliest_finish": 7.957
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 1.0,
+    "diff_vs_now_pct_of_flow_bestwait": -3.274,
+    "diff_vs_now_pct_of_flow_earliest_finish": 9.127
+   },
+   {
+    "utilization": 0.8,
+    "work_time_cv": 2.0,
+    "diff_vs_now_pct_of_flow_bestwait": -6.174,
+    "diff_vs_now_pct_of_flow_earliest_finish": -7.062
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 0.5,
+    "diff_vs_now_pct_of_flow_bestwait": 0.551,
+    "diff_vs_now_pct_of_flow_earliest_finish": 9.392
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 1.0,
+    "diff_vs_now_pct_of_flow_bestwait": -1.966,
+    "diff_vs_now_pct_of_flow_earliest_finish": 12.734
+   },
+   {
+    "utilization": 0.95,
+    "work_time_cv": 2.0,
+    "diff_vs_now_pct_of_flow_bestwait": -5.847,
+    "diff_vs_now_pct_of_flow_earliest_finish": -9.525
+   }
+  ],
+  "arrival_pct_range": [
+   5.49,
+   53.746
+  ]
+ }
+}
