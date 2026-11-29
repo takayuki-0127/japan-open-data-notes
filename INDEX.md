@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1039本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1075本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -15,7 +15,7 @@
 | A/B テスト・実験 | 27 |
 | 統計の考え方（検定・区間・回帰） | 336 |
 | 機械学習・モデル評価 | 105 |
-| 顧客分析・生存分析 | 77 |
+| 顧客分析・生存分析 | 78 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
 | 集計の定義・KPI | 177 |
@@ -23,7 +23,7 @@
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 685 |
+| その他（記述・要因分解など） | 720 |
 
 <details><summary><b>予測・時系列</b>（145本）</summary>
 
@@ -756,7 +756,7 @@
 
 </details>
 
-<details><summary><b>顧客分析・生存分析</b>（77本）</summary>
+<details><summary><b>顧客分析・生存分析</b>（78本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -837,6 +837,7 @@
 | 1086 | 人数が倍になると、つながりの密度はどう変わるのか？ | [1086_network_density_size_double](articles/1086_network_density_size_double) |
 | 1166 | 古いものを消す決まりを入れると、量はどこで止まり、何日かかるのか？ | [1166_storage_retention_plateau_days](articles/1166_storage_retention_plateau_days) |
 | 1178 | 優先の印を一部の人に配ると、印のない人の当たる見込みはどれだけ下がるのか？ | [1178_lottery_priority_mark](articles/1178_lottery_priority_mark) |
+| 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
 
 </details>
 
@@ -1412,7 +1413,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（685本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（720本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2101,6 +2102,41 @@
 | 1302 | 切りしろを入れずに計算すると、1本の棒から取れる部品の数の見込みはどれだけ多く出るのか？ | [1302_packing_cut_kerf_ignored](articles/1302_packing_cut_kerf_ignored) |
 | 1303 | 詰め方の良さを、「体積の合計÷容量」の切り上げと比べるか、いちばん良い詰め方と比べるかで、どれだけ見え方が違うのか？ | [1303_packing_lower_bound_vs_best](articles/1303_packing_lower_bound_vs_best) |
 | 1304 | あとで届ける荷物を奥に積む決まりを入れると、積載率はどれだけ下がるのか？ | [1304_packing_delivery_order_loading](articles/1304_packing_delivery_order_loading) |
+| 1317 | 第1希望が通った人の割合だけで2つの割り当ての決まりを比べると、どの希望にも入れなかった人の数の違いはどれだけ見落とされるのか？ | [1317_assign_first_choice_vs_unplaced](articles/1317_assign_first_choice_vs_unplaced) |
+| 1318 | 割り当てのあとに参加する人どうしで講座を交換してよいことにすると、第1希望に入れた人はどれだけ増え、割り当ての決まりによる違いはどれだけ縮まるのか？ | [1318_assign_swap_after_allocation](articles/1318_assign_swap_after_allocation) |
+| 1319 | 受け付けた順に、空いている中でいちばん上の希望へ入れていく決まりと、全員の希望を集めてから決める決まりでは、受け付けの遅かった人の希望の順位はどれだけ違うのか？ | [1319_assign_first_come_late_rank](articles/1319_assign_first_come_late_rank) |
+| 1320 | 第1希望の人を先に入れる決まりで、人気の講座をあきらめて第2希望を第1希望に書いた人は、上の希望に入れる割合がどれだけ高いのか？ | [1320_assign_drop_popular_first](articles/1320_assign_drop_popular_first) |
+| 1321 | 第1希望を書きかえる人がいるとき、集めた第1希望の数は本当にいちばん行きたい人の数をどれだけ少なく見せるのか？ | [1321_assign_first_count_undercount](articles/1321_assign_first_count_undercount) |
+| 1322 | 第1希望が1つの講座に集まるとき、枠の合計を1割増やすなら、その講座に足すのとほかへ均等に足すのとで何が違うのか？ | [1322_assign_extra_seats_where](articles/1322_assign_extra_seats_where) |
+| 1323 | 書ける希望の数を5つから3つに絞ると、どの希望にも入れない人は何人増え、第1希望の通る割合は変わるのか？ | [1323_assign_list_length_5_to_3](articles/1323_assign_list_length_5_to_3) |
+| 1324 | 希望を順位で集めるか、講座ごとの行きたさの点数で集めるかで、割り当てたあとの本当の行きたさの合計はどれだけ違うのか？ | [1324_assign_rank_vs_points_total](articles/1324_assign_rank_vs_points_total) |
+| 1325 | 枠の合計と希望の偏りが同じでも、講座ごとの枠の大きさがそろっているときとばらついているときで、第1希望の通る割合はどれだけ違うのか？ | [1325_assign_uneven_seat_sizes](articles/1325_assign_uneven_seat_sizes) |
+| 1326 | 午前と午後の分科会に割り当てるとき、午前を先に決めてから午後を決めるのと、2つをまとめて決めるのとで、午前も午後も第1希望に入れた人の割合はどれだけ違うのか？ | [1326_assign_am_pm_joint_vs_order](articles/1326_assign_am_pm_joint_vs_order) |
+| 1327 | 催しのどの持ち場にも最低の人数を置くと、希望の順位が下がる人は何人出て、何番目の希望まで下がるのか？ | [1327_assign_role_minimum_drop](articles/1327_assign_role_minimum_drop) |
+| 1328 | 1割が辞退したとき、空いた枠を待つ人で埋めるのと全員を割り当て直すのとで、動かされる人と順位が上がる人は何人か？ | [1328_assign_decline_refill_vs_redo](articles/1328_assign_decline_refill_vs_redo) |
+| 1329 | 見込みの数字でいちばん良い作る量の計画を選ぶと、見込みの良さは実際よりどれだけ高く出るのか？ | [1329_optplan_best_estimate_upward](articles/1329_optplan_best_estimate_upward) |
+| 1330 | 平均の注文の数で立てた作る量の計画は、注文が振れると、見込んだ使い残しと足りない個数からどれだけ外れるのか？ | [1330_optplan_mean_demand_swing](articles/1330_optplan_mean_demand_swing) |
+| 1331 | 小数で出た作る量の答えを四捨五入すると、材料の上限を超える計画はどれだけ出て、整数で選んだいちばん良い計画とどれだけ離れるのか？ | [1331_optplan_round_fraction_limit](articles/1331_optplan_round_fraction_limit) |
+| 1332 | 「1日に作る品は3種類まで」という条件を1つ足すと、いちばん良い計画の材料の使い残しはどれだけ増えるのか？ | [1332_optplan_three_types_leftover](articles/1332_optplan_three_types_leftover) |
+| 1333 | 注文がいちばん多く振れた月に備えて立てた計画は、ふだんの月の使い残しを、平均の注文で立てた計画よりどれだけ増やしているのか？ | [1333_optplan_peak_month_leftover](articles/1333_optplan_peak_month_leftover) |
+| 1334 | 見込みの数字の1つを少し変えただけでいちばん良い計画が別の計画に入れかわるとき、作る量の中身はどれだけ入れかわり、良さはどれだけ変わるのか？ | [1334_optplan_small_change_swap](articles/1334_optplan_small_change_swap) |
+| 1335 | 計算を途中で打ち切った答えといちばん良い答えの差を、計算が示す「差はこれ以下」はどれだけ大きく見せるのか？ | [1335_plan_stop_early_gap_bound](articles/1335_plan_stop_early_gap_bound) |
+| 1336 | 先月の数字でいちばん良かった計画を今月もそのまま使うと、選び直した計画より足りない量と使い残しはどれだけ増えるのか？ | [1336_plan_last_month_reuse](articles/1336_plan_last_month_reuse) |
+| 1337 | 配送の回る順を、いまいる所からいちばん近い所へ順にたどる決め方で作ると、いちばん短い回る順より距離は何%長くなるのか？ | [1337_route_nearest_next_vs_shortest](articles/1337_route_nearest_next_vs_shortest) |
+| 1338 | 材料の上限ぎりぎりまで使ういちばん良い計画は、材料が1割少なく届いたとき、守れなくなる条件が何本出て、良さはどれだけ下がるのか？ | [1338_plan_material_10pct_short](articles/1338_plan_material_10pct_short) |
+| 1339 | 注文の多い場合・ふつうの場合・少ない場合のそれぞれでいちばん良い計画を立てて平均した計画は、3つの場合をまとめて考えて選んだ計画より、どれだけ悪いのか？ | [1339_plan_scenario_average_vs_joint](articles/1339_plan_scenario_average_vs_joint) |
+| 1340 | 1か月の合計の数字でいちばん良い計画を立てると、週ごとの材料の置き場の上限を超える週はどれだけ出るのか？ | [1340_plan_monthly_total_weekly_storage](articles/1340_plan_monthly_total_weekly_storage) |
+| 1341 | 2つの条件を関係なしと見て、それぞれに当てはまる割合を掛けた見込みの件数は、条件どうしが関係していると、実際の件数の何分の1になるのか？ | [1341_rows_two_conditions_independent](articles/1341_rows_two_conditions_independent) |
+| 1342 | 値が偏っている列で、「行数÷異なる値の数」で1つの値の件数を見込むと、よく出る値と珍しい値でそれぞれ何倍外れるのか？ | [1342_rows_skewed_value_per_distinct](articles/1342_rows_skewed_value_per_distinct) |
+| 1343 | 2つの表をつないだ件数を、つなぐ列の異なる値の数から見込むと、つなぐ列の値が両方の表で同じ値に偏っているとき、どれだけ少なく見込むのか？ | [1343_rows_join_distinct_skew](articles/1343_rows_join_distinct_skew) |
+| 1344 | 統計を「行の1割が変わったとき」に取り直すと、取り直す直前の見込みの件数はどれだけずれているのか？ | [1344_rows_stale_stats_10pct](articles/1344_rows_stale_stats_10pct) |
+| 1345 | 統計のあとに入った新しい日付を範囲で絞ると、見込みの件数は実際の何分の1か？ | [1345_rows_new_dates_after_stats](articles/1345_rows_new_dates_after_stats) |
+| 1346 | 区切りの数を増やすと、範囲の見込みのずれはどれだけ縮むのか？ | [1346_rows_buckets_range_error](articles/1346_rows_buckets_range_error) |
+| 1347 | 空欄の多い列に「等しい」の条件を付けたとき、空欄を行数に入れたまま見込むと、件数はどれだけ多く出るのか？ | [1347_rows_blank_column_equal](articles/1347_rows_blank_column_equal) |
+| 1348 | 表をつなぐ順番を見込みの件数で決めると、見込みが外れたとき、途中にできる行の数は、いちばん少なくなる順番の何倍になるのか？ | [1348_rows_join_order_misestimate](articles/1348_rows_join_order_misestimate) |
+| 1349 | 最初に来た条件の値の見込みで決めた手順を、ほかの値の問い合わせにも使い回すと、件数の多い値では、その値に合った手順より読む行がどれだけ増えるのか？ | [1349_rows_reused_plan_heavy_value](articles/1349_rows_reused_plan_heavy_value) |
+| 1350 | 「文字の途中に〜を含む」のように見込みの手がかりがない条件に、決め打ちの割合を当てると、実際の件数は何倍外れるのか？ | [1350_rows_contains_fixed_guess](articles/1350_rows_contains_fixed_guess) |
+| 1351 | 条件に当てはまる行が表の後ろの方に集まっていると、最初の10件を見つけるまでに読む行の見込みはどれだけ少なく出るのか？ | [1351_rows_first10_matches_at_end](articles/1351_rows_first10_matches_at_end) |
 
 </details>
 
@@ -2109,16 +2145,16 @@
 
 | 場面 | 本数 |
 |---|---|
-| 小売・店舗 | 230 |
-| EC・会員・Web | 115 |
-| マーケティング・広告 | 34 |
+| 小売・店舗 | 231 |
+| EC・会員・Web | 122 |
+| マーケティング・広告 | 35 |
 | 需要予測・在庫 | 31 |
 | 業務の集計・報告 | 143 |
 | 作業時間・処理件数 | 6 |
 | 保険 | 72 |
-| 公的統計・地域・人口 | 435 |
+| 公的統計・地域・人口 | 437 |
 
-<details><summary><b>小売・店舗</b>（230本）</summary>
+<details><summary><b>小売・店舗</b>（231本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2352,10 +2388,11 @@
 | 1198 | 届かなかったアドレスを分母に残すか除くかで、開封率はどう変わるのか？ | [1198_mail_bounce_denominator_open_rate](articles/1198_mail_bounce_denominator_open_rate) |
 | 1270 | 分けた仕事の大きさがばらつくと、全体の時間はいちばん遅い1つでどれだけ延びるのか？ | [1270_parallel_part_size_slowest](articles/1270_parallel_part_size_slowest) |
 | 1312 | 値の種類が台数の数倍しかない項目（店の番号など）で振り分けると、いちばん多い1台は平均の何倍になるのか？ | [1312_shard_few_key_values](articles/1312_shard_few_key_values) |
+| 1349 | 最初に来た条件の値の見込みで決めた手順を、ほかの値の問い合わせにも使い回すと、件数の多い値では、その値に合った手順より読む行がどれだけ増えるのか？ | [1349_rows_reused_plan_heavy_value](articles/1349_rows_reused_plan_heavy_value) |
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（115本）</summary>
+<details><summary><b>EC・会員・Web</b>（122本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2474,10 +2511,17 @@
 | 1298 | 箱の大きさを2種類から4種類に増やすと、箱の中のすきま（詰め物の量）はどれだけ減るのか？ | [1298_box_sizes_two_vs_four](articles/1298_box_sizes_two_vs_four) |
 | 1299 | 荷物の体積の合計は箱の容量に収まっていても、縦・横・高さで並べると入らない組み合わせはどれだけあるのか？ | [1299_packing_volume_fits_3d_not](articles/1299_packing_volume_fits_3d_not) |
 | 1302 | 切りしろを入れずに計算すると、1本の棒から取れる部品の数の見込みはどれだけ多く出るのか？ | [1302_packing_cut_kerf_ignored](articles/1302_packing_cut_kerf_ignored) |
+| 1330 | 平均の注文の数で立てた作る量の計画は、注文が振れると、見込んだ使い残しと足りない個数からどれだけ外れるのか？ | [1330_optplan_mean_demand_swing](articles/1330_optplan_mean_demand_swing) |
+| 1333 | 注文がいちばん多く振れた月に備えて立てた計画は、ふだんの月の使い残しを、平均の注文で立てた計画よりどれだけ増やしているのか？ | [1333_optplan_peak_month_leftover](articles/1333_optplan_peak_month_leftover) |
+| 1336 | 先月の数字でいちばん良かった計画を今月もそのまま使うと、選び直した計画より足りない量と使い残しはどれだけ増えるのか？ | [1336_plan_last_month_reuse](articles/1336_plan_last_month_reuse) |
+| 1339 | 注文の多い場合・ふつうの場合・少ない場合のそれぞれでいちばん良い計画を立てて平均した計画は、3つの場合をまとめて考えて選んだ計画より、どれだけ悪いのか？ | [1339_plan_scenario_average_vs_joint](articles/1339_plan_scenario_average_vs_joint) |
+| 1344 | 統計を「行の1割が変わったとき」に取り直すと、取り直す直前の見込みの件数はどれだけずれているのか？ | [1344_rows_stale_stats_10pct](articles/1344_rows_stale_stats_10pct) |
+| 1345 | 統計のあとに入った新しい日付を範囲で絞ると、見込みの件数は実際の何分の1か？ | [1345_rows_new_dates_after_stats](articles/1345_rows_new_dates_after_stats) |
+| 1352 | 相手のない行も残すつなぎ方で、相手の表の条件の見込みをそのまま掛けると、件数はどれだけ少なく出るのか？ | [1352_rows_outer_join_multiply](articles/1352_rows_outer_join_multiply) |
 
 </details>
 
-<details><summary><b>マーケティング・広告</b>（34本）</summary>
+<details><summary><b>マーケティング・広告</b>（35本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2515,6 +2559,7 @@
 | 1203 | 登録して間もない人ほどよく開くとき、開封率の下がり方は読者の入れかわりでどれだけ説明できるのか？ | [1203_mail_new_readers_open_decline](articles/1203_mail_new_readers_open_decline) |
 | 1204 | 迷惑メールに振り分けられた分は、開封率の数字のどこに表れるのか？ | [1204_mail_spam_folder_open_rate](articles/1204_mail_spam_folder_open_rate) |
 | 1243 | 付ける件数を付け手に均等に配るか、早い人に多く配るかで、全体のまちがいはどう変わるのか？ | [1243_label_assign_equal_vs_fast](articles/1243_label_assign_equal_vs_fast) |
+| 1318 | 割り当てのあとに参加する人どうしで講座を交換してよいことにすると、第1希望に入れた人はどれだけ増え、割り当ての決まりによる違いはどれだけ縮まるのか？ | [1318_assign_swap_after_allocation](articles/1318_assign_swap_after_allocation) |
 
 </details>
 
@@ -2798,7 +2843,7 @@
 
 </details>
 
-<details><summary><b>公的統計・地域・人口</b>（435本）</summary>
+<details><summary><b>公的統計・地域・人口</b>（437本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -3237,6 +3282,8 @@
 | 541 | 郵便番号から都道府県・市区町村を引くと、古い番号や事業所の個別番号のせいで何件が引けないのか？ | [541_postal_code_lookup_gaps](articles/541_postal_code_lookup_gaps) |
 | 946 | 面積で割るか人口で割るかで、密度の地図はどう変わるのか？ | [946_map_density_area_vs_population](articles/946_map_density_area_vs_population) |
 | 1030 | 「平均の所要時間」で計画すると、何回に1回遅れるのか？ | [1030_travel_plan_mean_late_share](articles/1030_travel_plan_mean_late_share) |
+| 1344 | 統計を「行の1割が変わったとき」に取り直すと、取り直す直前の見込みの件数はどれだけずれているのか？ | [1344_rows_stale_stats_10pct](articles/1344_rows_stale_stats_10pct) |
+| 1345 | 統計のあとに入った新しい日付を範囲で絞ると、見込みの件数は実際の何分の1か？ | [1345_rows_new_dates_after_stats](articles/1345_rows_new_dates_after_stats) |
 
 </details>
 
