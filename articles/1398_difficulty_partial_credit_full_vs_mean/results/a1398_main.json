@@ -1,0 +1,114 @@
+{
+ "setting": {
+  "items": 20,
+  "people": 500,
+  "reps": 1000,
+  "grid_reps": 100,
+  "seed": 1398,
+  "max_points_base": "2・3・4・5点が5問ずつ",
+  "b_sd": 0.8,
+  "spread_uniform": [
+   0.1,
+   1.5
+  ]
+ },
+ "base": {
+  "true_full_vs_mean": {
+   "swap_pairs": 0.227,
+   "rank_corr": 0.7082,
+   "max_rank_shift": 9.354,
+   "mean_rank_shift": 3.3981,
+   "top5_overlap": 2.603,
+   "same_hardest": 0.176
+  },
+  "obs500_full_vs_mean": {
+   "swap_pairs": 0.2252,
+   "rank_corr": 0.7098,
+   "max_rank_shift": 9.294,
+   "mean_rank_shift": 3.3915,
+   "top5_overlap": 2.61,
+   "same_hardest": 0.179
+  },
+  "true_full_vs_one_plus": {
+   "swap_pairs": 0.453,
+   "rank_corr": 0.1108,
+   "max_rank_shift": 15.798,
+   "mean_rank_shift": 6.3519,
+   "top5_overlap": 1.422,
+   "same_hardest": 0.077
+  },
+  "obs500_full_vs_true_full": {
+   "swap_pairs": 0.022,
+   "rank_corr": 0.9908,
+   "max_rank_shift": 1.848,
+   "mean_rank_shift": 0.4168,
+   "top5_overlap": 4.742,
+   "same_hardest": 0.854
+  },
+  "obs500_mean_vs_true_mean": {
+   "swap_pairs": 0.0221,
+   "rank_corr": 0.9913,
+   "max_rank_shift": 1.805,
+   "mean_rank_shift": 0.3953,
+   "top5_overlap": 4.764,
+   "same_hardest": 0.925
+  },
+  "true_swap_pairs_p5_p95": [
+   0.1421,
+   0.3263
+  ],
+  "true_swap_pairs_min_max": [
+   0.0789,
+   0.4526
+  ],
+  "share_tests_same_hardest_true": 0.176,
+  "share_tests_top5_all_same_true": 0.006,
+  "top5_overlap_dist_true": {
+   "0": 0.009,
+   "1": 0.095,
+   "2": 0.338,
+   "3": 0.406,
+   "4": 0.146,
+   "5": 0.006
+  }
+ },
+ "example_test": {
+  "swap_pairs": 0.1474,
+  "obs_swap_pairs": 0.1684,
+  "obs_max_rank_shift": 8
+ },
+ "grid_summary": {
+  "true_swap_pairs_nonzero_cells_min_max": [
+   0.039,
+   0.3465
+  ],
+  "obs_swap_pairs_nonzero_cells_min_max": [
+   0.034,
+   0.3418
+  ],
+  "true_swap_pairs_zero_cells_max": 0.0,
+  "obs_swap_pairs_zero_cells_by_people": {
+   "50": 0.0,
+   "500": 0.0,
+   "2000": 0.0
+  },
+  "true_swap_by_scale_mixed": {
+   "0.0": 0.0,
+   "0.5": 0.1284,
+   "1.0": 0.213,
+   "2.0": 0.3355
+  },
+  "true_swap_by_kset_scale1": {
+   "すべて1点": 0.0,
+   "すべて2点": 0.0788,
+   "2〜5点": 0.213,
+   "すべて5点": 0.2666
+  },
+  "obs_swap_scale1_mixed_by_people": {
+   "50": 0.2158,
+   "500": 0.2125,
+   "2000": 0.2229
+  },
+  "cells": 48
+ }
+}
