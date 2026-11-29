@@ -1,0 +1,137 @@
+{
+ "setting": {
+  "single_items": 160,
+  "items_with_variants": 8,
+  "variants": 4,
+  "boost_set": 3.0,
+  "baskets": 30000,
+  "reps": 120,
+  "min_together": 10,
+  "top": 20,
+  "pairs_per_kind": 8
+ },
+ "basket_mean_items": 3.11,
+ "top20_split": {
+  "どの色でも結びつく": 4.1,
+  "1つの色だけ結びつく": 2.17,
+  "色違いのない商品どうし": 3.35,
+  "本当の組ではない": 7.44
+ },
+ "top20_split_slots": {
+  "どの色でも結びつく": 7.04,
+  "1つの色だけ結びつく": 2.17,
+  "色違いのない商品どうし": 3.35,
+  "本当の組ではない": 7.44
+ },
+ "top20_merged": {
+  "どの色でも結びつく": 5.37,
+  "1つの色だけ結びつく": 0.28,
+  "色違いのない商品どうし": 3.77,
+  "本当の組ではない": 10.57
+ },
+ "split_top20_unique_names": 17.06,
+ "merged_top20_also_in_split": 12.85,
+ "merged_only": {
+  "どの色でも結びつく": 1.45,
+  "1つの色だけ結びつく": 0.07,
+  "色違いのない商品どうし": 0.42,
+  "本当の組ではない": 5.21
+ },
+ "split_only": {
+  "どの色でも結びつく": 0.18,
+  "1つの色だけ結びつく": 1.95,
+  "色違いのない商品どうし": 0.0,
+  "本当の組ではない": 2.08
+ },
+ "one_color": {
+  "boost_split_median": 2.689,
+  "boost_merged_median": 1.355,
+  "share_median": 0.224,
+  "ratio_median": 0.219,
+  "ratio_minus_share_median": -0.027,
+  "ratio_median_by_share": {
+   "0-0.1": {
+    "n": 186,
+    "ratio": 0.031
+   },
+   "0.1-0.2": {
+    "n": 237,
+    "ratio": 0.123
+   },
+   "0.2-0.4": {
+    "n": 344,
+    "ratio": 0.249
+   },
+   "0.4-0.7": {
+    "n": 181,
+    "ratio": 0.489
+   },
+   "0.7-1.01": {
+    "n": 12,
+    "ratio": 0.691
+   }
+  }
+ },
+ "any_color": {
+  "split_below_min_share": 0.692,
+  "merged_below_min_share": 0.243,
+  "co_split_max_median": 11.0,
+  "co_merged_median": 23.0
+ },
+ "grid": {
+  "merged_P_minus_split_P_range": [
+   -2.0,
+   3.0
+  ],
+  "split_V_minus_merged_V_range": [
+   0.0,
+   3.17
+  ],
+  "in_both_range": [
+   9.0,
+   16.5
+  ],
+  "one_color_ratio_by_variants": {
+   "2": 0.528,
+   "4": 0.235,
+   "8": 0.111
+  },
+  "merged_P_by_variants": {
+   "2": 4.37,
+   "4": 4.57,
+   "8": 4.52
+  },
+  "split_P_by_variants": {
+   "2": 3.98,
+   "4": 3.63,
+   "8": 3.15
+  },
+  "merged_V_by_variants": {
+   "2": 1.59,
+   "4": 0.61,
+   "8": 0.15
+  },
+  "split_V_by_variants": {
+   "2": 2.72,
+   "4": 1.87,
+   "8": 1.09
+  },
+  "cells_merged_P_ge_split_P": 22,
+  "cells_split_V_ge_merged_V": 27
+ },
+ "one_run": {
+  "split_kinds": {
+   "P": 6,
+   "V": 4,
+   "S": 2,
+   "F": 3
+  },
+  "merged_kinds": {
+   "P": 6,
+   "V": 0,
+   "S": 4,
+   "F": 10
+  },
+  "merged_top20_also_in_split": 10
+ }
+}

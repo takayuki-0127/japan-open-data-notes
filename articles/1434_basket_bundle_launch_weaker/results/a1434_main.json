@@ -1,0 +1,185 @@
+{
+ "setting": {
+  "baskets_per_week": 2000,
+  "weeks": 52,
+  "launch_week": 27,
+  "p_both": 0.03,
+  "p_only_A": 0.05,
+  "p_only_B": 0.04,
+  "m_both_to_bundle": 0.5,
+  "r_single_to_bundle": 0.05,
+  "reps": 200
+ },
+ "formula": {
+  "true_boost": 5.3571,
+  "loose_after_boost": 4.5283,
+  "open_after_boost": 5.8032,
+  "true_given_AB": 0.375,
+  "loose_after_given_AB": 0.24,
+  "open_after_given_AB": 0.4207
+ },
+ "reps200_mean": {
+  "pre_loose_boost": 5.3538,
+  "pre_loose_given_AB": 0.3744,
+  "pre_loose_given_BA": 0.428,
+  "pre_loose_together": 1556.3,
+  "post_loose_boost": 4.5331,
+  "post_loose_given_AB": 0.2407,
+  "post_loose_given_BA": 0.2832,
+  "post_loose_together": 782.065,
+  "post_open_boost": 5.8039,
+  "post_open_given_AB": 0.4216,
+  "post_open_given_BA": 0.4758,
+  "post_open_together": 1797.39,
+  "post_bundle": 1015.325,
+  "boost_ratio_loose": 0.8469,
+  "given_ratio_loose": 0.6433,
+  "boost_ratio_open": 1.0844
+ },
+ "reps200_p10_p90": {
+  "pre_loose_boost": [
+   5.2405,
+   5.4669
+  ],
+  "post_loose_boost": [
+   4.3608,
+   4.6917
+  ],
+  "post_open_boost": [
+   5.681,
+   5.9118
+  ],
+  "pre_loose_given_AB": [
+   0.365,
+   0.385
+  ],
+  "post_loose_given_AB": [
+   0.2322,
+   0.25
+  ],
+  "post_open_given_AB": [
+   0.4121,
+   0.4305
+  ],
+  "boost_ratio_loose": [
+   0.8119,
+   0.8809
+  ],
+  "given_ratio_loose": [
+   0.6167,
+   0.6736
+  ],
+  "boost_ratio_open": [
+   1.0509,
+   1.1185
+  ]
+ },
+ "no_bundle_world": {
+  "boost_ratio_2.5_97.5": [
+   0.9551,
+   1.0573
+  ],
+  "given_ratio_2.5_97.5": [
+   0.957,
+   1.0559
+  ]
+ },
+ "share_reps_drop_beyond_chance": {
+  "boost": 1.0,
+  "given_AB": 1.0
+ },
+ "share_reps_open_above_pre": 1.0,
+ "one_run": {
+  "pre": {
+   "loose": {
+    "baskets": 52000,
+    "nA": 4086,
+    "nB": 3575,
+    "together": 1508,
+    "boost": 5.3682,
+    "given_AB": 0.3691,
+    "given_BA": 0.4218
+   },
+   "open": {
+    "baskets": 52000,
+    "nA": 4086,
+    "nB": 3575,
+    "together": 1508,
+    "boost": 5.3682,
+    "given_AB": 0.3691,
+    "given_BA": 0.4218
+   },
+   "bundle": 0
+  },
+  "post": {
+   "loose": {
+    "baskets": 52000,
+    "nA": 3302,
+    "nB": 2828,
+    "together": 822,
+    "boost": 4.5774,
+    "given_AB": 0.2489,
+    "given_BA": 0.2907
+   },
+   "open": {
+    "baskets": 52000,
+    "nA": 4335,
+    "nB": 3861,
+    "together": 1855,
+    "boost": 5.7631,
+    "given_AB": 0.4279,
+    "given_BA": 0.4804
+   },
+   "bundle": 1033
+  }
+ },
+ "other_pairs_boost_range": [
+  1.6503,
+  6.3615
+ ],
+ "other_pairs_above_pre_AB": 3,
+ "rank_mean": {
+  "pre_rank_loose": 3.4,
+  "pre_rank_open": 3.4,
+  "post_rank_loose": 5.65,
+  "post_rank_open": 2.3
+ },
+ "rank_range": {
+  "pre_rank_loose": [
+   2,
+   5
+  ],
+  "pre_rank_open": [
+   2,
+   5
+  ],
+  "post_rank_loose": [
+   5,
+   6
+  ],
+  "post_rank_open": [
+   1,
+   4
+  ]
+ },
+ "grid36": {
+  "boost_ratio_loose_range": [
+   0.3234,
+   1.1288
+  ],
+  "given_ratio_loose_range": [
+   0.2496,
+   0.9378
+  ],
+  "boost_ratio_open_range": [
+   0.987,
+   1.3929
+  ],
+  "boost_ratio_open_range_r0": [
+   0.987,
+   1.0157
+  ],
+  "share_given_drop_bigger_than_boost_drop": 1.0
+ },
+ "run_sec": "README に記載"
+}

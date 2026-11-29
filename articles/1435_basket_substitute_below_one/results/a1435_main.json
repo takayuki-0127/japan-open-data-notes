@@ -1,0 +1,230 @@
+{
+ "setting": {
+  "items": 200,
+  "baskets": 10000,
+  "reps": 50,
+  "exclusive_prob_e": 0.9,
+  "mean_extra_draws": 3.0,
+  "substitute_pairs": 10
+ },
+ "substitute_pairs": [
+  {
+   "pair": "緑茶（2L）・麦茶（2L）",
+   "A_baskets": 2783.0,
+   "B_baskets": 941.12,
+   "together": 29.96,
+   "expected_if_unlinked": 261.8746,
+   "boost_mean": 0.1144,
+   "boost_p10": 0.0905,
+   "boost_p90": 0.1425,
+   "told_apart_rate": 1.0
+  },
+  {
+   "pair": "牛乳・豆乳",
+   "A_baskets": 1551.12,
+   "B_baskets": 421.38,
+   "together": 6.92,
+   "expected_if_unlinked": 65.3466,
+   "boost_mean": 0.1054,
+   "boost_p10": 0.0567,
+   "boost_p90": 0.1552,
+   "told_apart_rate": 1.0
+  },
+  {
+   "pair": "食パン・ロールパン",
+   "A_baskets": 796.32,
+   "B_baskets": 320.6,
+   "together": 2.48,
+   "expected_if_unlinked": 25.5367,
+   "boost_mean": 0.0971,
+   "boost_p10": 0.0379,
+   "boost_p90": 0.1625,
+   "told_apart_rate": 1.0
+  },
+  {
+   "pair": "バター・マーガリン",
+   "A_baskets": 547.76,
+   "B_baskets": 217.98,
+   "together": 1.24,
+   "expected_if_unlinked": 11.9389,
+   "boost_mean": 0.1036,
+   "boost_p10": 0.0,
+   "boost_p90": 0.2399,
+   "told_apart_rate": 1.0
+  },
+  {
+   "pair": "赤みそ・白みそ",
+   "A_baskets": 264.58,
+   "B_baskets": 167.02,
+   "together": 0.44,
+   "expected_if_unlinked": 4.4191,
+   "boost_mean": 0.0992,
+   "boost_p10": 0.0,
+   "boost_p90": 0.2426,
+   "told_apart_rate": 0.7
+  },
+  {
+   "pair": "冷凍うどん・冷凍そば",
+   "A_baskets": 187.86,
+   "B_baskets": 113.62,
+   "together": 0.22,
+   "expected_if_unlinked": 2.1345,
+   "boost_mean": 0.1097,
+   "boost_p10": 0.0,
+   "boost_p90": 0.4882,
+   "told_apart_rate": 0.0
+  },
+  {
+   "pair": "ウスターソース・中濃ソース",
+   "A_baskets": 135.4,
+   "B_baskets": 73.64,
+   "together": 0.1,
+   "expected_if_unlinked": 0.9956,
+   "boost_mean": 0.1081,
+   "boost_p10": 0.0,
+   "boost_p90": 0.0779,
+   "told_apart_rate": 0.0
+  },
+  {
+   "pair": "品080・品150",
+   "A_baskets": 84.0,
+   "B_baskets": 45.1,
+   "together": 0.04,
+   "expected_if_unlinked": 0.3788,
+   "boost_mean": 0.1063,
+   "boost_p10": 0.0,
+   "boost_p90": 0.0,
+   "told_apart_rate": 0.0
+  },
+  {
+   "pair": "品100・品110",
+   "A_baskets": 65.04,
+   "B_baskets": 61.1,
+   "together": 0.08,
+   "expected_if_unlinked": 0.3975,
+   "boost_mean": 0.1974,
+   "boost_p10": 0.0,
+   "boost_p90": 0.0,
+   "told_apart_rate": 0.0
+  },
+  {
+   "pair": "品120・品190",
+   "A_baskets": 55.94,
+   "B_baskets": 35.8,
+   "together": 0.02,
+   "expected_if_unlinked": 0.1993,
+   "boost_mean": 0.0684,
+   "boost_p10": 0.0,
+   "boost_p90": 0.0,
+   "told_apart_rate": 0.0
+  }
+ ],
+ "told_apart_rate_mean_over_10": 0.47,
+ "unlinked_by_bin": [
+  {
+   "bin": "0.3〜1件",
+   "pairs": 7708.28,
+   "share_boost_lt1": 0.5997,
+   "share_boost_0": 0.5997,
+   "median_boost": 0.0,
+   "p2_5_boost": 0.0,
+   "p97_5_boost": 4.4203
+  },
+  {
+   "bin": "1〜3件",
+   "pairs": 4024.34,
+   "share_boost_lt1": 0.6131,
+   "share_boost_0": 0.2222,
+   "median_boost": 0.8399,
+   "p2_5_boost": 0.0,
+   "p97_5_boost": 2.7368
+  },
+  {
+   "bin": "3〜10件",
+   "pairs": 2012.52,
+   "share_boost_lt1": 0.5911,
+   "share_boost_0": 0.0156,
+   "median_boost": 0.913,
+   "p2_5_boost": 0.2182,
+   "p97_5_boost": 1.8728
+  },
+  {
+   "bin": "10〜30件",
+   "pairs": 746.98,
+   "share_boost_lt1": 0.6178,
+   "share_boost_0": 0.0,
+   "median_boost": 0.9371,
+   "p2_5_boost": 0.5135,
+   "p97_5_boost": 1.412
+  },
+  {
+   "bin": "30〜100件",
+   "pairs": 250.22,
+   "share_boost_lt1": 0.686,
+   "share_boost_0": 0.0,
+   "median_boost": 0.9451,
+   "p2_5_boost": 0.7054,
+   "p97_5_boost": 1.1903
+  },
+  {
+   "bin": "100件以上",
+   "pairs": 66.12,
+   "share_boost_lt1": 0.8259,
+   "share_boost_0": 0.0,
+   "median_boost": 0.9486,
+   "p2_5_boost": 0.83,
+   "p97_5_boost": 1.0662
+  }
+ ],
+ "reps50_mean": {
+  "subs_in_bottom20_exp5": 3.98,
+  "pairs_exp5": 1999.36,
+  "subs_exp5": 4.1,
+  "pairs_boost0_all": 9754.2,
+  "subs_boost0": 5.48,
+  "unlinked_boost_lt1_share": 0.6055,
+  "unlinked_boost_median": 0.7804,
+  "pairs_boost_lt0_5_exp1": 1469.48,
+  "subs_boost_lt0_5_exp1": 6.4
+ },
+ "share_subs_among_boost_lt0_5_exp1": 0.0044,
+ "unlinked_median_boost_exp5_grid_by_draws": {
+  "1.0": [
+   0.7444,
+   0.7636
+  ],
+  "3.0": [
+   0.9323,
+   0.9478
+  ],
+  "7.0": [
+   0.9782,
+   0.9863
+  ]
+ },
+ "grid27": {
+  "told_apart_rate_range": [
+   0.08,
+   0.99
+  ],
+  "subs_in_bottom20_range": [
+   0.1,
+   7.5
+  ],
+  "told_apart_by_baskets": {
+   "2000": 0.2633,
+   "10000": 0.4067,
+   "50000": 0.6233
+  },
+  "told_apart_by_e": {
+   "0.5": 0.36,
+   "0.8": 0.4456,
+   "0.95": 0.4878
+  },
+  "told_apart_by_draws": {
+   "1.0": 0.2311,
+   "3.0": 0.4389,
+   "7.0": 0.6233
+  }
+ }
+}

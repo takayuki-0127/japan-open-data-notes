@@ -1,0 +1,266 @@
+{
+ "setting": {
+  "items": 150,
+  "baskets": 10000,
+  "reps": 50,
+  "g_basket_size_by_household": 0.2,
+  "gamma_units_by_household": 1.0,
+  "multi_unit_items": 12,
+  "true_pairs": 12,
+  "link_prob": 0.2
+ },
+ "reps50_mean": {
+  "together_baskets_true": 3.0,
+  "together_baskets_share_both_multi": 0.0,
+  "together_baskets_share_any_multi": 0.381,
+  "together_units_true": 3.92,
+  "together_units_share_both_multi": 0.316,
+  "together_units_share_any_multi": 0.82,
+  "boost_baskets_min5_true": 8.74,
+  "boost_baskets_min5_share_both_multi": 0.1,
+  "boost_baskets_min5_share_any_multi": 0.344,
+  "boost_units_min5_true": 8.54,
+  "boost_units_min5_share_both_multi": 0.104,
+  "boost_units_min5_share_any_multi": 0.391,
+  "boost_top20_overlap": 16.6,
+  "together_top20_overlap": 11.22,
+  "mean_units_per_basket": 5.1649,
+  "mean_items_per_basket": 3.8868
+ },
+ "reps50_min_max": {
+  "together_baskets_true": [
+   3.0,
+   3.0
+  ],
+  "together_units_true": [
+   3.0,
+   4.0
+  ],
+  "boost_baskets_min5_true": [
+   8.0,
+   9.0
+  ],
+  "boost_units_min5_true": [
+   8.0,
+   9.0
+  ],
+  "boost_top20_overlap": [
+   15.0,
+   19.0
+  ],
+  "together_top20_overlap": [
+   10.0,
+   12.0
+  ]
+ },
+ "unlinked_by_kind": [
+  {
+   "kind": "どちらも1個ずつの品",
+   "pairs": 1628.48,
+   "median_boost_baskets": 1.0372,
+   "median_boost_units": 1.041,
+   "median_units_over_baskets": 0.9971,
+   "share_boost_units_gt_baskets": 0.4858
+  },
+  {
+   "kind": "片方が何個も買われる品",
+   "pairs": 698.2,
+   "median_boost_baskets": 1.0241,
+   "median_boost_units": 1.0687,
+   "median_units_over_baskets": 1.0431,
+   "share_boost_units_gt_baskets": 0.6113
+  },
+  {
+   "kind": "両方が何個も買われる品",
+   "pairs": 46.42,
+   "median_boost_baskets": 0.9953,
+   "median_boost_units": 1.1281,
+   "median_units_over_baskets": 1.1407,
+   "share_boost_units_gt_baskets": 0.7392
+  }
+ ],
+ "true_pairs": [
+  {
+   "pair": "牛乳・シリアル",
+   "kind": "どちらも1個ずつの品",
+   "together_baskets": 1421.12,
+   "together_units": 1579.22,
+   "boost_baskets": 1.444,
+   "boost_units": 1.4475,
+   "rank_together_baskets": 1.94,
+   "rank_together_units": 6.9,
+   "rank_boost_baskets_min5": 402.4,
+   "rank_boost_units_min5": 451.66
+  },
+  {
+   "pair": "食パン・ジャム",
+   "kind": "どちらも1個ずつの品",
+   "together_baskets": 401.02,
+   "together_units": 444.28,
+   "boost_baskets": 2.7554,
+   "boost_units": 2.7564,
+   "rank_together_baskets": 14.62,
+   "rank_together_units": 39.66,
+   "rank_boost_baskets_min5": 48.36,
+   "rank_boost_units_min5": 57.96
+  },
+  {
+   "pair": "納豆・ねぎ",
+   "kind": "片方が何個も買われる品",
+   "together_baskets": 538.3,
+   "together_units": 1804.28,
+   "boost_baskets": 2.3359,
+   "boost_units": 2.3807,
+   "rank_together_baskets": 9.04,
+   "rank_together_units": 4.18,
+   "rank_boost_baskets_min5": 83.26,
+   "rank_boost_units_min5": 93.28
+  },
+  {
+   "pair": "カップ麺・おにぎり",
+   "kind": "片方が何個も買われる品",
+   "together_baskets": 180.46,
+   "together_units": 400.32,
+   "boost_baskets": 3.8609,
+   "boost_units": 3.9224,
+   "rank_together_baskets": 43.4,
+   "rank_together_units": 44.46,
+   "rank_boost_baskets_min5": 18.58,
+   "rank_boost_units_min5": 20.52
+  },
+  {
+   "pair": "ヨーグルト・ゼリー",
+   "kind": "両方が何個も買われる品",
+   "together_baskets": 247.54,
+   "together_units": 1406.88,
+   "boost_baskets": 4.7532,
+   "boost_units": 5.0418,
+   "rank_together_baskets": 28.6,
+   "rank_together_units": 8.64,
+   "rank_boost_baskets_min5": 11.64,
+   "rank_boost_units_min5": 11.68
+  },
+  {
+   "pair": "缶コーヒー・プリン",
+   "kind": "両方が何個も買われる品",
+   "together_baskets": 104.86,
+   "together_units": 853.4,
+   "boost_baskets": 8.1477,
+   "boost_units": 8.6944,
+   "rank_together_baskets": 87.18,
+   "rank_together_units": 17.56,
+   "rank_boost_baskets_min5": 6.52,
+   "rank_boost_units_min5": 6.38
+  },
+  {
+   "pair": "パスタ・パスタソース",
+   "kind": "どちらも1個ずつの品",
+   "together_baskets": 75.58,
+   "together_units": 83.48,
+   "boost_baskets": 7.3388,
+   "boost_units": 7.3362,
+   "rank_together_baskets": 133.56,
+   "rank_together_units": 252.32,
+   "rank_boost_baskets_min5": 7.34,
+   "rank_boost_units_min5": 7.56
+  },
+  {
+   "pair": "冷凍うどん・天かす",
+   "kind": "片方が何個も買われる品",
+   "together_baskets": 40.98,
+   "together_units": 135.76,
+   "boost_baskets": 11.4781,
+   "boost_units": 11.517,
+   "rank_together_baskets": 286.56,
+   "rank_together_units": 152.1,
+   "rank_boost_baskets_min5": 4.54,
+   "rank_boost_units_min5": 4.58
+  },
+  {
+   "pair": "炭酸水・レモン",
+   "kind": "片方が何個も買われる品",
+   "together_baskets": 61.02,
+   "together_units": 134.5,
+   "boost_baskets": 11.8974,
+   "boost_units": 11.9345,
+   "rank_together_baskets": 175.58,
+   "rank_together_units": 151.26,
+   "rank_boost_baskets_min5": 4.44,
+   "rank_boost_units_min5": 4.46
+  },
+  {
+   "pair": "カレールー・福神漬け",
+   "kind": "どちらも1個ずつの品",
+   "together_baskets": 36.16,
+   "together_units": 40.36,
+   "boost_baskets": 15.6342,
+   "boost_units": 15.7424,
+   "rank_together_baskets": 338.72,
+   "rank_together_units": 560.88,
+   "rank_boost_baskets_min5": 3.12,
+   "rank_boost_units_min5": 3.22
+  },
+  {
+   "pair": "品080・品120",
+   "kind": "どちらも1個ずつの品",
+   "together_baskets": 18.34,
+   "together_units": 20.62,
+   "boost_baskets": 26.4172,
+   "boost_units": 26.7559,
+   "rank_together_baskets": 730.84,
+   "rank_together_units": 1058.42,
+   "rank_boost_baskets_min5": 1.28,
+   "rank_boost_units_min5": 1.28
+  },
+  {
+   "pair": "ちくわ・品100",
+   "kind": "片方が何個も買われる品",
+   "together_baskets": 25.92,
+   "together_units": 72.52,
+   "boost_baskets": 21.0485,
+   "boost_units": 21.4095,
+   "rank_together_baskets": 493.06,
+   "rank_together_units": 307.3,
+   "rank_boost_baskets_min5": 1.78,
+   "rank_boost_units_min5": 1.86
+  }
+ ],
+ "grid27": {
+  "true_in_top20_boost_baskets_range": [
+   8.2,
+   9.0
+  ],
+  "true_in_top20_boost_units_range": [
+   8.1,
+   8.9
+  ],
+  "share_both_multi_top20_units_range": [
+   0.1,
+   0.14
+  ],
+  "share_both_multi_top20_units_range_gamma0": [
+   0.1,
+   0.115
+  ],
+  "ratio_range_gamma0": [
+   0.9781,
+   1.0046
+  ],
+  "ratio_range_gamma2": [
+   1.1176,
+   1.671
+  ],
+  "boost_top20_overlap_range": [
+   14.8,
+   17.5
+  ],
+  "share_both_multi_top20_together_units_range": [
+   0.12,
+   0.625
+  ],
+  "together_top20_overlap_range": [
+   6.2,
+   15.2
+  ]
+ }
+}
