@@ -1,0 +1,126 @@
+{
+ "setup": {
+  "slips": 20000,
+  "lines_per_slip": 10,
+  "reps": 20,
+  "char_error": 0.01,
+  "mean_quantity_base": 11.267,
+  "share_digit_1": 36.26,
+  "share_digit_7": 4.81,
+  "share_one_char_qty": 72.27,
+  "share_qty_1": 32.33
+ },
+ "main": [
+  {
+   "setting": "7→1 寄り（w=0.1）",
+   "w": 0.1,
+   "char_accuracy_pct": 99.008,
+   "field_accuracy_pct": 98.735,
+   "sum_shift_pct": 0.519,
+   "sum_shift_pct_min_of_20": 0.453,
+   "sum_shift_pct_max_of_20": 0.618,
+   "formula_pct": 0.511,
+   "formula_ones_place_pct": 0.131,
+   "formula_tens_place_pct": 0.38,
+   "batch100_shift_pct_p10": -0.262,
+   "batch100_shift_pct_p90": 1.259,
+   "batch100_share_above_0": 84.5,
+   "count_1_to_7_rep1": 98,
+   "count_7_to_1_rep1": 102,
+   "share_of_shift_from_1_7_pair_rep1_pct": 2.7
+  },
+  {
+   "setting": "等しい（w=0.5）",
+   "w": 0.5,
+   "char_accuracy_pct": 99.006,
+   "field_accuracy_pct": 98.734,
+   "sum_shift_pct": 0.664,
+   "sum_shift_pct_min_of_20": 0.595,
+   "sum_shift_pct_max_of_20": 0.733,
+   "formula_pct": 0.668,
+   "formula_ones_place_pct": 0.171,
+   "formula_tens_place_pct": 0.498,
+   "batch100_shift_pct_p10": -0.042,
+   "batch100_shift_pct_p90": 1.512,
+   "batch100_share_above_0": 86.0,
+   "count_1_to_7_rep1": 459,
+   "count_7_to_1_rep1": 65,
+   "share_of_shift_from_1_7_pair_rep1_pct": 56.1
+  },
+  {
+   "setting": "1→7 寄り（w=0.9）",
+   "w": 0.9,
+   "char_accuracy_pct": 99.007,
+   "field_accuracy_pct": 98.734,
+   "sum_shift_pct": 0.831,
+   "sum_shift_pct_min_of_20": 0.738,
+   "sum_shift_pct_max_of_20": 0.959,
+   "formula_pct": 0.826,
+   "formula_ones_place_pct": 0.21,
+   "formula_tens_place_pct": 0.615,
+   "batch100_shift_pct_p10": -0.226,
+   "batch100_shift_pct_p90": 1.763,
+   "batch100_share_above_0": 81.5,
+   "count_1_to_7_rep1": 799,
+   "count_7_to_1_rep1": 13,
+   "share_of_shift_from_1_7_pair_rep1_pct": 86.8
+  },
+  {
+   "setting": "でたらめな数字へ",
+   "w": "",
+   "char_accuracy_pct": 99.004,
+   "field_accuracy_pct": 98.731,
+   "sum_shift_pct": 0.57,
+   "sum_shift_pct_min_of_20": 0.462,
+   "sum_shift_pct_max_of_20": 0.622,
+   "formula_pct": 0.563,
+   "formula_ones_place_pct": 0.142,
+   "formula_tens_place_pct": 0.421,
+   "batch100_shift_pct_p10": -0.05,
+   "batch100_shift_pct_p90": 1.346,
+   "batch100_share_above_0": 86.5,
+   "count_1_to_7_rep1": 116,
+   "count_7_to_1_rep1": 10,
+   "share_of_shift_from_1_7_pair_rep1_pct": 17.3
+  }
+ ],
+ "main_max_abs_gap_to_formula_pct": 0.008,
+ "error_rate_check": [
+  {
+   "char_error_pct": 0.5,
+   "sum_shift_pct": 0.398,
+   "formula_pct": 0.413
+  },
+  {
+   "char_error_pct": 1.0,
+   "sum_shift_pct": 0.819,
+   "formula_pct": 0.826
+  },
+  {
+   "char_error_pct": 2.0,
+   "sum_shift_pct": 1.656,
+   "formula_pct": 1.651
+  }
+ ],
+ "grid_range": {
+  "小さい数が多い": {
+   "sum_shift_pct_min": 0.466,
+   "sum_shift_pct_max": 0.861,
+   "max_abs_gap_to_formula_pct": 0.017
+  },
+  "一様1〜99": {
+   "sum_shift_pct_min": -0.196,
+   "sum_shift_pct_max": -0.114,
+   "max_abs_gap_to_formula_pct": 0.005
+  },
+  "1桁だけ": {
+   "sum_shift_pct_min": -0.214,
+   "sum_shift_pct_max": -0.131,
+   "max_abs_gap_to_formula_pct": 0.009
+  }
+ },
+ "grid_char_accuracy_pct_range": [
+  98.994,
+  99.006
+ ]
+}

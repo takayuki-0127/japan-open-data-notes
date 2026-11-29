@@ -1,0 +1,157 @@
+{
+ "setting": {
+  "slips": 40000,
+  "lines": 8,
+  "char_error_pct": 1.0,
+  "paper_spread": 0.7,
+  "similar_shape_pct": 80
+ },
+ "base": {
+  "slips": 40000,
+  "by_money_fields_wrong": [
+   {
+    "money_fields_wrong": "1",
+    "slips": 9822,
+    "missed": 0,
+    "missed_pct": 0.0
+   },
+   {
+    "money_fields_wrong": "2",
+    "slips": 2344,
+    "missed": 39,
+    "missed_pct": 1.664
+   },
+   {
+    "money_fields_wrong": "3+",
+    "slips": 601,
+    "missed": 0,
+    "missed_pct": 0.0
+   }
+  ],
+  "slips_any_error": 22985,
+  "slips_any_error_pct": 57.462,
+  "slips_money_error": 12767,
+  "slips_money_error_pct": 31.918,
+  "slips_only_other_error": 10218,
+  "slips_only_other_error_pct_of_any": 44.455,
+  "found_of_money_error_pct": 99.695,
+  "missed_of_money_error_pct": 0.305,
+  "missed_cancel_lines": 21,
+  "missed_cancel_with_total": 18,
+  "found_of_any_error_pct": 55.375,
+  "missed_of_any_error_pct": 44.625,
+  "only_total_wrong": 1340,
+  "only_total_wrong_share_of_found_pct": 10.528,
+  "one_amount_field_only": 8482,
+  "one_amount_field_only_found_pct": 100.0,
+  "two_or_more_money_fields": 2945,
+  "missed_of_two_or_more_pct": 1.324,
+  "flagged_slips": 12728,
+  "flagged_without_error": 0,
+  "wrong_fields_money": 16468,
+  "wrong_fields_money_found_pct": 99.526,
+  "wrong_fields_other": 24754,
+  "wrong_fields_all": 41222,
+  "wrong_fields_all_found_pct": 39.76
+ },
+ "by_spread": [
+  {
+   "paper_spread": 0.0,
+   "slips_money_error_pct": 34.745,
+   "found_of_money_error_pct": 99.698,
+   "missed_of_money_error_pct": 0.302,
+   "missed_cancel_lines": 22,
+   "missed_cancel_with_total": 20,
+   "found_of_any_error_pct": 52.612,
+   "missed_of_two_or_more_pct": 1.682,
+   "only_total_wrong_share_of_found_pct": 10.941
+  },
+  {
+   "paper_spread": 0.7,
+   "slips_money_error_pct": 31.622,
+   "found_of_money_error_pct": 99.589,
+   "missed_of_money_error_pct": 0.411,
+   "missed_cancel_lines": 27,
+   "missed_cancel_with_total": 25,
+   "found_of_any_error_pct": 54.942,
+   "missed_of_two_or_more_pct": 1.804,
+   "only_total_wrong_share_of_found_pct": 10.788
+  },
+  {
+   "paper_spread": 1.4,
+   "slips_money_error_pct": 23.91,
+   "found_of_money_error_pct": 99.728,
+   "missed_of_money_error_pct": 0.272,
+   "missed_cancel_lines": 14,
+   "missed_cancel_with_total": 12,
+   "found_of_any_error_pct": 58.537,
+   "missed_of_two_or_more_pct": 0.852,
+   "only_total_wrong_share_of_found_pct": 8.817
+  }
+ ],
+ "by_lines": [
+  {
+   "lines": 4,
+   "slips_any_error_pct": 39.645,
+   "slips_money_error_pct": 19.565,
+   "found_of_money_error_pct": 99.744,
+   "missed_of_money_error_pct": 0.256,
+   "found_of_any_error_pct": 49.224,
+   "only_total_wrong_share_of_found_pct": 19.536
+  },
+  {
+   "lines": 8,
+   "slips_any_error_pct": 57.347,
+   "slips_money_error_pct": 31.587,
+   "found_of_money_error_pct": 99.628,
+   "missed_of_money_error_pct": 0.372,
+   "found_of_any_error_pct": 54.876,
+   "only_total_wrong_share_of_found_pct": 10.661
+  },
+  {
+   "lines": 16,
+   "slips_any_error_pct": 75.558,
+   "slips_money_error_pct": 47.888,
+   "found_of_money_error_pct": 99.603,
+   "missed_of_money_error_pct": 0.397,
+   "found_of_any_error_pct": 63.127,
+   "only_total_wrong_share_of_found_pct": 4.895
+  }
+ ],
+ "grid": {
+  "missed_of_money_min_pct": 0.021,
+  "missed_of_money_max_pct": 0.76,
+  "found_of_any_min_pct": 42.768,
+  "found_of_any_max_pct": 74.846,
+  "only_total_share_min_pct": 6.584,
+  "only_total_share_max_pct": 13.272,
+  "by_char_error": {
+   "0.3": {
+    "missed_of_money_min_pct": 0.021,
+    "missed_of_money_max_pct": 0.377
+   },
+   "1.0": {
+    "missed_of_money_min_pct": 0.146,
+    "missed_of_money_max_pct": 0.422
+   },
+   "3.0": {
+    "missed_of_money_min_pct": 0.344,
+    "missed_of_money_max_pct": 0.76
+   }
+  },
+  "by_similar": {
+   "50": {
+    "missed_of_money_min_pct": 0.067,
+    "missed_of_money_max_pct": 0.437
+   },
+   "80": {
+    "missed_of_money_min_pct": 0.043,
+    "missed_of_money_max_pct": 0.641
+   },
+   "95": {
+    "missed_of_money_min_pct": 0.021,
+    "missed_of_money_max_pct": 0.76
+   }
+  }
+ }
+}

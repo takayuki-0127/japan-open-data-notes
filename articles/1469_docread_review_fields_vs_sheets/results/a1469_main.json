@@ -1,0 +1,83 @@
+{
+ "setting": {
+  "slips": 20000,
+  "fields_per_slip": 20,
+  "paper_strength": 1.0,
+  "routed_share_pct": 5.0,
+  "open_sec": 40.0,
+  "field_sec": 10.0,
+  "unit_sec_for_estimates": 50.0
+ },
+ "base": {
+  "routed_fields": 20000,
+  "routed_slips": 6710,
+  "routed_slips_pct": 33.55,
+  "fields_per_routed_slip": 2.981,
+  "effort_true_hours": 130.11,
+  "estimate_fields_hours": 277.78,
+  "estimate_slips_hours": 93.19,
+  "estimate_fields_over_slips": 2.981,
+  "estimate_fields_over_true": 2.135,
+  "estimate_slips_over_true": 0.716,
+  "routed_slips_pct_if_fields_unlinked_formula": 64.151,
+  "routed_slips_with_1_field_pct": 41.595,
+  "routed_slips_with_5plus_fields_pct": 20.089,
+  "top10pct_slips_share_of_routed_fields_pct": 63.67
+ },
+ "share_5_to_10": {
+  "fields_ratio": 2.0,
+  "slips_ratio": 1.53,
+  "true_effort_ratio": 1.731
+ },
+ "by_open_time": [
+  {
+   "open_sec": 20.0,
+   "unit_sec": 30.0,
+   "effort_true_hours": 92.83,
+   "estimate_fields_hours": 166.67,
+   "estimate_slips_hours": 55.92,
+   "estimate_fields_over_true": 1.795,
+   "estimate_slips_over_true": 0.602
+  },
+  {
+   "open_sec": 40.0,
+   "unit_sec": 50.0,
+   "effort_true_hours": 130.11,
+   "estimate_fields_hours": 277.78,
+   "estimate_slips_hours": 93.19,
+   "estimate_fields_over_true": 2.135,
+   "estimate_slips_over_true": 0.716
+  },
+  {
+   "open_sec": 80.0,
+   "unit_sec": 90.0,
+   "effort_true_hours": 204.67,
+   "estimate_fields_hours": 500.0,
+   "estimate_slips_hours": 167.75,
+   "estimate_fields_over_true": 2.443,
+   "estimate_slips_over_true": 0.82
+  }
+ ],
+ "grid": {
+  "ratio_min": 1.091,
+  "ratio_max": 10.995,
+  "fields_over_true_min": 1.072,
+  "fields_over_true_max": 3.666,
+  "slips_over_true_min": 0.333,
+  "slips_over_true_max": 0.982,
+  "by_strength": {
+   "0.0": {
+    "ratio_min": 1.091,
+    "ratio_max": 4.058
+   },
+   "1.0": {
+    "ratio_min": 1.652,
+    "ratio_max": 6.397
+   },
+   "2.0": {
+    "ratio_min": 2.759,
+    "ratio_max": 10.995
+   }
+  }
+ }
+}

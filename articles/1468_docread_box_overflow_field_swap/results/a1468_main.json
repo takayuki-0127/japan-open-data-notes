@@ -1,0 +1,99 @@
+{
+ "setting": {
+  "slips": 20000,
+  "lines": 8,
+  "width_spread": 0.12,
+  "margin_chars": 0.5,
+  "char_error_pct": 0.5
+ },
+ "base": {
+  "slips": 20000,
+  "fields": 640000,
+  "chars": 2656439,
+  "char_accuracy_reading_order_pct": 99.5,
+  "char_accuracy_per_field_pct": 98.603,
+  "field_accuracy_pct": 94.361,
+  "fields_wrong_pct": 5.639,
+  "fields_wrong_from_overflow_pct": 3.666,
+  "fields_wrong_sub_only_pct": 1.973,
+  "overflow_share_of_wrong_fields_pct": 65.007,
+  "slips_with_overflow_pct": 13.62,
+  "slips_with_wrong_field_pct": 55.7,
+  "amount_fields_gained_pct": 6.109,
+  "amount_sum_overflow_only_vs_true_pct": 139.67,
+  "amount_gained_mean_ratio": 19.03,
+  "qty_fields_changed_pct": 1.23,
+  "qty_sum_overflow_only_vs_true_pct": 25.716,
+  "by_field": {
+   "品番": {
+    "wrong_pct": 4.134,
+    "wrong_from_overflow_pct": 1.201,
+    "lost_char_pct": 1.201,
+    "gained_char_pct": 0.0
+   },
+   "数量": {
+    "wrong_pct": 2.015,
+    "wrong_from_overflow_pct": 1.23,
+    "lost_char_pct": 0.136,
+    "gained_char_pct": 1.201
+   },
+   "単価": {
+    "wrong_pct": 7.96,
+    "wrong_from_overflow_pct": 6.123,
+    "lost_char_pct": 6.109,
+    "gained_char_pct": 0.136
+   },
+   "金額": {
+    "wrong_pct": 8.447,
+    "wrong_from_overflow_pct": 6.109,
+    "lost_char_pct": 0.0,
+    "gained_char_pct": 6.109
+   }
+  }
+ },
+ "no_overflow_wide_margin": {
+  "char_accuracy_reading_order_pct": 99.5,
+  "char_accuracy_per_field_pct": 99.5,
+  "field_accuracy_pct": 97.944,
+  "fields_wrong_pct": 2.056,
+  "slips_with_wrong_field_pct": 48.625
+ },
+ "grid": {
+  "char_acc_min_pct": 98.993,
+  "char_acc_max_pct": 99.804,
+  "field_wrong_min_pct": 0.829,
+  "field_wrong_max_pct": 21.471,
+  "overflow_share_min_pct": 0.214,
+  "overflow_share_max_pct": 96.365,
+  "amount_sum_min_pct": 0.183,
+  "amount_sum_max_pct": 814.835,
+  "by_margin": {
+   "0.2": {
+    "overflow_wrong_min_pct": 3.331,
+    "overflow_wrong_max_pct": 18.363
+   },
+   "0.5": {
+    "overflow_wrong_min_pct": 0.231,
+    "overflow_wrong_max_pct": 11.405
+   },
+   "0.8": {
+    "overflow_wrong_min_pct": 0.008,
+    "overflow_wrong_max_pct": 6.615
+   }
+  },
+  "by_char_error": {
+   "0.2": {
+    "char_acc_min_pct": 99.797,
+    "char_acc_max_pct": 99.804
+   },
+   "0.5": {
+    "char_acc_min_pct": 99.497,
+    "char_acc_max_pct": 99.506
+   },
+   "1.0": {
+    "char_acc_min_pct": 98.993,
+    "char_acc_max_pct": 99.013
+   }
+  }
+ }
+}
