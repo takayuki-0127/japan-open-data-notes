@@ -1,0 +1,90 @@
+{
+ "setting": {
+  "t1_min": 60.0,
+  "rate": 0.8,
+  "sigma": 0.15,
+  "records": 100,
+  "change_at": 50,
+  "cut": 0.1,
+  "reps": 10000,
+  "seed": 1587
+ },
+ "tool_change_fit": {
+  "mean": 0.7773,
+  "median": 0.7773,
+  "p5": 0.763,
+  "p95": 0.7918,
+  "reduction_mean_pct": 22.27
+ },
+ "no_change_fit": {
+  "mean": 0.8001,
+  "median": 0.8,
+  "p5": 0.7853,
+  "p95": 0.8149,
+  "reduction_mean_pct": 19.99
+ },
+ "step_flag_fit": {
+  "mean": 0.8001,
+  "median": 0.8,
+  "p5": 0.7789,
+  "p95": 0.8216,
+  "reduction_mean_pct": 19.99,
+  "cut_mean_pct": 9.9,
+  "cut_p5_pct": 3.35,
+  "cut_p95_pct": 16.27
+ },
+ "noisefree": {
+  "rate_tool_change": 0.7773,
+  "reduction_pct": 22.27,
+  "reduction_over_true": 1.1137,
+  "learn_drop_1to100_true_pct": 77.29,
+  "total_drop_1to100_true_pct": 79.56,
+  "learn_drop_1to100_fit_pct": 81.25
+ },
+ "share_rate_below_0_8": {
+  "tool_change": 99.45,
+  "no_change": 49.93
+ },
+ "share_tool_below_no_change_same_noise": 100.0,
+ "pred_point": {
+  "200": {
+   "true_min": 9.809,
+   "pred_mean_min": 9.645,
+   "pred_over_true_mean": 0.9832,
+   "pred_over_true_p5": 0.9342,
+   "pred_over_true_p95": 1.033,
+   "pred_over_true_noisefree": 0.9827
+  },
+  "400": {
+   "true_min": 7.847,
+   "pred_mean_min": 7.499,
+   "pred_over_true_mean": 0.9556,
+   "pred_over_true_p5": 0.8931,
+   "pred_over_true_p95": 1.0207,
+   "pred_over_true_noisefree": 0.9548
+  }
+ },
+ "next_order_101_200": {
+  "true_days": 3.01,
+  "pred_days_mean": 2.999,
+  "pred_minus_true_days_mean": -0.012,
+  "pred_minus_true_days_p5": -0.14,
+  "pred_minus_true_days_p95": 0.12,
+  "step_flag_pred_days_mean": 3.012
+ },
+ "new_item_100": {
+  "true_days": 5.442,
+  "est_days_mean": 4.759,
+  "est_minus_true_days_mean": -0.683,
+  "est_minus_true_days_p5": -1.083,
+  "est_minus_true_days_p95": -0.261,
+  "est_over_true_mean": 0.8745,
+  "est_over_true_noisefree": 0.8731,
+  "share_est_shorter": 99.45
+ },
+ "check_mean_slope_vs_noisefree": {
+  "mean_b": -0.36351,
+  "noisefree_b": -0.36353
+ },
+ "example_rep1_fitted_rate": 0.783
+}
