@@ -1,0 +1,267 @@
+{
+ "slots": 1000,
+ "reps": 1000,
+ "seed": 1547,
+ "main_loads": [
+  {
+   "load": 0.5,
+   "keys": 500,
+   "hit_mean": 1.495,
+   "miss_mean": 2.491,
+   "miss_over_hit": 1.666,
+   "hit_p90": 3.0,
+   "miss_p90": 5.0,
+   "hit_p99": 7.0,
+   "miss_p99": 13.0,
+   "miss_10plus_pct": 2.63,
+   "hit_10plus_pct": 0.34,
+   "hit_formula": 1.5,
+   "miss_formula": 2.5,
+   "samespot_hit_mean": 1.249,
+   "samespot_miss_mean": 1.106,
+   "samespot_miss_over_hit": 0.886
+  },
+  {
+   "load": 0.7,
+   "keys": 700,
+   "hit_mean": 2.153,
+   "miss_mean": 5.955,
+   "miss_over_hit": 2.766,
+   "hit_p90": 4.0,
+   "miss_p90": 15.0,
+   "hit_p99": 15.0,
+   "miss_p99": 39.0,
+   "miss_10plus_pct": 18.43,
+   "hit_10plus_pct": 2.75,
+   "hit_formula": 2.167,
+   "miss_formula": 6.056,
+   "samespot_hit_mean": 1.349,
+   "samespot_miss_mean": 1.196,
+   "samespot_miss_over_hit": 0.887
+  },
+  {
+   "load": 0.9,
+   "keys": 900,
+   "hit_mean": 5.144,
+   "miss_mean": 41.417,
+   "miss_over_hit": 8.051,
+   "hit_p90": 10.0,
+   "miss_p90": 114.0,
+   "hit_p99": 69.0,
+   "miss_p99": 274.0,
+   "miss_10plus_pct": 63.11,
+   "hit_10plus_pct": 10.53,
+   "hit_formula": 5.5,
+   "miss_formula": 50.5,
+   "samespot_hit_mean": 1.449,
+   "samespot_miss_mean": 1.306,
+   "samespot_miss_over_hit": 0.901
+  }
+ ],
+ "miss_share_mix": [
+  {
+   "load": 0.5,
+   "miss_share": 0.0,
+   "mean_per_query": 1.495,
+   "vs_hit_only": 1.0
+  },
+  {
+   "load": 0.5,
+   "miss_share": 0.1,
+   "mean_per_query": 1.595,
+   "vs_hit_only": 1.067
+  },
+  {
+   "load": 0.5,
+   "miss_share": 0.3,
+   "mean_per_query": 1.794,
+   "vs_hit_only": 1.2
+  },
+  {
+   "load": 0.5,
+   "miss_share": 0.5,
+   "mean_per_query": 1.993,
+   "vs_hit_only": 1.333
+  },
+  {
+   "load": 0.7,
+   "miss_share": 0.0,
+   "mean_per_query": 2.153,
+   "vs_hit_only": 1.0
+  },
+  {
+   "load": 0.7,
+   "miss_share": 0.1,
+   "mean_per_query": 2.533,
+   "vs_hit_only": 1.177
+  },
+  {
+   "load": 0.7,
+   "miss_share": 0.3,
+   "mean_per_query": 3.294,
+   "vs_hit_only": 1.53
+  },
+  {
+   "load": 0.7,
+   "miss_share": 0.5,
+   "mean_per_query": 4.054,
+   "vs_hit_only": 1.883
+  },
+  {
+   "load": 0.9,
+   "miss_share": 0.0,
+   "mean_per_query": 5.144,
+   "vs_hit_only": 1.0
+  },
+  {
+   "load": 0.9,
+   "miss_share": 0.1,
+   "mean_per_query": 8.771,
+   "vs_hit_only": 1.705
+  },
+  {
+   "load": 0.9,
+   "miss_share": 0.3,
+   "mean_per_query": 16.026,
+   "vs_hit_only": 3.115
+  },
+  {
+   "load": 0.9,
+   "miss_share": 0.5,
+   "mean_per_query": 23.28,
+   "vs_hit_only": 4.526
+  }
+ ],
+ "size_check": [
+  {
+   "slots": 1000,
+   "load": 0.5,
+   "hit_mean": 1.495,
+   "miss_mean": 2.491,
+   "miss_over_hit": 1.666
+  },
+  {
+   "slots": 1000,
+   "load": 0.7,
+   "hit_mean": 2.153,
+   "miss_mean": 5.955,
+   "miss_over_hit": 2.766
+  },
+  {
+   "slots": 1000,
+   "load": 0.9,
+   "hit_mean": 5.144,
+   "miss_mean": 41.417,
+   "miss_over_hit": 8.051
+  },
+  {
+   "slots": 10000,
+   "load": 0.5,
+   "hit_mean": 1.5,
+   "miss_mean": 2.501,
+   "miss_over_hit": 1.668
+  },
+  {
+   "slots": 10000,
+   "load": 0.7,
+   "hit_mean": 2.165,
+   "miss_mean": 6.036,
+   "miss_over_hit": 2.788
+  },
+  {
+   "slots": 10000,
+   "load": 0.9,
+   "hit_mean": 5.441,
+   "miss_mean": 49.287,
+   "miss_over_hit": 9.058
+  },
+  {
+   "slots": 100000,
+   "load": 0.5,
+   "hit_mean": 1.5,
+   "miss_mean": 2.5,
+   "miss_over_hit": 1.667
+  },
+  {
+   "slots": 100000,
+   "load": 0.7,
+   "hit_mean": 2.167,
+   "miss_mean": 6.054,
+   "miss_over_hit": 2.794
+  },
+  {
+   "slots": 100000,
+   "load": 0.9,
+   "hit_mean": 5.491,
+   "miss_mean": 50.236,
+   "miss_over_hit": 9.148
+  }
+ ],
+ "miss_probe_share_pct_1_to_29_and_30plus": {
+  "0.5": [
+   50.0,
+   19.69,
+   10.52,
+   6.31,
+   4.04,
+   2.7,
+   1.86,
+   1.31,
+   0.93,
+   0.67,
+   0.49,
+   0.36,
+   0.26,
+   0.2,
+   0.15,
+   0.12,
+   0.09,
+   0.07,
+   0.05,
+   0.04,
+   0.03,
+   0.02,
+   0.02,
+   0.01,
+   0.01,
+   0.01,
+   0.01,
+   0.01,
+   0.0,
+   0.01
+  ],
+  "0.9": [
+   10.0,
+   5.98,
+   4.49,
+   3.67,
+   3.15,
+   2.77,
+   2.48,
+   2.26,
+   2.08,
+   1.92,
+   1.79,
+   1.67,
+   1.58,
+   1.49,
+   1.41,
+   1.34,
+   1.28,
+   1.22,
+   1.17,
+   1.12,
+   1.07,
+   1.03,
+   0.99,
+   0.95,
+   0.92,
+   0.89,
+   0.86,
+   0.83,
+   0.8,
+   38.82
+  ]
+ },
+ "order_invariant_check_max_diff": 0
+}

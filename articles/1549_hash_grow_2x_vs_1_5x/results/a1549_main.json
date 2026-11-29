@@ -1,0 +1,77 @@
+{
+ "setting": {
+  "first_slots": 1000,
+  "n_keys": 10000,
+  "line_base": 0.7,
+  "lines": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "factors": [
+   2.0,
+   1.5
+  ],
+  "reps": 1000,
+  "seed": 1549
+ },
+ "base_n10000_line70": {
+  "2倍": {
+   "grows": 4,
+   "moved_keys": 10504,
+   "moved_per_key": 1.05,
+   "final_slots": 16000,
+   "unused_slots": 6000,
+   "unused_share_pct": 37.5,
+   "final_load_pct": 62.5,
+   "hit_mean": 1.833,
+   "miss_mean": 4.048,
+   "move_probes_mean": 13325.47
+  },
+  "1.5倍": {
+   "grows": 7,
+   "moved_keys": 22524,
+   "moved_per_key": 2.252,
+   "final_slots": 17083,
+   "unused_slots": 7083,
+   "unused_share_pct": 41.46,
+   "final_load_pct": 58.54,
+   "hit_mean": 1.705,
+   "miss_mean": 3.406,
+   "move_probes_mean": 32378.83
+  }
+ },
+ "sweep_line70": {
+  "2倍": {
+   "moved_per_key_mean": 1.423,
+   "moved_per_key_min": 0.938,
+   "moved_per_key_max": 1.992,
+   "unused_share_mean_pct": 49.1,
+   "unused_share_min_pct": 30.0,
+   "unused_share_max_pct": 65.0
+  },
+  "1.5倍": {
+   "moved_per_key_mean": 2.435,
+   "moved_per_key_min": 1.884,
+   "moved_per_key_max": 2.985,
+   "unused_share_mean_pct": 42.49,
+   "unused_share_min_pct": 30.0,
+   "unused_share_max_pct": 53.33
+  }
+ },
+ "sweep_line70_diff": {
+  "moved_per_key_mean_15_minus_2": 1.012,
+  "moved_per_key_mean_15_over_2": 1.711,
+  "unused_share_mean_2_minus_15_pt": 6.61
+ },
+ "n10000_line70_diff": {
+  "moved_15_over_2": 2.144,
+  "unused_15_minus_2": 1083
+ },
+ "simulation_final_slots_match_formula_all_runs": true,
+ "reversal_line70": {
+  "share_15_more_unused_pct": 43.52,
+  "share_15_more_moves_pct": 100.0,
+  "share_15_both_worse_pct": 43.52
+ }
+}

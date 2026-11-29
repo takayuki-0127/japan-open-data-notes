@@ -1,0 +1,118 @@
+{
+ "setting": {
+  "slots": 1000,
+  "loads": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "reps": 1000,
+  "a_base": 1.0,
+  "a_list": [
+   0.5,
+   0.8,
+   1.0,
+   1.2
+  ],
+  "seed": 1548
+ },
+ "top10_share_of_searches_pct": {
+  "0.5": 43.12,
+  "0.7": 41.09,
+  "0.9": 39.69
+ },
+ "base": {
+  "0.5": {
+   "first": {
+    "weighted_mean": 1.123,
+    "unweighted_mean": 1.498,
+    "top10_mean": 1.005,
+    "weighted_p5": 1.098,
+    "weighted_p95": 1.156
+   },
+   "random": {
+    "weighted_mean": 1.493,
+    "unweighted_mean": 1.498,
+    "top10_mean": 1.488,
+    "weighted_p5": 1.256,
+    "weighted_p95": 1.905
+   },
+   "last": {
+    "weighted_mean": 2.141,
+    "unweighted_mean": 1.498,
+    "top10_mean": 2.424,
+    "weighted_p5": 1.601,
+    "weighted_p95": 3.117
+   },
+   "last_over_first": 1.906,
+   "random_over_first": 1.329,
+   "last_minus_first": 1.017
+  },
+  "0.7": {
+   "first": {
+    "weighted_mean": 1.245,
+    "unweighted_mean": 2.153,
+    "top10_mean": 1.004,
+    "weighted_p5": 1.198,
+    "weighted_p95": 1.307
+   },
+   "random": {
+    "weighted_mean": 2.148,
+    "unweighted_mean": 2.153,
+    "top10_mean": 2.126,
+    "weighted_p5": 1.632,
+    "weighted_p95": 3.139
+   },
+   "last": {
+    "weighted_mean": 4.521,
+    "unweighted_mean": 2.153,
+    "top10_mean": 5.746,
+    "weighted_p5": 2.878,
+    "weighted_p95": 7.581
+   },
+   "last_over_first": 3.632,
+   "random_over_first": 1.726,
+   "last_minus_first": 3.276
+  },
+  "0.9": {
+   "first": {
+    "weighted_mean": 1.716,
+    "unweighted_mean": 5.163,
+    "top10_mean": 1.005,
+    "weighted_p5": 1.514,
+    "weighted_p95": 2.009
+   },
+   "random": {
+    "weighted_mean": 5.134,
+    "unweighted_mean": 5.163,
+    "top10_mean": 5.076,
+    "weighted_p5": 3.026,
+    "weighted_p95": 9.486
+   },
+   "last": {
+    "weighted_mean": 24.854,
+    "unweighted_mean": 5.163,
+    "top10_mean": 38.213,
+    "weighted_p5": 12.104,
+    "weighted_p95": 52.144
+   },
+   "last_over_first": 14.486,
+   "random_over_first": 2.992,
+   "last_minus_first": 23.138
+  }
+ },
+ "same_total_probes_all_orders": {
+  "m1000_neighbor": true,
+  "m10000_neighbor": true,
+  "m1000_step": false,
+  "m1000_step_total_diff_max": 349
+ },
+ "robust_last_over_first_range": {
+  "min": 1.239,
+  "max": 34.936
+ },
+ "robust_last_over_first_neighbor_range": {
+  "min": 1.333,
+  "max": 34.936
+ }
+}
