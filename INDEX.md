@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1315本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1363本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -11,9 +11,9 @@
 | 手法 | 本数 |
 |---|---|
 | 予測・時系列 | 150 |
-| 因果推論・効果検証 | 95 |
+| 因果推論・効果検証 | 97 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 346 |
+| 統計の考え方（検定・区間・回帰） | 350 |
 | 機械学習・モデル評価 | 105 |
 | 顧客分析・生存分析 | 81 |
 | SQL・データ処理 | 95 |
@@ -23,7 +23,7 @@
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 924 |
+| その他（記述・要因分解など） | 966 |
 
 <details><summary><b>予測・時系列</b>（150本）</summary>
 
@@ -182,7 +182,7 @@
 
 </details>
 
-<details><summary><b>因果推論・効果検証</b>（95本）</summary>
+<details><summary><b>因果推論・効果検証</b>（97本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -281,6 +281,8 @@
 | 1374 | 記録を丸めた単位で数えると、「更新」の回数はどれだけ減り、「タイ記録」はどれだけ出るのか？ | [1374_record_rounded_unit_ties](articles/1374_record_rounded_unit_ties) |
 | 1375 | 「3年連続で過去最高」は、伸びの流れがないときとあるときで、20年のうちどれだけ起きるのか？ | [1375_record_three_years_row](articles/1375_record_three_years_row) |
 | 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
+| 1597 | 給油の記録が1回抜けると、燃費はどれだけ良く見えるのか？ | [1597_fuel_missing_fill_record_spike](articles/1597_fuel_missing_fill_record_spike) |
+| 1629 | 展示会の区画の広さは、仕切りの板の内側と板の厚みの真ん中のどちらで測るかで、どれだけ違うのか？ | [1629_area_board_inside_vs_center](articles/1629_area_board_inside_vs_center) |
 
 </details>
 
@@ -318,7 +320,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（346本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（350本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -668,6 +670,10 @@
 | 1557 | 直近7日の平均で見込んで頼む決まりで、店の売れ方の振れが平均の4分の1と小さくても、店から卸への注文の振れは何倍になるのか？ | [1557_orderwave_store_order_swing_ratio](articles/1557_orderwave_store_order_swing_ratio) |
 | 1558 | 全部の段が直近7日の平均で見込んで頼むとき、段が3つから4つになると、メーカーが受ける注文の振れは3段の何倍か？ | [1558_orderwave_four_tiers_top_swing](articles/1558_orderwave_four_tiers_top_swing) |
 | 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
+| 1593 | 20台の燃費は、車ごとの平均と合計÷合計でどれだけ違うのか？ | [1593_fuel_car_mean_vs_pooled](articles/1593_fuel_car_mean_vs_pooled) |
+| 1617 | 本当の平均の差をハンデにすると、1対1の勝つ割合は5割にそろうのか？ | [1617_handicap_mean_gap_skewed](articles/1617_handicap_mean_gap_skewed) |
+| 1634 | 曲がった壁の床を幅の平均×奥行きで出すと何%ずれるか？ | [1634_area_curved_wall_width_points](articles/1634_area_curved_wall_width_points) |
+| 1636 | 2人が測った区画の面積の一致を、相関で見るか、差の平均と幅で見るかで、結論はどう変わるのか？ | [1636_area_two_people_corr_vs_diff](articles/1636_area_two_people_corr_vs_diff) |
 
 </details>
 
@@ -1452,7 +1458,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（924本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（966本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2380,6 +2386,48 @@
 | 1590 | やり直した1個の時間を記録から除くか入れるかで、慣れの見込みは変わるのか？ | [1590_learning_redo_exclude_vs_include](articles/1590_learning_redo_exclude_vs_include) |
 | 1591 | 下限に近づく記録も、対数の図で直線に見えるのか？ | [1591_learning_loglog_straight_not_fit](articles/1591_learning_loglog_straight_not_fit) |
 | 1592 | 大きさの違う注文の記録を注文の回で並べると、慣れはどう見えるのか？ | [1592_learning_order_sizes_cum_vs_order](articles/1592_learning_order_sizes_cum_vs_order) |
+| 1594 | 2つの部署の車を、1Lあたりの距離の平均と100kmあたりの燃料の平均で比べると、良い方は入れかわるのか？ | [1594_fuel_kmpl_vs_l100km_two_depts](articles/1594_fuel_kmpl_vs_l100km_two_depts) |
+| 1595 | 燃費が同じ2km/L良くなると、9km/Lと15km/Lの車で減る燃料はどれだけ違うのか？ | [1595_fuel_same_2km_gain_saved](articles/1595_fuel_same_2km_gain_saved) |
+| 1596 | 満タンで止まる量の誤差（1回0.6L）で、給油ごとの燃費はどれだけ上下し、何回分まとめると消えるのか？ | [1596_fuel_fill_stop_error_cancel](articles/1596_fuel_fill_stop_error_cancel) |
+| 1598 | 継ぎ足しの給油を満タンと同じに数えると、燃費はどう狂うのか？ | [1598_fuel_topup_counted_as_full](articles/1598_fuel_topup_counted_as_full) |
+| 1599 | 車の計器の燃費と給油から出した燃費はどれだけずれ、計器の甘さが車ごとに違うと20台の良い順はどれだけ入れかわるのか？ | [1599_fuel_meter_display_rank_swap](articles/1599_fuel_meter_display_rank_swap) |
+| 1600 | 街中の配送の車ほど燃費が悪く見えるのは、車のせいか、走り出しの多い使い方のせいか？ | [1600_fuel_city_starts_vs_car](articles/1600_fuel_city_starts_vs_car) |
+| 1601 | 燃料を走った距離で割るか、荷物の重さ×距離で割るかで、20台の良い順はどれだけ入れかわるのか？ | [1601_fuel_per_km_vs_per_tonkm](articles/1601_fuel_per_km_vs_per_tonkm) |
+| 1602 | 平均の速さを燃料の式に入れると、止まっては走る日の燃料はどれだけ少なく見込むのか？ | [1602_fuel_avg_speed_stop_go_under](articles/1602_fuel_avg_speed_stop_go_under) |
+| 1603 | 記録を始めた日の満タンの給油まで1年の燃料に足すと、燃費はどれだけ悪く出るのか？ | [1603_fuel_first_fill_counted](articles/1603_fuel_first_fill_counted) |
+| 1604 | 燃費の良い車を長い便に回すと、会社の燃費はどれだけ良くなるのか？ | [1604_fuel_assign_best_to_long_routes](articles/1604_fuel_assign_best_to_long_routes) |
+| 1605 | 手で押す時計の始めと止めの遅れは打ち消し合うのか？ | [1605_timing_hand_vs_machine_mix](articles/1605_timing_hand_vs_machine_mix) |
+| 1606 | 1,000mのタイムを0.1秒に切り捨てると、200人の中で同着は何組出るのか？ | [1606_timing_truncate_ties_rank](articles/1606_timing_truncate_ties_rank) |
+| 1607 | 各組の上位2人＋タイムの速い8人が進む決まりでは、本当の上位48人のうち何人が落ちるのか？ | [1607_timing_heat_top2_plus_time](articles/1607_timing_heat_top2_plus_time) |
+| 1608 | 10人ずつの組を8人と12人の組に変えて「各組の上位2人が進む」と、同じ速さの人の進みやすさはどれだけ違うのか？ | [1608_timing_heat_size_8_vs_12](articles/1608_timing_heat_size_8_vs_12) |
+| 1609 | 200人が一斉に出る5kmで、合図からのタイムで並べると、列の後ろから出た人の順位はどれだけ下がるのか？ | [1609_timing_mass_start_gun_vs_line](articles/1609_timing_mass_start_gun_vs_line) |
+| 1610 | ゴールに続けて着く人を係1人が手で書き取ると、時刻の遅れはどれだけたまるのか？ | [1610_timing_finish_clerk_backlog](articles/1610_timing_finish_clerk_backlog) |
+| 1611 | 5周の5kmで周回を数え違える人が1%（半分は4周で終え、半分は6周走る）いると、上位10人にまちがったタイムの人が入る割合は？ | [1611_timing_lap_miscount_top10](articles/1611_timing_lap_miscount_top10) |
+| 1612 | 0.5%短いコースの記録会のタイムを正しい長さの記録会と1つの表に並べると、上位20人はどれだけ入れかわるのか？ | [1612_timing_short_course_mixed_table](articles/1612_timing_short_course_mixed_table) |
+| 1613 | 合図から0.1秒より早く動いたら不正なスタートとする線は、聞いてから動いた人を何%引っかけ、合図の前に動いた人を何%見逃すのか？ | [1613_timing_false_start_line_errors](articles/1613_timing_false_start_line_errors) |
+| 1614 | 年のベストで順位を付けると、記録会に多く出た人はどれだけ上に来るのか？ | [1614_timing_season_best_more_meets](articles/1614_timing_season_best_more_meets) |
+| 1615 | 組の顔ぶれでペースが変わると、タイムで拾われる人は速い組にどれだけ偏るのか？ | [1615_timing_heat_pace_time_picks](articles/1615_timing_heat_pace_time_picks) |
+| 1616 | 「4分50秒」を「4.50分」と書いた記録が1割まざると、どれだけずれるのか？ | [1616_timing_min_sec_written_decimal](articles/1616_timing_min_sec_written_decimal) |
+| 1618 | よい10回の平均でハンデを決めると、ばらつきの大きい人の勝つ割合は何%まで下がるのか？ | [1618_handicap_best10_of20_spread](articles/1618_handicap_best10_of20_spread) |
+| 1619 | 差の8割をハンデにすると、上手な人の勝つ割合は5割からどれだけ離れるのか？ | [1619_handicap_80pct_of_gap](articles/1619_handicap_80pct_of_gap) |
+| 1620 | 10回の記録で決めたハンデで、1対1の勝つ割合は5割からどれだけ散らばるのか？ | [1620_handicap_records_10_20_40](articles/1620_handicap_records_10_20_40) |
+| 1621 | 新しく入った人に全体の平均の腕と見た仮のハンデを付けると、最初の5回はどれだけ偏るのか？ | [1621_handicap_newcomer_provisional](articles/1621_handicap_newcomer_provisional) |
+| 1622 | 前の大会でよかった5人のハンデを5点減らすと、次の大会の下がりは減らしたせいか？ | [1622_handicap_cut_winners_regression](articles/1622_handicap_cut_winners_regression) |
+| 1623 | ハンデに40点の上限を置くと、腕の差が上限を超える組で上手な人はどれだけ勝つのか？ | [1623_handicap_cap_40_big_gap](articles/1623_handicap_cap_40_big_gap) |
+| 1624 | ハンデが正しくても、3人以上で1位を決めるとばらつきの大きい人が有利なのか？ | [1624_handicap_multi_player_spread_first](articles/1624_handicap_multi_player_spread_first) |
+| 1625 | 勝ち負けの記録だけから5割になる点のハンデを逆に決めると、どれだけ外れるのか？ | [1625_handicap_from_winloss_same_spread](articles/1625_handicap_from_winloss_same_spread) |
+| 1626 | 上手な人7点・相手5点先取りのハンデで、勝つ割合は5割になるのか？ | [1626_handicap_first_to_points_target](articles/1626_handicap_first_to_points_target) |
+| 1627 | 2つの会場の記録をまぜてハンデを決めると、勝つ割合はずれるのか？ | [1627_handicap_mixed_venue_records](articles/1627_handicap_mixed_venue_records) |
+| 1628 | ハンデを5点刻みに丸め、同点はハンデの小さい人の勝ちにすると、勝つ割合は片寄るか？ | [1628_handicap_round_five_tie_rule](articles/1628_handicap_round_five_tie_rule) |
+| 1630 | 細かくでこぼこした植え込みのふちは、物差しを1mから1cmにすると、どれだけ長く測れるのか？ | [1630_area_rough_edge_ruler_length](articles/1630_area_rough_edge_ruler_length) |
+| 1631 | 図にマス目を重ねて数える面積は、マスの細かさと数え方でどれだけずれるのか？ | [1631_area_grid_count_rule](articles/1631_area_grid_count_rule) |
+| 1632 | 1/100の図の読みの誤差0.3mmとコピーの縮みは、面積にどう効くのか？ | [1632_area_drawing_read_vs_shrink](articles/1632_area_drawing_read_vs_shrink) |
+| 1633 | 思い込みの歩幅で測ると、面積の偏りはどれだけ残るのか？ | [1633_area_pacing_step_bias](articles/1633_area_pacing_step_bias) |
+| 1635 | 円弧の壁の床を、ふちの上に角を置いた多角形で測ると、なぜいつも小さく出るのか？ | [1635_area_polygon_corners_under](articles/1635_area_polygon_corners_under) |
+| 1637 | 四隅が直角でない区画を縦×横で出すと、面積はどれだけずれ、対角線で何度まで見抜けるのか？ | [1637_area_corner_skew_diagonals](articles/1637_area_corner_skew_diagonals) |
+| 1638 | 傾いた床を平らな図面で測ると、広さはどれだけ小さく出るのか？ | [1638_area_tilted_floor_plan_smaller](articles/1638_area_tilted_floor_plan_smaller) |
+| 1639 | 同じ200㎡でも、細長いほど周りの長さはどれだけ長くなるのか？ | [1639_area_same_200_perimeter_shape](articles/1639_area_same_200_perimeter_shape) |
+| 1640 | 斜め上から撮った写真の上で測ると、手前と奥でどれだけずれるのか？ | [1640_area_oblique_photo_near_far](articles/1640_area_oblique_photo_near_far) |
 
 </details>
 
