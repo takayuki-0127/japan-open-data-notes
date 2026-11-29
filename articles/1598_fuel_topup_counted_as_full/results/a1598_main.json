@@ -1,0 +1,123 @@
+{
+ "reps": 300,
+ "topup_p": 0.1,
+ "topup_L": [
+  10.0,
+  20.0
+ ],
+ "fills_per_year_mean": {
+  "街中": 44.7,
+  "郊外": 107.9
+ },
+ "topups_per_year_mean": {
+  "街中": 4.46,
+  "郊外": 10.9
+ },
+ "base": {
+  "topup_interval_ratio_mean": 2.2141,
+  "topup_interval_ratio_p5": 0.9945,
+  "topup_interval_ratio_p95": 3.208,
+  "after_interval_ratio_mean": 0.4432,
+  "after_interval_ratio_p5": 0.285,
+  "after_interval_ratio_p95": 0.6009,
+  "normal_interval_ratio_sd_pct": 2.5308,
+  "merged_ratio_mean": 1.0003,
+  "merged_ratio_sd_pct": 1.7184,
+  "merged_single_sd_pct": 2.5308,
+  "topup_share_of_fills_pct": 10.0478,
+  "year_mean_of_fills_bias_pct": {
+   "街中": 7.1306,
+   "郊外": 7.1858
+  },
+  "year_median_of_fills_bias_pct": {
+   "街中": 0.0187,
+   "郊外": 0.0023
+  },
+  "year_total_bias_pct": {
+   "街中": 0.0602,
+   "郊外": 0.0259
+  },
+  "year_total_sd_pct": {
+   "街中": 0.2894,
+   "郊外": 0.1272
+  },
+  "year_total_lastfull_bias_pct": {
+   "街中": -0.003,
+   "郊外": -0.0019
+  },
+  "year_total_lastfull_sd_pct": {
+   "街中": 0.0595,
+   "郊外": 0.0252
+  },
+  "last_is_topup_share_pct": 4.9333,
+  "year_total_bias_when_last_topup_pct": {
+   "街中": 1.2933,
+   "郊外": 0.5566
+  },
+  "year_total_bias_when_last_full_pct": {
+   "街中": -0.0028,
+   "郊外": -0.0022
+  }
+ },
+ "control_no_topup": {
+  "normal_interval_ratio_sd_pct": 2.5268,
+  "year_mean_of_fills_bias_pct": {
+   "街中": 0.0266,
+   "郊外": 0.0301
+  },
+  "year_total_bias_pct": {
+   "街中": -0.0052,
+   "郊外": -0.0018
+  },
+  "year_total_sd_pct": {
+   "街中": 0.0616,
+   "郊外": 0.0254
+  }
+ },
+ "example_car": {
+  "car": "A",
+  "fills": 37,
+  "topups": 3,
+  "topup_km_per_L": [
+   36.1,
+   23.94,
+   24.0
+  ],
+  "after_km_per_L": [
+   5.2,
+   6.44,
+   6.03
+  ],
+  "normal_median_km_per_L": 12.1
+ },
+ "grid_summary": {
+  "mean_bias_city_range": [
+   0.5762,
+   46.7699
+  ],
+  "mean_bias_suburb_range": [
+   0.5533,
+   46.6083
+  ],
+  "total_bias_city_range": [
+   0.0108,
+   0.1254
+  ],
+  "total_bias_suburb_range": [
+   0.0048,
+   0.0647
+  ],
+  "topup_ratio_range": [
+   1.3003,
+   4.5063
+  ],
+  "after_ratio_range": [
+   0.22,
+   0.7413
+  ],
+  "merged_sd_range": [
+   1.3687,
+   2.0594
+  ]
+ }
+}

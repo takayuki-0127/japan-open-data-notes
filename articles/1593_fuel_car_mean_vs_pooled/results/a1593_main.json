@@ -1,0 +1,108 @@
+{
+ "setup": {
+  "cars": 20,
+  "city_cars": 12,
+  "suburb_cars": 8,
+  "days": 250,
+  "reps": 1000,
+  "warm_l": 0.05,
+  "true_kmpl_city": [
+   9.0,
+   9.5455,
+   10.0909,
+   10.6364,
+   11.1818,
+   11.7273,
+   12.2727,
+   12.8182,
+   13.3636,
+   13.9091,
+   14.4545,
+   15.0
+  ],
+  "true_kmpl_suburb": [
+   9.0,
+   9.8571,
+   10.7143,
+   11.5714,
+   12.4286,
+   13.2857,
+   14.1429,
+   15.0
+  ],
+  "seed": 1593
+ },
+ "base": {
+  "20台": {
+   "mean_kmpl": 10.9886,
+   "pooled_kmpl": 11.0251,
+   "diff_median": -0.0365,
+   "diff_p10": -0.0429,
+   "diff_p90": -0.03,
+   "diff_pct_of_pooled_median": -0.3315,
+   "max_abs_formula_gap": 6.446e-15,
+   "fuel_est_by_mean_ratio_median": 1.0033,
+   "fuel_est_by_pooled_ratio_median": 1.0,
+   "median_car_kmpl": 10.8445,
+   "share_mean_above_pooled_pct": 0.0
+  },
+  "街中の配送12台": {
+   "mean_kmpl": 10.4057,
+   "pooled_kmpl": 10.205,
+   "diff_median": 0.2011,
+   "diff_p10": 0.1949,
+   "diff_p90": 0.2076,
+   "diff_pct_of_pooled_median": 1.9703,
+   "max_abs_formula_gap": 5.773e-15,
+   "fuel_est_by_mean_ratio_median": 0.9809,
+   "fuel_est_by_pooled_ratio_median": 1.0002,
+   "median_car_kmpl": 10.4354,
+   "share_mean_above_pooled_pct": 100.0
+  },
+  "郊外の便8台": {
+   "mean_kmpl": 11.8629,
+   "pooled_kmpl": 11.5441,
+   "diff_median": 0.319,
+   "diff_p10": 0.3109,
+   "diff_p90": 0.3272,
+   "diff_pct_of_pooled_median": 2.7633,
+   "max_abs_formula_gap": 5.107e-15,
+   "fuel_est_by_mean_ratio_median": 0.9732,
+   "fuel_est_by_pooled_ratio_median": 1.0001,
+   "median_car_kmpl": 11.8661,
+   "share_mean_above_pooled_pct": 100.0
+  }
+ },
+ "fills_per_car_median_range": [
+  35.0,
+  132.0
+ ],
+ "fills_city_median_range": [
+  35.0,
+  54.0
+ ],
+ "fills_suburb_median_range": [
+  80.0,
+  132.0
+ ],
+ "rec_minus_true_year_kmpl_abs_p99": 0.0189,
+ "fuel_share_suburb_pct_median": 61.1075,
+ "km_share_suburb_pct_median": 63.9949,
+ "sensitivity_diff_range": [
+  -0.5743,
+  0.9813
+ ],
+ "sensitivity_diff_pct_range": [
+  -5.305,
+  8.6698
+ ],
+ "sensitivity_city_diff_range": [
+  0.0277,
+  0.3056
+ ],
+ "sensitivity_suburb_diff_range": [
+  0.0669,
+  0.3298
+ ],
+ "sensitivity_max_abs_formula_gap": 8.16e-15
+}

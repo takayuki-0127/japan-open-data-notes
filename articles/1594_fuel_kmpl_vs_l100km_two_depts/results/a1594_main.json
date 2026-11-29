@@ -1,0 +1,140 @@
+{
+ "setup": {
+  "cars": 20,
+  "days": 250,
+  "reps": 1000,
+  "warm_l": 0.05,
+  "true_kmpl_suburb": [
+   9.0,
+   9.8571,
+   10.7143,
+   11.5714,
+   12.4286,
+   13.2857,
+   14.1429,
+   15.0
+  ],
+  "seed": 1594
+ },
+ "example": {
+  "dept1": {
+   "dept": "部署1",
+   "cars": "M・N・Q・S・T",
+   "true_kmpl_running_mean": 12.0857,
+   "kmpl_mean": 11.9453,
+   "l100_mean": 8.7017,
+   "pooled_kmpl": 11.4905,
+   "pooled_l100": 8.7028,
+   "km_per_car_median": 39790.0
+  },
+  "dept2": {
+   "dept": "部署2",
+   "cars": "O・P・R",
+   "true_kmpl_running_mean": 11.8571,
+   "kmpl_mean": 11.7257,
+   "l100_mean": 8.5945,
+   "pooled_kmpl": 11.6345,
+   "pooled_l100": 8.5951,
+   "km_per_car_median": 39796.8333
+  },
+  "kmpl_mean_says_dept1_better_pct": 100.0,
+  "l100_mean_says_dept1_better_pct": 0.0,
+  "pooled_says_dept1_better_pct": 0.0,
+  "kmpl_mean_diff_median": 0.2196,
+  "pooled_l100_diff_pct_median": 1.2607,
+  "l100_mean_diff_pct_median": 1.2467
+ },
+ "suburb_splits_with_kmpl_reversal_true_values": 3,
+ "cases": {
+  "郊外の便8台（基本）": {
+   "note": "同じ距離ずつ（1台1日120〜200km）",
+   "cars": 8,
+   "splits": 127,
+   "kmpl_mean_disagree_pct": 3.6394,
+   "l100_mean_disagree_pct": 0.4677,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 12,
+   "splits_l100_disagree_any": 2,
+   "splits_kmpl_disagree_majority": 3,
+   "splits_l100_disagree_majority": 0,
+   "l100_mean_gap_pct_max": 0.555,
+   "l100_mean_gap_pct_median": 0.052,
+   "kmpl_mean_gap_pct_median": 3.0035
+  },
+  "街中の配送12台": {
+   "note": "同じ距離ずつ（1台1日40〜80km）",
+   "cars": 12,
+   "splits": 2047,
+   "kmpl_mean_disagree_pct": 3.9817,
+   "l100_mean_disagree_pct": 0.3757,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 186,
+   "splits_l100_disagree_any": 98,
+   "splits_kmpl_disagree_majority": 69,
+   "splits_l100_disagree_majority": 0,
+   "l100_mean_gap_pct_max": 0.6796,
+   "l100_mean_gap_pct_median": 0.054,
+   "kmpl_mean_gap_pct_median": 2.1378
+  },
+  "20台を10台ずつ": {
+   "note": "距離がそろわない（街中と郊外がまざる、2,000通り）",
+   "cars": 20,
+   "splits": 2000,
+   "kmpl_mean_disagree_pct": 10.7546,
+   "l100_mean_disagree_pct": 13.5327,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 290,
+   "splits_l100_disagree_any": 335,
+   "splits_kmpl_disagree_majority": 211,
+   "splits_l100_disagree_majority": 271,
+   "l100_mean_gap_pct_max": 9.4176,
+   "l100_mean_gap_pct_median": 2.8945,
+   "kmpl_mean_gap_pct_median": 1.1052
+  },
+  "郊外の便8台・暖まる分0L": {
+   "note": "暖まるまでの燃料を0Lにした",
+   "cars": 8,
+   "splits": 127,
+   "kmpl_mean_disagree_pct": 5.3268,
+   "l100_mean_disagree_pct": 0.4685,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 12,
+   "splits_l100_disagree_any": 2,
+   "splits_kmpl_disagree_majority": 5,
+   "splits_l100_disagree_majority": 0,
+   "l100_mean_gap_pct_max": 0.5654,
+   "l100_mean_gap_pct_median": 0.0529,
+   "kmpl_mean_gap_pct_median": 3.0707
+  },
+  "郊外の便8台・燃費7〜17km/L": {
+   "note": "郊外の便の本当の燃費を7〜17km/Lの等間隔にした",
+   "cars": 8,
+   "splits": 127,
+   "kmpl_mean_disagree_pct": 8.2079,
+   "l100_mean_disagree_pct": 0.3787,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 16,
+   "splits_l100_disagree_any": 3,
+   "splits_kmpl_disagree_majority": 10,
+   "splits_l100_disagree_majority": 0,
+   "l100_mean_gap_pct_max": 0.9299,
+   "l100_mean_gap_pct_median": 0.0962,
+   "kmpl_mean_gap_pct_median": 9.4047
+  },
+  "郊外の便8台・燃費11〜13km/L": {
+   "note": "郊外の便の本当の燃費を11〜13km/Lの等間隔にした",
+   "cars": 8,
+   "splits": 127,
+   "kmpl_mean_disagree_pct": 2.663,
+   "l100_mean_disagree_pct": 0.285,
+   "l100_wmean_disagree_pct": 0.0,
+   "splits_kmpl_disagree_any": 8,
+   "splits_l100_disagree_any": 3,
+   "splits_kmpl_disagree_majority": 0,
+   "splits_l100_disagree_majority": 0,
+   "l100_mean_gap_pct_max": 0.169,
+   "l100_mean_gap_pct_median": 0.0163,
+   "kmpl_mean_gap_pct_median": 0.311
+  }
+ }
+}

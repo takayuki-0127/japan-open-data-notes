@@ -1,0 +1,116 @@
+{
+ "setup": {
+  "cars": 20,
+  "days": 250,
+  "reps": 1000,
+  "warm_l": 0.05,
+  "seed": 1595
+ },
+ "formula": {
+  "per_10000km_9_to_11_l": 202.0202,
+  "per_10000km_15_to_17_l": 78.4314,
+  "ratio_9_over_15": 2.5758,
+  "pct_9_to_11": 18.1818,
+  "pct_15_to_17": 11.7647,
+  "pct_x1.1": 9.0909,
+  "kmpl_gain_needed_for_10pct_cut_pct": 11.1111
+ },
+ "base_plus2": {
+  "A": {
+   "true_kmpl_running": 9.0,
+   "year_km_median": 14996.8963,
+   "year_fuel_before_l_median": 1853.8624,
+   "saved_l_median": 302.9676,
+   "saved_pct_median": 16.344,
+   "saved_per_10000km_l_median": 202.0202,
+   "rec_kmpl_before_median": 8.0902,
+   "rec_kmpl_after_median": 9.6703,
+   "rec_kmpl_gain_median": 1.5799
+  },
+  "L": {
+   "true_kmpl_running": 15.0,
+   "year_km_median": 14991.4002,
+   "year_fuel_before_l_median": 1186.9368,
+   "saved_l_median": 117.5796,
+   "saved_pct_median": 9.9062,
+   "saved_per_10000km_l_median": 78.4314,
+   "rec_kmpl_before_median": 12.6307,
+   "rec_kmpl_after_median": 14.0198,
+   "rec_kmpl_gain_median": 1.3883
+  },
+  "M": {
+   "true_kmpl_running": 9.0,
+   "year_km_median": 39991.9747,
+   "year_fuel_before_l_median": 4481.3021,
+   "saved_l_median": 807.9187,
+   "saved_pct_median": 18.0298,
+   "saved_per_10000km_l_median": 202.0202,
+   "rec_kmpl_before_median": 8.9248,
+   "rec_kmpl_after_median": 10.8877,
+   "rec_kmpl_gain_median": 1.9631
+  },
+  "T": {
+   "true_kmpl_running": 15.0,
+   "year_km_median": 39974.2369,
+   "year_fuel_before_l_median": 2702.3575,
+   "saved_l_median": 313.5234,
+   "saved_pct_median": 11.6014,
+   "saved_per_10000km_l_median": 78.4314,
+   "rec_kmpl_before_median": 14.7917,
+   "rec_kmpl_after_median": 16.7325,
+   "rec_kmpl_gain_median": 1.9412
+  }
+ },
+ "base_x1.1": {
+  "A": {
+   "saved_pct_median": 8.172,
+   "rec_kmpl_gain_pct_median": 8.8968,
+   "fuel_cut_from_rec_gain_pct_median": 8.1699
+  },
+  "L": {
+   "saved_pct_median": 7.6548,
+   "rec_kmpl_gain_pct_median": 8.2879,
+   "fuel_cut_from_rec_gain_pct_median": 7.6536
+  },
+  "M": {
+   "saved_pct_median": 9.0149,
+   "rec_kmpl_gain_pct_median": 9.9076,
+   "fuel_cut_from_rec_gain_pct_median": 9.0145
+  },
+  "T": {
+   "saved_pct_median": 8.9647,
+   "rec_kmpl_gain_pct_median": 9.848,
+   "fuel_cut_from_rec_gain_pct_median": 8.9651
+  }
+ },
+ "base_plus2_ratio_city_A_over_L": 2.5767,
+ "base_plus2_ratio_suburb_M_over_T": 2.5769,
+ "x1.1_saved_pct_city_range_warm005": [
+  7.6548,
+  8.172
+ ],
+ "x1.1_saved_pct_suburb_range_warm005": [
+  8.9647,
+  9.0149
+ ],
+ "x1.1_saved_pct_all_range_all_warm": [
+  6.6106,
+  9.0909
+ ],
+ "x1.1_fuel_cut_from_rec_gain_pct_range": [
+  6.6141,
+  9.0938
+ ],
+ "plus2_ratio_city_range_all_warm": [
+  2.5767,
+  2.5767
+ ],
+ "plus2_ratio_suburb_range_all_warm": [
+  2.5769,
+  2.5769
+ ],
+ "ratio_range_all_changes_all_warm": [
+  1.6673,
+  2.6678
+ ]
+}

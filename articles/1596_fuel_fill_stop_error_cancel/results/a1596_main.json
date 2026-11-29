@@ -1,0 +1,74 @@
+{
+ "reps": 300,
+ "cars": 20,
+ "fills_per_year_mean": {
+  "街中": 38.8,
+  "郊外": 96.6
+ },
+ "fills_per_year_range": {
+  "街中": {
+   "min": 33,
+   "max": 50
+  },
+  "郊外": {
+   "min": 80,
+   "max": 116
+  }
+ },
+ "true_eff_set_range": [
+  10.3,
+  14.9
+ ],
+ "per_fill": {
+  "sd_pct": 2.525,
+  "sd_pct_by_group": {
+   "街中": 2.525,
+   "郊外": 2.524
+  },
+  "p5_pct": -4.058,
+  "p95_pct": 4.229,
+  "max_abs_pct": 12.547,
+  "share_over_5pct": 4.761,
+  "sd_fill_only_pct": 2.522,
+  "sd_round_only_pct": 0.1048,
+  "lag1_corr_fill_only": -0.5009,
+  "mean_fill_L": 33.7
+ },
+ "formula_sd_fill_pct_note": "0.6×√2÷平均の給油の量",
+ "formula_sd_fill_pct": 2.518,
+ "first_k_sd_below_1pct": 3,
+ "first_k_sd_below_0_5pct": 6,
+ "k6_sd_pct": 0.421,
+ "k6_independent_sd_pct": 1.026,
+ "k30_sd_pct": 0.084,
+ "k30_independent_sd_pct": 0.461,
+ "year_err_sd_pct_by_group": {
+  "街中": 0.0649,
+  "郊外": 0.0271
+ },
+ "example_car": {
+  "car": "H",
+  "true_eff_set": 13.3,
+  "per_fill_min": 10.73,
+  "per_fill_max": 12.35,
+  "block6_min": 11.37,
+  "block6_max": 11.54,
+  "true_interval_min": 11.08,
+  "true_interval_max": 11.84,
+  "fills": 38
+ },
+ "grid_summary": {
+  "sd_k1_range": [
+   1.262,
+   7.808
+  ],
+  "sd_k6_range": [
+   0.21,
+   1.285
+  ],
+  "ratio_k1_over_k6_range": [
+   6.007,
+   6.083
+  ]
+ }
+}
