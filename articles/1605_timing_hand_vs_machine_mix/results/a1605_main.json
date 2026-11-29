@@ -1,0 +1,111 @@
+{
+ "setting": {
+  "n": 200,
+  "heats": 20,
+  "per_heat": 10,
+  "hand_heats": 10,
+  "true_1000m_mean_s": 240.0,
+  "true_1000m_sd_s": 25.0,
+  "range_s": [
+   190.0,
+   330.0
+  ],
+  "form_sd_pct": 1.5,
+  "start_delay_mean_sd_s": [
+   0.2,
+   0.05
+  ],
+  "stop_delay_mean_sd_s": [
+   0.05,
+   0.06
+  ],
+  "hand_unit_s": 0.01,
+  "n_pairs": 19900,
+  "machine_unit_s": 0.001,
+  "n_rep": 1000,
+  "n_rob_each": 300
+ },
+ "formula": {
+  "offset_mean_s": -0.15,
+  "offset_sd_s": 0.0781,
+  "offset_neg_pct": 97.26
+ },
+ "first_meet": {
+  "off_mean": -0.1358,
+  "off_sd": 0.0795,
+  "off_neg_pct": 95.0,
+  "hand_up_mean": 0.16,
+  "mach_down_mean": 0.17,
+  "hand_up1_pct": 17.0,
+  "hand_up_max": 2,
+  "hand_down1_pct": 3.0,
+  "rev_hand_ahead": 16,
+  "rev_mach_ahead": 0,
+  "rev_same": 3,
+  "top10_hand_ok": 5,
+  "top10_hand_mix": 5,
+  "top10_changed": 0
+ },
+ "base_repeat": {
+  "off_mean": -0.1496,
+  "off_sd": 0.0779,
+  "off_neg_pct": 97.28,
+  "hand_up_mean": 0.1807,
+  "mach_down_mean": 0.1757,
+  "hand_up1_pct": 18.946,
+  "hand_up_max": 2.374,
+  "hand_down1_pct": 4.136,
+  "rev_hand_ahead": 17.606,
+  "rev_mach_ahead": 0.095,
+  "rev_same": 4.891,
+  "top10_hand_ok": 5.027,
+  "top10_hand_mix": 5.068,
+  "top10_changed": 0.05,
+  "hand_up_mean_p5_p95": [
+   0.11,
+   0.26
+  ],
+  "rev_hand_ahead_share_pct": 99.46,
+  "top10_hand_more_pct": 4.2,
+  "top10_changed_any_pct": 5.0
+ },
+ "corrected_repeat": {
+  "correction_s": 0.15,
+  "off_mean": -0.1496,
+  "off_sd": 0.0779,
+  "off_neg_pct": 97.28,
+  "hand_up_mean": 0.0054,
+  "mach_down_mean": 0.0003,
+  "hand_up1_pct": 7.924,
+  "hand_up_max": 1.682,
+  "hand_down1_pct": 7.386,
+  "rev_hand_ahead": 3.591,
+  "rev_mach_ahead": 3.554,
+  "rev_same": 4.891,
+  "top10_hand_ok": 5.027,
+  "top10_hand_mix": 5.024,
+  "top10_changed": 0.028,
+  "hand_up_mean_p5_p95": [
+   -0.04,
+   0.05
+  ],
+  "rev_hand_ahead_share_pct": 50.26,
+  "top10_hand_more_pct": 0.9,
+  "top10_changed_any_pct": 2.8
+ },
+ "robust_range": {
+  "sd25_hand_up_mean_min_max": [
+   0.0041,
+   0.3574
+  ],
+  "sd8_hand_up_mean_min_max": [
+   0.0129,
+   0.9852
+  ],
+  "share_min_max": [
+   49.15,
+   100.0
+  ],
+  "offset_formula_absdiff_max_s": 0.0011
+ }
+}
