@@ -1,0 +1,132 @@
+{
+ "setting": {
+  "items": 20,
+  "added": 5,
+  "n_people": 500,
+  "item_specific_sd": 1.0,
+  "similarity": 0.8,
+  "reps": 200,
+  "consistency_formula": "k/(k-1)*(1-問題ごとの分散の合計/合計の点の分散)",
+  "retest": "同じ人が、同じ作り方の別の回（問題も個別の知識も新しく作る）を受けたときの合計の点との相関"
+ },
+ "base": {
+  "only20": {
+   "consistency": 0.7909,
+   "retest": 0.7944,
+   "score_ability_corr": 0.881,
+   "gap": -0.0035,
+   "gap_min": -0.0433,
+   "gap_max": 0.0645,
+   "pct_gap_pos": 42.0
+  },
+  "plus5_duplicate": {
+   "consistency": 0.8358,
+   "retest": 0.7841,
+   "score_ability_corr": 0.875,
+   "gap": 0.0517,
+   "gap_min": -0.0003,
+   "gap_max": 0.1109,
+   "pct_gap_pos": 99.5
+  },
+  "plus5_new": {
+   "consistency": 0.8267,
+   "retest": 0.83,
+   "score_ability_corr": 0.9006,
+   "gap": -0.0033,
+   "gap_min": -0.0556,
+   "gap_max": 0.0692,
+   "pct_gap_pos": 46.5
+  }
+ },
+ "base_rise": {
+  "dup_consistency_rise": 0.0449,
+  "dup_retest_rise": -0.0103,
+  "new_consistency_rise": 0.0358,
+  "new_retest_rise": 0.0356
+ },
+ "rep1_consistency": {
+  "all25": 0.8148,
+  "first20": 0.7667
+ },
+ "rep1_item_corr": {
+  "mean_all_pairs": 0.1555,
+  "duplicate_pairs": [
+   0.8501,
+   0.8692,
+   0.7926,
+   0.8585,
+   0.823
+  ],
+  "max_non_duplicate": 0.3943
+ },
+ "by_added_10": {
+  "dup": {
+   "dup_consistency": 0.8646,
+   "dup_retest": 0.7895,
+   "dup_gap": 0.0751
+  },
+  "new": {
+   "new_consistency": 0.8511,
+   "new_retest": 0.8541,
+   "new_gap": -0.003
+  }
+ },
+ "grid_summary": {
+  "combos": 27,
+  "dup_gap": [
+   0.012,
+   0.0986
+  ],
+  "consistency_rise": [
+   0.0088,
+   0.0843
+  ],
+  "retest_rise": [
+   -0.029,
+   0.0147
+  ],
+  "only20_gap": [
+   -0.0111,
+   0.0033
+  ],
+  "combos_gap_pos": 27
+ },
+ "by_n": [
+  {
+   "n_people": 50,
+   "dup_consistency": 0.8311,
+   "dup_retest": 0.786,
+   "dup_gap": 0.0452,
+   "gap_min": -0.0645,
+   "gap_max": 0.1441,
+   "pct_gap_pos": 81.6667
+  },
+  {
+   "n_people": 100,
+   "dup_consistency": 0.8336,
+   "dup_retest": 0.7837,
+   "dup_gap": 0.0499,
+   "gap_min": -0.0251,
+   "gap_max": 0.1813,
+   "pct_gap_pos": 90.0
+  },
+  {
+   "n_people": 500,
+   "dup_consistency": 0.8324,
+   "dup_retest": 0.7822,
+   "dup_gap": 0.0502,
+   "gap_min": 0.0087,
+   "gap_max": 0.1031,
+   "pct_gap_pos": 100.0
+  },
+  {
+   "n_people": 2000,
+   "dup_consistency": 0.8377,
+   "dup_retest": 0.785,
+   "dup_gap": 0.0527,
+   "gap_min": 0.0195,
+   "gap_max": 0.0853,
+   "pct_gap_pos": 100.0
+  }
+ ]
+}

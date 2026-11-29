@@ -1,0 +1,346 @@
+{
+ "setting": {
+  "items": 40,
+  "options": 4,
+  "n_people": 300,
+  "pull_strength": 1.2,
+  "key_error_pct": 4,
+  "pull_item_pct": 8,
+  "reps": 200,
+  "rule": "誤りの選択肢のどれかで（上位3分の1の選んだ割合−下位3分の1）が0.15以上なら、その選択肢を上位3分の1の7割以上が選んでいれば登録まちがい、そうでなければ引き寄せる誤り。どれも0.15未満なら難しい"
+ },
+ "base": {
+  "items": 8000,
+  "items_below_25": 514,
+  "by_type": {
+   "hard": {
+    "items": 7047,
+    "items_below_25": 166,
+    "pct_of_type_below_25": 2.36,
+    "pct_of_below_25_items": 32.3,
+    "mean_p_below": 0.2131,
+    "median_d_key_below": 0.14,
+    "d_key_5_95_below": [
+     0.0025,
+     0.32
+    ],
+    "median_d_best_wrong_below": 0.01,
+    "median_hi_share_best_wrong_below": 0.19,
+    "rule_correct_pct": 99.4
+   },
+   "pull": {
+    "items": 623,
+    "items_below_25": 61,
+    "pct_of_type_below_25": 9.79,
+    "pct_of_below_25_items": 11.87,
+    "mean_p_below": 0.203,
+    "median_d_key_below": 0.01,
+    "d_key_5_95_below": [
+     -0.09,
+     0.23
+    ],
+    "median_d_best_wrong_below": 0.35,
+    "median_hi_share_best_wrong_below": 0.47,
+    "rule_correct_pct": 98.36
+   },
+   "key_error": {
+    "items": 330,
+    "items_below_25": 287,
+    "pct_of_type_below_25": 86.97,
+    "pct_of_below_25_items": 55.84,
+    "mean_p_below": 0.102,
+    "median_d_key_below": -0.11,
+    "d_key_5_95_below": [
+     -0.27,
+     -0.02
+    ],
+    "median_d_best_wrong_below": 0.44,
+    "median_hi_share_best_wrong_below": 0.9,
+    "rule_correct_pct": 77.35
+   }
+  },
+  "rule_correct_pct_all": 86.96,
+  "confusion": {
+   "rows_true": [
+    "hard",
+    "pull",
+    "key_error"
+   ],
+   "cols_rule": [
+    "hard",
+    "pull",
+    "key_error"
+   ],
+   "counts": [
+    [
+     165,
+     1,
+     0
+    ],
+    [
+     1,
+     60,
+     0
+    ],
+    [
+     21,
+     44,
+     222
+    ]
+   ]
+  },
+  "p_10_90_below": {
+   "hard": [
+    0.1717,
+    0.2433
+   ],
+   "pull": [
+    0.16,
+    0.2367
+   ],
+   "key_error": [
+    0.0233,
+    0.1947
+   ]
+  },
+  "confusion_sign_rule": {
+   "note": "点の高い人ほど選ぶ誤りの選択肢があるとき、登録の正答の見分ける力が負なら登録まちがいとする決まり",
+   "counts": [
+    [
+     165,
+     0,
+     1
+    ],
+    [
+     1,
+     32,
+     28
+    ],
+    [
+     21,
+     4,
+     262
+    ]
+   ],
+   "correct_pct": {
+    "hard": 99.4,
+    "pull": 52.46,
+    "key_error": 91.29
+   }
+  }
+ },
+ "thresholds": {
+  "correct_pct_all": [
+   80.35,
+   91.63
+  ]
+ },
+ "grid_summary": {
+  "combos": 36,
+  "correct_pct_all": [
+   69.82,
+   92.65
+  ],
+  "correct_pct_hard": [
+   72.16,
+   100.0
+  ],
+  "correct_pct_pull": [
+   41.94,
+   100.0
+  ],
+  "correct_pct_key_error": [
+   60.78,
+   86.21
+  ],
+  "pct_below_hard": [
+   15.53,
+   51.31
+  ],
+  "pct_below_pull": [
+   5.5,
+   23.85
+  ],
+  "pct_below_key_error": [
+   28.27,
+   76.09
+  ],
+  "by_n": {
+   "50": {
+    "correct_pct_all": [
+     69.82,
+     78.19
+    ],
+    "mean_correct_pct_all": 74.48
+   },
+   "100": {
+    "correct_pct_all": [
+     73.08,
+     84.93
+    ],
+    "mean_correct_pct_all": 79.78
+   },
+   "300": {
+    "correct_pct_all": [
+     81.9,
+     91.2
+    ],
+    "mean_correct_pct_all": 85.79
+   },
+   "1000": {
+    "correct_pct_all": [
+     79.54,
+     92.65
+    ],
+    "mean_correct_pct_all": 86.82
+   }
+  },
+  "combos_key_error_majority": 21,
+  "items_below_pull": [
+   16,
+   42
+  ],
+  "top_third_people": {
+   "50": 16,
+   "100": 33,
+   "300": 100,
+   "1000": 333
+  },
+  "by_strength": {
+   "0.6": {
+    "correct_pct_pull": [
+     41.94,
+     68.42
+    ],
+    "correct_pct_all": [
+     69.82,
+     88.03
+    ]
+   },
+   "1.2": {
+    "correct_pct_pull": [
+     81.82,
+     100.0
+    ],
+    "correct_pct_all": [
+     72.14,
+     92.41
+    ]
+   },
+   "2.0": {
+    "correct_pct_pull": [
+     66.67,
+     100.0
+    ],
+    "correct_pct_all": [
+     75.72,
+     92.65
+    ]
+   }
+  },
+  "by_key_error_pct": {
+   "2": {
+    "pct_below_key_error": [
+     28.27,
+     43.04
+    ]
+   },
+   "4": {
+    "pct_below_key_error": [
+     41.2,
+     60.41
+    ]
+   },
+   "8": {
+    "pct_below_key_error": [
+     63.82,
+     76.09
+    ]
+   }
+  }
+ },
+ "rep1": {
+  "items_below_25": 1,
+  "below_25_items": [
+   23
+  ],
+  "below_25_p": [
+   0.1833
+  ],
+  "below_25_true_type": [
+   "hard"
+  ],
+  "below_25_rule": [
+   "pull"
+  ]
+ },
+ "examples": {
+  "hard": {
+   "p": 0.22,
+   "registered_key_option": 1,
+   "true_key_option": 1,
+   "band5_share_registered": 0.4333,
+   "band1_share_registered": 0.1167
+  },
+  "pull": {
+   "p": 0.2033,
+   "registered_key_option": 1,
+   "true_key_option": 1,
+   "band5_share_registered": 0.2333,
+   "band1_share_registered": 0.2333
+  },
+  "key_error": {
+   "p": 0.2067,
+   "registered_key_option": 4,
+   "true_key_option": 1,
+   "band5_share_registered": 0.05,
+   "band1_share_registered": 0.2667
+  }
+ },
+ "by_n_base_strength": [
+  {
+   "n_people": 50,
+   "items_below_25": 239,
+   "correct_pct_all": 72.8,
+   "items_below_hard": 97,
+   "items_below_pull": 28,
+   "items_below_key_error": 114,
+   "correct_pct_hard": 72.16,
+   "correct_pct_pull": 85.71,
+   "correct_pct_key_error": 70.18
+  },
+  {
+   "n_people": 100,
+   "items_below_25": 197,
+   "correct_pct_all": 81.22,
+   "items_below_hard": 56,
+   "items_below_pull": 22,
+   "items_below_key_error": 119,
+   "correct_pct_hard": 85.71,
+   "correct_pct_pull": 81.82,
+   "correct_pct_key_error": 78.99
+  },
+  {
+   "n_people": 300,
+   "items_below_25": 207,
+   "correct_pct_all": 89.37,
+   "items_below_hard": 60,
+   "items_below_pull": 36,
+   "items_below_key_error": 111,
+   "correct_pct_hard": 100.0,
+   "correct_pct_pull": 91.67,
+   "correct_pct_key_error": 82.88
+  },
+  {
+   "n_people": 1000,
+   "items_below_25": 194,
+   "correct_pct_all": 90.21,
+   "items_below_hard": 67,
+   "items_below_pull": 28,
+   "items_below_key_error": 99,
+   "correct_pct_hard": 100.0,
+   "correct_pct_pull": 100.0,
+   "correct_pct_key_error": 80.81
+  }
+ ]
+}
