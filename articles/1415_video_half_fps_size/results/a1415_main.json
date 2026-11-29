@@ -1,0 +1,180 @@
+{
+ "setting": {
+  "size": "64x48",
+  "fps": [
+   30,
+   15
+  ],
+  "seconds": 4,
+  "full_frame_every_sec": 2,
+  "search": 8,
+  "q": 6.0,
+  "grain_sd": 1.0,
+  "motion_pan_obj_at_30": {
+   "止まった": [
+    0.0,
+    0.0
+   ],
+   "ゆっくり": [
+    1.0,
+    0.6
+   ],
+   "速い": [
+    3.0,
+    2.5
+   ]
+  },
+  "scenes_each": 3
+ },
+ "base": {
+  "ratio_mean": 0.5802,
+  "ratio_min": 0.446,
+  "ratio_max": 0.6384,
+  "n": 9,
+  "n_ratio_le_0_5": 1,
+  "remaining_pct_over_half": {
+   "止まった": 2.07,
+   "ゆっくり": 12.17,
+   "速い": 9.82
+  },
+  "by_motion": [
+   {
+    "motion": "止まった",
+    "kbits30": 99.5533,
+    "kbits15": 50.6993,
+    "ratio": 0.5207,
+    "ratio_min": 0.446,
+    "ratio_max": 0.5992,
+    "full_share30": 0.0965,
+    "full_ratio": 1.0,
+    "diff_frame_growth": 0.9583,
+    "err30": 2.0461,
+    "err15": 2.0692
+   },
+   {
+    "motion": "ゆっくり",
+    "kbits30": 209.24,
+    "kbits15": 130.1613,
+    "ratio": 0.6217,
+    "ratio_min": 0.6061,
+    "ratio_max": 0.6384,
+    "full_share30": 0.0441,
+    "full_ratio": 1.0,
+    "diff_frame_growth": 1.2297,
+    "err30": 3.1785,
+    "err15": 3.2597
+   },
+   {
+    "motion": "速い",
+    "kbits30": 322.2627,
+    "kbits15": 192.8647,
+    "ratio": 0.5982,
+    "ratio_min": 0.5922,
+    "ratio_max": 0.6049,
+    "full_share30": 0.0338,
+    "full_ratio": 1.0,
+    "diff_frame_growth": 1.1887,
+    "err30": 3.477,
+    "err15": 3.5586
+   }
+  ]
+ },
+ "checks": {
+  "刻み3": {
+   "止まった": {
+    "ratio": 0.5477,
+    "diff_frame_growth": 1.019
+   },
+   "ゆっくり": {
+    "ratio": 0.5832,
+    "diff_frame_growth": 1.153
+   },
+   "速い": {
+    "ratio": 0.5887,
+    "diff_frame_growth": 1.169
+   }
+  },
+  "刻み12": {
+   "止まった": {
+    "ratio": 0.5908,
+    "diff_frame_growth": 1.08
+   },
+   "ゆっくり": {
+    "ratio": 0.5977,
+    "diff_frame_growth": 1.184
+   },
+   "速い": {
+    "ratio": 0.6147,
+    "diff_frame_growth": 1.224
+   }
+  },
+  "粒なし": {
+   "止まった": {
+    "ratio": 0.6845,
+    "diff_frame_growth": 1.255
+   },
+   "ゆっくり": {
+    "ratio": 0.6287,
+    "diff_frame_growth": 1.244
+   },
+   "速い": {
+    "ratio": 0.6083,
+    "diff_frame_growth": 1.208
+   }
+  },
+  "粒2.5": {
+   "止まった": {
+    "ratio": 0.5218,
+    "diff_frame_growth": 1.012
+   },
+   "ゆっくり": {
+    "ratio": 0.5653,
+    "diff_frame_growth": 1.122
+   },
+   "速い": {
+    "ratio": 0.5536,
+    "diff_frame_growth": 1.102
+   }
+  },
+  "探す広さ4画素": {
+   "止まった": {
+    "ratio": 0.5965,
+    "diff_frame_growth": 1.031
+   },
+   "ゆっくり": {
+    "ratio": 0.6359,
+    "diff_frame_growth": 1.26
+   },
+   "速い": {
+    "ratio": 1.1389,
+    "diff_frame_growth": 2.327
+   }
+  },
+  "全体を持つコマを60コマごと": {
+   "止まった": {
+    "ratio": 0.4946,
+    "diff_frame_growth": 0.989
+   },
+   "ゆっくり": {
+    "ratio": 0.6123,
+    "diff_frame_growth": 1.232
+   },
+   "速い": {
+    "ratio": 0.5871,
+    "diff_frame_growth": 1.184
+   }
+  }
+ },
+ "checks_all": {
+  "n": 18,
+  "ratio_min": 0.4946,
+  "ratio_max": 1.1389,
+  "n_ratio_le_0_5": 1
+ },
+ "all_scenes": {
+  "n": 27,
+  "ratio_min": 0.446,
+  "ratio_max": 1.1389,
+  "n_ratio_le_0_5": 2
+ }
+}

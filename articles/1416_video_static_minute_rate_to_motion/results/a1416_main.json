@@ -1,0 +1,92 @@
+{
+ "setting": {
+  "frame": "64x64",
+  "frames_per_sec": 12,
+  "quality_setting": 70,
+  "full_frame_every_sec": 5.0,
+  "videos_per_kind": 4,
+  "minutes_per_video": 1.0,
+  "detail": 1.0
+ },
+ "base": {
+  "ref_bytes_per_min": 90249.75,
+  "by_kind": {
+   "説明の画面": {
+    "bytes_per_min": 90249.75,
+    "ratio_mean": 1.0,
+    "ratio_min": 0.73,
+    "ratio_max": 1.23,
+    "mean_score": 92.06,
+    "full_frame_bytes_share_pct": 23.25
+   },
+   "話す人": {
+    "bytes_per_min": 326961.75,
+    "ratio_mean": 3.62,
+    "ratio_min": 3.37,
+    "ratio_max": 3.9,
+    "mean_score": 87.52,
+    "full_frame_bytes_share_pct": 6.86
+   },
+   "歩きながら": {
+    "bytes_per_min": 467539.75,
+    "ratio_mean": 5.18,
+    "ratio_min": 4.92,
+    "ratio_max": 5.44,
+    "mean_score": 88.5,
+    "full_frame_bytes_share_pct": 5.94
+   },
+   "動きの多い": {
+    "bytes_per_min": 830195.0,
+    "ratio_mean": 9.2,
+    "ratio_min": 8.92,
+    "ratio_max": 9.47,
+    "mean_score": 87.27,
+    "full_frame_bytes_share_pct": 5.7
+   }
+  },
+  "ref_one_video_over_pooled_min": 0.73,
+  "ref_one_video_over_pooled_max": 1.23,
+  "motion_ratio_from_one_ref_video_min": 7.46,
+  "motion_ratio_from_one_ref_video_max": 12.56
+ },
+ "grid_summary": {
+  "話す人": {
+   "ratio_mean_min": 2.19,
+   "ratio_mean_max": 7.02
+  },
+  "歩きながら": {
+   "ratio_mean_min": 3.81,
+   "ratio_mean_max": 9.63
+  },
+  "動きの多い": {
+   "ratio_mean_min": 7.0,
+   "ratio_mean_max": 15.62
+  }
+ },
+ "full_frame_interval_check": {
+  "2sec_説明の画面": {
+   "bytes_per_min": 120105.75,
+   "ratio_mean": 1.0
+  },
+  "2sec_動きの多い": {
+   "bytes_per_min": 847654.5,
+   "ratio_mean": 7.06
+  },
+  "5sec_説明の画面": {
+   "bytes_per_min": 90249.75,
+   "ratio_mean": 1.0
+  },
+  "5sec_動きの多い": {
+   "bytes_per_min": 830195.0,
+   "ratio_mean": 9.2
+  },
+  "10sec_説明の画面": {
+   "bytes_per_min": 81984.25,
+   "ratio_mean": 1.0
+  },
+  "10sec_動きの多い": {
+   "bytes_per_min": 824853.75,
+   "ratio_mean": 10.06
+  }
+ }
+}

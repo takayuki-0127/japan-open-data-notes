@@ -1,0 +1,84 @@
+{
+ "setting": {
+  "kind": "動きの多い",
+  "frames_per_sec": 12,
+  "rate_bytes_per_sec": 12000,
+  "cut_every_sec": [
+   4,
+   6
+  ],
+  "carry_over_sec": 1.0,
+  "full_frame_allowance_times": 3.0,
+  "videos": 6,
+  "seconds_per_video": 60,
+  "score": "100 - 3 x root mean square pixel difference, clipped to 0-100"
+ },
+ "base": {
+  "mean_all": 84.76,
+  "mean_rest": 85.27,
+  "mean_first_frame_after_cut": 94.18,
+  "mean_worst_frame_within_one_sec": 68.44,
+  "mean_within_half_sec": 80.49,
+  "mean_within_one_sec": 82.5,
+  "share_within_half_sec_pct": 9.37,
+  "share_within_one_sec_pct": 18.54,
+  "drop_of_mean_by_cuts": 0.51,
+  "depth_worst_frame": 16.83,
+  "depth_half_sec": 4.78,
+  "low5pct_frame": 76.54,
+  "lowest_frame": 55.81,
+  "lowest_one_sec_mean": 77.38,
+  "frames_10pts_below_rest_pct": 4.33,
+  "low_frames_after_cut_pct": 68.56,
+  "bytes_per_sec": 11997.45
+ },
+ "base_check": {
+  "drop_equals_share_times_depth_one_sec": 0.51
+ },
+ "recover_frame_within_1pt": 8,
+ "grid_range": {
+  "drop_of_mean_by_cuts": [
+   0.05,
+   1.14
+  ],
+  "depth_worst_frame": [
+   6.35,
+   17.94
+  ],
+  "depth_half_sec": [
+   1.41,
+   5.05
+  ],
+  "share_within_one_sec_pct": [
+   6.67,
+   40.0
+  ],
+  "frames_10pts_below_rest_pct": [
+   0.28,
+   6.11
+  ]
+ },
+ "allowance_check": {
+  "1x": {
+   "mean_all": 84.69,
+   "drop_of_mean_by_cuts": 0.42,
+   "depth_worst_frame": 9.09,
+   "depth_half_sec": 3.97,
+   "lowest_one_sec_mean": 79.05
+  },
+  "3x": {
+   "mean_all": 84.76,
+   "drop_of_mean_by_cuts": 0.51,
+   "depth_worst_frame": 16.83,
+   "depth_half_sec": 4.78,
+   "lowest_one_sec_mean": 77.38
+  },
+  "6x": {
+   "mean_all": 84.21,
+   "drop_of_mean_by_cuts": 0.86,
+   "depth_worst_frame": 21.57,
+   "depth_half_sec": 7.57,
+   "lowest_one_sec_mean": 73.44
+  }
+ }
+}
