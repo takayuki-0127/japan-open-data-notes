@@ -1,0 +1,239 @@
+{
+ "seed": 1477,
+ "n_problems": 60,
+ "threshold": 0.3,
+ "mixes": {
+  "few": {
+   "label": "少ない人の問題が多い",
+   "mean_p0": 0.1667
+  },
+  "base": {
+   "label": "基本",
+   "mean_p0": 0.25
+  },
+  "many": {
+   "label": "多くの人の問題が多い",
+   "mean_p0": 0.375
+  }
+ },
+ "formula_n5": {
+  "0.05": {
+   "n": 5,
+   "p": 0.05,
+   "none_pct": 77.38,
+   "exactly_one_pct": 20.36,
+   "two_or_more_pct": 2.26
+  },
+  "0.1": {
+   "n": 5,
+   "p": 0.1,
+   "none_pct": 59.05,
+   "exactly_one_pct": 32.8,
+   "two_or_more_pct": 8.15
+  },
+  "0.2": {
+   "n": 5,
+   "p": 0.2,
+   "none_pct": 32.77,
+   "exactly_one_pct": 40.96,
+   "two_or_more_pct": 26.27
+  },
+  "0.3": {
+   "n": 5,
+   "p": 0.3,
+   "none_pct": 16.81,
+   "exactly_one_pct": 36.01,
+   "two_or_more_pct": 47.18
+  },
+  "0.4": {
+   "n": 5,
+   "p": 0.4,
+   "none_pct": 7.78,
+   "exactly_one_pct": 25.92,
+   "two_or_more_pct": 66.3
+  },
+  "0.5": {
+   "n": 5,
+   "p": 0.5,
+   "none_pct": 3.12,
+   "exactly_one_pct": 15.62,
+   "two_or_more_pct": 81.25
+  },
+  "0.6": {
+   "n": 5,
+   "p": 0.6,
+   "none_pct": 1.02,
+   "exactly_one_pct": 7.68,
+   "two_or_more_pct": 91.3
+  }
+ },
+ "formula_n5_peak_p": 0.2,
+ "by_band_base": [
+  {
+   "band": "0〜10%",
+   "problems_per_test": 15.01,
+   "mean_p": 0.0489,
+   "mean_p_pct": 4.89,
+   "none_pct": 78.61,
+   "exactly_one_pct": 18.57,
+   "two_or_more_pct": 2.81,
+   "exactly_one_formula_no_sway_pct": 18.69
+  },
+  {
+   "band": "10〜20%",
+   "problems_per_test": 12.95,
+   "mean_p": 0.1486,
+   "mean_p_pct": 14.86,
+   "none_pct": 45.33,
+   "exactly_one_pct": 38.41,
+   "two_or_more_pct": 16.26,
+   "exactly_one_formula_no_sway_pct": 38.29
+  },
+  {
+   "band": "20〜30%",
+   "problems_per_test": 10.61,
+   "mean_p": 0.2483,
+   "mean_p_pct": 24.83,
+   "none_pct": 24.4,
+   "exactly_one_pct": 39.24,
+   "two_or_more_pct": 36.36,
+   "exactly_one_formula_no_sway_pct": 39.29
+  },
+  {
+   "band": "30〜40%",
+   "problems_per_test": 8.1,
+   "mean_p": 0.3472,
+   "mean_p_pct": 34.72,
+   "none_pct": 12.53,
+   "exactly_one_pct": 31.34,
+   "two_or_more_pct": 56.13,
+   "exactly_one_formula_no_sway_pct": 31.43
+  },
+  {
+   "band": "40〜50%",
+   "problems_per_test": 5.9,
+   "mean_p": 0.4465,
+   "mean_p_pct": 44.65,
+   "none_pct": 5.48,
+   "exactly_one_pct": 20.35,
+   "two_or_more_pct": 74.18,
+   "exactly_one_formula_no_sway_pct": 21.01
+  },
+  {
+   "band": "50%以上",
+   "problems_per_test": 7.43,
+   "mean_p": 0.62,
+   "mean_p_pct": 62.0,
+   "none_pct": 1.22,
+   "exactly_one_pct": 7.86,
+   "two_or_more_pct": 90.92,
+   "exactly_one_formula_no_sway_pct": 7.75
+  }
+ ],
+ "by_band_max_abs_diff_vs_formula_pt": 0.66,
+ "base_n5": {
+  "0.0": {
+   "n_hi_per_test": 20.65,
+   "hi_not_found_pct": 6.33,
+   "hi_dropped_pct": 19.79,
+   "hi_kept_pct": 73.88,
+   "hi_not_kept_pct": 26.12,
+   "hi_dropped_among_found_pct": 21.13,
+   "dropped_per_test": 16.06,
+   "found_per_test": 37.54,
+   "dropped_share_of_found_pct": 42.78,
+   "dropped_that_are_hi_pct": 25.45,
+   "weight_dropped_share_of_found_pct": 28.54,
+   "k3_hi_dropped_pct": 48.45
+  },
+  "0.5": {
+   "n_hi_per_test": 21.43,
+   "hi_not_found_pct": 6.67,
+   "hi_dropped_pct": 20.17,
+   "hi_kept_pct": 73.16,
+   "hi_not_kept_pct": 26.84,
+   "hi_dropped_among_found_pct": 21.61,
+   "dropped_per_test": 16.25,
+   "found_per_test": 38.31,
+   "dropped_share_of_found_pct": 42.41,
+   "dropped_that_are_hi_pct": 26.61,
+   "weight_dropped_share_of_found_pct": 28.85,
+   "k3_hi_dropped_pct": 49.32
+  }
+ },
+ "by_people": [
+  {
+   "n": 5,
+   "n_hi_per_test": 21.43,
+   "hi_not_found_pct": 6.67,
+   "hi_dropped_pct": 20.17,
+   "hi_kept_pct": 73.16,
+   "hi_not_kept_pct": 26.84,
+   "hi_dropped_among_found_pct": 21.61,
+   "dropped_per_test": 16.25,
+   "found_per_test": 38.31,
+   "dropped_share_of_found_pct": 42.41,
+   "dropped_that_are_hi_pct": 26.61,
+   "weight_dropped_share_of_found_pct": 28.85,
+   "k3_hi_dropped_pct": 49.32
+  },
+  {
+   "n": 8,
+   "n_hi_per_test": 21.49,
+   "hi_not_found_pct": 1.61,
+   "hi_dropped_pct": 7.37,
+   "hi_kept_pct": 91.01,
+   "hi_not_kept_pct": 8.99,
+   "hi_dropped_among_found_pct": 7.49,
+   "dropped_per_test": 13.02,
+   "found_per_test": 44.6,
+   "dropped_share_of_found_pct": 29.2,
+   "dropped_that_are_hi_pct": 12.16,
+   "weight_dropped_share_of_found_pct": 15.91,
+   "k3_hi_dropped_pct": 23.24
+  },
+  {
+   "n": 10,
+   "n_hi_per_test": 21.51,
+   "hi_not_found_pct": 0.67,
+   "hi_dropped_pct": 3.82,
+   "hi_kept_pct": 95.51,
+   "hi_not_kept_pct": 4.49,
+   "hi_dropped_among_found_pct": 3.85,
+   "dropped_per_test": 11.31,
+   "found_per_test": 46.99,
+   "dropped_share_of_found_pct": 24.07,
+   "dropped_that_are_hi_pct": 7.27,
+   "weight_dropped_share_of_found_pct": 11.58,
+   "k3_hi_dropped_pct": 13.24
+  },
+  {
+   "n": 15,
+   "n_hi_per_test": 21.46,
+   "hi_not_found_pct": 0.09,
+   "hi_dropped_pct": 0.65,
+   "hi_kept_pct": 99.26,
+   "hi_not_kept_pct": 0.74,
+   "hi_dropped_among_found_pct": 0.65,
+   "dropped_per_test": 8.5,
+   "found_per_test": 50.75,
+   "dropped_share_of_found_pct": 16.74,
+   "dropped_that_are_hi_pct": 1.65,
+   "weight_dropped_share_of_found_pct": 6.17,
+   "k3_hi_dropped_pct": 3.0
+  }
+ ],
+ "grid27": {
+  "n5_hi_dropped_min": 16.27,
+  "n5_hi_dropped_max": 23.72,
+  "n5_dropped_hi_min": 16.48,
+  "n5_dropped_hi_max": 46.36,
+  "n10_hi_dropped_min": 2.6,
+  "n10_hi_dropped_max": 4.66,
+  "tau1_n5_hi_not_found_min": 5.34,
+  "tau1_n5_hi_not_found_max": 7.89,
+  "tau0_n5_hi_not_found_min": 5.02,
+  "tau0_n5_hi_not_found_max": 8.09,
+  "n5_tau_effect_max_pt": 1.53
+ }
+}

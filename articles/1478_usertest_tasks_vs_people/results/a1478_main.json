@@ -1,0 +1,140 @@
+{
+ "seed": 1478,
+ "tasks": 8,
+ "task_problems": 32,
+ "tau": 0.5,
+ "r_meet_per_task": 0.5,
+ "base": {
+  "person_problems": 8,
+  "s_mean": 0.25,
+  "s_low": 0.175,
+  "s_high": 0.325,
+  "p0_mean": 0.25
+ },
+ "designs": {
+  "D1": "① 5人×8課題",
+  "D2": "② 10人×同じ4課題",
+  "D3": "③ 10人×4課題（8課題を半分ずつ）"
+ },
+ "by_design_base": [
+  {
+   "design": "D1",
+   "label": "① 5人×8課題",
+   "task_found_mean": 20.38,
+   "person_found_mean": 6.02,
+   "total_mean": 26.4,
+   "total_p10": 22.0,
+   "total_p90": 31.0
+  },
+  {
+   "design": "D2",
+   "label": "② 10人×同じ4課題",
+   "task_found_mean": 12.52,
+   "person_found_mean": 7.36,
+   "total_mean": 19.88,
+   "total_p10": 17.0,
+   "total_p90": 22.0
+  },
+  {
+   "design": "D3",
+   "label": "③ 10人×4課題（8課題を半分ずつ）",
+   "task_found_mean": 20.44,
+   "person_found_mean": 7.37,
+   "total_mean": 27.81,
+   "total_p10": 24.0,
+   "total_p90": 32.0
+  }
+ ],
+ "base_compare": {
+  "d2_more_than_d1_pct": 2.38,
+  "d3_more_than_d1_pct": 59.4,
+  "d3_minus_d1_task": 0.06,
+  "d3_minus_d1_person": 1.35,
+  "d1_minus_d2_total": 6.52,
+  "d3_minus_d1_total": 1.41
+ },
+ "formula_person_problem_found_pct": {
+  "s025_5people_8tasks": 76.11,
+  "s025_10people_4tasks": 93.08,
+  "s01_5people_8tasks": 40.82,
+  "s01_10people_4tasks": 62.63
+ },
+ "person_found_rate_sim_pct": {
+  "D1": 75.22,
+  "D2": 92.01,
+  "D3": 92.11
+ },
+ "d2_minus_d1_per_task_A_to_D_mean": 0.57,
+ "person_found_sim_vs_formula_max_abs_diff_pt": 1.07,
+ "per_task_base": [
+  {
+   "task": "A",
+   "① 5人×8課題": 2.565,
+   "② 10人×同じ4課題": 3.126,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.555
+  },
+  {
+   "task": "B",
+   "① 5人×8課題": 2.54,
+   "② 10人×同じ4課題": 3.124,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.548
+  },
+  {
+   "task": "C",
+   "① 5人×8課題": 2.545,
+   "② 10人×同じ4課題": 3.12,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.564
+  },
+  {
+   "task": "D",
+   "① 5人×8課題": 2.59,
+   "② 10人×同じ4課題": 3.15,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.567
+  },
+  {
+   "task": "E",
+   "① 5人×8課題": 2.533,
+   "② 10人×同じ4課題": 0.0,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.562
+  },
+  {
+   "task": "F",
+   "① 5人×8課題": 2.522,
+   "② 10人×同じ4課題": 0.0,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.562
+  },
+  {
+   "task": "G",
+   "① 5人×8課題": 2.551,
+   "② 10人×同じ4課題": 0.0,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.558
+  },
+  {
+   "task": "H",
+   "① 5人×8課題": 2.534,
+   "② 10人×同じ4課題": 0.0,
+   "③ 10人×4課題（8課題を半分ずつ）": 2.525
+  }
+ ],
+ "grid27": {
+  "n_d2_beats_d1": 2,
+  "d2_beats_d1_cases": [
+   {
+    "person_problems": 24,
+    "s_mean": 0.1,
+    "p0_mean": 0.1
+   },
+   {
+    "person_problems": 24,
+    "s_mean": 0.25,
+    "p0_mean": 0.1
+   }
+  ],
+  "d1_minus_d2_min": -1.47,
+  "d1_minus_d2_max": 11.64,
+  "d3_minus_d1_min": -0.15,
+  "d3_minus_d1_max": 4.84,
+  "g0_d3_minus_d1_min": -0.15,
+  "g0_d3_minus_d1_max": 0.11
+ }
+}

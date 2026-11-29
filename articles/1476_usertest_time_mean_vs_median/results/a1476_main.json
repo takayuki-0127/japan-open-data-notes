@@ -1,0 +1,188 @@
+{
+ "seed": 1476,
+ "base": {
+  "q": 0.15,
+  "sigma": 0.35,
+  "m": 240.0
+ },
+ "base_median_sec_without_getting_lost": 90.0,
+ "tolerance": 0.2,
+ "example": {
+  "times_ok": [
+   80.0,
+   85.0,
+   90.0,
+   95.0,
+   100.0
+  ],
+  "times_one_lost": [
+   80.0,
+   85.0,
+   90.0,
+   95.0,
+   700.0
+  ],
+  "mean_ok": 90.0,
+  "mean_one_lost": 210.0,
+  "median_ok": 90.0,
+  "median_one_lost": 90.0,
+  "mean_change_pct": 133.33,
+  "mean_shift_formula_sec": 120.0
+ },
+ "population": {
+  "median": 97.27,
+  "mean": 136.55,
+  "lost_share": 0.1504,
+  "median_not_lost": 89.97,
+  "mean_over_median": 1.4039,
+  "lost_share_pct": 15.04
+ },
+ "n5": {
+  "mean": {
+   "within20_of_pop_median_pct": 40.51,
+   "ratio_median": 1.2662,
+   "ratio_p10": 0.8633,
+   "ratio_p90": 2.1252,
+   "above_pop_median_pct": 74.3,
+   "within20_of_pop_mean_pct": 36.38
+  },
+  "median": {
+   "within20_of_pop_median_pct": 62.81,
+   "ratio_median": 1.0019,
+   "ratio_p10": 0.7643,
+   "ratio_p90": 1.4098,
+   "above_pop_median_pct": 50.34,
+   "within20_of_pop_mean_pct": 26.8
+  },
+  "trim": {
+   "within20_of_pop_median_pct": 60.75,
+   "ratio_median": 0.9475,
+   "ratio_p10": 0.7379,
+   "ratio_p90": 1.451,
+   "above_pop_median_pct": 40.55,
+   "within20_of_pop_mean_pct": 19.92
+  },
+  "median_closer_than_mean_pct": 66.6,
+  "share_tests_with_lost_person_pct": 55.49,
+  "share_tests_with_lost_person_formula_pct": 55.63
+ },
+ "by_lost_people_n5": [
+  {
+   "lost_people": "0人",
+   "share_pct": 44.51,
+   "mean_ratio_median": 0.9738,
+   "median_ratio_median": 0.9297,
+   "trim_ratio_median": 0.8641,
+   "mean_within20_pct": 80.0,
+   "median_within20_pct": 71.04
+  },
+  {
+   "lost_people": "1人",
+   "share_pct": 39.3,
+   "mean_ratio_median": 1.4926,
+   "median_ratio_median": 1.0227,
+   "trim_ratio_median": 0.9681,
+   "mean_within20_pct": 12.39,
+   "median_within20_pct": 65.09
+  },
+  {
+   "lost_people": "2人以上",
+   "share_pct": 16.18,
+   "mean_ratio_median": 2.1094,
+   "median_ratio_median": 1.3186,
+   "trim_ratio_median": 1.5181,
+   "mean_within20_pct": 0.19,
+   "median_within20_pct": 34.63
+  }
+ ],
+ "by_people": [
+  {
+   "n": 5,
+   "mean_within20_pct": 40.51,
+   "median_within20_pct": 62.81,
+   "trim_within20_pct": 60.75,
+   "mean_ratio_median": 1.2662,
+   "median_ratio_median": 1.0019,
+   "mean_within20_of_pop_mean_pct": 36.38,
+   "median_closer_pct": 66.6
+  },
+  {
+   "n": 8,
+   "mean_within20_pct": 35.54,
+   "median_within20_pct": 73.41,
+   "trim_within20_pct": 64.02,
+   "mean_ratio_median": 1.3315,
+   "median_ratio_median": 1.0087,
+   "mean_within20_of_pop_mean_pct": 48.16,
+   "median_closer_pct": 76.28
+  },
+  {
+   "n": 10,
+   "mean_within20_pct": 33.06,
+   "median_within20_pct": 78.35,
+   "trim_within20_pct": 63.04,
+   "mean_ratio_median": 1.3501,
+   "median_ratio_median": 1.0059,
+   "mean_within20_of_pop_mean_pct": 53.21,
+   "median_closer_pct": 79.86
+  },
+  {
+   "n": 20,
+   "mean_within20_pct": 24.24,
+   "median_within20_pct": 91.16,
+   "trim_within20_pct": 51.97,
+   "mean_ratio_median": 1.3712,
+   "median_ratio_median": 1.0016,
+   "mean_within20_of_pop_mean_pct": 70.91,
+   "median_closer_pct": 89.44
+  }
+ ],
+ "grid27": {
+  "mean_within20_min": 10.28,
+  "mean_within20_max": 88.4,
+  "median_within20_min": 35.4,
+  "median_within20_max": 91.96,
+  "trim_within20_min": 23.48,
+  "trim_within20_max": 94.86,
+  "n_median_better": 21,
+  "median_closer_min": 43.34,
+  "median_closer_max": 81.16,
+  "mean_over_median_pop_min": 1.0444,
+  "mean_over_median_pop_max": 2.9344,
+  "mean_better_cases": [
+   {
+    "q": 0.05,
+    "sigma": 0.35,
+    "m_sec": 60.0
+   },
+   {
+    "q": 0.05,
+    "sigma": 0.5,
+    "m_sec": 60.0
+   },
+   {
+    "q": 0.15,
+    "sigma": 0.35,
+    "m_sec": 60.0
+   },
+   {
+    "q": 0.15,
+    "sigma": 0.5,
+    "m_sec": 60.0
+   },
+   {
+    "q": 0.3,
+    "sigma": 0.35,
+    "m_sec": 60.0
+   },
+   {
+    "q": 0.3,
+    "sigma": 0.5,
+    "m_sec": 60.0
+   }
+  ],
+  "q03_median_within20_min": 35.4,
+  "q03_median_within20_max": 76.34,
+  "q03_median_ratio_max": 1.0077
+ }
+}
