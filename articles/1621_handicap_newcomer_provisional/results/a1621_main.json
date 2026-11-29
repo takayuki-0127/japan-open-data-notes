@@ -1,0 +1,122 @@
+{
+ "seed": 1621,
+ "players_existing": 50,
+ "records_existing": 20,
+ "newcomers": 2000,
+ "newcomer_reps": 100,
+ "newcomers_per_rep": 20,
+ "games": 45,
+ "people": {
+  "mean_min": 103,
+  "mean_max": 178,
+  "mean_avg": 142.66,
+  "sd_min": 10.1,
+  "sd_max": 30.0
+ },
+ "provisional_mean": 142.6715,
+ "newcomer_true_mean_avg": 139.8385,
+ "newcomer_gap_abs_mean": 20.5468,
+ "baseline_existing_dev_abs_pt": 7.0879,
+ "target_110pct_pt": 7.7967,
+ "rules": {
+  "A": {
+   "label": "①最初の5回は仮、6回目から自分の記録の平均",
+   "dev_first5_pt": 24.7522,
+   "dev_game6_10_pt": 9.676,
+   "dev_game21_25_pt": 6.8635,
+   "game_reach_110pct": 16,
+   "game_reach_100pct": 22,
+   "records_reach_110pct": 15,
+   "records_reach_100pct": 21
+  },
+  "B": {
+   "label": "②2回目から自分の記録の平均",
+   "dev_first5_pt": 16.9683,
+   "dev_game6_10_pt": 9.676,
+   "dev_game21_25_pt": 6.8635,
+   "game_reach_110pct": 16,
+   "game_reach_100pct": 22,
+   "records_reach_110pct": 15,
+   "records_reach_100pct": 21
+  },
+  "C": {
+   "label": "③仮の値を記録1回分と数えてならす",
+   "dev_first5_pt": 16.0717,
+   "dev_game6_10_pt": 9.4854,
+   "dev_game21_25_pt": 6.828,
+   "game_reach_110pct": 14,
+   "game_reach_100pct": 21,
+   "records_reach_110pct": 13,
+   "records_reach_100pct": 20
+  }
+ },
+ "rule_A_games": {
+  "1": {
+   "dev_abs_pt": 24.9878,
+   "out40_60_pct": 82.3
+  },
+  "5": {
+   "dev_abs_pt": 24.6272,
+   "out40_60_pct": 82.4
+  },
+  "6": {
+   "dev_abs_pt": 10.82,
+   "out40_60_pct": 46.2
+  },
+  "10": {
+   "dev_abs_pt": 8.9908,
+   "out40_60_pct": 39.15
+  },
+  "11": {
+   "dev_abs_pt": 8.6594,
+   "out40_60_pct": 36.1
+  },
+  "20": {
+   "dev_abs_pt": 7.3163,
+   "out40_60_pct": 29.0
+  },
+  "21": {
+   "dev_abs_pt": 7.0927,
+   "out40_60_pct": 25.7
+  },
+  "30": {
+   "dev_abs_pt": 6.5541,
+   "out40_60_pct": 21.45
+  },
+  "41": {
+   "dev_abs_pt": 6.1926,
+   "out40_60_pct": 20.1
+  }
+ },
+ "first5_all": {
+  "band": "全員",
+  "newcomers": 2000,
+  "win_first5_mean_pct": 47.0452,
+  "dev_abs_first5_pt": 24.7522,
+  "exp_wins_first5": 2.3523,
+  "act_win_first5_mean_pct": 47.145,
+  "act_4plus_pct": 29.55,
+  "act_1minus_pct": 35.9,
+  "act_5_0_pct": 12.7,
+  "act_0_5_pct": 16.95,
+  "act_all_same_pct": 29.65,
+  "win_game6_10_mean_pct": 50.0299,
+  "win_game21_25_mean_pct": 49.9578
+ },
+ "first5_fair_reference": {
+  "act_4plus_pct": 18.75,
+  "act_1minus_pct": 18.75,
+  "act_5_0_pct": 3.125,
+  "act_all_same_pct": 6.25
+ },
+ "corr_true_mean_vs_first5_win": 0.9877,
+ "robust_first5_A": [
+  9.0921,
+  24.3989
+ ],
+ "robust_reach110_records_all": [
+  12,
+  16
+ ],
+ "first_rep_provisional": 142.549
+}
