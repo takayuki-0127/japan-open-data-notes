@@ -1,0 +1,208 @@
+{
+ "settings": [
+  0.6,
+  0.625,
+  0.65,
+  0.675,
+  0.7,
+  0.725,
+  0.75,
+  0.775,
+  0.8,
+  0.825,
+  0.85,
+  0.875,
+  0.9,
+  0.925,
+  0.95,
+  0.975,
+  1.0
+ ],
+ "base_k": {
+  "ka": 2.0,
+  "ks": 6.0,
+  "kq": 8.0
+ },
+ "sim_days_per_setting": 4000,
+ "best_by_rate_sim": {
+  "A": {
+   "best_setting": 0.6,
+   "setting_gap_from_eff_best": -0.25,
+   "A": 0.9223,
+   "P": 0.5853,
+   "Q": 0.986,
+   "eff": 0.5323,
+   "eff_points_below_best": 11.555,
+   "good_per_day": 47903.2,
+   "good_pct_below_best": 17.837
+  },
+  "P": {
+   "best_setting": 0.95,
+   "setting_gap_from_eff_best": 0.1,
+   "A": 0.86,
+   "P": 0.7885,
+   "Q": 0.9236,
+   "eff": 0.6263,
+   "eff_points_below_best": 2.146,
+   "good_per_day": 56371.2,
+   "good_pct_below_best": 3.313
+  },
+  "Q": {
+   "best_setting": 0.6,
+   "setting_gap_from_eff_best": -0.25,
+   "A": 0.9223,
+   "P": 0.5853,
+   "Q": 0.986,
+   "eff": 0.5323,
+   "eff_points_below_best": 11.555,
+   "good_per_day": 47903.2,
+   "good_pct_below_best": 17.837
+  },
+  "eff": {
+   "best_setting": 0.85,
+   "setting_gap_from_eff_best": 0.0,
+   "A": 0.8825,
+   "P": 0.7645,
+   "Q": 0.9602,
+   "eff": 0.6478,
+   "eff_points_below_best": 0.0,
+   "good_per_day": 58302.9,
+   "good_pct_below_best": 0.0
+  }
+ },
+ "eff_top2_sim": {
+  "settings": [
+   0.85,
+   0.875
+  ],
+  "eff": [
+   0.64781,
+   0.64706
+  ],
+  "gap_points": 0.075
+ },
+ "best_by_rate_formula": {
+  "A": 0.6,
+  "P": 0.95,
+  "Q": 0.6,
+  "eff": 0.85
+ },
+ "max_abs_diff_sim_vs_formula": {
+  "A": 0.00495,
+  "P": 0.00041,
+  "Q": 4e-05,
+  "eff": 0.00348
+ },
+ "pick_by_10days_400times": {
+  "A": {
+   "share_pick_true_best": 0.275,
+   "picked_range": [
+    0.6,
+    0.9
+   ],
+   "share_by_setting": {
+    "0.600": 0.275,
+    "0.625": 0.212,
+    "0.650": 0.163,
+    "0.675": 0.105,
+    "0.700": 0.095,
+    "0.725": 0.048,
+    "0.750": 0.04,
+    "0.775": 0.025,
+    "0.800": 0.015,
+    "0.825": 0.013,
+    "0.850": 0.007,
+    "0.900": 0.003
+   },
+   "mean_eff_points_below_best": 8.067
+  },
+  "P": {
+   "share_pick_true_best": 0.312,
+   "picked_range": [
+    0.85,
+    1.0
+   ],
+   "share_by_setting": {
+    "0.850": 0.003,
+    "0.900": 0.045,
+    "0.925": 0.195,
+    "0.950": 0.312,
+    "0.975": 0.31,
+    "1.000": 0.135
+   },
+   "mean_eff_points_below_best": 2.863
+  },
+  "Q": {
+   "share_pick_true_best": 1.0,
+   "picked_range": [
+    0.6,
+    0.6
+   ],
+   "share_by_setting": {
+    "0.600": 1.0
+   },
+   "mean_eff_points_below_best": 11.555
+  },
+  "eff": {
+   "share_pick_true_best": 0.24,
+   "picked_range": [
+    0.75,
+    0.95
+   ],
+   "share_by_setting": {
+    "0.750": 0.005,
+    "0.775": 0.028,
+    "0.800": 0.085,
+    "0.825": 0.165,
+    "0.850": 0.24,
+    "0.875": 0.242,
+    "0.900": 0.147,
+    "0.925": 0.083,
+    "0.950": 0.005
+   },
+   "mean_eff_points_below_best": 0.387
+  }
+ },
+ "grid_summary": {
+  "n": 27,
+  "best_eff_range": [
+   0.8,
+   1.0
+  ],
+  "best_P_range": [
+   0.875,
+   1.0
+  ],
+  "gap_P_minus_eff_range": [
+   0.0,
+   0.15
+  ],
+  "n_gap_zero": 2,
+  "n_gap_positive": 25,
+  "eff_points_below_at_bestP_range": [
+   0.0,
+   11.841
+  ],
+  "good_pct_below_at_bestP_range": [
+   0.0,
+   18.47
+  ],
+  "eff_points_below_at_slowest_range": [
+   8.297,
+   20.152
+  ],
+  "gap_counts": {
+   "0.000": 2,
+   "0.025": 1,
+   "0.050": 7,
+   "0.075": 6,
+   "0.100": 4,
+   "0.125": 5,
+   "0.150": 2
+  },
+  "n_bestP_at_top_setting": 9,
+  "gap_zero_cases_both_at_top": true,
+  "best_A_all_slowest": true,
+  "best_Q_all_slowest": true
+ }
+}
