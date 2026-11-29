@@ -1,0 +1,91 @@
+{
+ "setting": {
+  "teams": 12,
+  "games_per_pair": 2,
+  "rounds": 22,
+  "rounds_in_one_round_robin": 11,
+  "games_in_one_round_robin": 66,
+  "strength_sd": 0.3,
+  "strength_spacing": "equal",
+  "goals_mean": 1.3,
+  "home_advantage": 0,
+  "team_true_rank": 4,
+  "strong_opponents_first": 5,
+  "seasons_per_schedule": 20000,
+  "strong_opponent_true_ranks": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ],
+  "back_schedule_strong_rounds": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "lower_half_from_position": 7,
+  "gap_threshold_places": 0.5
+ },
+ "mirror": {
+  "worst_round": 5,
+  "front_mean_position_at_worst": 6.707,
+  "random_mean_position_at_worst": 5.326,
+  "gap_at_worst": 1.381,
+  "front_points_at_worst": 6.628,
+  "random_points_at_worst": 7.929,
+  "front_lower_half_at_worst": 53.36,
+  "random_lower_half_at_worst": 34.99,
+  "first_round_gap_below_half_place": 9,
+  "gap_at_round_11": -0.008,
+  "gap_at_round_22": 0.021,
+  "second_half_worst_round": 16,
+  "second_half_gap_at_worst": 0.63,
+  "back_mean_position_at_worst": 4.26,
+  "back_mean_position_at_round_10": 4.817,
+  "random_mean_position_at_round_10": 4.945,
+  "random_mean_position_at_round_22": 4.516,
+  "random_lower_half_at_round_22": 20.82
+ },
+ "reverse": {
+  "gap_at_round_11": -0.01,
+  "most_above_round": 17,
+  "gap_at_most_above": -0.59,
+  "gap_at_round_22": -0.037
+ },
+ "random_schedule_round5": {
+  "hardest_tenth_mean_position": 6.134,
+  "easiest_tenth_mean_position": 4.456,
+  "all_mean_position": 5.326
+ },
+ "grid_summary": {
+  "settings": 27,
+  "seasons_per_schedule_per_setting": 3000,
+  "gap_at_worst_min": 0.45,
+  "gap_at_worst_max": 2.277,
+  "worst_round_min": 3,
+  "worst_round_max": 7,
+  "settings_worst_round_equals_strong_opponents_first": 26,
+  "first_round_gap_below_half_place_min": 5,
+  "first_round_gap_below_half_place_max": 10,
+  "gap_at_round_11_abs_max": 0.202,
+  "second_half_gap_max_min": 0.147,
+  "second_half_gap_max_max": 0.9,
+  "by_strength_sd": {
+   "0.15": {
+    "gap_at_worst_min": 0.45,
+    "gap_at_worst_max": 0.88
+   },
+   "0.3": {
+    "gap_at_worst_min": 0.775,
+    "gap_at_worst_max": 1.699
+   },
+   "0.45": {
+    "gap_at_worst_min": 0.992,
+    "gap_at_worst_max": 2.277
+   }
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "base_setting": {
+  "teams": 12,
+  "games_per_pair": 2,
+  "games_per_team": 22,
+  "games_per_team_outside_the_pair": 20,
+  "strength_sd": 0.3,
+  "goals_mean": 1.3,
+  "home_advantage": 0
+ },
+ "base": {
+  "seasons": 20000,
+  "draw_share": 24.96,
+  "tied_pairs_per_season": 1.44,
+  "seasons_with_tied_pair": 84.02,
+  "disagree_share": 36.51,
+  "seasons_with_disagree": 42.92,
+  "seasons_top_tied": 7.87,
+  "seasons_champion_differs": 2.72,
+  "correct_lot_only": 50,
+  "correct_goal_diff_rule": 63.36,
+  "correct_head_to_head_rule": 54.04,
+  "correct_goal_diff_rule_when_disagree": 62.76,
+  "correct_head_to_head_rule_when_disagree": 37.24,
+  "head_to_head_step_share": {
+   "head_to_head_points": 62.53,
+   "head_to_head_goal_diff": 18.04,
+   "goal_diff": 18.13,
+   "goals_for": 1.2,
+   "lot": 0.1
+  },
+  "goal_diff_step_share": {
+   "goal_diff": 93.67,
+   "goals_for": 5.83,
+   "lot": 0.51
+  },
+  "correct_head_to_head_when_decided_by_head_to_head_points": 50.26,
+  "correct_goal_diff_when_head_to_head_decided_by_head_to_head_points": 63.27
+ },
+ "grid_summary": {
+  "settings": 27,
+  "seasons_per_setting": 4000,
+  "disagree_share_min": 31.74,
+  "disagree_share_max": 44.89,
+  "goal_diff_minus_head_to_head_min": 2.9,
+  "goal_diff_minus_head_to_head_max": 15.81,
+  "settings_goal_diff_better": 27,
+  "correct_head_to_head_when_decided_by_head_to_head_points_min": 48.89,
+  "correct_head_to_head_when_decided_by_head_to_head_points_max": 51.94,
+  "correct_goal_diff_rule_when_disagree_min": 54.57,
+  "correct_goal_diff_rule_when_disagree_max": 67.61,
+  "by_games_per_pair": {
+   "1": {
+    "disagree_share_min": 31.74,
+    "disagree_share_max": 38.44,
+    "goal_diff_minus_head_to_head_min": 2.9,
+    "goal_diff_minus_head_to_head_max": 12.1
+   },
+   "2": {
+    "disagree_share_min": 34.44,
+    "disagree_share_max": 37.55,
+    "goal_diff_minus_head_to_head_min": 3.95,
+    "goal_diff_minus_head_to_head_max": 11.97
+   },
+   "4": {
+    "disagree_share_min": 39.86,
+    "disagree_share_max": 44.89,
+    "goal_diff_minus_head_to_head_min": 6.52,
+    "goal_diff_minus_head_to_head_max": 15.81
+   }
+  }
+ }
+}
