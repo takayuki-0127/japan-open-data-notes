@@ -1,0 +1,119 @@
+{
+ "seed": 1461,
+ "n_slips": 10000,
+ "reps": 20,
+ "fields": 20,
+ "chars_per_slip": 120,
+ "field_lengths": {
+  "日付": 8,
+  "品番1": 8,
+  "数量1": 3,
+  "単価1": 6,
+  "金額1": 7,
+  "品番2": 8,
+  "数量2": 3,
+  "単価2": 6,
+  "金額2": 7,
+  "品番3": 8,
+  "数量3": 3,
+  "単価3": 6,
+  "金額3": 7,
+  "品番4": 8,
+  "数量4": 3,
+  "単価4": 6,
+  "金額4": 7,
+  "小計": 7,
+  "合計": 7,
+  "枚数": 2
+ },
+ "m_base": 0.01,
+ "kappa_base": 20.0,
+ "power_099_120": 0.2994,
+ "formula_base": 0.6741,
+ "base": {
+  "base": {
+   "char_acc": 0.99,
+   "all_correct": 0.6741,
+   "field_acc": 0.9483,
+   "power_est": 0.2998,
+   "field_power_est": 0.3456,
+   "worst10_share_of_errors": 0.6285,
+   "mean_errors_on_slips_with_error": 3.6783,
+   "share_slips_3plus_errors": 0.1493,
+   "implied_char_acc_from_all_correct": 0.9967,
+   "all_correct_min": 0.6632,
+   "all_correct_max": 0.6828
+  },
+  "no_diff": {
+   "char_acc": 0.99,
+   "all_correct": 0.2998,
+   "field_acc": 0.9418,
+   "power_est": 0.3001,
+   "field_power_est": 0.3013,
+   "worst10_share_of_errors": null,
+   "mean_errors_on_slips_with_error": 1.7105,
+   "share_slips_3plus_errors": 0.1186,
+   "implied_char_acc_from_all_correct": 0.99,
+   "all_correct_min": 0.2951,
+   "all_correct_max": 0.3062
+  }
+ },
+ "errors_per_slip_hist": {
+  "base": [
+   0.6711,
+   0.1172,
+   0.0611,
+   0.0391,
+   0.0291,
+   0.0179,
+   0.0137,
+   0.0116,
+   0.0076,
+   0.007,
+   0.0246
+  ],
+  "no_diff": [
+   0.2973,
+   0.3688,
+   0.2204,
+   0.0832,
+   0.0247,
+   0.0044,
+   0.0009,
+   0.0003,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "test_200": {
+  "base": {
+   "char_acc_p10": 0.987917,
+   "char_acc_p90": 0.992083,
+   "char_acc_sd": 0.001632,
+   "all_correct_p10": 0.63,
+   "all_correct_p90": 0.715,
+   "power_est_p10": 0.2325,
+   "power_est_p90": 0.3853,
+   "share_char_acc_below_0985": 0.0045
+  },
+  "no_diff": {
+   "char_acc_p10": 0.989208,
+   "char_acc_p90": 0.990792,
+   "char_acc_sd": 0.000629,
+   "all_correct_p10": 0.26,
+   "all_correct_p90": 0.34,
+   "power_est_p10": 0.272,
+   "power_est_p90": 0.3295,
+   "share_char_acc_below_0985": 0.0
+  }
+ },
+ "test_sd_ratio_base_vs_no_diff": 2.595,
+ "grid_summary": {
+  "max_abs_sim_minus_formula_pt": 0.33,
+  "gap_pt_min_with_diff": 1.28,
+  "gap_pt_max_with_diff": 62.83,
+  "ratio_min_with_diff": 1.034,
+  "ratio_max_with_diff": 8.096
+ }
+}

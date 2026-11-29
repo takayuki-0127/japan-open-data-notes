@@ -1,0 +1,146 @@
+{
+ "seed": 1464,
+ "fields": 20,
+ "chars": 120,
+ "p_print": 0.002,
+ "p_hand": 0.02,
+ "blur_mult_print": 5.0,
+ "blur_mult_hand": 2.0,
+ "fold_mult": 8.0,
+ "fold_fields": 4,
+ "legibility_log_sd": 0.3,
+ "test_sheets": 300,
+ "prod_sheets": 5000,
+ "reps": 200,
+ "prod_shares": {
+  "blur": 0.15,
+  "fold": 0.2,
+  "hand": 0.35
+ },
+ "test_vs_prod": [
+  {
+   "set": "試し：きれいな伝票300枚",
+   "char_acc_mean": 0.99802,
+   "char_acc_p10": 0.99775,
+   "char_acc_p90": 0.99831,
+   "field_acc_mean": 0.98822,
+   "field_acc_p10": 0.9865,
+   "field_acc_p90": 0.98983,
+   "wrong_fields_per100_mean": 23.563,
+   "wrong_fields_per100_p10": 20.333,
+   "wrong_fields_per100_p90": 27.0
+  },
+  {
+   "set": "試し：手書き・かすれを本番の割合で入れ、折れなしの300枚",
+   "char_acc_mean": 0.99492,
+   "char_acc_p10": 0.99436,
+   "char_acc_p90": 0.9955,
+   "field_acc_mean": 0.97043,
+   "field_acc_p10": 0.96715,
+   "field_acc_p90": 0.97383,
+   "wrong_fields_per100_mean": 59.14,
+   "wrong_fields_per100_p10": 52.333,
+   "wrong_fields_per100_p90": 65.7
+  },
+  {
+   "set": "本番：1か月5,000枚",
+   "char_acc_mean": 0.99349,
+   "char_acc_p10": 0.99331,
+   "char_acc_p90": 0.99367,
+   "field_acc_mean": 0.96372,
+   "field_acc_p10": 0.96278,
+   "field_acc_p90": 0.96458,
+   "wrong_fields_per100_mean": 72.564,
+   "wrong_fields_per100_p10": 70.85,
+   "wrong_fields_per100_p90": 74.442
+  }
+ ],
+ "drop": {
+  "field_acc_drop_points": 2.45,
+  "char_acc_drop_points": 0.453,
+  "wrong_fields_ratio": 3.08,
+  "mixtest_field_acc_gap_points": 0.671,
+  "mixtest_wrong_fields_ratio": 1.227,
+  "test_p10_above_prod_p90": true
+ },
+ "prod_by_condition": [
+  {
+   "group": "条件なし",
+   "sheets": 2220,
+   "share": 0.444,
+   "field_acc": 0.98752,
+   "wrong_fields_per100": 24.95
+  },
+  {
+   "group": "かすれだけ",
+   "sheets": 384,
+   "share": 0.0768,
+   "field_acc": 0.93568,
+   "wrong_fields_per100": 128.65
+  },
+  {
+   "group": "折れだけ",
+   "sheets": 556,
+   "share": 0.1112,
+   "field_acc": 0.97032,
+   "wrong_fields_per100": 59.35
+  },
+  {
+   "group": "手書きのまざりだけ",
+   "sheets": 1157,
+   "share": 0.2314,
+   "field_acc": 0.96214,
+   "wrong_fields_per100": 75.71
+  },
+  {
+   "group": "2つ以上",
+   "sheets": 683,
+   "share": 0.1366,
+   "field_acc": 0.8951,
+   "wrong_fields_per100": 209.81
+  }
+ ],
+ "prod_wrong_share_from_clean_sheets": 0.1503,
+ "one_condition": [
+  {
+   "condition": "条件なし（きれい）",
+   "field_acc_mean": 0.98808,
+   "wrong_fields_per100_mean": 23.847,
+   "added_wrong_fields_per100": 0.0
+  },
+  {
+   "condition": "かすれだけ15%",
+   "field_acc_mean": 0.98103,
+   "wrong_fields_per100_mean": 37.942,
+   "added_wrong_fields_per100": 14.095
+  },
+  {
+   "condition": "折れだけ20%",
+   "field_acc_mean": 0.98486,
+   "wrong_fields_per100_mean": 30.279,
+   "added_wrong_fields_per100": 6.432
+  },
+  {
+   "condition": "手書きのまざりだけ35%",
+   "field_acc_mean": 0.97838,
+   "wrong_fields_per100_mean": 43.238,
+   "added_wrong_fields_per100": 19.391
+  },
+  {
+   "condition": "3つとも（本番）",
+   "field_acc_mean": 0.96352,
+   "wrong_fields_per100_mean": 72.968,
+   "added_wrong_fields_per100": 49.121
+  }
+ ],
+ "sum_of_single_additions": 39.918,
+ "all_three_addition": 49.121,
+ "grid27": {
+  "drop_points_min": 0.891,
+  "drop_points_max": 5.347,
+  "wrong_fields_ratio_min": 1.756,
+  "wrong_fields_ratio_max": 5.538,
+  "field_acc_min": 0.93475,
+  "field_acc_max": 0.97931
+ }
+}

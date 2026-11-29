@@ -1,0 +1,128 @@
+{
+ "seed": 1465,
+ "fields": 20,
+ "field_len": 6,
+ "miss_written_as_blank": 0.01,
+ "blank_read_as_text": 0.004,
+ "beta_concentration": 10.0,
+ "legibility_log_sd": 0.3,
+ "sheets_per_month": 2000,
+ "sims": 1000,
+ "forms": {
+  "書類A（申込書）": {
+   "blank": 0.7,
+   "p": 0.017
+  },
+  "書類B（伝票）": {
+   "blank": 0.2,
+   "p": 0.01
+  }
+ },
+ "forms_formula": [
+  {
+   "form": "書類A（申込書）",
+   "blank_share": 0.7,
+   "char_err": 0.017,
+   "acc_written": 0.89322,
+   "acc_blank": 0.996,
+   "acc_all": 0.96516,
+   "err_written": 0.10678,
+   "err_all": 0.03484,
+   "gap_points": 7.195,
+   "wrong_per100": 69.67,
+   "err_ratio_written_vs_all": 3.065
+  },
+  {
+   "form": "書類B（伝票）",
+   "blank_share": 0.2,
+   "char_err": 0.01,
+   "acc_written": 0.93207,
+   "acc_blank": 0.996,
+   "acc_all": 0.94485,
+   "err_written": 0.06793,
+   "err_all": 0.05515,
+   "gap_points": 1.279,
+   "wrong_per100": 110.3,
+   "err_ratio_written_vs_all": 1.232
+  }
+ ],
+ "compare_formula": {
+  "written_b_minus_a_points": 3.885,
+  "all_a_minus_b_points": 2.031
+ },
+ "forms_sim": [
+  {
+   "form": "書類A（申込書）",
+   "acc_all_mean": 0.96529,
+   "acc_all_p10": 0.96402,
+   "acc_all_p90": 0.96658,
+   "acc_written_mean": 0.89365,
+   "acc_written_p10": 0.89004,
+   "acc_written_p90": 0.89722,
+   "acc_blank_mean": 0.996,
+   "acc_blank_p10": 0.99552,
+   "acc_blank_p90": 0.99649,
+   "wrong_per100_mean": 69.4283,
+   "wrong_per100_p10": 66.85,
+   "wrong_per100_p90": 71.95
+  },
+  {
+   "form": "書類B（伝票）",
+   "acc_all_mean": 0.94499,
+   "acc_all_p10": 0.94347,
+   "acc_all_p90": 0.94655,
+   "acc_written_mean": 0.93226,
+   "acc_written_p10": 0.93042,
+   "acc_written_p90": 0.93412,
+   "acc_blank_mean": 0.99596,
+   "acc_blank_p10": 0.99507,
+   "acc_blank_p90": 0.99683,
+   "wrong_per100_mean": 110.0119,
+   "wrong_per100_p10": 106.9,
+   "wrong_per100_p90": 113.055
+  }
+ ],
+ "compare_sim": {
+  "a_all_higher_share": 1.0,
+  "a_written_lower_share": 1.0,
+  "both_share": 1.0,
+  "a_fewer_wrong_per100_share": 1.0
+ },
+ "two_months": [
+  {
+   "month": "1か月目（空欄30%）",
+   "blank_share": 0.3,
+   "char_err": 0.012,
+   "acc_all_formula": 0.94338,
+   "acc_written_formula": 0.92082,
+   "acc_all_sim_mean": 0.94351,
+   "acc_written_sim_mean": 0.92096,
+   "wrong_written_per100_sim_mean": 110.6
+  },
+  {
+   "month": "2か月目（任意の欄が増えて空欄60%）",
+   "blank_share": 0.6,
+   "char_err": 0.014,
+   "acc_all_formula": 0.96148,
+   "acc_written_formula": 0.9097,
+   "acc_all_sim_mean": 0.96165,
+   "acc_written_sim_mean": 0.91009,
+   "wrong_written_per100_sim_mean": 71.94
+  }
+ ],
+ "two_months_change_points": {
+  "all": 1.81,
+  "written": -1.112
+ },
+ "two_months_compare": {
+  "all_up_share": 1.0,
+  "written_down_share": 1.0,
+  "both_share": 1.0
+ },
+ "grid27": {
+  "gap_points_min": 2.959,
+  "gap_points_max": 11.853,
+  "reversal_count": 22,
+  "a_really_worse_count": 27
+ }
+}

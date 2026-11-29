@@ -1,0 +1,221 @@
+{
+ "seed": 1466,
+ "list_size": 5000,
+ "block": 50,
+ "new_codes": 100,
+ "lines_per_month": 100000,
+ "p_digit": 0.01,
+ "new_share": 0.02,
+ "similar_share": 0.7,
+ "legibility_log_sd": 0.3,
+ "reps": 100,
+ "pairs": "1-7,3-8,5-6,0-9",
+ "methods": [
+  {
+   "list": "続き番号",
+   "method": "①何もしない",
+   "silent_wrong_per10k": 583.697,
+   "silent_p10": 573.4,
+   "silent_p90": 593.91,
+   "to_human_per10k": 0.0,
+   "new_morphed_share": 0.0595,
+   "known_silent_wrong_per10k": 571.758,
+   "new_silent_share_of_silent": 0.0205
+  },
+  {
+   "list": "続き番号",
+   "method": "②一覧にない行を人に回す",
+   "silent_wrong_per10k": 113.712,
+   "silent_p10": 108.32,
+   "silent_p90": 118.44,
+   "to_human_per10k": 658.548,
+   "new_morphed_share": 0.0079,
+   "known_silent_wrong_per10k": 112.121,
+   "new_silent_share_of_silent": 0.014
+  },
+  {
+   "list": "続き番号",
+   "method": "③候補が1つなら直す",
+   "silent_wrong_per10k": 123.859,
+   "silent_p10": 117.2,
+   "silent_p90": 129.83,
+   "to_human_per10k": 343.053,
+   "new_morphed_share": 0.0309,
+   "known_silent_wrong_per10k": 117.666,
+   "new_silent_share_of_silent": 0.0496
+  },
+  {
+   "list": "続き番号",
+   "method": "④候補が2つ以上なら番号の小さい方へ",
+   "silent_wrong_per10k": 405.619,
+   "silent_p10": 396.57,
+   "silent_p90": 415.3,
+   "to_human_per10k": 15.535,
+   "new_morphed_share": 0.9609,
+   "known_silent_wrong_per10k": 212.953,
+   "new_silent_share_of_silent": 0.4751
+  },
+  {
+   "list": "でたらめ",
+   "method": "①何もしない",
+   "silent_wrong_per10k": 582.832,
+   "silent_p10": 573.08,
+   "silent_p90": 591.04,
+   "to_human_per10k": 0.0,
+   "new_morphed_share": 0.0584,
+   "known_silent_wrong_per10k": 571.135,
+   "new_silent_share_of_silent": 0.0201
+  },
+  {
+   "list": "でたらめ",
+   "method": "②一覧にない行を人に回す",
+   "silent_wrong_per10k": 2.984,
+   "silent_p10": 2.2,
+   "silent_p90": 3.71,
+   "to_human_per10k": 768.463,
+   "new_morphed_share": 0.0003,
+   "known_silent_wrong_per10k": 2.922,
+   "new_silent_share_of_silent": 0.0216
+  },
+  {
+   "list": "でたらめ",
+   "method": "③候補が1つなら直す",
+   "silent_wrong_per10k": 48.185,
+   "silent_p10": 38.04,
+   "silent_p90": 57.75,
+   "to_human_per10k": 299.644,
+   "new_morphed_share": 0.2104,
+   "known_silent_wrong_per10k": 6.068,
+   "new_silent_share_of_silent": 0.8707
+  },
+  {
+   "list": "でたらめ",
+   "method": "④候補が2つ以上なら番号の小さい方へ",
+   "silent_wrong_per10k": 120.698,
+   "silent_p10": 108.76,
+   "silent_p90": 132.43,
+   "to_human_per10k": 163.984,
+   "new_morphed_share": 0.2408,
+   "known_silent_wrong_per10k": 72.482,
+   "new_silent_share_of_silent": 0.396
+  }
+ ],
+ "reading_facts": [
+  {
+   "list": "続き番号",
+   "misread_per10k": 583.697,
+   "misread_in_list_share": 0.1948,
+   "new_correct_read_cand0": 0.0066,
+   "new_correct_read_cand1": 0.017,
+   "new_correct_read_cand2p": 0.9763
+  },
+  {
+   "list": "でたらめ",
+   "misread_per10k": 582.832,
+   "misread_in_list_share": 0.0051,
+   "new_correct_read_cand0": 0.7592,
+   "new_correct_read_cand1": 0.2102,
+   "new_correct_read_cand2p": 0.0306
+  }
+ ],
+ "ratios": {
+  "続き番号": {
+   "①何もしない": {
+    "silent_vs_nothing": 1.0,
+    "silent_vs_check_only": 5.1331,
+    "human_vs_check_only": 0.0
+   },
+   "②一覧にない行を人に回す": {
+    "silent_vs_nothing": 0.1948,
+    "silent_vs_check_only": 1.0,
+    "human_vs_check_only": 1.0
+   },
+   "③候補が1つなら直す": {
+    "silent_vs_nothing": 0.2122,
+    "silent_vs_check_only": 1.0892,
+    "human_vs_check_only": 0.5209
+   },
+   "④候補が2つ以上なら番号の小さい方へ": {
+    "silent_vs_nothing": 0.6949,
+    "silent_vs_check_only": 3.5671,
+    "human_vs_check_only": 0.0236
+   }
+  },
+  "でたらめ": {
+   "①何もしない": {
+    "silent_vs_nothing": 1.0,
+    "silent_vs_check_only": 195.319,
+    "human_vs_check_only": 0.0
+   },
+   "②一覧にない行を人に回す": {
+    "silent_vs_nothing": 0.0051,
+    "silent_vs_check_only": 1.0,
+    "human_vs_check_only": 1.0
+   },
+   "③候補が1つなら直す": {
+    "silent_vs_nothing": 0.0827,
+    "silent_vs_check_only": 16.1478,
+    "human_vs_check_only": 0.3899
+   },
+   "④候補が2つ以上なら番号の小さい方へ": {
+    "silent_vs_nothing": 0.2071,
+    "silent_vs_check_only": 40.4484,
+    "human_vs_check_only": 0.2134
+   }
+  }
+ },
+ "grid54": {
+  "続き番号": {
+   "m3_new_morphed": [
+    0.0209,
+    0.0671
+   ],
+   "m4_new_morphed": [
+    0.9089,
+    0.9862
+   ],
+   "m3_silent_vs_m2": [
+    1.047,
+    1.295
+   ],
+   "m3_human_vs_m2": [
+    0.328,
+    0.864
+   ],
+   "m2_silent_per10k": [
+    56.33,
+    231.41
+   ],
+   "m3_silent_per10k": [
+    60.9,
+    264.98
+   ]
+  },
+  "でたらめ": {
+   "m3_new_morphed": [
+    0.0745,
+    0.3868
+   ],
+   "m4_new_morphed": [
+    0.081,
+    0.6911
+   ],
+   "m3_silent_vs_m2": [
+    3.51,
+    76.221
+   ],
+   "m3_human_vs_m2": [
+    0.206,
+    0.675
+   ],
+   "m2_silent_per10k": [
+    0.56,
+    23.86
+   ],
+   "m3_silent_per10k": [
+    10.88,
+    216.14
+   ]
+  }
+ }
+}
