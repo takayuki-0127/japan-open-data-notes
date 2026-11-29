@@ -1,0 +1,95 @@
+{
+ "seed": 1579,
+ "reps": 20000,
+ "teams": 16,
+ "sd": 0.6,
+ "base": {
+  "1回戦": {
+   "games_per_tournament": 8,
+   "gap_mean": 0.679,
+   "gap_median": 0.574,
+   "gap_p10": 0.107,
+   "gap_p90": 1.402,
+   "gap_under_0_2_pct": 18.52,
+   "strong_won_pct": 65.43,
+   "strong_win_formula_pct": 65.36,
+   "pair_strength_mean": -0.001
+  },
+  "2回戦": {
+   "games_per_tournament": 4,
+   "gap_mean": 0.657,
+   "gap_median": 0.557,
+   "gap_p10": 0.104,
+   "gap_p90": 1.357,
+   "gap_under_0_2_pct": 19.16,
+   "strong_won_pct": 65.01,
+   "strong_win_formula_pct": 64.95,
+   "pair_strength_mean": 0.156
+  },
+  "準決勝": {
+   "games_per_tournament": 2,
+   "gap_mean": 0.639,
+   "gap_median": 0.541,
+   "gap_p10": 0.101,
+   "gap_p90": 1.311,
+   "gap_under_0_2_pct": 19.46,
+   "strong_won_pct": 64.68,
+   "strong_win_formula_pct": 64.61,
+   "pair_strength_mean": 0.303
+  },
+  "決勝": {
+   "games_per_tournament": 1,
+   "gap_mean": 0.614,
+   "gap_median": 0.519,
+   "gap_p10": 0.098,
+   "gap_p90": 1.255,
+   "gap_under_0_2_pct": 20.12,
+   "strong_won_pct": 64.3,
+   "strong_win_formula_pct": 64.11,
+   "pair_strength_mean": 0.445
+  }
+ },
+ "r1_minus_final_gap": 0.065,
+ "final_gap_over_r1_gap": 0.904,
+ "r1_minus_final_strong_won_pt": 1.13,
+ "r1_minus_final_formula_pt": 1.25,
+ "max_abs_won_vs_formula_pt": 0.54,
+ "final_strong_won_se_pt": 0.34,
+ "random_pair_gap_mean": 0.674,
+ "random_pair_gap_formula": 0.677,
+ "random_pair_strong_win_formula_pct": 65.26,
+ "true_top1_top2_gap_mean": 0.288,
+ "final_gap_mean_rerun": 0.612,
+ "final_both_true_top4_pct": 25.66,
+ "final_true_1_vs_2_pct": 6.82,
+ "checks": {
+  "base": {
+   "r1_gap": 0.679,
+   "final_gap": 0.614,
+   "r1_strong_won_pct": 65.43,
+   "final_strong_won_pct": 64.3,
+   "r1_minus_final_strong_won_pt": 1.13
+  },
+  "sd0.3": {
+   "r1_gap": 0.339,
+   "final_gap": 0.326,
+   "r1_strong_won_pct": 58.14,
+   "final_strong_won_pct": 57.89,
+   "r1_minus_final_strong_won_pt": 0.25
+  },
+  "sd1.0": {
+   "r1_gap": 1.126,
+   "final_gap": 0.935,
+   "r1_strong_won_pct": 72.51,
+   "final_strong_won_pct": 69.19,
+   "r1_minus_final_strong_won_pt": 3.32
+  },
+  "seeded": {
+   "r1_gap": 0.7,
+   "final_gap": 0.595,
+   "r1_strong_won_pct": 65.79,
+   "final_strong_won_pct": 63.7,
+   "r1_minus_final_strong_won_pt": 2.09
+  }
+ }
+}
