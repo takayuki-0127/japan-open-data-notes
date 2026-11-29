@@ -1,0 +1,241 @@
+{
+ "setup": {
+  "skill_mean": 1500.0,
+  "skill_sd": 200.0,
+  "small_error_sd": 40.0,
+  "big_error_sd": 150.0,
+  "width": 50.0,
+  "near_rating_gap": 10.0,
+  "mean_arrivals_per_sec": 0.247,
+  "arrivals_per_sec_by_hour": [
+   0.3,
+   0.18,
+   0.1,
+   0.05,
+   0.03,
+   0.03,
+   0.04,
+   0.07,
+   0.1,
+   0.12,
+   0.14,
+   0.16,
+   0.2,
+   0.18,
+   0.16,
+   0.18,
+   0.22,
+   0.3,
+   0.42,
+   0.55,
+   0.65,
+   0.7,
+   0.6,
+   0.45
+  ]
+ },
+ "by_share": [
+  {
+   "big_share_pct": 0.0,
+   "players": 21400,
+   "unmatched": 3,
+   "mean_wait_sec": 33.018,
+   "mean_rating_gap": 23.548,
+   "mean_true_gap": 48.97,
+   "true_gap_gt150_pct": 1.532,
+   "stronger_win_pct": 56.909,
+   "pairs_with_big_pct": 0.0,
+   "pairs_with_big_expect_pct": 0.0
+  },
+  {
+   "big_share_pct": 10.0,
+   "players": 21400,
+   "unmatched": 2,
+   "mean_wait_sec": 34.563,
+   "mean_rating_gap": 23.295,
+   "mean_true_gap": 62.685,
+   "true_gap_gt150_pct": 7.437,
+   "stronger_win_pct": 58.575,
+   "pairs_with_big_pct": 19.116,
+   "pairs_with_big_expect_pct": 19.0
+  },
+  {
+   "big_share_pct": 25.0,
+   "players": 21400,
+   "unmatched": 4,
+   "mean_wait_sec": 36.068,
+   "mean_rating_gap": 23.234,
+   "mean_true_gap": 80.536,
+   "true_gap_gt150_pct": 14.988,
+   "stronger_win_pct": 60.756,
+   "pairs_with_big_pct": 43.749,
+   "pairs_with_big_expect_pct": 43.75
+  },
+  {
+   "big_share_pct": 50.0,
+   "players": 21400,
+   "unmatched": 4,
+   "mean_wait_sec": 36.537,
+   "mean_rating_gap": 23.619,
+   "mean_true_gap": 103.072,
+   "true_gap_gt150_pct": 24.437,
+   "stronger_win_pct": 63.471,
+   "pairs_with_big_pct": 73.9,
+   "pairs_with_big_expect_pct": 75.0
+  }
+ ],
+ "gap_ratio_vs_share0": {
+  "0pct": 1.0,
+  "10pct": 1.28,
+  "25pct": 1.645,
+  "50pct": 2.105
+ },
+ "formula_exact_same_rating": {
+  "小×小_誤差だけ": 45.135,
+  "小×大_誤差だけ": 123.865,
+  "大×大_誤差だけ": 169.257,
+  "小×小_力の分布も入れる": 44.259,
+  "大×大_力の分布も入れる": 135.406
+ },
+ "near_same_rating": [
+  {
+   "big_share_pct": 0.0,
+   "type": "小×小",
+   "pairs": 2330,
+   "mean_rating_gap": 4.986,
+   "mean_true_gap": 43.788,
+   "true_gap_gt150_pct": 0.687
+  },
+  {
+   "big_share_pct": 10.0,
+   "type": "小×小",
+   "pairs": 1920,
+   "mean_rating_gap": 4.933,
+   "mean_true_gap": 43.055,
+   "true_gap_gt150_pct": 0.469
+  },
+  {
+   "big_share_pct": 10.0,
+   "type": "小×大",
+   "pairs": 423,
+   "mean_rating_gap": 4.981,
+   "mean_true_gap": 120.624,
+   "true_gap_gt150_pct": 31.915
+  },
+  {
+   "big_share_pct": 25.0,
+   "type": "小×小",
+   "pairs": 1366,
+   "mean_rating_gap": 4.923,
+   "mean_true_gap": 44.015,
+   "true_gap_gt150_pct": 0.366
+  },
+  {
+   "big_share_pct": 25.0,
+   "type": "小×大",
+   "pairs": 869,
+   "mean_rating_gap": 5.013,
+   "mean_true_gap": 125.043,
+   "true_gap_gt150_pct": 34.062
+  },
+  {
+   "big_share_pct": 25.0,
+   "type": "大×大",
+   "pairs": 165,
+   "mean_rating_gap": 5.34,
+   "mean_true_gap": 137.756,
+   "true_gap_gt150_pct": 38.788
+  },
+  {
+   "big_share_pct": 50.0,
+   "type": "小×小",
+   "pairs": 611,
+   "mean_rating_gap": 5.046,
+   "mean_true_gap": 44.824,
+   "true_gap_gt150_pct": 0.327
+  },
+  {
+   "big_share_pct": 50.0,
+   "type": "小×大",
+   "pairs": 1113,
+   "mean_rating_gap": 4.938,
+   "mean_true_gap": 113.649,
+   "true_gap_gt150_pct": 28.392
+  },
+  {
+   "big_share_pct": 50.0,
+   "type": "大×大",
+   "pairs": 604,
+   "mean_rating_gap": 5.242,
+   "mean_true_gap": 135.901,
+   "true_gap_gt150_pct": 37.252
+  }
+ ],
+ "mixed_pairs_25pct": {
+  "pairs": 3932,
+  "small_win_pct_all": 49.726,
+  "by_rating": [
+   {
+    "band": "1200未満",
+    "pairs": 418,
+    "small_win_pct": 32.908
+   },
+   {
+    "band": "1200〜1350",
+    "pairs": 624,
+    "small_win_pct": 40.947
+   },
+   {
+    "band": "1350〜1450",
+    "pairs": 621,
+    "small_win_pct": 46.342
+   },
+   {
+    "band": "1450〜1550",
+    "pairs": 627,
+    "small_win_pct": 49.233
+   },
+   {
+    "band": "1550〜1650",
+    "pairs": 624,
+    "small_win_pct": 53.631
+   },
+   {
+    "band": "1650〜1800",
+    "pairs": 633,
+    "small_win_pct": 59.044
+   },
+   {
+    "band": "1800以上",
+    "pairs": 385,
+    "small_win_pct": 66.829
+   }
+  ]
+ },
+ "big_share_in_extreme_25pct": {
+  "all_pct": 25.403,
+  "rating_ge1800_pct": 35.698,
+  "rating_lt1200_pct": 36.393
+ },
+ "grid_summary": {
+  "n": 27,
+  "increase_min": 4.927,
+  "increase_max": 92.834,
+  "ratio_min": 1.063,
+  "ratio_max": 3.054,
+  "ratio_by_width": {
+   "25": [
+    1.177,
+    3.054
+   ],
+   "50": [
+    1.155,
+    2.865
+   ],
+   "150": [
+    1.063,
+    1.893
+   ]
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "settings": {
+  "skill_mean": 1500.0,
+  "skill_sd": 200.0,
+  "rating_error_sd": 50.0,
+  "games_per_session_mean": 4,
+  "game_len_sec": [
+   480,
+   720
+  ],
+  "requeue_delay_sec": [
+   3,
+   30
+  ],
+  "W0": 100,
+  "widen_per_sec": 2,
+  "day_peak_sessions_per_sec_total": 0.1,
+  "days": 7,
+  "hour_shape": [
+   0.6,
+   0.35,
+   0.2,
+   0.12,
+   0.08,
+   0.06,
+   0.08,
+   0.12,
+   0.15,
+   0.18,
+   0.2,
+   0.25,
+   0.35,
+   0.3,
+   0.3,
+   0.35,
+   0.45,
+   0.55,
+   0.65,
+   0.8,
+   0.95,
+   1.0,
+   0.9,
+   0.75
+  ],
+  "quiet3_hours": [
+   5,
+   6,
+   7
+  ],
+  "busy3_hours": [
+   20,
+   21,
+   22
+  ],
+  "splits": {
+   "1": [
+    1.0
+   ],
+   "2": [
+    0.5,
+    0.5
+   ],
+   "4": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "4skew": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+   ]
+  }
+ },
+ "base": {
+  "1": {
+   "matches": 48709,
+   "wait_mean_sec": 9.82,
+   "wait_p90_sec": 28.0,
+   "wait_over60_pct": 3.15,
+   "true_gap_mean": 89.03,
+   "true_gap_over200_pct": 7.12,
+   "quiet3": {
+    "matches": 1298,
+    "wait_mean_sec": 31.07,
+    "wait_p90_sec": 100.0,
+    "wait_over60_pct": 18.18,
+    "true_gap_mean": 133.37,
+    "true_gap_over200_pct": 22.03
+   },
+   "busy3": {
+    "matches": 13605,
+    "wait_mean_sec": 5.75,
+    "wait_p90_sec": 16.0,
+    "wait_over60_pct": 0.92,
+    "true_gap_mean": 79.66,
+    "true_gap_over200_pct": 4.03
+   },
+   "online_mean_total": 100.79
+  },
+  "2": {
+   "matches": 48709,
+   "wait_mean_sec": 16.02,
+   "wait_p90_sec": 47.0,
+   "wait_over60_pct": 7.08,
+   "true_gap_mean": 102.42,
+   "true_gap_over200_pct": 11.46,
+   "quiet3": {
+    "matches": 1294,
+    "wait_mean_sec": 49.5,
+    "wait_p90_sec": 155.3,
+    "wait_over60_pct": 28.75,
+    "true_gap_mean": 159.65,
+    "true_gap_over200_pct": 29.37
+   },
+   "busy3": {
+    "matches": 13608,
+    "wait_mean_sec": 9.57,
+    "wait_p90_sec": 28.0,
+    "wait_over60_pct": 2.37,
+    "true_gap_mean": 89.26,
+    "true_gap_over200_pct": 6.86
+   },
+   "online_mean_total": 101.77
+  },
+  "4": {
+   "matches": 48708,
+   "wait_mean_sec": 25.99,
+   "wait_p90_sec": 78.0,
+   "wait_over60_pct": 13.9,
+   "true_gap_mean": 120.73,
+   "true_gap_over200_pct": 17.57,
+   "quiet3": {
+    "matches": 1288,
+    "wait_mean_sec": 80.05,
+    "wait_p90_sec": 243.5,
+    "wait_over60_pct": 37.11,
+    "true_gap_mean": 186.86,
+    "true_gap_over200_pct": 36.57
+   },
+   "busy3": {
+    "matches": 13605,
+    "wait_mean_sec": 15.69,
+    "wait_p90_sec": 48.0,
+    "wait_over60_pct": 6.53,
+    "true_gap_mean": 101.35,
+    "true_gap_over200_pct": 11.44
+   },
+   "online_mean_total": 103.37
+  },
+  "4skew": {
+   "matches": 48709,
+   "wait_mean_sec": 25.13,
+   "wait_p90_sec": 74.0,
+   "wait_over60_pct": 12.81,
+   "true_gap_mean": 117.54,
+   "true_gap_over200_pct": 16.47,
+   "quiet3": {
+    "matches": 1295,
+    "wait_mean_sec": 84.65,
+    "wait_p90_sec": 218.1,
+    "wait_over60_pct": 36.14,
+    "true_gap_mean": 181.11,
+    "true_gap_over200_pct": 36.45
+   },
+   "busy3": {
+    "matches": 13605,
+    "wait_mean_sec": 15.15,
+    "wait_p90_sec": 45.0,
+    "wait_over60_pct": 6.31,
+    "true_gap_mean": 100.68,
+    "true_gap_over200_pct": 10.64
+   },
+   "online_mean_total": 103.23
+  },
+  "2_half_people": {
+   "matches": 24193,
+   "wait_mean_sec": 25.17,
+   "wait_p90_sec": 75.0,
+   "wait_over60_pct": 13.34,
+   "true_gap_mean": 118.45,
+   "true_gap_over200_pct": 16.91
+  },
+  "ratio_4_over_2": {
+   "wait_mean": 1.622,
+   "true_gap_mean": 1.179,
+   "quiet3_wait": 1.617,
+   "busy3_wait": 1.639,
+   "quiet3_gap": 1.17,
+   "busy3_gap": 1.135
+  },
+  "ratio_4skew_over_2": {
+   "wait_mean": 1.569,
+   "true_gap_mean": 1.148,
+   "quiet3_wait": 1.71,
+   "busy3_wait": 1.583,
+   "quiet3_gap": 1.134,
+   "busy3_gap": 1.128
+  },
+  "ratio_2_over_1": {
+   "wait_mean": 1.631,
+   "true_gap_mean": 1.15,
+   "quiet3_wait": 1.593,
+   "busy3_wait": 1.664,
+   "quiet3_gap": 1.197,
+   "busy3_gap": 1.121
+  }
+ },
+ "grid_summary": {
+  "wait_ratio_range": [
+   1.587,
+   1.754
+  ],
+  "gap_ratio_range": [
+   1.082,
+   1.238
+  ],
+  "over200_pt_range": [
+   1.77,
+   8.53
+  ],
+  "both_worse_rows": 9,
+  "rows": 9
+ }
+}

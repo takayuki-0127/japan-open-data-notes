@@ -1,0 +1,138 @@
+{
+ "settings": {
+  "skill_mean": 1500.0,
+  "skill_sd": 200.0,
+  "rating_error_sd": 50.0,
+  "games_per_session_mean": 4,
+  "game_len_sec": [
+   480,
+   720
+  ],
+  "requeue_delay_sec": [
+   3,
+   30
+  ],
+  "day_peak_sessions_per_sec": 0.1,
+  "days": 3,
+  "hour_shape": [
+   0.6,
+   0.35,
+   0.2,
+   0.12,
+   0.08,
+   0.06,
+   0.08,
+   0.12,
+   0.15,
+   0.18,
+   0.2,
+   0.25,
+   0.35,
+   0.3,
+   0.3,
+   0.35,
+   0.45,
+   0.55,
+   0.65,
+   0.8,
+   0.95,
+   1.0,
+   0.9,
+   0.75
+  ],
+  "rule_A": {
+   "W0": 150,
+   "widen": 1,
+   "hold": 0
+  },
+  "rule_B": {
+   "W0": 25,
+   "widen": 30,
+   "hold": 40
+  }
+ },
+ "base": {
+  "A": {
+   "rule": "±150点から1秒1点",
+   "W0": 150,
+   "widen": 1,
+   "hold": 0,
+   "matches": 20296,
+   "gap_mean": 95.5,
+   "gap_median": 82.79,
+   "gap_p90": 192.13,
+   "wait_mean_sec": 9.02,
+   "wait_p90_sec": 24.0,
+   "queue_left_at_end": 3,
+   "over150_pct": 20.86,
+   "over200_pct": 8.45,
+   "over250_pct": 2.83,
+   "over300_pct": 0.79
+  },
+  "B": {
+   "rule": "40秒まで±25点、そのあと1秒30点",
+   "W0": 25,
+   "widen": 30,
+   "hold": 40,
+   "matches": 20292,
+   "gap_mean": 90.24,
+   "gap_median": 62.74,
+   "gap_p90": 197.04,
+   "wait_mean_sec": 18.13,
+   "wait_p90_sec": 44.0,
+   "queue_left_at_end": 5,
+   "over150_pct": 16.36,
+   "over200_pct": 9.77,
+   "over250_pct": 6.19,
+   "over300_pct": 4.16
+  },
+  "better_by_mean": "B",
+  "better_by_over200": "A",
+  "better_by_threshold": {
+   "150": "B",
+   "200": "A",
+   "250": "A",
+   "300": "A"
+  },
+  "B_minus_A": {
+   "gap_mean": -5.26,
+   "gap_median": -20.05,
+   "gap_p90": 4.91,
+   "wait_mean_sec": 9.11,
+   "over150_pct": -4.5,
+   "over200_pct": 1.32,
+   "over250_pct": 3.36,
+   "over300_pct": 3.37
+  },
+  "deciles_B_smaller_gap_mean": 8,
+  "edge_deciles": {
+   "A_gap_mean_d1": 112.31,
+   "B_gap_mean_d1": 123.79,
+   "A_gap_mean_d10": 114.56,
+   "B_gap_mean_d10": 128.91,
+   "A_gap_mean_d5": 85.96,
+   "B_gap_mean_d5": 74.69
+  }
+ },
+ "rules_summary": {
+  "rules": 17,
+  "pairs": 136,
+  "flipped_pairs_by_threshold": {
+   "150": 11,
+   "200": 10,
+   "250": 34,
+   "300": 46
+  },
+  "flipped_200_mixed_family": 9,
+  "flipped_200_gap_mean_diff_max": 8.07,
+  "all_pairs_gap_mean_diff_median": 12.16
+ },
+ "robust_summary": {
+  "rows": 9,
+  "mean_says_B": 5,
+  "over200_says_A": 7,
+  "over300_says_A": 8,
+  "flip_rows_200": 3,
+  "flip_rows_300": 4
+ }
+}
