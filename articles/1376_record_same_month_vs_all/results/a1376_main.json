@@ -1,0 +1,207 @@
+{
+ "setting": {
+  "sigma": 0.05,
+  "years": 20,
+  "reps": 10000,
+  "grid_reps": 3000,
+  "seed": 1376
+ },
+ "formula_no_season_no_growth_20y": {
+  "same_month_records": 31.1729,
+  "all_month_records": 2.9567,
+  "ratio": 10.543,
+  "p_last_year_has_same_month_record": 0.4596
+ },
+ "formula_check_by_years": [
+  {
+   "years": 10,
+   "formula_same_month_records": 23.1476,
+   "formula_all_month_records": 2.2657,
+   "formula_ratio": 10.2167,
+   "formula_p_last_year_has_same_month_record": 0.7176,
+   "sim_same": 23.2217,
+   "sim_all": 2.2947,
+   "sim_ratio": 10.1198
+  },
+  {
+   "years": 20,
+   "formula_same_month_records": 31.1729,
+   "formula_all_month_records": 2.9567,
+   "formula_ratio": 10.543,
+   "formula_p_last_year_has_same_month_record": 0.4596,
+   "sim_same": 31.1793,
+   "sim_all": 3.0033,
+   "sim_ratio": 10.3816
+  },
+  {
+   "years": 40,
+   "formula_same_month_records": 39.3425,
+   "formula_all_month_records": 3.6488,
+   "formula_ratio": 10.7822,
+   "formula_p_last_year_has_same_month_record": 0.262,
+   "sim_same": 39.3327,
+   "sim_all": 3.6437,
+   "sim_ratio": 10.7948
+  }
+ ],
+ "formula_check_max_abs_diff": {
+  "same": 0.0741,
+  "all": 0.0466
+ },
+ "by_season": [
+  {
+   "season_amp": 0.0,
+   "dec_vs_year_mean": 1.0,
+   "same_month_records": 31.1867,
+   "all_month_records": 2.9499,
+   "ratio": 10.5721,
+   "same_month_per_year": 1.6414,
+   "p_year_has_same_month_record": 0.70757,
+   "p_last_year_has_same_month_record": 0.4577,
+   "p_no_all_month_record": 0.0513,
+   "share_all_month_in_dec": 0.07326
+  },
+  {
+   "season_amp": 0.025,
+   "dec_vs_year_mean": 1.0252,
+   "same_month_records": 31.1064,
+   "all_month_records": 2.9346,
+   "ratio": 10.5999,
+   "same_month_per_year": 1.6372,
+   "p_year_has_same_month_record": 0.70758,
+   "p_last_year_has_same_month_record": 0.4519,
+   "p_no_all_month_record": 0.0513,
+   "share_all_month_in_dec": 0.17345
+  },
+  {
+   "season_amp": 0.05,
+   "dec_vs_year_mean": 1.0506,
+   "same_month_records": 31.2154,
+   "all_month_records": 2.9302,
+   "ratio": 10.653,
+   "same_month_per_year": 1.6429,
+   "p_year_has_same_month_record": 0.71038,
+   "p_last_year_has_same_month_record": 0.4578,
+   "p_no_all_month_record": 0.0527,
+   "share_all_month_in_dec": 0.25524
+  },
+  {
+   "season_amp": 0.1,
+   "dec_vs_year_mean": 1.1024,
+   "same_month_records": 31.1614,
+   "all_month_records": 2.8938,
+   "ratio": 10.7683,
+   "same_month_per_year": 1.6401,
+   "p_year_has_same_month_record": 0.70976,
+   "p_last_year_has_same_month_record": 0.4574,
+   "p_no_all_month_record": 0.0513,
+   "share_all_month_in_dec": 0.36672
+  },
+  {
+   "season_amp": 0.2,
+   "dec_vs_year_mean": 1.2093,
+   "same_month_records": 31.2085,
+   "all_month_records": 2.8851,
+   "ratio": 10.8171,
+   "same_month_per_year": 1.6426,
+   "p_year_has_same_month_record": 0.71232,
+   "p_last_year_has_same_month_record": 0.4668,
+   "p_no_all_month_record": 0.0494,
+   "share_all_month_in_dec": 0.51509
+  },
+  {
+   "season_amp": 0.4,
+   "dec_vs_year_mean": 1.4339,
+   "same_month_records": 31.138,
+   "all_month_records": 2.8175,
+   "ratio": 11.0516,
+   "same_month_per_year": 1.6388,
+   "p_year_has_same_month_record": 0.70748,
+   "p_last_year_has_same_month_record": 0.4487,
+   "p_no_all_month_record": 0.0467,
+   "share_all_month_in_dec": 0.72451
+  }
+ ],
+ "by_growth": [
+  {
+   "growth_per_year": 0.0,
+   "same_month_records": 31.194,
+   "all_month_records": 2.8738,
+   "ratio": 10.8546,
+   "same_month_per_year": 1.6418,
+   "p_year_has_same_month_record": 0.71134,
+   "p_last_year_has_same_month_record": 0.4626,
+   "p_no_all_month_record": 0.0476,
+   "share_all_month_in_dec": 0.51792
+  },
+  {
+   "growth_per_year": 0.01,
+   "same_month_records": 70.8546,
+   "all_month_records": 7.6584,
+   "ratio": 9.2519,
+   "same_month_per_year": 3.7292,
+   "p_year_has_same_month_record": 0.98409,
+   "p_last_year_has_same_month_record": 0.9797,
+   "p_no_all_month_record": 0.0,
+   "share_all_month_in_dec": 0.46901
+  },
+  {
+   "growth_per_year": 0.03,
+   "same_month_records": 129.7809,
+   "all_month_records": 16.5005,
+   "ratio": 7.8653,
+   "same_month_per_year": 6.8306,
+   "p_year_has_same_month_record": 0.99996,
+   "p_last_year_has_same_month_record": 0.9999,
+   "p_no_all_month_record": 0.0,
+   "share_all_month_in_dec": 0.37822
+  }
+ ],
+ "grid_summary": {
+  "ratio_min": 5.3757,
+  "ratio_max": 11.2839,
+  "ratio_min_cell": {
+   "years": 40.0,
+   "same_year_share": 0.5,
+   "growth_per_year": 0.03,
+   "season_amp": 0.0
+  },
+  "ratio_max_cell": {
+   "years": 20.0,
+   "same_year_share": 0.0,
+   "growth_per_year": 0.0,
+   "season_amp": 0.4
+  },
+  "ratio_20y_by_growth": [
+   {
+    "growth_per_year": 0.0,
+    "min": 10.3816,
+    "max": 11.2839
+   },
+   {
+    "growth_per_year": 0.01,
+    "min": 7.4037,
+    "max": 9.8743
+   },
+   {
+    "growth_per_year": 0.03,
+    "min": 5.8856,
+    "max": 8.5039
+   }
+  ],
+  "same_year_share_05_vs_0_20y_base": {
+   "share0": {
+    "same_month_records": 31.1463,
+    "ratio": 10.8675,
+    "p_year_has_same_month_record": 0.70765
+   },
+   "share05": {
+    "same_month_records": 31.0773,
+    "ratio": 9.3918,
+    "p_year_has_same_month_record": 0.48812
+   }
+  },
+  "cells_ratio_over_5": 108,
+  "cells": 108
+ }
+}

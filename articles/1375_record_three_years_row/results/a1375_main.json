@@ -1,0 +1,187 @@
+{
+ "setting": {
+  "mean_man_yen": 12000.0,
+  "sd_man_yen": 600.0,
+  "years": 20,
+  "reps": 100000,
+  "grid_reps": 20000,
+  "seed": 1375
+ },
+ "formula_no_trend_20y": {
+  "e_three": 0.082018,
+  "p_any_three": 0.067689,
+  "p_last_three": 0.000146,
+  "e_records": 2.59774,
+  "e_up3": 0.708333
+ },
+ "by_trend": [
+  {
+   "trend_sd_per_year": 0.0,
+   "trend_man_yen_per_year": 0.0,
+   "records": 2.601,
+   "three_years": 0.082,
+   "p_any_three": 0.06774,
+   "p_any_three_year11on": 0.00409,
+   "p_last_three": 0.00023,
+   "up3_years": 0.7095,
+   "p_any_up3": 0.47406,
+   "p_last_up3": 0.04158
+  },
+  {
+   "trend_sd_per_year": 0.05,
+   "trend_man_yen_per_year": 30.0,
+   "records": 3.3704,
+   "three_years": 0.1157,
+   "p_any_three": 0.09375,
+   "p_any_three_year11on": 0.01349,
+   "p_last_three": 0.00095,
+   "up3_years": 0.8357,
+   "p_any_up3": 0.52872,
+   "p_last_up3": 0.05003
+  },
+  {
+   "trend_sd_per_year": 0.1,
+   "trend_man_yen_per_year": 60.0,
+   "records": 4.2318,
+   "three_years": 0.1769,
+   "p_any_three": 0.13758,
+   "p_any_three_year11on": 0.03498,
+   "p_last_three": 0.00345,
+   "up3_years": 0.9804,
+   "p_any_up3": 0.58227,
+   "p_last_up3": 0.05853
+  },
+  {
+   "trend_sd_per_year": 0.2,
+   "trend_man_yen_per_year": 120.0,
+   "records": 5.9197,
+   "three_years": 0.3953,
+   "p_any_three": 0.27495,
+   "p_any_three_year11on": 0.12642,
+   "p_last_three": 0.01617,
+   "up3_years": 1.3217,
+   "p_any_up3": 0.68406,
+   "p_last_up3": 0.07808
+  },
+  {
+   "trend_sd_per_year": 0.3,
+   "trend_man_yen_per_year": 180.0,
+   "records": 7.3881,
+   "three_years": 0.7513,
+   "p_any_three": 0.44419,
+   "p_any_three_year11on": 0.25835,
+   "p_last_three": 0.03769,
+   "up3_years": 1.7228,
+   "p_any_up3": 0.76999,
+   "p_last_up3": 0.10252
+  },
+  {
+   "trend_sd_per_year": 0.5,
+   "trend_man_yen_per_year": 300.0,
+   "records": 9.8069,
+   "three_years": 1.8507,
+   "p_any_three": 0.75067,
+   "p_any_three_year11on": 0.54483,
+   "p_last_three": 0.10442,
+   "up3_years": 2.7438,
+   "p_any_up3": 0.89505,
+   "p_last_up3": 0.16226
+  },
+  {
+   "trend_sd_per_year": 1.0,
+   "trend_man_yen_per_year": 600.0,
+   "records": 13.8102,
+   "three_years": 5.8783,
+   "p_any_three": 0.98733,
+   "p_any_three_year11on": 0.92538,
+   "p_last_three": 0.34417,
+   "up3_years": 6.2732,
+   "p_any_up3": 0.99322,
+   "p_last_up3": 0.36923
+  }
+ ],
+ "no_trend_share_of_three_in_years4to6": 0.8141,
+ "formula_no_trend_20y_year11on": {
+  "p_any_three": 0.003949,
+  "e_three": 0.00424
+ },
+ "trend02_vs_none": {
+  "p_any_three_ratio": 4.0589,
+  "three_years_ratio": 4.8186,
+  "p_any_three_year11on_ratio": 30.9095,
+  "p_last_three_ratio": 70.3043
+ },
+ "grid_summary": {
+  "no_trend_p_any_three_min": 0.06285,
+  "no_trend_p_any_three_max": 0.18265,
+  "no_trend_base_skew_max_abs_diff_vs_formula": 0.002846,
+  "no_trend_carry_p_any_three": [
+   {
+    "years": 10,
+    "p_any_three": 0.1459,
+    "formula_p_any_three": 0.064104
+   },
+   {
+    "years": 20,
+    "p_any_three": 0.1736,
+    "formula_p_any_three": 0.067689
+   },
+   {
+    "years": 40,
+    "p_any_three": 0.18265,
+    "formula_p_any_three": 0.068576
+   }
+  ],
+  "trend02_p_any_three": [
+   {
+    "noise": "base",
+    "years": 10,
+    "p_any_three": 0.17045
+   },
+   {
+    "noise": "base",
+    "years": 20,
+    "p_any_three": 0.2697
+   },
+   {
+    "noise": "base",
+    "years": 40,
+    "p_any_three": 0.44345
+   },
+   {
+    "noise": "carry",
+    "years": 10,
+    "p_any_three": 0.33805
+   },
+   {
+    "noise": "carry",
+    "years": 20,
+    "p_any_three": 0.5553
+   },
+   {
+    "noise": "carry",
+    "years": 40,
+    "p_any_three": 0.80015
+   },
+   {
+    "noise": "skew",
+    "years": 10,
+    "p_any_three": 0.2465
+   },
+   {
+    "noise": "skew",
+    "years": 20,
+    "p_any_three": 0.3417
+   },
+   {
+    "noise": "skew",
+    "years": 40,
+    "p_any_three": 0.4776
+   }
+  ],
+  "p_any_three_min": 0.06285,
+  "p_any_three_max": 1.0,
+  "cells_up3_more_than_three": 62,
+  "cells": 63
+ }
+}
