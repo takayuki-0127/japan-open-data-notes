@@ -1,0 +1,114 @@
+{
+ "field_check": {
+  "cost": [
+   7,
+   2,
+   1,
+   14,
+   15,
+   9,
+   17,
+   20,
+   14,
+   25,
+   17,
+   28,
+   12,
+   6,
+   22,
+   3,
+   6,
+   12,
+   26,
+   29
+  ],
+  "cost_sum": 285,
+  "lines_min": 1.0,
+  "lines_max": 281.0,
+  "lines_median_200th": 23.0,
+  "lines_sum": 14411.0,
+  "prior_rank1_pct": 25.079532512927884,
+  "prior_rank2_pct": 18.80964938469591,
+  "halving400_mean": 8.72,
+  "halving400_min": 8,
+  "halving400_max": 9,
+  "halving800_mean": 9.72,
+  "linear400_mean": 200.4975,
+  "numpy": "2.5.3"
+ },
+ "settings": {
+  "n_changes": 400,
+  "test_min": 15.0,
+  "fail_build_min": 5.0,
+  "rates_pct": [
+   0.0,
+   1.0,
+   2.0,
+   5.0,
+   10.0,
+   20.0
+  ],
+  "n_search": 10000,
+  "seed_field": 1665,
+  "seed_sim": 1668
+ },
+ "base_0pct": {
+  "rate_pct": 0.0,
+  "remember_failed": true,
+  "checks_mean": 8.7208,
+  "checks_max": 9.0,
+  "fails_mean": 0.0,
+  "fails_max": 0.0,
+  "time_mean_min": 130.812,
+  "time_test_part_min": 130.812,
+  "time_fail_part_min": 0.0,
+  "time_p50_min": 135.0,
+  "time_p90_min": 135.0,
+  "time_max_min": 135.0,
+  "unresolved_pct": 0.0,
+  "unresolved_formula_pct": 0.0,
+  "range_left_mean_when_unresolved": null,
+  "range_left_max": 1.0,
+  "checks_mean_when_resolved": 8.7208
+ },
+ "rate_5pct": {
+  "rate_pct": 5.0,
+  "remember_failed": true,
+  "checks_mean": 8.6298,
+  "checks_max": 9.0,
+  "fails_mean": 0.453,
+  "fails_max": 5.0,
+  "time_mean_min": 131.712,
+  "time_test_part_min": 129.447,
+  "time_fail_part_min": 2.265,
+  "time_p50_min": 135.0,
+  "time_p90_min": 140.0,
+  "time_max_min": 160.0,
+  "unresolved_pct": 9.629999999999999,
+  "unresolved_formula_pct": 9.726250000000514,
+  "range_left_mean_when_unresolved": 2.069574247144341,
+  "range_left_max": 5.0,
+  "checks_mean_when_resolved": 8.696802036073919
+ },
+ "diff_5pct_vs_0": {
+  "checks": -0.09100000000000108,
+  "time_min": 0.8999999999999773,
+  "time_ratio": 1.0068801027428675
+ },
+ "diff_20pct_vs_0_time_min": 4.2464999999999975,
+ "unresolved_5pct": {
+  "n": 963,
+  "range_left_counts": {
+   "2": 900,
+   "3": 60,
+   "4": 2,
+   "5": 1
+  },
+  "why_counts": {
+   "cause_only": 479,
+   "prev_only": 462,
+   "both": 22
+  },
+  "share_of_searches_with_any_failed_build_pct": 36.05
+ }
+}
