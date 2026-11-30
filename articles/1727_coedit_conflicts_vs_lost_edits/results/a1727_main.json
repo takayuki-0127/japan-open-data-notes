@@ -1,0 +1,235 @@
+{
+ "field_check": {
+  "rank1_3_rows": [
+   575,
+   1886,
+   400
+  ],
+  "phi_P01_P03": [
+   47.6398,
+   37.4504,
+   39.8361
+  ],
+  "clock_P01_P03": [
+   3.0631,
+   -2.4665,
+   0.086
+  ],
+  "day1_edits": 782,
+  "day1_first": {
+   "tms": 84033,
+   "term": "P10",
+   "row": 250,
+   "col": 3
+  },
+  "edits_total": 199747,
+  "edits_per_day": 798.988,
+  "conflicts_total": 733,
+  "conflicts_per_day": 2.932,
+  "lost_per_day": 2.984,
+  "by_terms": {
+   "2": 720,
+   "3": 13
+  },
+  "max_day": 12,
+  "q90_day": 5,
+  "top20_share": 0.439909235138913,
+  "sum_sq_rank_probs": 0.024585734661937003,
+  "matches_field_values": true
+ },
+ "field": {
+  "conflicts": 733,
+  "conflicts_per_day": 2.932,
+  "pairs": 751,
+  "pairs_per_day": 3.004,
+  "lost": 746,
+  "lost_per_day": 2.984,
+  "edits_in_conflicts": 1479,
+  "edits_in_conflicts_per_day": 5.916,
+  "kept_in_conflicts": 733,
+  "lost_minus_conflicts": 13,
+  "lost_vs_conflicts": 1.0177353342428377,
+  "pairs_minus_lost": 5,
+  "edits_total": 199747,
+  "lost_share_of_edits_pct": 0.3734724426399395
+ },
+ "by_terms": [
+  {
+   "terms": 2,
+   "clusters": 720,
+   "edits": 1440,
+   "pairs": 720,
+   "lost": 720,
+   "lost_per_cluster": 1.0,
+   "clusters_pct": 98.22646657571623,
+   "extra_lost": 0
+  },
+  {
+   "terms": 3,
+   "clusters": 13,
+   "edits": 39,
+   "pairs": 31,
+   "lost": 26,
+   "lost_per_cluster": 2.0,
+   "clusters_pct": 1.7735334242837653,
+   "extra_lost": 13
+  }
+ ],
+ "by_shape": [
+  {
+   "terms": 2,
+   "edits": 2,
+   "clusters": 720,
+   "pairs": 720,
+   "lost": 720,
+   "lost_per_cluster": 1.0
+  },
+  {
+   "terms": 3,
+   "edits": 3,
+   "clusters": 13,
+   "pairs": 31,
+   "lost": 26,
+   "lost_per_cluster": 2.0
+  }
+ ],
+ "lost_per_cluster_dist": [
+  {
+   "lost": 1,
+   "clusters": 720
+  },
+  {
+   "lost": 2,
+   "clusters": 13
+  }
+ ],
+ "clusters_by_terms_pairs": [
+  {
+   "terms": 2,
+   "pairs": 1,
+   "clusters": 720
+  },
+  {
+   "terms": 3,
+   "pairs": 2,
+   "clusters": 8
+  },
+  {
+   "terms": 3,
+   "pairs": 3,
+   "clusters": 5
+  }
+ ],
+ "extra_from_3plus": 13,
+ "extra_from_2terms": 0,
+ "heavy": [
+  {
+   "interval_sec": 60,
+   "conflicts_per_day": 2.932,
+   "pairs_per_day": 3.004,
+   "lost_per_day": 2.984,
+   "lost_vs_conflicts": 1.0177353342428377,
+   "clusters_3plus": 13,
+   "clusters_3plus_pct": 1.7735334242837653,
+   "lost_per_cluster_2": 1.0,
+   "lost_per_cluster_3plus": 2.0,
+   "extra_from_3plus_pct": 100.0,
+   "max_terms": 3,
+   "conflicts_understate_lost_pct": 1.7426273458445052
+  },
+  {
+   "interval_sec": 120,
+   "conflicts_per_day": 5.74,
+   "pairs_per_day": 5.996,
+   "lost_per_day": 5.92,
+   "lost_vs_conflicts": 1.0313588850174216,
+   "clusters_3plus": 40,
+   "clusters_3plus_pct": 2.7874564459930316,
+   "lost_per_cluster_2": 1.0007168458781361,
+   "lost_per_cluster_3plus": 2.1,
+   "extra_from_3plus_pct": 97.77777777777777,
+   "max_terms": 5,
+   "conflicts_understate_lost_pct": 3.0405405405405372
+  },
+  {
+   "interval_sec": 300,
+   "conflicts_per_day": 13.928,
+   "pairs_per_day": 15.444,
+   "lost_per_day": 14.932,
+   "lost_vs_conflicts": 1.072085008615738,
+   "clusters_3plus": 210,
+   "clusters_3plus_pct": 6.031016657093624,
+   "lost_per_cluster_2": 1.0048899755501222,
+   "lost_per_cluster_3plus": 2.119047619047619,
+   "extra_from_3plus_pct": 93.62549800796813,
+   "max_terms": 5,
+   "conflicts_understate_lost_pct": 6.7238146263059235
+  },
+  {
+   "interval_sec": 600,
+   "conflicts_per_day": 24.896,
+   "pairs_per_day": 30.564,
+   "lost_per_day": 28.532,
+   "lost_vs_conflicts": 1.146047557840617,
+   "clusters_3plus": 732,
+   "clusters_3plus_pct": 11.760925449871465,
+   "lost_per_cluster_2": 1.008557902403496,
+   "lost_per_cluster_3plus": 2.1775956284153004,
+   "extra_from_3plus_pct": 94.82948294829482,
+   "max_terms": 6,
+   "conflicts_understate_lost_pct": 12.743586148885466
+  }
+ ],
+ "sets200": {
+  "conflicts": {
+   "mean": 764.5,
+   "q10": 727.0,
+   "q50": 764.0,
+   "q90": 798.0,
+   "min": 697.0,
+   "max": 853.0
+  },
+  "lost": {
+   "mean": 775.87,
+   "q10": 738.0,
+   "q50": 774.0,
+   "q90": 810.0,
+   "min": 710.0,
+   "max": 869.0
+  },
+  "lost_vs_conflicts": {
+   "mean": 1.014873786927653,
+   "q10": 1.0092105263157896,
+   "q50": 1.0148514851485149,
+   "q90": 1.0208062418725619,
+   "min": 1.0049382716049382,
+   "max": 1.0267737617135209
+  },
+  "clusters_3plus": {
+   "mean": 10.29,
+   "q10": 6.0,
+   "q50": 10.0,
+   "q90": 14.0,
+   "min": 4.0,
+   "max": 19.0
+  },
+  "extra_lost": {
+   "mean": 11.37,
+   "q10": 7.0,
+   "q50": 11.0,
+   "q90": 16.0,
+   "min": 4.0,
+   "max": 20.0
+  },
+  "extra_from_3plus": {
+   "mean": 10.505,
+   "q10": 6.0,
+   "q50": 11.0,
+   "q90": 15.0,
+   "min": 4.0,
+   "max": 20.0
+  },
+  "extra_from_3plus_share_pct": 92.39226033421284,
+  "sets_lost_eq_conflicts": 0
+ }
+}

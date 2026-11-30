@@ -1,0 +1,181 @@
+{
+ "field_check": {
+  "rank1_3_rows": [
+   575,
+   1886,
+   400
+  ],
+  "phi_1_3": [
+   47.6398,
+   37.4504,
+   39.8361
+  ],
+  "clock_1_3": [
+   3.0631,
+   -2.4665,
+   0.086
+  ],
+  "day1_edits": 782,
+  "first_edit": {
+   "time": "9:01:24.033",
+   "term": "P10",
+   "row": 250,
+   "col": 3
+  },
+  "edits_total": 199747,
+  "edits_per_day": 798.99,
+  "conflicts_total": 733,
+  "conflicts_per_day": 2.932,
+  "lost_per_day": 2.984,
+  "overlap_terms": {
+   "2": 720,
+   "3": 13
+  },
+  "conflicts_max_day": 12,
+  "conflicts_p90_day": 5
+ },
+ "field_check_matches": true,
+ "main": {
+  "conflicts": 733,
+  "conflict_pairs": 751,
+  "conflict_cells": 693,
+  "arr_wrong": 25,
+  "clk1_wrong": 2,
+  "clk5_wrong": 9,
+  "clk15_wrong": 34,
+  "pair_arr_earlier_wins": 143,
+  "pair_clk1_earlier_wins": 13,
+  "pair_clk5_earlier_wins": 80,
+  "pair_clk15_earlier_wins": 197,
+  "nonconf_cells": 21752,
+  "nonconf_arr_wrong": 0,
+  "nonconf_clk1_wrong": 0,
+  "nonconf_clk5_wrong": 0,
+  "nonconf_clk15_wrong": 7
+ },
+ "rules": [
+  {
+   "rule": "サーバーに着いた順で後の方を残す",
+   "clock_sd_sec": null,
+   "cells": 693,
+   "earlier_kept": 25,
+   "earlier_kept_pct": 3.6075,
+   "pairs": 751,
+   "pair_earlier_wins": 143,
+   "pair_earlier_wins_pct": 19.0413,
+   "nonconf_cells": 21752,
+   "nonconf_earlier_kept": 0
+  },
+  {
+   "rule": "端末の時計の時刻で後の方を残す",
+   "clock_sd_sec": 2.0,
+   "cells": 693,
+   "earlier_kept": 2,
+   "earlier_kept_pct": 0.2886,
+   "pairs": 751,
+   "pair_earlier_wins": 13,
+   "pair_earlier_wins_pct": 1.731,
+   "nonconf_cells": 21752,
+   "nonconf_earlier_kept": 0,
+   "nonconf_earlier_kept_pct": 0.0
+  },
+  {
+   "rule": "端末の時計の時刻で後の方を残す",
+   "clock_sd_sec": 10.0,
+   "cells": 693,
+   "earlier_kept": 9,
+   "earlier_kept_pct": 1.2987,
+   "pairs": 751,
+   "pair_earlier_wins": 80,
+   "pair_earlier_wins_pct": 10.6525,
+   "nonconf_cells": 21752,
+   "nonconf_earlier_kept": 0,
+   "nonconf_earlier_kept_pct": 0.0
+  },
+  {
+   "rule": "端末の時計の時刻で後の方を残す",
+   "clock_sd_sec": 30.0,
+   "cells": 693,
+   "earlier_kept": 34,
+   "earlier_kept_pct": 4.9062,
+   "pairs": 751,
+   "pair_earlier_wins": 197,
+   "pair_earlier_wins_pct": 26.2317,
+   "nonconf_cells": 21752,
+   "nonconf_earlier_kept": 7,
+   "nonconf_earlier_kept_pct": 0.0322
+  }
+ ],
+ "conflict_pair_gap_sec": {
+  "p10": 6.336,
+  "p50": 31.379,
+  "p90": 71.217
+ },
+ "conflict_pair_gap_share": {
+  "le_2.828s_pct": 3.8615,
+  "le_14.142s_pct": 24.2344,
+  "le_42.426s_pct": 63.1158
+ },
+ "clock_diff_sd_formula_sec": {
+  "2.0": 2.828,
+  "10.0": 14.142,
+  "30.0": 42.426
+ },
+ "redraw": {
+  "sets": 200,
+  "conflict_cells": {
+   "mean": 693.315,
+   "p10": 680.0,
+   "p50": 694.0,
+   "p90": 708.0,
+   "min": 665.0,
+   "max": 719.0
+  },
+  "conflicts_per_day": {
+   "mean": 2.9186,
+   "p10": 2.852,
+   "p50": 2.92,
+   "p90": 2.976,
+   "min": 2.8,
+   "max": 3.032
+  },
+  "arr_pct": {
+   "mean": 3.4625,
+   "p10": 2.5899,
+   "p50": 3.4732,
+   "p90": 4.2522,
+   "min": 1.4368,
+   "max": 4.9491
+  },
+  "clk1_pct": {
+   "mean": 0.3061,
+   "p10": 0.0,
+   "p50": 0.2882,
+   "p90": 0.5764,
+   "min": 0.0,
+   "max": 0.8571
+  },
+  "sets_clk1_below_arr": 200,
+  "sets_clk1_above_arr": 0,
+  "clk5_pct": {
+   "mean": 1.8273,
+   "p10": 1.1348,
+   "p50": 1.8571,
+   "p90": 2.489,
+   "min": 0.7123,
+   "max": 3.6232
+  },
+  "sets_clk5_below_arr": 191,
+  "sets_clk5_above_arr": 3,
+  "clk15_pct": {
+   "mean": 4.9675,
+   "p10": 3.7846,
+   "p50": 4.8921,
+   "p90": 6.2229,
+   "min": 2.6163,
+   "max": 7.5362
+  },
+  "sets_clk15_below_arr": 14,
+  "sets_clk15_above_arr": 181
+ }
+}

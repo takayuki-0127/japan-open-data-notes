@@ -1,0 +1,164 @@
+{
+ "field_check": {
+  "rank1_3_rows": [
+   575,
+   1886,
+   400
+  ],
+  "phi_1_3": [
+   47.6398,
+   37.4504,
+   39.8361
+  ],
+  "clock_1_3": [
+   3.0631,
+   -2.4665,
+   0.086
+  ],
+  "day1_edits": 782,
+  "first_edit": {
+   "time": "9:01:24.033",
+   "term": "P10",
+   "row": 250,
+   "col": 3
+  },
+  "edits_total": 199747,
+  "edits_per_day": 798.99,
+  "conflicts_total": 733,
+  "conflicts_per_day": 2.932,
+  "lost_per_day": 2.984,
+  "overlap_terms": {
+   "2": 720,
+   "3": 13
+  },
+  "conflicts_max_day": 12,
+  "conflicts_p90_day": 5
+ },
+ "field_check_matches": true,
+ "main": {
+  "ops_per_day": 20,
+  "ops_total": 5000,
+  "ops_add": 2541,
+  "ops_delete": 2459,
+  "edits": 199747,
+  "hit_edits": 3917,
+  "hit_pct": 1.961,
+  "hit_per_day": 15.668,
+  "hit_day_max": 28,
+  "hit_day_min": 4,
+  "hit_edits_net_shift_nonzero": 3888,
+  "hit_edits_add_delete_cancel": 29,
+  "hit_pairs": 3969,
+  "hit_pairs_op_later_in_true_time": 712,
+  "hit_pairs_op_later_pct": 17.939,
+  "conflicts_per_day": 2.932,
+  "lost_per_day": 2.984,
+  "hit_vs_conflicts": 5.3438,
+  "hit_vs_lost": 5.2507,
+  "approx_hit_pct": 1.9833,
+  "row_mean": 1012.014
+ },
+ "by_ops_per_day": [
+  {
+   "ops_per_day": 5,
+   "hit_edits": 1028,
+   "hit_pct": 0.5147,
+   "hit_per_day": 4.112,
+   "approx_hit_pct": 0.5007,
+   "hit_vs_conflicts": 1.4025
+  },
+  {
+   "ops_per_day": 10,
+   "hit_edits": 2012,
+   "hit_pct": 1.0073,
+   "hit_per_day": 8.048,
+   "approx_hit_pct": 0.9982,
+   "hit_vs_conflicts": 2.7449
+  },
+  {
+   "ops_per_day": 20,
+   "hit_edits": 3917,
+   "hit_pct": 1.961,
+   "hit_per_day": 15.668,
+   "approx_hit_pct": 1.9833,
+   "hit_vs_conflicts": 5.3438
+  },
+  {
+   "ops_per_day": 40,
+   "hit_edits": 7728,
+   "hit_pct": 3.8689,
+   "hit_per_day": 30.912,
+   "approx_hit_pct": 3.9151,
+   "hit_vs_conflicts": 10.543
+  }
+ ],
+ "by_interval": [
+  {
+   "interval_sec": 10.0,
+   "hit_edits": 717,
+   "hit_pct": 0.359,
+   "hit_per_day": 2.868,
+   "approx_hit_pct": 0.3397,
+   "conflicts_per_day": 0.54,
+   "lost_per_day": 0.54,
+   "hit_vs_conflicts": 5.3111
+  },
+  {
+   "interval_sec": 60.0,
+   "hit_edits": 3917,
+   "hit_pct": 1.961,
+   "hit_per_day": 15.668,
+   "approx_hit_pct": 1.9833,
+   "conflicts_per_day": 2.932,
+   "lost_per_day": 2.984,
+   "hit_vs_conflicts": 5.3438
+  },
+  {
+   "interval_sec": 300.0,
+   "hit_edits": 18536,
+   "hit_pct": 9.2797,
+   "hit_per_day": 74.144,
+   "approx_hit_pct": 9.3931,
+   "conflicts_per_day": 13.928,
+   "lost_per_day": 14.932,
+   "hit_vs_conflicts": 5.3234
+  }
+ ],
+ "ops_sets": {
+  "sets": 200,
+  "hit_pct_mean": 1.9838,
+  "hit_pct_p10": 1.9405,
+  "hit_pct_p50": 1.985,
+  "hit_pct_p90": 2.0286,
+  "hit_pct_min": 1.8894,
+  "hit_pct_max": 2.0776,
+  "hit_per_day_mean": 15.851,
+  "hit_per_day_min": 15.096,
+  "hit_per_day_max": 16.6,
+  "ratio_vs_conflicts_min": 5.1487,
+  "ratio_vs_conflicts_max": 5.6617,
+  "sets_ge_2_05pct": 4,
+  "rank_of_main_pct": 26.5
+ },
+ "readings": [
+  {
+   "reading": "この記事（20回分ずつまとめて引く。ほかの端末の足し・消しだけ）",
+   "hit_edits": 3917,
+   "hit_pct": 1.961,
+   "hit_per_day": 15.668
+  },
+  {
+   "reading": "1回ずつ 時刻→端末→位置→足すか消すか の順に引く",
+   "hit_edits": 4011,
+   "hit_pct": 2.008,
+   "hit_per_day": 16.044
+  },
+  {
+   "reading": "足しと消しが打ち消し合う（上の足し−消しが0）編集を除く",
+   "hit_edits": 3888,
+   "hit_pct": 1.9465,
+   "hit_per_day": 15.552
+  }
+ ],
+ "author_value_note": "企画の確かめの値（作成者の手元で種1729）は2.05%（1日平均16.4件）"
+}
