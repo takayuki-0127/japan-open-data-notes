@@ -1,0 +1,134 @@
+{
+ "seed": 1649,
+ "n_games": 100000,
+ "cap_turns": 1000,
+ "base": {
+  "land": {
+   "exact_mean_turns": 21.903404851719532,
+   "exact_q50": 21,
+   "exact_q90": 30,
+   "exact_mean_rolls": 21.26775863100654,
+   "exact_expected_rests": 0.6356462207129934,
+   "exact_p_rest_19_pct": 18.575982316935686,
+   "exact_p_rest_33_pct": 17.904894801900777,
+   "exact_p_rest_51_pct": 27.08374495246287,
+   "exact_p_take_8_21_pct": 26.8094016727633,
+   "exact_p_take_30_42_pct": 33.685377724750786,
+   "sim_mean_turns": 21.92702,
+   "sim_mean_rolls": 21.29031,
+   "sim_expected_rests": 0.63671,
+   "sim_p_rest_19_pct": 18.761,
+   "sim_p_rest_33_pct": 17.929000000000002,
+   "sim_p_rest_51_pct": 26.980999999999998,
+   "sim_max_rest_same_square": 1,
+   "sim_truncated": 0
+  },
+  "pass": {
+   "exact_mean_turns": 23.662810837033486,
+   "exact_q50": 23,
+   "exact_q90": 32,
+   "exact_mean_rolls": 21.267758631008626,
+   "exact_expected_rests": 2.395052206024859,
+   "exact_p_rest_19_pct": 73.19059832723674,
+   "exact_p_rest_33_pct": 66.3146222752492,
+   "exact_p_rest_51_pct": 99.99999999999997,
+   "exact_p_take_8_21_pct": 26.8094016727633,
+   "exact_p_take_30_42_pct": 33.685377724750786,
+   "sim_mean_turns": 23.66952,
+   "sim_mean_rolls": 21.27504,
+   "sim_expected_rests": 2.39448,
+   "sim_p_rest_19_pct": 73.336,
+   "sim_p_rest_33_pct": 66.11200000000001,
+   "sim_p_rest_51_pct": 100.0,
+   "sim_max_rest_same_square": 1,
+   "sim_truncated": 0
+  },
+  "pass_short": {
+   "exact_mean_turns": 24.26775863099819,
+   "exact_q50": 23,
+   "exact_q90": 32,
+   "exact_mean_rolls": 21.26775863099819,
+   "exact_expected_rests": 2.9999999999999996,
+   "exact_p_rest_19_pct": 100.0,
+   "exact_p_rest_33_pct": 100.0,
+   "exact_p_rest_51_pct": 99.99999999999996,
+   "exact_p_take_8_21_pct": null,
+   "exact_p_take_30_42_pct": null,
+   "sim_mean_turns": 24.26828,
+   "sim_mean_rolls": 21.26828,
+   "sim_expected_rests": 3.0,
+   "sim_p_rest_19_pct": 100.0,
+   "sim_p_rest_33_pct": 100.0,
+   "sim_p_rest_51_pct": 100.0,
+   "sim_max_rest_same_square": 1,
+   "sim_truncated": 0
+  }
+ },
+ "base_summary": {
+  "ratio_rests_pass_to_land": 3.7679012758675268,
+  "ratio_rests_pass_short_to_land": 4.719606444973356,
+  "rests_lost_to_shortcuts": 0.6049477939751404,
+  "rests_lost_check_p8_plus_p30": 0.6049477939751409,
+  "turns_increase_pass_minus_land": 1.759405985313954,
+  "rests_increase_pass_minus_land": 1.7594059853118658,
+  "rolls_same_check": [
+   21.26775863100654,
+   21.267758631008626,
+   21.26775863099819
+  ],
+  "turns_increase_pct": 8.03256843958593,
+  "one_div_3_5_pct": 28.571428571428573
+ },
+ "robust": {
+  "overshoot": {
+   "ratio_pass_to_land": 3.767901275867533,
+   "land_rests": 0.6356462207129916,
+   "pass_rests": 2.3950522060248565,
+   "pass_short_rests": 2.9999999999999964,
+   "turns_land": 17.533289093433496,
+   "turns_pass": 19.29269507875946
+  },
+  "no_shortcut": {
+   "ratio_pass_to_land": 3.821248291643587,
+   "land_rests": 0.7850837660982362,
+   "pass_rests": 2.9999999999999982,
+   "pass_short_rests": 2.9999999999999982,
+   "turns_land": 24.387757974609627,
+   "turns_pass": 26.60267420850594
+  },
+  "rest_only": {
+   "ratio_pass_to_land": 3.5040639651010954,
+   "land_rests": 0.8561487546684802,
+   "pass_rests": 2.9999999999999996,
+   "pass_short_rests": 2.9999999999999996,
+   "turns_land": 22.76091064774911,
+   "turns_pass": 24.904761893077353
+  }
+ },
+ "max_sim_truncated": 0,
+ "sim_max_rest_same_square": 1,
+ "common_check": {
+  "base": {
+   "mean": 21.903404851719532,
+   "q10": 15,
+   "q50": 21,
+   "q90": 30,
+   "table_turns": 169
+  },
+  "plain": {
+   "mean": 21.90476189308025,
+   "q10": 16,
+   "q50": 21,
+   "q90": 29,
+   "table_turns": 168
+  },
+  "overshoot_rule": {
+   "mean": 17.533289093433496,
+   "q10": 13,
+   "q50": 17,
+   "q90": 22,
+   "table_turns": 54
+  },
+  "sixty_div_3_5": 17.142857142857142
+ }
+}

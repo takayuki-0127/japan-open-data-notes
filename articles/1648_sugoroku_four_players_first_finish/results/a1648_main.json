@@ -1,0 +1,111 @@
+{
+ "seed": 1648,
+ "n_games": 100000,
+ "cap_turns": 1000,
+ "sec_per_turn": 20,
+ "single": {
+  "exact": {
+   "mean": 21.903404851719532,
+   "sd": 6.550420267968131,
+   "q10": 15,
+   "q25": 17,
+   "q50": 21,
+   "q75": 25,
+   "q90": 30,
+   "q99": 43
+  },
+  "sim_mean_all_players_of_4player_runs": 21.9059375
+ },
+ "four_players": {
+  "exact": {
+   "mean": 16.057421535935216,
+   "sd": 3.0964148320404132,
+   "q10": 12,
+   "q25": 14,
+   "q50": 16,
+   "q75": 18,
+   "q90": 20,
+   "q99": 24
+  },
+  "exact_mean_rounds": 16.057421535935216,
+  "ratio_to_single_mean": 0.733101617974003,
+  "sim_mean_rounds": 16.06339,
+  "sim_q10": 12,
+  "sim_q50": 16,
+  "sim_q90": 20,
+  "sim_truncated": 0,
+  "median_equals_single_quantile_pct": 15.91035847462855,
+  "p_first_within_single_mean_rounds_pct": 95.65753375909665,
+  "p_first_after_single_q50_pct": 4.342466240903351,
+  "p_single_within_q50_of_first_pct": 18.971560021553238
+ },
+ "time": {
+  "naive_total_turns": 87.61361940687813,
+  "exact_mean_total_turns": 62.64207707042026,
+  "sim_mean_total_turns": 62.67081,
+  "naive_min": 29.204539802292707,
+  "exact_mean_min": 20.880692356806755,
+  "sim_mean_min": 20.89027,
+  "ratio_actual_to_naive": 0.7149810439802756,
+  "sim_q10_min": 15.666666666666666,
+  "sim_q90_min": 26.333333333333332,
+  "sim_share_over_naive_pct": 2.6780000000000004
+ },
+ "robust": {
+  "base": {
+   "single_mean": 21.903404851719532,
+   "single_sd": 6.550420267968131,
+   "mean_rounds_4": 16.057421535935216,
+   "ratio_4": 0.733101617974003,
+   "ratio_range_2_8": [
+    0.6538984741563887,
+    0.8396982057741618
+   ]
+  },
+  "plain": {
+   "single_mean": 21.90476189308025,
+   "single_sd": 5.812645544930826,
+   "mean_rounds_4": 17.15906136195195,
+   "ratio_4": 0.7833484538981693,
+   "ratio_range_2_8": [
+    0.7311514312743759,
+    0.862941288589111
+   ]
+  },
+  "overshoot": {
+   "single_mean": 17.533289093433496,
+   "single_sd": 3.6277599848005546,
+   "mean_rounds_4": 13.86993579110602,
+   "ratio_4": 0.7910629726798116,
+   "ratio_range_2_8": [
+    0.7159986151514418,
+    0.8835566862881834
+   ]
+  }
+ },
+ "max_sim_truncated": 0,
+ "common_check": {
+  "base": {
+   "mean": 21.903404851719532,
+   "q10": 15,
+   "q50": 21,
+   "q90": 30,
+   "table_turns": 169
+  },
+  "plain": {
+   "mean": 21.90476189308025,
+   "q10": 16,
+   "q50": 21,
+   "q90": 29,
+   "table_turns": 168
+  },
+  "overshoot_rule": {
+   "mean": 17.533289093433496,
+   "q10": 13,
+   "q50": 17,
+   "q90": 22,
+   "table_turns": 54
+  },
+  "sixty_div_3_5": 17.142857142857142
+ }
+}
