@@ -1,0 +1,179 @@
+{
+ "field_check": {
+  "stats": {
+   "shelf_x": [
+    1,
+    114,
+    158
+   ],
+   "blocked": 348,
+   "shelf_cells": 300,
+   "leg_cells": 48,
+   "free": 19652,
+   "reach_centers": 18719,
+   "sweepable": 19638,
+   "unreachable": 14,
+   "max_hops": 193
+  },
+  "expected": {
+   "shelf_x": [
+    1,
+    114,
+    158
+   ],
+   "blocked": 348,
+   "shelf_cells": 300,
+   "leg_cells": 48,
+   "free": 19652,
+   "reach_centers": 18719,
+   "sweepable": 19638,
+   "unreachable": 14,
+   "max_hops": 193
+  },
+  "runs_seed1761_200x480min": {
+   "m15": 29.830838170893166,
+   "m30": 50.141562277217645,
+   "m60": 74.49887972298603,
+   "m120": 92.9239993889398,
+   "m240": 99.04730624299827,
+   "m480": 99.90943578775843,
+   "t90_mean_min": 103.465,
+   "t99_mean_min": 236.64
+  },
+  "expected_runs": {
+   "m15": 29.83,
+   "m30": 50.14,
+   "m60": 74.5,
+   "m120": 92.92,
+   "m240": 99.05,
+   "m480": 99.91,
+   "t90_mean_min": 103.5,
+   "t99_mean_min": 236.6
+  },
+  "match": true
+ },
+ "settings": {
+  "scene_seed": 1769,
+  "field_seed": 1761,
+  "reps": 200,
+  "gaps_cells": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "floor_all_cells": 20000,
+  "shelf_x": [
+   1,
+   114,
+   158
+  ]
+ },
+ "unreachable": [
+  {
+   "gap_cells": 0,
+   "gap_cm": 0,
+   "shelf_y": "95-99",
+   "free_cells": 19652,
+   "sweepable": 19638,
+   "unreachable": 14,
+   "unreachable_pct_of_floor20000": 0.06999999999999999,
+   "unreachable_pct_of_free": 0.07123956849175657,
+   "unreachable_behind_shelves": 0,
+   "unreachable_room_corner_cells": 4,
+   "unreachable_beside_shelves": 10,
+   "behind_cells": 0,
+   "behind_sweepable": 0,
+   "reach_centers": 18719,
+   "max_hops": 193
+  },
+  {
+   "gap_cells": 1,
+   "gap_cm": 10,
+   "shelf_y": "94-98",
+   "free_cells": 19652,
+   "sweepable": 19577,
+   "unreachable": 75,
+   "unreachable_pct_of_floor20000": 0.375,
+   "unreachable_pct_of_free": 0.381640545491553,
+   "unreachable_behind_shelves": 60,
+   "unreachable_room_corner_cells": 4,
+   "unreachable_beside_shelves": 11,
+   "behind_cells": 60,
+   "behind_sweepable": 0,
+   "reach_centers": 18654,
+   "max_hops": 193
+  },
+  {
+   "gap_cells": 2,
+   "gap_cm": 20,
+   "shelf_y": "93-97",
+   "free_cells": 19652,
+   "sweepable": 19516,
+   "unreachable": 136,
+   "unreachable_pct_of_floor20000": 0.6799999999999999,
+   "unreachable_pct_of_free": 0.6920415224913495,
+   "unreachable_behind_shelves": 120,
+   "unreachable_room_corner_cells": 4,
+   "unreachable_beside_shelves": 12,
+   "behind_cells": 120,
+   "behind_sweepable": 0,
+   "reach_centers": 18589,
+   "max_hops": 193
+  },
+  {
+   "gap_cells": 3,
+   "gap_cm": 30,
+   "shelf_y": "92-96",
+   "free_cells": 19652,
+   "sweepable": 19641,
+   "unreachable": 11,
+   "unreachable_pct_of_floor20000": 0.055,
+   "unreachable_pct_of_free": 0.05597394667209444,
+   "unreachable_behind_shelves": 0,
+   "unreachable_room_corner_cells": 4,
+   "unreachable_beside_shelves": 7,
+   "behind_cells": 180,
+   "behind_sweepable": 180,
+   "reach_centers": 18589,
+   "max_hops": 193
+  }
+ ],
+ "coverage60": {
+  "0": {
+   "mean": 74.62936653427029,
+   "sd": 2.0676368162714125,
+   "q50": 75.0127304206131,
+   "q10": 72.07454934311029,
+   "swept_cells_mean": 14655.715,
+   "swept_pct_of_free": 74.57620089558314
+  },
+  "1": {
+   "mean": 74.52150482709301,
+   "sd": 2.150514379354623,
+   "q50": 74.82249578587118,
+   "q10": 71.53802932012054,
+   "swept_cells_mean": 14589.074999999999,
+   "swept_pct_of_free": 74.23710054956238
+  },
+  "2": {
+   "mean": 74.79393830703013,
+   "sd": 1.8351885249731024,
+   "q50": 75.01537200245953,
+   "q10": 72.54560360729658,
+   "swept_cells_mean": 14596.785,
+   "swept_pct_of_free": 74.27633319763892
+  },
+  "3": {
+   "mean": 74.29654803726899,
+   "sd": 2.234195771366693,
+   "q50": 74.60923578229215,
+   "q10": 71.84970215365817,
+   "swept_cells_mean": 14592.585000000003,
+   "swept_pct_of_free": 74.25496132709141,
+   "behind_mean_pct": 24.45833333333333,
+   "behind_q50_pct": 15.555555555555555,
+   "behind_reps_zero_pct": 25.0
+  }
+ }
+}
