@@ -1,0 +1,164 @@
+{
+ "field_check": {
+  "holidays_day_numbers": [
+   46,
+   96,
+   129,
+   130,
+   146,
+   196,
+   246,
+   258,
+   259,
+   260
+  ],
+  "open_days": 250,
+  "example_absent_total_260x10": 132,
+  "example_absent_open_AtoI": 118,
+  "expected_total_260x10": 132,
+  "expected_open_AtoI": 118,
+  "open_mondays": 47,
+  "open_by_weekday": [
+   47,
+   52,
+   51,
+   50,
+   50
+  ]
+ },
+ "deterministic": {
+  "10": {
+   "休みなし": {
+    "max_weekday_share_mean": 0.396,
+    "max_weekday_share_q10": 0.36,
+    "max_weekday_share_q50": 0.4,
+    "max_weekday_share_q90": 0.4,
+    "share_person_years_max_ge_50pct": 0.0,
+    "same_weekday_as_prev_turn_share": 0.75,
+    "longest_same_weekday_run_mean": 5.0,
+    "longest_same_weekday_run_q90": 5,
+    "longest_same_weekday_run_max": 5,
+    "zero_weekday_count_mean": 1.0
+   },
+   "例の1年": {
+    "max_weekday_share_mean": 0.6004102564102565,
+    "max_weekday_share_q10": 0.5,
+    "max_weekday_share_q50": 0.6153846153846154,
+    "max_weekday_share_q90": 0.64,
+    "share_person_years_max_ge_50pct": 1.0,
+    "same_weekday_as_prev_turn_share": 0.6833333333333333,
+    "longest_same_weekday_run_mean": 7.9,
+    "longest_same_weekday_run_q90": 9,
+    "longest_same_weekday_run_max": 9,
+    "zero_weekday_count_mean": 0.8
+   }
+  },
+  "9": {
+   "休みなし": {
+    "max_weekday_share_mean": 0.2718988830099941,
+    "max_weekday_share_q10": 0.25,
+    "max_weekday_share_q50": 0.2857142857142857,
+    "max_weekday_share_q90": 0.2857142857142857,
+    "share_person_years_max_ge_50pct": 0.0,
+    "same_weekday_as_prev_turn_share": 0.18672199170124482,
+    "longest_same_weekday_run_mean": 2.0,
+    "longest_same_weekday_run_q90": 2,
+    "longest_same_weekday_run_max": 2,
+    "zero_weekday_count_mean": 0.0
+   },
+   "例の1年": {
+    "max_weekday_share_mean": 0.2601224418315872,
+    "max_weekday_share_q10": 0.2413793103448276,
+    "max_weekday_share_q50": 0.2608695652173913,
+    "max_weekday_share_q90": 0.2857142857142857,
+    "share_person_years_max_ge_50pct": 0.0,
+    "same_weekday_as_prev_turn_share": 0.11618257261410789,
+    "longest_same_weekday_run_mean": 2.111111111111111,
+    "longest_same_weekday_run_q90": 3,
+    "longest_same_weekday_run_max": 3,
+    "zero_weekday_count_mean": 0.0
+   }
+  },
+  "7": {
+   "休みなし": {
+    "max_weekday_share_mean": 0.3080498866213152,
+    "max_weekday_share_q10": 0.3055555555555556,
+    "max_weekday_share_q50": 0.3055555555555556,
+    "max_weekday_share_q90": 0.3142857142857143,
+    "share_person_years_max_ge_50pct": 0.0,
+    "same_weekday_as_prev_turn_share": 0.0,
+    "longest_same_weekday_run_mean": 1.0,
+    "longest_same_weekday_run_q90": 1,
+    "longest_same_weekday_run_max": 1,
+    "zero_weekday_count_mean": 0.0
+   },
+   "例の1年": {
+    "max_weekday_share_mean": 0.2678035178035178,
+    "max_weekday_share_q10": 0.24324324324324326,
+    "max_weekday_share_q50": 0.2702702702702703,
+    "max_weekday_share_q90": 0.3055555555555556,
+    "share_person_years_max_ge_50pct": 0.0,
+    "same_weekday_as_prev_turn_share": 0.00823045267489712,
+    "longest_same_weekday_run_mean": 1.2857142857142858,
+    "longest_same_weekday_run_q90": 2,
+    "longest_same_weekday_run_max": 2,
+    "zero_weekday_count_mean": 0.0
+   }
+  }
+ },
+ "example_year_position_10": {
+  "year1_mean_max_weekday_share": 0.6004102564102565,
+  "share_years_ge_year1": 0.0265,
+  "year_mean_max_weekday_share_q50": 0.3841688963210702,
+  "year_mean_max_weekday_share_q90": 0.5125217391304349
+ },
+ "sim_base_4pct": {
+  "10": {
+   "p_absent": 0.04,
+   "years": 10000,
+   "days_without_duty": 0,
+   "max_weekday_share_mean": 0.39840869502789356,
+   "max_weekday_share_q10": 0.2916666666666667,
+   "max_weekday_share_q50": 0.38461538461538464,
+   "max_weekday_share_q90": 0.52,
+   "share_person_years_max_ge_50pct": 0.15521,
+   "same_weekday_as_prev_turn_share": 0.554875,
+   "longest_same_weekday_run_mean": 5.32873,
+   "longest_same_weekday_run_q90": 8,
+   "longest_same_weekday_run_max": 20,
+   "zero_weekday_count_mean": 0.38111
+  },
+  "9": {
+   "p_absent": 0.04,
+   "years": 10000,
+   "days_without_duty": 0,
+   "max_weekday_share_mean": 0.2750300868480253,
+   "max_weekday_share_q10": 0.2413793103448276,
+   "max_weekday_share_q50": 0.27586206896551724,
+   "max_weekday_share_q90": 0.32142857142857145,
+   "share_person_years_max_ge_50pct": 0.0,
+   "same_weekday_as_prev_turn_share": 0.13993983402489626,
+   "longest_same_weekday_run_mean": 2.060388888888889,
+   "longest_same_weekday_run_q90": 2,
+   "longest_same_weekday_run_max": 5,
+   "zero_weekday_count_mean": 0.0009666666666666667
+  },
+  "7": {
+   "p_absent": 0.04,
+   "years": 10000,
+   "days_without_duty": 0,
+   "max_weekday_share_mean": 0.26259301184591394,
+   "max_weekday_share_q10": 0.22857142857142856,
+   "max_weekday_share_q50": 0.2571428571428571,
+   "max_weekday_share_q90": 0.3055555555555556,
+   "share_person_years_max_ge_50pct": 0.0,
+   "same_weekday_as_prev_turn_share": 0.019371604938271603,
+   "longest_same_weekday_run_mean": 1.5059428571428572,
+   "longest_same_weekday_run_q90": 2,
+   "longest_same_weekday_run_max": 4,
+   "zero_weekday_count_mean": 4.2857142857142856e-05
+  }
+ },
+ "years": 10000,
+ "uniform_share": 0.2
+}

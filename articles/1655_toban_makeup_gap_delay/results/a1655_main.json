@@ -1,0 +1,163 @@
+{
+ "field_check": {
+  "holidays_day_numbers": [
+   46,
+   96,
+   129,
+   130,
+   146,
+   196,
+   246,
+   258,
+   259,
+   260
+  ],
+  "open_days": 250,
+  "example_absent_total_260x10": 132,
+  "example_absent_open_AtoI": 118,
+  "expected_total_260x10": 132,
+  "expected_open_AtoI": 118
+ },
+ "rules": {
+  "skip": "①飛ばすだけ",
+  "next": "②すぐ埋め合わせ",
+  "round": "③一回りの終わりに埋め合わせ"
+ },
+ "example_year": {
+  "skip": {
+   "counts": {
+    "A": 28,
+    "B": 28,
+    "C": 26,
+    "D": 29,
+    "E": 30,
+    "F": 29,
+    "G": 29,
+    "H": 28,
+    "I": 23
+   },
+   "gap": 7,
+   "skipped": 18,
+   "makeups": 0,
+   "left_debts": 0,
+   "delay_mean": null,
+   "delay_max": null,
+   "days_without_duty": 0
+  },
+  "next": {
+   "counts": {
+    "A": 28,
+    "B": 28,
+    "C": 28,
+    "D": 28,
+    "E": 28,
+    "F": 28,
+    "G": 28,
+    "H": 27,
+    "I": 27
+   },
+   "gap": 1,
+   "skipped": 8,
+   "makeups": 8,
+   "left_debts": 0,
+   "delay_mean": 1.125,
+   "delay_max": 2,
+   "days_without_duty": 0
+  },
+  "round": {
+   "counts": {
+    "A": 28,
+    "B": 28,
+    "C": 28,
+    "D": 28,
+    "E": 28,
+    "F": 28,
+    "G": 28,
+    "H": 27,
+    "I": 27
+   },
+   "gap": 1,
+   "skipped": 8,
+   "makeups": 8,
+   "left_debts": 0,
+   "delay_mean": 6.5,
+   "delay_max": 18,
+   "days_without_duty": 0
+  }
+ },
+ "sim_base": {
+  "skip": {
+   "p_absent": 0.04,
+   "years": 10000.0,
+   "days_without_duty": 0.0,
+   "people": 9.0,
+   "duty_days_mean": 250.0,
+   "gap_mean": 3.1644,
+   "gap_q10": 2.0,
+   "gap_q50": 3.0,
+   "gap_q90": 4.0,
+   "gap_max": 9.0,
+   "share_gap_le1": 0.0178,
+   "share_gap_ge3": 0.7747,
+   "max_over_mean_mean": 1.0484892000000001,
+   "makeups_per_year_mean": 0.0,
+   "delay_n": 0.0,
+   "delay_mean": NaN,
+   "delay_q50": NaN,
+   "delay_q90": NaN,
+   "delay_max": NaN,
+   "delay_share_1day": NaN,
+   "left_debts_per_year_mean": 0.0,
+   "share_years_with_left_debt": 0.0
+  },
+  "next": {
+   "p_absent": 0.04,
+   "years": 10000.0,
+   "days_without_duty": 0.0,
+   "people": 9.0,
+   "duty_days_mean": 250.0,
+   "gap_mean": 1.0001,
+   "gap_q10": 1.0,
+   "gap_q50": 1.0,
+   "gap_q90": 1.0,
+   "gap_max": 2.0,
+   "share_gap_le1": 0.9999,
+   "share_gap_ge3": 0.0,
+   "max_over_mean_mean": 1.0080036,
+   "makeups_per_year_mean": 9.8823,
+   "delay_n": 98823.0,
+   "delay_mean": 1.0817421045707982,
+   "delay_q50": 1.0,
+   "delay_q90": 1.0,
+   "delay_max": 4.0,
+   "delay_share_1day": 0.922841848557522,
+   "left_debts_per_year_mean": 0.0429,
+   "share_years_with_left_debt": 0.0413
+  },
+  "round": {
+   "p_absent": 0.04,
+   "years": 10000.0,
+   "days_without_duty": 0.0,
+   "people": 9.0,
+   "duty_days_mean": 250.0,
+   "gap_mean": 1.0248,
+   "gap_q10": 1.0,
+   "gap_q50": 1.0,
+   "gap_q90": 1.0,
+   "gap_max": 3.0,
+   "share_gap_le1": 0.9761,
+   "share_gap_ge3": 0.0009,
+   "max_over_mean_mean": 1.0080719999999999,
+   "makeups_per_year_mean": 9.6296,
+   "delay_n": 96296.0,
+   "delay_mean": 5.71006064634045,
+   "delay_q50": 5.0,
+   "delay_q90": 9.0,
+   "delay_max": 39.0,
+   "delay_share_1day": 0.07614023427764394,
+   "left_debts_per_year_mean": 0.335,
+   "share_years_with_left_debt": 0.2772
+  }
+ },
+ "years": 10000
+}

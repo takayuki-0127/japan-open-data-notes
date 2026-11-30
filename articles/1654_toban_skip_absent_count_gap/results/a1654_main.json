@@ -1,0 +1,91 @@
+{
+ "field_check": {
+  "holidays_day_numbers": [
+   46,
+   96,
+   129,
+   130,
+   146,
+   196,
+   246,
+   258,
+   259,
+   260
+  ],
+  "open_days": 250,
+  "example_absent_total_260x10": 132,
+  "example_absent_open_AtoI": 118,
+  "expected_total_260x10": 132,
+  "expected_open_AtoI": 118
+ },
+ "no_absence_counts": {
+  "A": 28,
+  "B": 28,
+  "C": 28,
+  "D": 28,
+  "E": 28,
+  "F": 28,
+  "G": 28,
+  "H": 27,
+  "I": 27
+ },
+ "no_absence_gap": 1,
+ "no_absence_max_over_mean": 1.008,
+ "mean_count_per_person": 27.77777777777778,
+ "example_year": {
+  "counts": {
+   "A": 28,
+   "B": 28,
+   "C": 26,
+   "D": 29,
+   "E": 30,
+   "F": 29,
+   "G": 29,
+   "H": 28,
+   "I": 23
+  },
+  "lost": {
+   "A": 2,
+   "B": 2,
+   "C": 4,
+   "D": 1,
+   "E": 0,
+   "F": 1,
+   "G": 1,
+   "H": 1,
+   "I": 6
+  },
+  "gap": 7,
+  "max_over_mean": 1.08,
+  "days_without_duty": 0
+ },
+ "sim_base": {
+  "p_absent": 0.04,
+  "years": 10000.0,
+  "days_without_duty": 0.0,
+  "people": 9.0,
+  "count_mean": 27.77777777777778,
+  "gap_mean": 3.1556,
+  "gap_q10": 2.0,
+  "gap_q50": 3.0,
+  "gap_q90": 4.0,
+  "gap_max": 8.0,
+  "share_gap_ge3": 0.7699,
+  "share_gap_le1": 0.0187,
+  "share_gap_ge7": 0.0034,
+  "max_over_mean_mean": 1.0483416,
+  "max_over_mean_q10": 1.044,
+  "max_over_mean_q50": 1.044,
+  "max_over_mean_q90": 1.08,
+  "lost_per_person_mean": 1.1529888888888888,
+  "lost_per_person_sd": 1.056274879990415,
+  "passes_gap_mean": 0.8813,
+  "passes_gap_max": 1.0,
+  "share_gap_from_lost": 0.7207187222715173,
+  "corr_count_lost_within_year": -0.9266860804981067,
+  "corr_count_absent_days_within_year": -0.3140161882049878,
+  "absent_days_per_person_mean": 9.9804,
+  "share_lost_over_absent_days": 0.11552531851317471
+ },
+ "years": 10000
+}
