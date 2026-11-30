@@ -1,0 +1,288 @@
+{
+ "field_check": {
+  "morning_day1_first3_time_s": {
+   "got": [
+    6.2,
+    12.7,
+    18.2
+   ],
+   "expected": [
+    6.2,
+    12.7,
+    18.2
+   ],
+   "same": true
+  },
+  "morning_day1_first3_dest": {
+   "got": [
+    11,
+    12,
+    9
+   ],
+   "expected": [
+    11,
+    12,
+    9
+   ],
+   "same": true
+  },
+  "morning_day1_dest_sum": {
+   "got": 6114,
+   "expected": 6114,
+   "same": true
+  },
+  "lunch_day1_first3": {
+   "got": [
+    [
+     2.2,
+     1,
+     4
+    ],
+    [
+     2.4,
+     10,
+     7
+    ],
+    [
+     6.2,
+     1,
+     7
+    ]
+   ],
+   "expected": [
+    [
+     2.2,
+     1,
+     4
+    ],
+    [
+     2.4,
+     10,
+     7
+    ],
+    [
+     6.2,
+     1,
+     7
+    ]
+   ],
+   "same": true
+  },
+  "peak_day1_in_peak": {
+   "got": 330,
+   "expected": 330,
+   "same": true
+  },
+  "morning_wait_mean_s": {
+   "got": 5.483,
+   "expected": 5.483,
+   "same": true
+  },
+  "morning_wait_pos_pct": {
+   "got": 47.39,
+   "expected": 47.39,
+   "same": true
+  },
+  "morning_wait_30_pct": {
+   "got": 2.57,
+   "expected": 2.57,
+   "same": true
+  },
+  "morning_wait_max_s": {
+   "got": 54.5,
+   "expected": 54.5,
+   "same": true
+  },
+  "morning_depart_mean_s": {
+   "got": 11.78,
+   "expected": 11.78,
+   "same": true
+  },
+  "morning_arrive_mean_s": {
+   "got": 37.19,
+   "expected": 37.19,
+   "same": true
+  },
+  "morning_trips": {
+   "got": 5988,
+   "expected": 5988,
+   "same": true
+  },
+  "morning_load_mean": {
+   "got": 4.409,
+   "expected": 4.409,
+   "same": true
+  },
+  "morning_stops_mean": {
+   "got": 3.521,
+   "expected": 3.521,
+   "same": true
+  },
+  "morning_top_mean": {
+   "got": 9.865,
+   "expected": 9.865,
+   "same": true
+  },
+  "morning_cycle_mean_s": {
+   "got": 60.99,
+   "expected": 60.99,
+   "same": true
+  },
+  "lunch_wait_mean_s": {
+   "got": 12.917,
+   "expected": 12.638,
+   "same": false
+  },
+  "lunch_wait_30_pct": {
+   "got": 11.07,
+   "expected": 10.36,
+   "same": false
+  },
+  "lunch_arrive_mean_s": {
+   "got": 36.56,
+   "expected": 35.94,
+   "same": false
+  },
+  "lunch_stops_per_day": {
+   "got": 911.6,
+   "expected": 919.5,
+   "same": false
+  }
+ },
+ "main": {
+  "hold_4s": {
+   "wait": {
+    "mean_s": 6.962,
+    "mean_raw_s": 6.962189393939394,
+    "p50_s": 3.4,
+    "p90_s": 20.0,
+    "ge30_pct": 2.56
+   },
+   "to_dep": {
+    "mean_s": 10.425,
+    "mean_raw_s": 10.424651515151515,
+    "p50_s": 7.3,
+    "p90_s": 23.9,
+    "ge30_pct": 4.52
+   },
+   "to_arr": {
+    "mean_s": 34.855,
+    "mean_raw_s": 34.85514393939394,
+    "p50_s": 30.9,
+    "p90_s": 65.8,
+    "ge30_pct": 51.59
+   },
+   "in_car_mean_s": 24.43,
+   "board_to_dep_mean_s": 3.462,
+   "wait_zero_pct": 35.62,
+   "trips": 7007,
+   "load_mean": 3.768,
+   "stops_mean": 3.064,
+   "cycle_mean_s": 55.814
+  },
+  "hold_8s": {
+   "wait": {
+    "mean_s": 5.483,
+    "mean_raw_s": 5.482700757575758,
+    "p50_s": 0.0,
+    "p90_s": 18.4,
+    "ge30_pct": 2.57
+   },
+   "to_dep": {
+    "mean_s": 11.781,
+    "mean_raw_s": 11.781496212121212,
+    "p50_s": 8.0,
+    "p90_s": 26.2,
+    "ge30_pct": 6.8
+   },
+   "to_arr": {
+    "mean_s": 37.19,
+    "mean_raw_s": 37.190056818181816,
+    "p50_s": 33.6,
+    "p90_s": 68.1,
+    "ge30_pct": 57.2
+   },
+   "in_car_mean_s": 25.409,
+   "board_to_dep_mean_s": 6.299,
+   "wait_zero_pct": 52.61,
+   "trips": 5988,
+   "load_mean": 4.409,
+   "stops_mean": 3.521,
+   "cycle_mean_s": 60.995
+  },
+  "hold_16s": {
+   "wait": {
+    "mean_s": 2.977,
+    "mean_raw_s": 2.977022727272727,
+    "p50_s": 0.0,
+    "p90_s": 12.1,
+    "ge30_pct": 1.13
+   },
+   "to_dep": {
+    "mean_s": 14.047,
+    "mean_raw_s": 14.047291666666666,
+    "p50_s": 13.2,
+    "p90_s": 27.5,
+    "ge30_pct": 7.89
+   },
+   "to_arr": {
+    "mean_s": 41.273,
+    "mean_raw_s": 41.27316287878788,
+    "p50_s": 38.9,
+    "p90_s": 70.5,
+    "ge30_pct": 65.94
+   },
+   "in_car_mean_s": 27.226,
+   "board_to_dep_mean_s": 11.07,
+   "wait_zero_pct": 72.57,
+   "trips": 4739,
+   "load_mean": 5.571,
+   "stops_mean": 4.297,
+   "cycle_mean_s": 68.959
+  }
+ },
+ "best_of_3": {
+  "wait": "16s",
+  "to_dep": "4s",
+  "to_arr": "4s"
+ },
+ "curve_best_hold_s": {
+  "wait": 20.0,
+  "to_dep": 0.0,
+  "to_arr": 0.0
+ },
+ "sets200": {
+  "wait": {
+   "mean_4s": 6.838,
+   "mean_8s": 5.419,
+   "mean_16s": 2.974,
+   "diff_16_minus_4_min": -4.195,
+   "diff_16_minus_4_max": -3.622,
+   "sets_16_shorter_than_4": 200,
+   "sets_order_16_8_4": 200,
+   "sets_order_4_8_16": 0
+  },
+  "to_dep": {
+   "mean_4s": 10.301,
+   "mean_8s": 11.713,
+   "mean_16s": 14.07,
+   "diff_16_minus_4_min": 3.413,
+   "diff_16_minus_4_max": 4.044,
+   "sets_16_shorter_than_4": 0,
+   "sets_order_16_8_4": 0,
+   "sets_order_4_8_16": 200
+  },
+  "to_arr": {
+   "mean_4s": 34.764,
+   "mean_8s": 37.262,
+   "mean_16s": 41.407,
+   "diff_16_minus_4_min": 6.118,
+   "diff_16_minus_4_max": 7.072,
+   "sets_16_shorter_than_4": 0,
+   "sets_order_16_8_4": 0,
+   "sets_order_4_8_16": 200
+  }
+ },
+ "n_people": 26400,
+ "run_sec_note": "run_sec は status に書く"
+}

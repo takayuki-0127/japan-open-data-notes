@@ -1,0 +1,329 @@
+{
+ "field_check": {
+  "morning_day1_first3_time_s": {
+   "got": [
+    6.2,
+    12.7,
+    18.2
+   ],
+   "expected": [
+    6.2,
+    12.7,
+    18.2
+   ],
+   "same": true
+  },
+  "morning_day1_first3_dest": {
+   "got": [
+    11,
+    12,
+    9
+   ],
+   "expected": [
+    11,
+    12,
+    9
+   ],
+   "same": true
+  },
+  "morning_day1_dest_sum": {
+   "got": 6114,
+   "expected": 6114,
+   "same": true
+  },
+  "lunch_day1_first3": {
+   "got": [
+    [
+     2.2,
+     1,
+     4
+    ],
+    [
+     2.4,
+     10,
+     7
+    ],
+    [
+     6.2,
+     1,
+     7
+    ]
+   ],
+   "expected": [
+    [
+     2.2,
+     1,
+     4
+    ],
+    [
+     2.4,
+     10,
+     7
+    ],
+    [
+     6.2,
+     1,
+     7
+    ]
+   ],
+   "same": true
+  },
+  "peak_day1_in_peak": {
+   "got": 330,
+   "expected": 330,
+   "same": true
+  },
+  "morning_wait_mean_s": {
+   "got": 5.483,
+   "expected": 5.483,
+   "same": true
+  },
+  "morning_wait_pos_pct": {
+   "got": 47.39,
+   "expected": 47.39,
+   "same": true
+  },
+  "morning_wait_30_pct": {
+   "got": 2.57,
+   "expected": 2.57,
+   "same": true
+  },
+  "morning_wait_max_s": {
+   "got": 54.5,
+   "expected": 54.5,
+   "same": true
+  },
+  "morning_depart_mean_s": {
+   "got": 11.78,
+   "expected": 11.78,
+   "same": true
+  },
+  "morning_arrive_mean_s": {
+   "got": 37.19,
+   "expected": 37.19,
+   "same": true
+  },
+  "morning_trips": {
+   "got": 5988,
+   "expected": 5988,
+   "same": true
+  },
+  "morning_load_mean": {
+   "got": 4.409,
+   "expected": 4.409,
+   "same": true
+  },
+  "morning_stops_mean": {
+   "got": 3.521,
+   "expected": 3.521,
+   "same": true
+  },
+  "morning_top_mean": {
+   "got": 9.865,
+   "expected": 9.865,
+   "same": true
+  },
+  "morning_cycle_mean_s": {
+   "got": 60.99,
+   "expected": 60.99,
+   "same": true
+  },
+  "lunch_wait_mean_s": {
+   "got": 12.917,
+   "expected": 12.638,
+   "same": false
+  },
+  "lunch_wait_30_pct": {
+   "got": 11.07,
+   "expected": 10.36,
+   "same": false
+  },
+  "lunch_arrive_mean_s": {
+   "got": 36.56,
+   "expected": 35.94,
+   "same": false
+  },
+  "lunch_stops_per_day": {
+   "got": 911.6,
+   "expected": 919.5,
+   "same": false
+  }
+ },
+ "overall": {
+  "to_arr_mean_s": 37.19,
+  "to_arr_mean_raw_s": 37.190056818181816,
+  "to_arr_p50_s": 33.6,
+  "in_car_mean_s": 25.409,
+  "wait_mean_s": 5.483,
+  "board_to_arr_mean_s": 31.707,
+  "dest_mean": 6.985
+ },
+ "ratios": {
+  "in_car_12_over_2": 24.53,
+  "board_to_arr_12_over_2": 6.629,
+  "to_arr_12_over_2": 4.405,
+  "wait_12_over_2": 0.984
+ },
+ "nearest_floor": {
+  "to_arr": {
+   "floor": 7,
+   "floor_value_s": 37.562,
+   "gap_s": 0.372
+  },
+  "in_car": {
+   "floor": 7,
+   "floor_value_s": 25.616,
+   "gap_s": 0.207
+  },
+  "board_to_arr": {
+   "floor": 7,
+   "floor_value_s": 31.883,
+   "gap_s": 0.176
+  }
+ },
+ "share_below_overall_mean_pct": 56.42,
+ "floor12_in_car_minus_move_22s": 27.061,
+ "alternatives": {
+  "hold_4s": {
+   "ratios": {
+    "in_car_12_over_2": 23.248,
+    "board_to_arr_12_over_2": 9.117,
+    "to_arr_12_over_2": 4.698,
+    "wait_12_over_2": 1.056
+   },
+   "overall": {
+    "to_arr_mean_s": 34.855,
+    "to_arr_mean_raw_s": 34.85514393939394,
+    "to_arr_p50_s": 30.9,
+    "in_car_mean_s": 24.43,
+    "wait_mean_s": 6.962,
+    "board_to_arr_mean_s": 27.893,
+    "dest_mean": 6.985
+   },
+   "nearest_to_arr": {
+    "floor": 7,
+    "floor_value_s": 34.715,
+    "gap_s": 0.14
+   },
+   "to_arr_2_s": 12.137,
+   "to_arr_7_s": 34.715,
+   "to_arr_12_s": 57.015,
+   "in_car_12_s": 46.496
+  },
+  "hold_16s": {
+   "ratios": {
+    "in_car_12_over_2": 26.126,
+    "board_to_arr_12_over_2": 4.841,
+    "to_arr_12_over_2": 4.168,
+    "wait_12_over_2": 1.005
+   },
+   "overall": {
+    "to_arr_mean_s": 41.273,
+    "to_arr_mean_raw_s": 41.27316287878788,
+    "to_arr_p50_s": 38.9,
+    "in_car_mean_s": 27.226,
+    "wait_mean_s": 2.977,
+    "board_to_arr_mean_s": 38.296,
+    "dest_mean": 6.985
+   },
+   "nearest_to_arr": {
+    "floor": 7,
+    "floor_value_s": 41.77,
+    "gap_s": 0.497
+   },
+   "to_arr_2_s": 15.8,
+   "to_arr_7_s": 41.77,
+   "to_arr_12_s": 65.848,
+   "in_car_12_s": 52.252
+  },
+  "cars_3": {
+   "ratios": {
+    "in_car_12_over_2": 30.061,
+    "board_to_arr_12_over_2": 8.062,
+    "to_arr_12_over_2": 3.928,
+    "wait_12_over_2": 1.034
+   },
+   "overall": {
+    "to_arr_mean_s": 48.814,
+    "to_arr_mean_raw_s": 48.81374621212122,
+    "to_arr_p50_s": 44.6,
+    "in_car_mean_s": 30.906,
+    "wait_mean_s": 11.719,
+    "board_to_arr_mean_s": 37.095,
+    "dest_mean": 6.985
+   },
+   "nearest_to_arr": {
+    "floor": 7,
+    "floor_value_s": 48.514,
+    "gap_s": 0.3
+   },
+   "to_arr_2_s": 19.972,
+   "to_arr_7_s": 48.514,
+   "to_arr_12_s": 78.448,
+   "in_car_12_s": 60.121
+  },
+  "cars_5": {
+   "ratios": {
+    "in_car_12_over_2": 20.661,
+    "board_to_arr_12_over_2": 5.914,
+    "to_arr_12_over_2": 4.98,
+    "wait_12_over_2": 1.114
+   },
+   "overall": {
+    "to_arr_mean_s": 29.761,
+    "to_arr_mean_raw_s": 29.76084090909091,
+    "to_arr_p50_s": 28.0,
+    "in_car_mean_s": 21.713,
+    "wait_mean_s": 2.065,
+    "board_to_arr_mean_s": 27.696,
+    "dest_mean": 6.985
+   },
+   "nearest_to_arr": {
+    "floor": 7,
+    "floor_value_s": 29.883,
+    "gap_s": 0.122
+   },
+   "to_arr_2_s": 9.917,
+   "to_arr_7_s": 29.883,
+   "to_arr_12_s": 49.391,
+   "in_car_12_s": 41.322
+  }
+ },
+ "sets200": {
+  "to_arr_all_s": {
+   "min": 36.768,
+   "max": 37.763
+  },
+  "to_arr_2_s": {
+   "min": 12.94,
+   "max": 14.312
+  },
+  "to_arr_7_s": {
+   "min": 36.374,
+   "max": 38.014
+  },
+  "to_arr_12_s": {
+   "min": 59.712,
+   "max": 61.851
+  },
+  "in_car_12_s": {
+   "min": 48.227,
+   "max": 49.843
+  },
+  "in_car_12_over_2": {
+   "min": 24.113,
+   "max": 24.922
+  },
+  "to_arr_12_over_2": {
+   "min": 4.254,
+   "max": 4.698
+  },
+  "board_to_arr_12_over_2": {
+   "min": 6.552,
+   "max": 6.836
+  },
+  "nearest_floor_counts": {
+   "7": 200
+  }
+ }
+}
