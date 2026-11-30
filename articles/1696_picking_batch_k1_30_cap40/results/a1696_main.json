@@ -1,0 +1,411 @@
+{
+ "field_check": {
+  "got": {
+   "rank_of_item1": 184,
+   "lam_of_item1": 10,
+   "lines_mean": 3.0114,
+   "lines_max": 10,
+   "qty_mean": 5.5364,
+   "per_order_k1": 93.1964,
+   "per_order_k10": 24.4208,
+   "trips_k10": 1612,
+   "fast_draw_same": true
+  },
+  "all_match": true
+ },
+ "summary": {
+  "cap40": {
+   "per_order_k1": 93.1964,
+   "per_order_k10": 24.4208,
+   "per_order_k30": 19.5828,
+   "k_min": 20,
+   "per_order_min": 19.5828,
+   "k_within_1pct_of_k30": 15,
+   "per_order_at_k_within": 19.6686,
+   "k_step_drop_below_0_5pct": 16,
+   "orders_per_trip_k30": 12.7592,
+   "lines_per_trip_k30": 38.4226,
+   "share_trips_closed_by_cap_k30_pct": 98.4051,
+   "cut_k30_vs_k1_pct": 78.9876,
+   "k_cap_closed_over_half": 14,
+   "k_same_batches_as_k30": 20
+  },
+  "cap20": {
+   "per_order_k1": 93.1964,
+   "per_order_k10": 36.1104,
+   "per_order_k30": 36.1023,
+   "k_min": 11,
+   "per_order_min": 36.1023,
+   "k_within_1pct_of_k30": 8,
+   "per_order_at_k_within": 36.1669,
+   "k_step_drop_below_0_5pct": 9,
+   "orders_per_trip_k30": 6.1776,
+   "lines_per_trip_k30": 18.6031,
+   "share_trips_closed_by_cap_k30_pct": 99.2278,
+   "cut_k30_vs_k1_pct": 61.2621,
+   "k_cap_closed_over_half": 7,
+   "k_same_batches_as_k30": 11
+  },
+  "cap60": {
+   "per_order_k1": 93.1964,
+   "per_order_k10": 24.3487,
+   "per_order_k30": 13.1302,
+   "k_min": 25,
+   "per_order_min": 13.1297,
+   "k_within_1pct_of_k30": 22,
+   "per_order_at_k_within": 13.2241,
+   "k_step_drop_below_0_5pct": 24,
+   "orders_per_trip_k30": 19.2077,
+   "lines_per_trip_k30": 57.8415,
+   "share_trips_closed_by_cap_k30_pct": 97.599,
+   "cut_k30_vs_k1_pct": 85.9113,
+   "k_cap_closed_over_half": 21,
+   "k_same_batches_as_k30": 27
+  },
+  "no_cap": {
+   "per_order_k1": 93.1964,
+   "per_order_k10": 24.3487,
+   "per_order_k30": 8.5706,
+   "k_min": 30,
+   "per_order_min": 8.5706,
+   "k_within_1pct_of_k30": 30,
+   "per_order_at_k_within": 8.5706,
+   "k_step_drop_below_0_5pct": null,
+   "orders_per_trip_k30": 29.6296,
+   "lines_per_trip_k30": 89.2259,
+   "share_trips_closed_by_cap_k30_pct": 0.0,
+   "cut_k30_vs_k1_pct": 90.8037,
+   "k_cap_closed_over_half": null
+  },
+  "cap40_share_layout": {
+   "per_order_k1": 70.2327,
+   "per_order_k10": 21.441,
+   "per_order_k30": 17.774,
+   "k_min": 18,
+   "per_order_min": 17.7729,
+   "k_within_1pct_of_k30": 15,
+   "per_order_at_k_within": 17.8251,
+   "k_step_drop_below_0_5pct": 16,
+   "orders_per_trip_k30": 12.7592,
+   "lines_per_trip_k30": 38.4226,
+   "share_trips_closed_by_cap_k30_pct": 98.4051,
+   "cut_k30_vs_k1_pct": 74.6927,
+   "k_cap_closed_over_half": 14
+  }
+ },
+ "guide": {
+  "lines_mean": 3.0114,
+  "cap_over_lines_mean": {
+   "20": 6.6415,
+   "40": 13.283,
+   "60": 19.9245
+  }
+ },
+ "cap40_by_k": [
+  {
+   "k": 1,
+   "per_order_m": 93.1964,
+   "trips": 16000,
+   "orders_per_trip": 1.0,
+   "lines_per_trip": 3.0114,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": null,
+   "drop_from_prev_pct": null
+  },
+  {
+   "k": 2,
+   "per_order_m": 69.3759,
+   "trips": 8000,
+   "orders_per_trip": 2.0,
+   "lines_per_trip": 6.0228,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 23.8205,
+   "drop_from_prev_pct": 25.5595
+  },
+  {
+   "k": 3,
+   "per_order_m": 56.4931,
+   "trips": 5340,
+   "orders_per_trip": 2.9963,
+   "lines_per_trip": 9.0228,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 12.8828,
+   "drop_from_prev_pct": 18.5696
+  },
+  {
+   "k": 4,
+   "per_order_m": 47.8969,
+   "trips": 4000,
+   "orders_per_trip": 4.0,
+   "lines_per_trip": 12.0455,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 8.5962,
+   "drop_from_prev_pct": 15.2164
+  },
+  {
+   "k": 5,
+   "per_order_m": 41.5073,
+   "trips": 3200,
+   "orders_per_trip": 5.0,
+   "lines_per_trip": 15.0569,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 6.3896,
+   "drop_from_prev_pct": 13.3403
+  },
+  {
+   "k": 6,
+   "per_order_m": 36.6534,
+   "trips": 2680,
+   "orders_per_trip": 5.9701,
+   "lines_per_trip": 17.9784,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 4.8539,
+   "drop_from_prev_pct": 11.6941
+  },
+  {
+   "k": 7,
+   "per_order_m": 32.6801,
+   "trips": 2300,
+   "orders_per_trip": 6.9565,
+   "lines_per_trip": 20.9487,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 3.9733,
+   "drop_from_prev_pct": 10.8402
+  },
+  {
+   "k": 8,
+   "per_order_m": 29.2819,
+   "trips": 2000,
+   "orders_per_trip": 8.0,
+   "lines_per_trip": 24.091,
+   "share_trips_closed_by_cap_pct": 0.0,
+   "drop_from_prev_m": 3.3982,
+   "drop_from_prev_pct": 10.3984
+  },
+  {
+   "k": 9,
+   "per_order_m": 26.6659,
+   "trips": 1781,
+   "orders_per_trip": 8.9837,
+   "lines_per_trip": 27.0533,
+   "share_trips_closed_by_cap_pct": 0.1684,
+   "drop_from_prev_m": 2.616,
+   "drop_from_prev_pct": 8.9338
+  },
+  {
+   "k": 10,
+   "per_order_m": 24.4208,
+   "trips": 1612,
+   "orders_per_trip": 9.9256,
+   "lines_per_trip": 29.8896,
+   "share_trips_closed_by_cap_pct": 0.9305,
+   "drop_from_prev_m": 2.2451,
+   "drop_from_prev_pct": 8.4194
+  },
+  {
+   "k": 11,
+   "per_order_m": 22.6061,
+   "trips": 1474,
+   "orders_per_trip": 10.8548,
+   "lines_per_trip": 32.6879,
+   "share_trips_closed_by_cap_pct": 5.2917,
+   "drop_from_prev_m": 1.8147,
+   "drop_from_prev_pct": 7.431
+  },
+  {
+   "k": 12,
+   "per_order_m": 21.2239,
+   "trips": 1369,
+   "orders_per_trip": 11.6874,
+   "lines_per_trip": 35.195,
+   "share_trips_closed_by_cap_pct": 18.6267,
+   "drop_from_prev_m": 1.3822,
+   "drop_from_prev_pct": 6.1143
+  },
+  {
+   "k": 13,
+   "per_order_m": 20.3915,
+   "trips": 1315,
+   "orders_per_trip": 12.1673,
+   "lines_per_trip": 36.6403,
+   "share_trips_closed_by_cap_pct": 43.1939,
+   "drop_from_prev_m": 0.8324,
+   "drop_from_prev_pct": 3.922
+  },
+  {
+   "k": 14,
+   "per_order_m": 19.8594,
+   "trips": 1275,
+   "orders_per_trip": 12.549,
+   "lines_per_trip": 37.7898,
+   "share_trips_closed_by_cap_pct": 63.5294,
+   "drop_from_prev_m": 0.5321,
+   "drop_from_prev_pct": 2.6094
+  },
+  {
+   "k": 15,
+   "per_order_m": 19.6686,
+   "trips": 1263,
+   "orders_per_trip": 12.6683,
+   "lines_per_trip": 38.1489,
+   "share_trips_closed_by_cap_pct": 83.2146,
+   "drop_from_prev_m": 0.1908,
+   "drop_from_prev_pct": 0.9608
+  },
+  {
+   "k": 16,
+   "per_order_m": 19.6562,
+   "trips": 1260,
+   "orders_per_trip": 12.6984,
+   "lines_per_trip": 38.2397,
+   "share_trips_closed_by_cap_pct": 92.6984,
+   "drop_from_prev_m": 0.0124,
+   "drop_from_prev_pct": 0.063
+  },
+  {
+   "k": 17,
+   "per_order_m": 19.5843,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 96.0128,
+   "drop_from_prev_m": 0.0719,
+   "drop_from_prev_pct": 0.3658
+  },
+  {
+   "k": 18,
+   "per_order_m": 19.5848,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 97.7671,
+   "drop_from_prev_m": -0.0005,
+   "drop_from_prev_pct": -0.0026
+  },
+  {
+   "k": 19,
+   "per_order_m": 19.5848,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.2456,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 20,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.3254,
+   "drop_from_prev_m": 0.002,
+   "drop_from_prev_pct": 0.0102
+  },
+  {
+   "k": 21,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 22,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 23,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 24,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 25,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 26,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 27,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 28,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 29,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  },
+  {
+   "k": 30,
+   "per_order_m": 19.5828,
+   "trips": 1254,
+   "orders_per_trip": 12.7592,
+   "lines_per_trip": 38.4226,
+   "share_trips_closed_by_cap_pct": 98.4051,
+   "drop_from_prev_m": 0.0,
+   "drop_from_prev_pct": 0.0
+  }
+ ],
+ "seeds": {
+  "field": 1689,
+  "scene": 1696,
+  "scene_rng_used": false
+ }
+}

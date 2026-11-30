@@ -1,0 +1,130 @@
+{
+ "field_check": {
+  "rank_of_item1": 184,
+  "lam_of_item1": 10,
+  "lines_mean": 3.0114,
+  "lines_max": 10,
+  "qty_mean": 5.5364,
+  "per_order_k1": 93.1964,
+  "per_order_k10": 24.4208,
+  "trips_k10": 1612,
+  "fast_draw_same": true
+ },
+ "field_check_ok": true,
+ "compare": {
+  "s": {
+   "k1": {
+    "lines_m": 70.2327,
+    "qty_m": 74.5192,
+    "number_m": 93.1964,
+    "qty_minus_lines_m": 4.2865,
+    "qty_over_lines_pct": 6.1033,
+    "cut_vs_number_lines_pct": 24.6401,
+    "cut_vs_number_qty_pct": 20.0407,
+    "qty_keeps_share_of_cut_pct": 81.3336,
+    "obs_lines_m": 69.9091,
+    "obs_qty_m": 74.519,
+    "obs_qty_over_obs_lines_pct": 6.5941
+   },
+   "k10": {
+    "lines_m": 21.441,
+    "qty_m": 22.2654,
+    "number_m": 24.4208,
+    "qty_minus_lines_m": 0.8244,
+    "qty_over_lines_pct": 3.845,
+    "cut_vs_number_lines_pct": 12.2019,
+    "cut_vs_number_qty_pct": 8.8261,
+    "qty_keeps_share_of_cut_pct": 72.3337,
+    "obs_lines_m": 21.35,
+    "obs_qty_m": 22.262,
+    "obs_qty_over_obs_lines_pct": 4.2717
+   }
+  },
+  "return": {
+   "k1": {
+    "lines_m": 58.9513,
+    "qty_m": 63.7393,
+    "number_m": 95.8924,
+    "qty_minus_lines_m": 4.788,
+    "qty_over_lines_pct": 8.122,
+    "cut_vs_number_lines_pct": 38.5235,
+    "cut_vs_number_qty_pct": 33.5304,
+    "qty_keeps_share_of_cut_pct": 87.0388,
+    "obs_lines_m": 58.6452,
+    "obs_qty_m": 63.1559,
+    "obs_qty_over_obs_lines_pct": 7.6915
+   },
+   "k10": {
+    "lines_m": 23.7204,
+    "qty_m": 25.2394,
+    "number_m": 30.8933,
+    "qty_minus_lines_m": 1.519,
+    "qty_over_lines_pct": 6.4038,
+    "cut_vs_number_lines_pct": 23.2183,
+    "cut_vs_number_qty_pct": 18.3014,
+    "qty_keeps_share_of_cut_pct": 78.8231,
+    "obs_lines_m": 23.5768,
+    "obs_qty_m": 25.3476,
+    "obs_qty_over_obs_lines_pct": 7.5108
+   }
+  }
+ },
+ "near80": {
+  "number": {
+   "share_of_lines_in_near80_pct": 14.9828,
+   "share_of_qty_in_near80_pct": 16.8114,
+   "p_sum_of_near80_pct": 14.7236,
+   "lam_mean_of_near80": 5.525,
+   "line_y_mean_m": 10.0592,
+   "line_x_mean_m": 13.6746
+  },
+  "lines": {
+   "share_of_lines_in_near80_pct": 61.6247,
+   "share_of_qty_in_near80_pct": 60.4687,
+   "p_sum_of_near80_pct": 62.5156,
+   "lam_mean_of_near80": 5.4875,
+   "line_y_mean_m": 6.1801,
+   "line_x_mean_m": 6.501
+  },
+  "qty": {
+   "share_of_lines_in_near80_pct": 58.6215,
+   "share_of_qty_in_near80_pct": 64.2684,
+   "p_sum_of_near80_pct": 59.3832,
+   "lam_mean_of_near80": 7.125,
+   "line_y_mean_m": 6.5373,
+   "line_x_mean_m": 7.3795
+  }
+ },
+ "top80_overlap_items": 59,
+ "moved_into_near80_by_qty": {
+  "n": 21,
+  "lam_mean": 8.3333,
+  "p_sum_pct": 4.1946
+ },
+ "dropped_from_near80_by_qty": {
+  "n": 21,
+  "lam_mean": 2.0952,
+  "p_sum_pct": 7.327
+ },
+ "lam_mean_all": 5.615,
+ "same_value_items": {
+  "p": 0,
+  "p_x_lam": 0,
+  "field_lines": 244,
+  "field_qty": 71
+ },
+ "resample": {
+  "sets": 10,
+  "seed": 1700,
+  "qty_over_lines_pct_range": {
+   "k1": {
+    "min": 5.5766,
+    "max": 6.5949
+   },
+   "k10": {
+    "min": 3.255,
+    "max": 4.4344
+   }
+  }
+ }
+}
