@@ -1,0 +1,189 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738,
+  "matches_expected": true
+ },
+ "counts": {
+  "all_combos_10": 26244,
+  "all_combos_11": 78732,
+  "all_combos_ratio": 3.0,
+  "pairs_10": 352,
+  "pairs_11": 436,
+  "pairs_added": 84
+ },
+ "attach": {
+  "pairs_left_after_attach": 1,
+  "pairs_left_after_attach_all_value1": 56,
+  "item11_values_in_old_tests": {
+   "1": 8,
+   "2": 7,
+   "3": 5
+  }
+ },
+ "extend": {
+  "mean": 21.0,
+  "min": 21,
+  "max": 21,
+  "dist": {
+   "21": 100
+  }
+ },
+ "rebuild": {
+  "mean": 20.42,
+  "min": 19,
+  "max": 22,
+  "dist": {
+   "19": 5,
+   "20": 52,
+   "21": 39,
+   "22": 4
+  }
+ },
+ "rebuild_minus_extend_mean": -0.58,
+ "rebuild_ge_extend_pct": 43.0,
+ "rebuild_lt_extend_pct": 57.0,
+ "rebuild_reuse_old_tests": {
+  "mean": 0.0,
+  "min": 0,
+  "max": 0,
+  "dist": {
+   "0": 100
+  }
+ },
+ "check_attach_all_value1": {
+  "mean": 28.9,
+  "min": 27,
+  "max": 30,
+  "dist": {
+   "27": 2,
+   "28": 27,
+   "29": 50,
+   "30": 21
+  }
+ },
+ "check_rebuilt_old_then_extend": {
+  "old_tests": {
+   "mean": 19.21,
+   "min": 18,
+   "max": 21,
+   "dist": {
+    "18": 19,
+    "19": 42,
+    "20": 38,
+    "21": 1
+   }
+  },
+  "after": {
+   "mean": 19.64,
+   "min": 18,
+   "max": 21,
+   "dist": {
+    "18": 6,
+    "19": 36,
+    "20": 46,
+    "21": 12
+   }
+  },
+  "added": {
+   "mean": 0.43,
+   "min": 0,
+   "max": 2,
+   "dist": {
+    "0": 60,
+    "1": 37,
+    "2": 3
+   }
+  }
+ },
+ "check_levels11": [
+  {
+   "levels11": 2,
+   "all_combos": 52488,
+   "pairs": 408,
+   "left_after_attach": 0,
+   "extend_mean": 20.0,
+   "extend_min": 20,
+   "extend_max": 20,
+   "rebuild_mean": 19.48,
+   "rebuild_min": 18,
+   "rebuild_max": 21,
+   "rebuild_lt_extend_pct": 55.0
+  },
+  {
+   "levels11": 3,
+   "all_combos": 78732,
+   "pairs": 436,
+   "left_after_attach": 1,
+   "extend_mean": 21.0,
+   "extend_min": 21,
+   "extend_max": 21,
+   "rebuild_mean": 20.42,
+   "rebuild_min": 19,
+   "rebuild_max": 22,
+   "rebuild_lt_extend_pct": 57.0
+  },
+  {
+   "levels11": 4,
+   "all_combos": 104976,
+   "pairs": 464,
+   "left_after_attach": 3,
+   "extend_mean": 23.0,
+   "extend_min": 23,
+   "extend_max": 23,
+   "rebuild_mean": 22.59,
+   "rebuild_min": 20,
+   "rebuild_max": 24,
+   "rebuild_lt_extend_pct": 47.0
+  }
+ ]
+}

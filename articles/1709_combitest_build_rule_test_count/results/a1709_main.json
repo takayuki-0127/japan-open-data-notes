@@ -1,0 +1,203 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738
+ },
+ "field_expected_match": true,
+ "lower_bound": 9,
+ "base_tests": 20,
+ "cand": {
+  "1": {
+   "mean": 31.85,
+   "min": 25,
+   "max": 39,
+   "median": 32.0,
+   "sd": 2.7057,
+   "dist": {
+    "25": 1,
+    "26": 1,
+    "27": 4,
+    "28": 1,
+    "29": 10,
+    "30": 16,
+    "31": 16,
+    "32": 10,
+    "33": 17,
+    "34": 9,
+    "35": 5,
+    "36": 3,
+    "37": 5,
+    "38": 1,
+    "39": 1
+   }
+  },
+  "10": {
+   "mean": 21.91,
+   "min": 19,
+   "max": 24,
+   "median": 22.0,
+   "sd": 0.9959,
+   "dist": {
+    "19": 1,
+    "20": 8,
+    "21": 20,
+    "22": 45,
+    "23": 22,
+    "24": 4
+   }
+  },
+  "50": {
+   "mean": 19.35,
+   "min": 18,
+   "max": 22,
+   "median": 19.0,
+   "sd": 0.8087,
+   "dist": {
+    "18": 13,
+    "19": 46,
+    "20": 35,
+    "21": 5,
+    "22": 1
+   }
+  },
+  "200": {
+   "mean": 17.85,
+   "min": 17,
+   "max": 19,
+   "median": 18.0,
+   "sd": 0.6256,
+   "dist": {
+    "17": 28,
+    "18": 59,
+    "19": 13
+   }
+  }
+ },
+ "cand_over_lower_bound": {
+  "1": 3.5389,
+  "10": 2.4344,
+  "50": 2.15,
+  "200": 1.9833
+ },
+ "cand_mean_drop": {
+  "1_to_10": 9.94,
+  "10_to_50": 2.56,
+  "50_to_200": 1.5
+ },
+ "cand_mean_1_over_200": 1.7843,
+ "item_by_item": {
+  "1→10": 21,
+  "10→1": 19,
+  "random100": {
+   "mean": 19.94,
+   "min": 17,
+   "max": 24,
+   "median": 20.0,
+   "sd": 1.2619,
+   "dist": {
+    "17": 1,
+    "18": 13,
+    "19": 20,
+    "20": 37,
+    "21": 17,
+    "22": 11,
+    "24": 1
+   }
+  },
+  "random_unique_orders": 100,
+  "random_le_1to10_pct": 88.0,
+  "random_le_base_pct": 71.0,
+  "random_gt_1to10_count": 12,
+  "random_min_orders": [
+   "9-6-7-4-5-2-10-1-8-3"
+  ],
+  "random_max_orders": [
+   "4-3-10-6-1-2-9-7-5-8"
+  ]
+ },
+ "all_min": 17,
+ "all_max": 39,
+ "curve": {
+  "候補1件（1回目）": {
+   "tests": 33,
+   "at9": 245,
+   "at9_pct": 69.6023,
+   "n_for_90pct": 20,
+   "last_quarter_new_pairs": 12,
+   "tests_after_90pct": 13
+  },
+  "候補200件（1回目）": {
+   "tests": 18,
+   "at9": 293,
+   "at9_pct": 83.2386,
+   "n_for_90pct": 11,
+   "last_quarter_new_pairs": 10,
+   "tests_after_90pct": 7
+  },
+  "1項目ずつ（1→10）": {
+   "tests": 21,
+   "at9": 307,
+   "at9_pct": 87.2159,
+   "n_for_90pct": 10,
+   "last_quarter_new_pairs": 10,
+   "tests_after_90pct": 11
+  },
+  "基本のテスト（候補50件）": {
+   "tests": 20,
+   "at9": 290,
+   "at9_pct": 82.3864,
+   "n_for_90pct": 12,
+   "last_quarter_new_pairs": 12,
+   "tests_after_90pct": 8
+  }
+ }
+}

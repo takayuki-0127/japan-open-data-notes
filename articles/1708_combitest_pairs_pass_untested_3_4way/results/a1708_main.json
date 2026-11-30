@@ -1,0 +1,336 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738
+ },
+ "field_expected_match": true,
+ "base": {
+  "2": {
+   "t": 2,
+   "total": 352,
+   "per_test": 45,
+   "slots_20": 900,
+   "covered": 352,
+   "untested": 0,
+   "untested_pct": 0.0,
+   "untested_lower_bound": 0,
+   "untested_lower_bound_pct": 0.0,
+   "max_testable_pct_20": 100.0,
+   "repeat_slots": 548,
+   "tested_once": 73,
+   "tested_once_pct_of_covered": 20.7386,
+   "tested_ge2": 279,
+   "untested_lb_itemsets": 0,
+   "untested_lb_itemsets_pct": 0.0,
+   "max_testable_20_count": 352,
+   "max_testable_20_pct": 100.0,
+   "untested_over_lb": null
+  },
+  "3": {
+   "t": 3,
+   "total": 2616,
+   "per_test": 120,
+   "slots_20": 2400,
+   "covered": 1738,
+   "untested": 878,
+   "untested_pct": 33.5627,
+   "untested_lower_bound": 216,
+   "untested_lower_bound_pct": 8.2569,
+   "max_testable_pct_20": 91.7431,
+   "repeat_slots": 662,
+   "tested_once": 1190,
+   "tested_once_pct_of_covered": 68.4695,
+   "tested_ge2": 548,
+   "untested_lb_itemsets": 392,
+   "untested_lb_itemsets_pct": 14.9847,
+   "max_testable_20_count": 2224,
+   "max_testable_20_pct": 85.0153,
+   "untested_over_lb": 2.2398
+  },
+  "4": {
+   "t": 4,
+   "total": 12726,
+   "per_test": 210,
+   "slots_20": 4200,
+   "covered": 3801,
+   "untested": 8925,
+   "untested_pct": 70.132,
+   "untested_lower_bound": 8526,
+   "untested_lower_bound_pct": 66.9967,
+   "max_testable_pct_20": 33.0033,
+   "repeat_slots": 399,
+   "tested_once": 3417,
+   "tested_once_pct_of_covered": 89.8974,
+   "tested_ge2": 384,
+   "untested_lb_itemsets": 8526,
+   "untested_lb_itemsets_pct": 66.9967,
+   "max_testable_20_count": 4200,
+   "max_testable_20_pct": 33.0033,
+   "untested_over_lb": 1.0468
+  }
+ },
+ "by_kind": [
+  {
+   "t": 2,
+   "kind": "3通り×3通り",
+   "values_per_items": 9,
+   "item_sets": 28,
+   "total": 252,
+   "untested": 0,
+   "untested_pct": 0.0,
+   "untested_lb_20": 0,
+   "untested_lb_20_pct": 0.0
+  },
+  {
+   "t": 2,
+   "kind": "3通り×2通り",
+   "values_per_items": 6,
+   "item_sets": 16,
+   "total": 96,
+   "untested": 0,
+   "untested_pct": 0.0,
+   "untested_lb_20": 0,
+   "untested_lb_20_pct": 0.0
+  },
+  {
+   "t": 2,
+   "kind": "2通り×2通り",
+   "values_per_items": 4,
+   "item_sets": 1,
+   "total": 4,
+   "untested": 0,
+   "untested_pct": 0.0,
+   "untested_lb_20": 0,
+   "untested_lb_20_pct": 0.0
+  },
+  {
+   "t": 3,
+   "kind": "3通り×3つ",
+   "values_per_items": 27,
+   "item_sets": 56,
+   "total": 1512,
+   "untested": 607,
+   "untested_pct": 40.1455,
+   "untested_lb_20": 392,
+   "untested_lb_20_pct": 25.9259
+  },
+  {
+   "t": 3,
+   "kind": "3通り×2つ＋2通り",
+   "values_per_items": 18,
+   "item_sets": 56,
+   "total": 1008,
+   "untested": 252,
+   "untested_pct": 25.0,
+   "untested_lb_20": 0,
+   "untested_lb_20_pct": 0.0
+  },
+  {
+   "t": 3,
+   "kind": "3通り＋2通り×2つ",
+   "values_per_items": 12,
+   "item_sets": 8,
+   "total": 96,
+   "untested": 19,
+   "untested_pct": 19.7917,
+   "untested_lb_20": 0,
+   "untested_lb_20_pct": 0.0
+  },
+  {
+   "t": 4,
+   "kind": "3通り×4つ",
+   "values_per_items": 81,
+   "item_sets": 70,
+   "total": 5670,
+   "untested": 4339,
+   "untested_pct": 76.5256,
+   "untested_lb_20": 4270,
+   "untested_lb_20_pct": 75.3086
+  },
+  {
+   "t": 4,
+   "kind": "3通り×3つ＋2通り",
+   "values_per_items": 54,
+   "item_sets": 112,
+   "total": 6048,
+   "untested": 4027,
+   "untested_pct": 66.584,
+   "untested_lb_20": 3808,
+   "untested_lb_20_pct": 62.963
+  },
+  {
+   "t": 4,
+   "kind": "3通り×2つ＋2通り×2つ",
+   "values_per_items": 36,
+   "item_sets": 28,
+   "total": 1008,
+   "untested": 559,
+   "untested_pct": 55.4563,
+   "untested_lb_20": 448,
+   "untested_lb_20_pct": 44.4444
+  }
+ ],
+ "triples_by_item_set": {
+  "item_sets": 120,
+  "with_0_untested": 0,
+  "max_untested": 14,
+  "max_untested_items": "2-4-6",
+  "max_untested_of": 27
+ },
+ "rebuild": {
+  "reps": 100,
+  "tests": {
+   "mean": 19.26,
+   "min": 18.0,
+   "max": 21.0
+  },
+  "untested_t2_all_zero": true,
+  "t3": {
+   "count": {
+    "mean": 897.78,
+    "min": 810.0,
+    "max": 984.0
+   },
+   "pct": {
+    "mean": 34.3188,
+    "min": 30.9633,
+    "max": 37.6147
+   }
+  },
+  "t4": {
+   "count": {
+    "mean": 9007.75,
+    "min": 8705.0,
+    "max": 9252.0
+   },
+   "pct": {
+    "mean": 70.7823,
+    "min": 68.4033,
+    "max": 72.7016
+   }
+  },
+  "by_tests": [
+   {
+    "tests": 18,
+    "reps": 12,
+    "untested_t3": 955.9167,
+    "untested_t4": 9212.3333,
+    "untested_t3_pct": 36.5412,
+    "untested_t4_pct": 72.3899
+   },
+   {
+    "tests": 19,
+    "reps": 53,
+    "untested_t3": 906.4528,
+    "untested_t4": 9043.5849,
+    "untested_t3_pct": 34.6503,
+    "untested_t4_pct": 71.0638
+   },
+   {
+    "tests": 20,
+    "reps": 32,
+    "untested_t3": 867.5312,
+    "untested_t4": 8894.6875,
+    "untested_t3_pct": 33.1625,
+    "untested_t4_pct": 69.8938
+   },
+   {
+    "tests": 21,
+    "reps": 3,
+    "untested_t3": 834.6667,
+    "untested_t4": 8762.3333,
+    "untested_t3_pct": 31.9062,
+    "untested_t4_pct": 68.8538
+   }
+  ]
+ },
+ "random20": {
+  "reps": 1000,
+  "t2": {
+   "count": {
+    "mean": 26.559,
+    "min": 8.0,
+    "max": 56.0
+   },
+   "pct": {
+    "mean": 7.5452,
+    "min": 2.2727,
+    "max": 15.9091
+   }
+  },
+  "t3": {
+   "count": {
+    "mean": 1049.948,
+    "min": 927.0,
+    "max": 1239.0
+   },
+   "pct": {
+    "mean": 40.1356,
+    "min": 35.4358,
+    "max": 47.3624
+   }
+  },
+  "t4": {
+   "count": {
+    "mean": 9158.683,
+    "min": 8945.0,
+    "max": 9536.0
+   },
+   "pct": {
+    "mean": 71.9683,
+    "min": 70.2892,
+    "max": 74.9332
+   }
+  },
+  "share_all_pairs_covered_pct": 0.0
+ }
+}

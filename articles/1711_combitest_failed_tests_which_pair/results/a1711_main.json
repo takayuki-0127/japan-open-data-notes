@@ -1,0 +1,192 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738,
+  "matches_expected": true
+ },
+ "base": {
+  "pairs": 352,
+  "detected": 352,
+  "identified": 195,
+  "identified_pct": 55.4,
+  "cand_mean": 2.193,
+  "cand_max": 8,
+  "one_fail_pct": 20.74
+ },
+ "base_single_values_same_pattern": 0,
+ "base_one_fail": {
+  "placements": 73,
+  "identified": 3,
+  "cand_mean": 4.89
+ },
+ "base_two_plus_fail": {
+  "placements": 279,
+  "identified": 192,
+  "cand_mean": 1.487
+ },
+ "example_one_fail": {
+  "fault": "項目1=1 & 項目3=2",
+  "failing_tests": "7",
+  "candidates": [
+   "項目1=1 & 項目3=2",
+   "項目3=2 & 項目5=2",
+   "項目3=2 & 項目8=1",
+   "項目4=3 & 項目5=2",
+   "項目4=3 & 項目10=2",
+   "項目6=1 & 項目8=1",
+   "項目6=1 & 項目10=2",
+   "項目7=3 & 項目8=1"
+  ]
+ },
+ "example_two_plus": {
+  "fault": "項目1=2 & 項目5=2",
+  "failing_tests": "3 13",
+  "candidates": [
+   "項目1=2 & 項目5=2",
+   "項目3=1 & 項目7=2",
+   "項目3=1 & 項目8=1",
+   "項目3=1 & 項目10=2",
+   "項目7=2 & 項目10=2"
+  ]
+ },
+ "robust": {
+  "rebuild_cover2_100": {
+   "tests": {
+    "mean": 19.21,
+    "min": 17.0,
+    "max": 21.0
+   },
+   "identified_pct": {
+    "mean": 50.821,
+    "min": 36.65,
+    "max": 63.35
+   },
+   "cand_mean": {
+    "mean": 2.401,
+    "min": 1.812,
+    "max": 3.392
+   },
+   "one_fail_pct": {
+    "mean": 21.494,
+    "min": 14.49,
+    "max": 29.55
+   },
+   "base_identified_rank_pct": 78.0
+  },
+  "cover3_100": {
+   "tests": {
+    "mean": 68.03,
+    "min": 64.0,
+    "max": 71.0
+   },
+   "identified_pct": {
+    "mean": 100.0,
+    "min": 100.0,
+    "max": 100.0
+   },
+   "cand_mean": {
+    "mean": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "one_fail_pct": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "random_same_n_as_cover3_100": {
+   "detected": {
+    "mean": 351.9,
+    "min": 349.0,
+    "max": 352.0
+   },
+   "identified_pct": {
+    "mean": 99.915,
+    "min": 98.86,
+    "max": 100.0
+   },
+   "cand_mean": {
+    "mean": 1.001,
+    "min": 1.0,
+    "max": 1.011
+   },
+   "one_fail_pct": {
+    "mean": 0.226,
+    "min": 0.0,
+    "max": 1.14
+   }
+  },
+  "random_20_100": {
+   "detected": {
+    "mean": 325.98,
+    "min": 309.0,
+    "max": 339.0
+   },
+   "identified_pct": {
+    "mean": 48.406,
+    "min": 38.64,
+    "max": 57.67
+   },
+   "cand_mean": {
+    "mean": 2.481,
+    "min": 2.013,
+    "max": 3.122
+   },
+   "one_fail_pct": {
+    "mean": 19.968,
+    "min": 15.91,
+    "max": 25.0
+   }
+  }
+ }
+}
