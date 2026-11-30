@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1459本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1507本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -10,22 +10,22 @@
 
 | 手法 | 本数 |
 |---|---|
-| 予測・時系列 | 150 |
+| 予測・時系列 | 151 |
 | 因果推論・効果検証 | 99 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 352 |
+| 統計の考え方（検定・区間・回帰） | 356 |
 | 機械学習・モデル評価 | 105 |
-| 顧客分析・生存分析 | 81 |
+| 顧客分析・生存分析 | 85 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
-| 集計の定義・KPI | 187 |
+| 集計の定義・KPI | 189 |
 | 可視化・報告・BI | 49 |
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 1056 |
+| その他（記述・要因分解など） | 1094 |
 
-<details><summary><b>予測・時系列</b>（150本）</summary>
+<details><summary><b>予測・時系列</b>（151本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -179,6 +179,7 @@
 | 1528 | 客数の見込みが上にも下にも20%外れると、見込みどおりの人数での平均の待ちは当たった日よりどれだけ長いのか？ | [1528_staff_forecast_swing_wait](articles/1528_staff_forecast_swing_wait) |
 | 1562 | 見込みを直近の何日分の平均で直すか（3日・7日・28日）で、振れの倍率はどれだけ変わるのか？ | [1562_orderwave_forecast_window_3_7_28](articles/1562_orderwave_forecast_window_3_7_28) |
 | 1565 | 卸が店の注文ではなく店の売れた数の合計から見込むと、メーカーへの注文の振れはどれだけ小さくなるのか？ | [1565_orderwave_shared_sales_forecast_swing](articles/1565_orderwave_shared_sales_forecast_swing) |
+| 1744 | 季節の山があると、何か月目までのデータで当てはめたときに天井がいちばん外れるのか？ | [1744_plateau_season_fit_ceiling_worst_month](articles/1744_plateau_season_fit_ceiling_worst_month) |
 
 </details>
 
@@ -322,7 +323,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（352本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（356本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -678,6 +679,10 @@
 | 1636 | 2人が測った区画の面積の一致を、相関で見るか、差の平均と幅で見るかで、結論はどう変わるのか？ | [1636_area_two_people_corr_vs_diff](articles/1636_area_two_people_corr_vs_diff) |
 | 1644 | 「3マス戻る」を1つ足すと、手数はどれだけ伸びるのか？ | [1644_sugoroku_add_back3_where](articles/1644_sugoroku_add_back3_where) |
 | 1681 | 5,000個を見本10個の重さで数えたずれは、どこから来るのか？ | [1681_countweigh_error_sources_split](articles/1681_countweigh_error_sources_split) |
+| 1778 | 描く時間の平均と標準偏差から正規分布と見て下位1%のコマ数を見込むと、本当の下位1%をどれだけ高く見るのか？ | [1778_framerate_normal_guess_low1pct](articles/1778_framerate_normal_guess_low1pct) |
+| 1779 | 測る区間を軽い所だけにすると、60秒全体の平均のコマ数と下位1%をどれだけ良く見るのか？ | [1779_framerate_light_section_only_overrate](articles/1779_framerate_light_section_only_overrate) |
+| 1783 | 「60を守れた割合」を秒で数えるかコマで数えるかで、2つの設定の上下は入れかわるのか？ | [1783_framerate_60_kept_seconds_vs_frames](articles/1783_framerate_60_kept_seconds_vs_frames) |
+| 1784 | 同じ2ms縮めても、軽い所と重い所でコマ数の上がり方はどれだけ違うのか？ | [1784_framerate_cut_2ms_light_vs_heavy](articles/1784_framerate_cut_2ms_light_vs_heavy) |
 
 </details>
 
@@ -793,7 +798,7 @@
 
 </details>
 
-<details><summary><b>顧客分析・生存分析</b>（81本）</summary>
+<details><summary><b>顧客分析・生存分析</b>（85本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -878,6 +883,10 @@
 | 1511 | 変更の多いファイルほどバグが多いのは、変更のせいか、ファイルの大きさのせいか？ | [1511_code_churn_measures_vs_size](articles/1511_code_churn_measures_vs_size) |
 | 1512 | 変更の量を「足した行＋消した行」か「足した行−消した行」で数えると、書き直しの多い月はどう見えるのか？ | [1512_code_churn_plus_vs_net](articles/1512_code_churn_plus_vs_net) |
 | 1550 | 消した印を残す表で入れて消すのをくり返すと、鍵の数が同じでも探す回数はどれだけ増えるのか？ | [1550_hash_tombstone_churn](articles/1550_hash_tombstone_churn) |
+| 1737 | 最初の6か月の伸びを、伸び率一定のまま伸ばすと、24か月目の会員を何倍に見込むのか？ | [1737_plateau_first6_growth_24m_times](articles/1737_plateau_first6_growth_24m_times) |
+| 1738 | 新規の山より前の8か月分でS字を当てはめると、天井をどれだけ低く見込み、その見込みは回ごとにどれだけ振れるのか？ | [1738_plateau_fit8m_ceiling_low](articles/1738_plateau_fit8m_ceiling_low) |
+| 1739 | 累積の会員だけを見ると、新規が減りはじめた月を何か月遅れて読むのか？ | [1739_plateau_cumulative_turn_lag](articles/1739_plateau_cumulative_turn_lag) |
+| 1743 | 毎月2%がやめると、登録の累積の天井と、いま使っている人の山はどれだけ違うのか？ | [1743_plateau_churn_active_peak_vs_signup_ceiling](articles/1743_plateau_churn_active_peak_vs_signup_ceiling) |
 
 </details>
 
@@ -1002,7 +1011,7 @@
 
 </details>
 
-<details><summary><b>集計の定義・KPI</b>（187本）</summary>
+<details><summary><b>集計の定義・KPI</b>（189本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1193,6 +1202,8 @@
 | 1497 | 組む相手の力の幅を±50点から±150点に広げると、待ちと力の差はどう動くか？ | [1497_match_width_wait_vs_gap](articles/1497_match_width_wait_vs_gap) |
 | 1655 | 休んだ人にあとで埋め合わせる決まりにすると、回数の偏りはどれだけ消え、何日のずれが残るのか？ | [1655_toban_makeup_gap_delay](articles/1655_toban_makeup_gap_delay) |
 | 1661 | 休業日の番を次の営業日に送るか、暦の上で飛ばすかで、当番の偏りはどう変わるのか？ | [1661_toban_holiday_send_vs_calendar](articles/1661_toban_holiday_send_vs_calendar) |
+| 1737 | 最初の6か月の伸びを、伸び率一定のまま伸ばすと、24か月目の会員を何倍に見込むのか？ | [1737_plateau_first6_growth_24m_times](articles/1737_plateau_first6_growth_24m_times) |
+| 1741 | 累積の前月比が毎月下がるのを「勢いが落ちた」と読むと、まだ新規が増えている月をどれだけ見誤るのか？ | [1741_plateau_mom_growth_falls_new_rising](articles/1741_plateau_mom_growth_falls_new_rising) |
 
 </details>
 
@@ -1464,7 +1475,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（1056本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（1094本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2524,6 +2535,44 @@
 | 1734 | 全員が毎分同じ時刻に送る決まりと、端末ごとに送る時刻がずれている決まりで、衝突の件数はどちらが多いのか？ | [1734_coedit_send_same_time_vs_staggered](articles/1734_coedit_send_same_time_vs_staggered) |
 | 1735 | 選ぶ値が少ない列では、衝突で「消えた」編集のうち、同じ値で上書きされて表の値が変わらないものは何割あるのか？ | [1735_coedit_same_value_overwrite_share](articles/1735_coedit_same_value_overwrite_share) |
 | 1736 | 表を行で2倍にするのと列で2倍にするのとで、同じ編集の数でも衝突はそれぞれ何割減るのか？ | [1736_coedit_double_rows_vs_cols](articles/1736_coedit_double_rows_vs_cols) |
+| 1740 | 新規の山の月を「天井の半分に来た月」と読むと、外から来る割合とやめる人でどれだけずれるのか？ | [1740_plateau_peak_month_vs_half_ceiling](articles/1740_plateau_peak_month_vs_half_ceiling) |
+| 1742 | 外から来る割合とまわりから来る割合のどちらが大きいかで、立ち上がりの形と山の月はどう変わるのか？ | [1742_plateau_outside_vs_neighbor_shape](articles/1742_plateau_outside_vs_neighbor_shape) |
+| 1745 | 早い層と遅い層の2段の波があると、1段目のデータで当てはめた天井は本当の何割になるのか？ | [1745_plateau_two_waves_first_wave_fit_ceiling](articles/1745_plateau_two_waves_first_wave_fit_ceiling) |
+| 1746 | 天井を外から決めて当てはめるとき、天井を2割多く置くと、山の月と24か月目の見込みはどれだけずれるのか？ | [1746_plateau_fixed_ceiling_plus20pct](articles/1746_plateau_fixed_ceiling_plus20pct) |
+| 1747 | 初めの数か月の新規は多くが外から来た人なので、そこだけを見ると、まわりから広がる力をどれだけ小さく読むのか？ | [1747_plateau_early_route_share_neighbor](articles/1747_plateau_early_route_share_neighbor) |
+| 1748 | 新規を週で数えると、週ごとの振れで、山の位置を何週読み違えるのか？ | [1748_plateau_weekly_peak_week_misread](articles/1748_plateau_weekly_peak_week_misread) |
+| 1749 | 使用量の平均の2倍を台の上限にすると、1時間に断られる処理は何件出て、それは何回の山に分かれるのか？ | [1749_memuse_limit_twice_mean_rejects](articles/1749_memuse_limit_twice_mean_rejects) |
+| 1750 | 1秒・10秒・60秒ごとにのぞいた使用量の最大は、本当の最大をどれだけ低く見るのか？ | [1750_memuse_peek_interval_max_low](articles/1750_memuse_peek_interval_max_low) |
+| 1751 | 処理が1件終わるたびに0.001MBずつ返らない漏れを、10分の試験で見つけられるのか？ | [1751_memuse_small_leak_10min_test](articles/1751_memuse_small_leak_10min_test) |
+| 1752 | 処理の量を始まりにまるごと取る見込みは、少しずつ取るアプリの最大と平均をどれだけ多く見るのか？ | [1752_memuse_gradual_vs_upfront_peak](articles/1752_memuse_gradual_vs_upfront_peak) |
+| 1753 | 上限を超えて断られる処理は、ばらばらに起きるのか、片付けの直前と件数の多い秒に集まるのか？ | [1753_memuse_rejects_before_cleanup_busy_sec](articles/1753_memuse_rejects_before_cleanup_busy_sec) |
+| 1754 | 片付けの間隔を1秒から5秒にすると、見かけの使用量の平均と最大はどれだけ増えるのか？ | [1754_memuse_cleanup_interval_1s_vs_5s](articles/1754_memuse_cleanup_interval_1s_vs_5s) |
+| 1755 | 片付けを「1秒ごと」から「片付け待ちが550MBを超えたら」に替えると、回数がほぼ同じでも使用量の最大はどれだけ下がるのか？ | [1755_memuse_gc_by_amount_550mb_max](articles/1755_memuse_gc_by_amount_550mb_max) |
+| 1756 | 試験で100件だけ流して1件の量の最大を見ると、本番の1時間に来る1件の最大をどれだけ低く見るのか？ | [1756_memuse_test100_max_item_size](articles/1756_memuse_test100_max_item_size) |
+| 1757 | 同時に動く件数に上限（12・15・20件）を置くと、使用量の最大はどれだけ下がり、待ちはどれだけ増えるのか？ | [1757_memuse_concurrency_cap_12_15_20](articles/1757_memuse_concurrency_cap_12_15_20) |
+| 1758 | 断られた処理を100ms後に1回やり直すと、最後まで断られる処理はどれだけ減るのか？ | [1758_memuse_retry_100ms_rejects](articles/1758_memuse_retry_100ms_rejects) |
+| 1759 | 量の大きい上位1%の処理の量を半分にすると、使用量の最大と平均はそれぞれ何%下がるのか？ | [1759_memuse_top1pct_half_peak_mean](articles/1759_memuse_top1pct_half_peak_mean) |
+| 1760 | 1秒あたりの件数がいちばん多い秒は、使用量がいちばん高い秒と何回に1回重なるのか？ | [1760_memuse_busiest_second_vs_peak](articles/1760_memuse_busiest_second_vs_peak) |
+| 1761 | 掃けるマスを掃く幅と速さで割った「36.4分で終わる」は、9割・99%を掃くまでの何倍なのか？ | [1761_floorbot_estimate_36min_vs_90_99pct](articles/1761_floorbot_estimate_36min_vs_90_99pct) |
+| 1762 | 回す時間を15分から2倍ずつにすると、掃けた割合は2倍に近づくのか？ | [1762_floorbot_double_time_coverage](articles/1762_floorbot_double_time_coverage) |
+| 1763 | 2台で30分ずつ回すのと、1台で60分回すのとで、掃けた割合と残る所はどう違うのか？ | [1763_floorbot_two_units_30min_vs_one_60min](articles/1763_floorbot_two_units_30min_vs_one_60min) |
+| 1764 | 机の脚のまわりの細い所は、広い所と比べて、60分で掃けた割合がどれだけ低いのか？ | [1764_floorbot_leg_narrow_vs_open_60min](articles/1764_floorbot_leg_narrow_vs_open_60min) |
+| 1765 | 跳ね返るときにいつも135度で曲がると、掃けた割合はどこで頭打ちになるのか？ | [1765_floorbot_fixed_turn_plateau](articles/1765_floorbot_fixed_turn_plateau) |
+| 1766 | 決まった列を往復する動き方と、でたらめに跳ね返る動き方は、時間と掃き残しでどちらがよいのか？ | [1766_floorbot_rows_vs_random_finish](articles/1766_floorbot_rows_vs_random_finish) |
+| 1767 | 毎日60分を7日続けても一度も掃けないマスは何マス残り、それはどこに集まるのか？ | [1767_floorbot_7days_never_swept_cells](articles/1767_floorbot_7days_never_swept_cells) |
+| 1768 | 机の島を壁ぎわに寄せて床の真ん中を空けると、60分で掃けた割合はどれだけ変わるのか？ | [1768_floorbot_desk_islands_to_walls](articles/1768_floorbot_desk_islands_to_walls) |
+| 1769 | 棚を壁から20cm離して置くと、丸い機械が届かない所はどれだけ増え、床の何%になるのか？ | [1769_floorbot_shelf_gap_20cm_unreachable](articles/1769_floorbot_shelf_gap_20cm_unreachable) |
+| 1770 | 機械が記録した位置で掃けた所を数えると、本当の割合をどれだけ多く・少なく見るのか？ | [1770_floorbot_log_interval_noise_misread](articles/1770_floorbot_log_interval_noise_misread) |
+| 1771 | 扉でつながった2つの部屋では、でたらめに回る機械が向こうの部屋に入るまで何分かかるのか？ | [1771_floorbot_two_rooms_door_stay](articles/1771_floorbot_two_rooms_door_stay) |
+| 1772 | 電池が切れる前に充電台へ戻って出直すと、遠い所ほど掃かれにくくなるのか？ | [1772_floorbot_battery_return_far_cells](articles/1772_floorbot_battery_return_far_cells) |
+| 1773 | コマごとに「1,000÷描く時間」を出して平均すると、コマの総数÷60秒よりどれだけ高く出るのか？ | [1773_framerate_mean_of_fps_vs_total](articles/1773_framerate_mean_of_fps_vs_total) |
+| 1774 | 下位1%のコマ数は、何秒測れば落ち着くのか？ | [1774_framerate_low1pct_seconds_to_settle](articles/1774_framerate_low1pct_seconds_to_settle) |
+| 1775 | 1秒に70〜100コマ描いても、60回しか書き換えない画面に出るのは何コマで、描いたコマの何%が一度も画面に出ないのか？ | [1775_framerate_drawn_vs_shown_60hz](articles/1775_framerate_drawn_vs_shown_60hz) |
+| 1776 | 書き換えに合わせて出す設定では、描く時間の中央値を14〜18msと動かすと、表示のコマ数は待たずに出すより何%落ちるのか？ | [1776_framerate_vsync_median_14_18_drop](articles/1776_framerate_vsync_median_14_18_drop) |
+| 1777 | 1コマごとに描く時間を書き出す手間（0.2ms）を入れて測ると、平均のコマ数と下位1%のコマ数は、それぞれ何%低く出るのか？ | [1777_framerate_log_overhead_200us](articles/1777_framerate_log_overhead_200us) |
+| 1780 | 1秒に約95コマ描く設定は、書き換えに合わせて60コマにする設定より、入力から表示までの遅れがどれだけ短いのか？ | [1780_framerate_input_delay_nowait_vs_vsync](articles/1780_framerate_input_delay_nowait_vs_vsync) |
+| 1781 | 書き換えに合わせて測ると、描く時間の違う2つの設定の差は、平均のコマ数と下位1%でどれだけ見えなくなるのか？ | [1781_framerate_vsync_hides_setting_gap](articles/1781_framerate_vsync_hides_setting_gap) |
+| 1782 | 重いコマと軽いコマが交互に来ると、表示のコマ数はどう乱れるのか？ | [1782_framerate_alternating_8_25_vsync](articles/1782_framerate_alternating_8_25_vsync) |
 
 </details>
 
@@ -2533,7 +2582,7 @@
 | 場面 | 本数 |
 |---|---|
 | 小売・店舗 | 249 |
-| EC・会員・Web | 147 |
+| EC・会員・Web | 151 |
 | マーケティング・広告 | 37 |
 | 需要予測・在庫 | 31 |
 | 業務の集計・報告 | 151 |
@@ -2797,7 +2846,7 @@
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（147本）</summary>
+<details><summary><b>EC・会員・Web</b>（151本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2948,6 +2997,10 @@
 | 1694 | 架空の倉庫で1〜10品の注文を1件ずつ取るとき、いちばん近い区画へ順に回る決め方は、いちばん短い回り方よりどれだけ長いのか？ | [1694_picking_nearest_next_vs_shortest_tour](articles/1694_picking_nearest_next_vs_shortest_tour) |
 | 1699 | まとめて取った品を後で注文ごとに分ける手間を入れると、何件まとめるのがいちばん短いのか？ | [1699_picking_sort_time_best_batch](articles/1699_picking_sort_time_best_batch) |
 | 1700 | 置き場所を「出る回数」の順で決めるか「出る個数」の順で決めるかで、歩く道のりはどれだけ違うのか？ | [1700_picking_layout_lines_vs_qty](articles/1700_picking_layout_lines_vs_qty) |
+| 1737 | 最初の6か月の伸びを、伸び率一定のまま伸ばすと、24か月目の会員を何倍に見込むのか？ | [1737_plateau_first6_growth_24m_times](articles/1737_plateau_first6_growth_24m_times) |
+| 1738 | 新規の山より前の8か月分でS字を当てはめると、天井をどれだけ低く見込み、その見込みは回ごとにどれだけ振れるのか？ | [1738_plateau_fit8m_ceiling_low](articles/1738_plateau_fit8m_ceiling_low) |
+| 1739 | 累積の会員だけを見ると、新規が減りはじめた月を何か月遅れて読むのか？ | [1739_plateau_cumulative_turn_lag](articles/1739_plateau_cumulative_turn_lag) |
+| 1743 | 毎月2%がやめると、登録の累積の天井と、いま使っている人の山はどれだけ違うのか？ | [1743_plateau_churn_active_peak_vs_signup_ceiling](articles/1743_plateau_churn_active_peak_vs_signup_ceiling) |
 
 </details>
 
