@@ -1,0 +1,277 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_first3_us": [
+    9577,
+    8609,
+    8349
+   ],
+   "run1_n": 4570,
+   "run1_last_end_us": 59985137,
+   "run1_heavy_n": 23,
+   "run1_low1": 16.935,
+   "mean_fps": 76.328,
+   "mean_low1": 17.422,
+   "mean_inv": 82.745,
+   "mean_stutter": 22.885
+  },
+  "got": {
+   "run1_first3_us": [
+    9577,
+    8609,
+    8349
+   ],
+   "run1_n": 4570,
+   "run1_last_end_us": 59985137,
+   "run1_heavy_n": 23,
+   "run1_low1": 16.935,
+   "mean_fps": 76.328,
+   "mean_low1": 17.422,
+   "mean_inv": 82.745,
+   "mean_stutter": 22.885
+  },
+  "match": true
+ },
+ "runs": 1000,
+ "fps_total": {
+  "mean": 76.32775,
+  "sd": 0.5606123153414998,
+  "q10": 75.63333333333334,
+  "q50": 76.31666666666666,
+  "q90": 77.05,
+  "min": 74.45,
+  "max": 78.0
+ },
+ "fps_mean_of_inv": {
+  "mean": 82.74517616068354,
+  "sd": 0.2426122429823958,
+  "q10": 82.42899465981733,
+  "q50": 82.73638211871666,
+  "q90": 83.05799914483806,
+  "min": 82.01794742100405,
+  "max": 83.42104731688495
+ },
+ "fps_busy_time": {
+  "mean": 76.34076024200994,
+  "sd": 0.5606455251551381,
+  "q10": 75.6550639895466,
+  "q50": 76.32464004739695,
+  "q90": 77.06633677895819,
+  "min": 74.45641938429125,
+  "max": 78.01183049409443
+ },
+ "gap_pct_per_run": {
+  "mean": 8.412099626468333,
+  "sd": 0.6456789693949472,
+  "q10": 7.580857149053966,
+  "q50": 8.413524369782666,
+  "q90": 9.209637694799412,
+  "min": 6.553061651332026,
+  "max": 10.844067477647123
+ },
+ "gap_pct_of_means": 8.40772348285328,
+ "runs_inv_not_higher": 0,
+ "gap_busy_vs_total_pct": {
+  "mean": 0.0170471164383595,
+  "sd": 0.01645950455539657,
+  "q10": 0.003258439504150168,
+  "q50": 0.015359025300987206,
+  "q90": 0.028834978829883617,
+  "min": 5.333336177137937e-05,
+  "max": 0.20345476461165468
+ },
+ "gap_inv_vs_busy_pct": {
+  "mean": 8.393623630539805,
+  "sd": 0.6456624859875874,
+  "q10": 7.5666887501674385,
+  "q50": 8.402690451527839,
+  "q90": 9.195737128081504,
+  "min": 6.5226940287614,
+  "max": 10.834510871629433
+ },
+ "mean_dur_ms": {
+  "mean": 13.099868365019235,
+  "sd": 0.09625888547225935,
+  "q10": 12.975478260869567,
+  "q50": 13.101855645337409,
+  "q90": 13.217838034376376,
+  "min": 12.81856858974359,
+  "max": 13.430675397358405
+ },
+ "fps_from_mean_dur": 76.34076024200994,
+ "n_heavy": {
+  "mean": 22.879,
+  "sd": 4.778618439904383,
+  "q10": 17.0,
+  "q50": 23.0,
+  "q90": 29.0,
+  "min": 7.0,
+  "max": 41.0
+ },
+ "fps_mean_of_inv_no_heavy_frames": {
+  "mean": 83.10308434404682,
+  "sd": 0.22737963192529834,
+  "q10": 82.80742032673565,
+  "q50": 83.10065677633855,
+  "q90": 83.39656944590388,
+  "min": 82.45074999788439,
+  "max": 83.78228152545154
+ },
+ "by_section": [
+  {
+   "section": 1,
+   "median_ms": 10.0,
+   "fps_count_div10_mean": 95.1574,
+   "fps_mean_of_inv_mean": 100.68893720579851,
+   "fps_busy_time_mean": 95.09188033185693,
+   "gap_pct_mean": 5.8428397586394905,
+   "gap_vs_busy_pct_mean": 5.915883535720211,
+   "n_frames_mean": 951.574
+  },
+  {
+   "section": 2,
+   "median_ms": 11.0,
+   "fps_count_div10_mean": 86.8353,
+   "fps_mean_of_inv_mean": 91.54288760479861,
+   "fps_busy_time_mean": 86.8262395098498,
+   "gap_pct_mean": 5.450716500027058,
+   "gap_vs_busy_pct_mean": 5.461993122949806,
+   "n_frames_mean": 868.353
+  },
+  {
+   "section": 3,
+   "median_ms": 12.0,
+   "fps_count_div10_mean": 79.7981,
+   "fps_mean_of_inv_mean": 83.93758964940784,
+   "fps_busy_time_mean": 79.80407826996738,
+   "gap_pct_mean": 5.215378016152883,
+   "gap_vs_busy_pct_mean": 5.207710103974149,
+   "n_frames_mean": 797.981
+  },
+  {
+   "section": 4,
+   "median_ms": 13.0,
+   "fps_count_div10_mean": 73.8043,
+   "fps_mean_of_inv_mean": 77.46219242808674,
+   "fps_busy_time_mean": 73.79906134580999,
+   "gap_pct_mean": 4.979124160833215,
+   "gap_vs_busy_pct_mean": 4.986648204909157,
+   "n_frames_mean": 738.043
+  },
+  {
+   "section": 5,
+   "median_ms": 14.0,
+   "fps_count_div10_mean": 68.73310000000001,
+   "fps_mean_of_inv_mean": 71.9556407658366,
+   "fps_busy_time_mean": 68.72697268082594,
+   "gap_pct_mean": 4.70930955773562,
+   "gap_vs_busy_pct_mean": 4.718725847553949,
+   "n_frames_mean": 687.331
+  },
+  {
+   "section": 6,
+   "median_ms": 18.0,
+   "fps_count_div10_mean": 53.6383,
+   "fps_mean_of_inv_mean": 55.95446951496061,
+   "fps_busy_time_mean": 53.74104293687706,
+   "gap_pct_mean": 4.335852564306164,
+   "gap_vs_busy_pct_mean": 4.136357082494628,
+   "n_frames_mean": 536.383
+  }
+ ],
+ "variants": [
+  {
+   "variant": "base",
+   "label": "共通の場（6区間 10〜18ms・ばらつき0.15・重い処理0.5%）",
+   "fps_total_mean": 76.32775,
+   "fps_mean_of_inv_mean": 82.74517616068354,
+   "gap_pct_of_means": 8.40772348285328,
+   "gap_pct_mean": 8.412099626468333,
+   "gap_pct_min": 6.553061651332026,
+   "gap_pct_max": 10.844067477647123,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "no_heavy",
+   "label": "重い処理なし",
+   "fps_total_mean": 78.80811666666666,
+   "fps_mean_of_inv_mean": 83.17362881575865,
+   "gap_pct_of_means": 5.539419457968675,
+   "gap_pct_mean": 5.539428342100448,
+   "gap_pct_min": 5.209163775632253,
+   "gap_pct_max": 5.822761328889259,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "no_spread",
+   "label": "ばらつきなし（重い処理はあり）",
+   "fps_total_mean": 77.15348333333334,
+   "fps_mean_of_inv_mean": 81.80550099276154,
+   "gap_pct_of_means": 6.029562708568381,
+   "gap_pct_mean": 6.033903321489894,
+   "gap_pct_min": 4.217617212660141,
+   "gap_pct_max": 8.526593337158307,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "spread030",
+   "label": "ばらつき0.30",
+   "fps_total_mean": 73.88463333333333,
+   "fps_mean_of_inv_mean": 85.60187238016445,
+   "gap_pct_of_means": 15.858830880256725,
+   "gap_pct_mean": 15.863367268994248,
+   "gap_pct_min": 13.771104918536746,
+   "gap_pct_max": 18.44557640826876,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "heavy2pct",
+   "label": "重い処理2%",
+   "fps_total_mean": 69.75056666666667,
+   "fps_mean_of_inv_mean": 81.47673325326511,
+   "gap_pct_of_means": 16.811571786415747,
+   "gap_pct_mean": 16.827202748666036,
+   "gap_pct_min": 13.93277329122622,
+   "gap_pct_max": 21.53147992288995,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "flat13",
+   "label": "6区間とも13ms",
+   "fps_total_mean": 73.82298333333334,
+   "fps_mean_of_inv_mean": 77.4757000755073,
+   "gap_pct_of_means": 4.947939757027742,
+   "gap_pct_mean": 4.951872700635331,
+   "gap_pct_min": 3.206494324054976,
+   "gap_pct_max": 7.45367423690122,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "flat13_no_heavy",
+   "label": "6区間とも13ms・重い処理なし",
+   "fps_total_mean": 76.06548333333333,
+   "fps_mean_of_inv_mean": 77.80587132621748,
+   "gap_pct_of_means": 2.2880127971545816,
+   "gap_pct_mean": 2.2880229513986805,
+   "gap_pct_min": 2.1359625989809228,
+   "gap_pct_max": 2.4312860869057706,
+   "runs_inv_not_higher": 0
+  },
+  {
+   "variant": "flat13_plain",
+   "label": "6区間とも13ms・ばらつきなし・重い処理なし",
+   "fps_total_mean": 76.91666666666667,
+   "fps_mean_of_inv_mean": 76.92307692307692,
+   "gap_pct_of_means": 0.008334027835643631,
+   "gap_pct_mean": 0.008334027835643631,
+   "gap_pct_min": 0.008334027835643631,
+   "gap_pct_max": 0.008334027835643631,
+   "runs_inv_not_higher": 0
+  }
+ ],
+ "rounded": {
+  "fps_total": 76.328,
+  "fps_mean_of_inv": 82.745,
+  "gap_pct_of_means": 8.41
+ }
+}
