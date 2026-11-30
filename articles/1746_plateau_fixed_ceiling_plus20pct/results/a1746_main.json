@@ -1,0 +1,252 @@
+{
+ "field_check": {
+  "got": {
+   "expected_peak_month": 14,
+   "expected_peak_new": 13496,
+   "expected_cum_at_peak": 105107,
+   "expected_cum_before_peak": 91611,
+   "expected_reach_10_50_90_95_99": [
+    6,
+    14,
+    22,
+    24,
+    30
+   ],
+   "expected_cum_24": 190126,
+   "expected_cum_36": 199716,
+   "field_new_1": 2026,
+   "field_peak_month": 15,
+   "field_peak_new": 13438,
+   "field_cum_24": 190376,
+   "field_cum_36": 199700,
+   "field_cum_60": 200000
+  },
+  "match": true
+ },
+ "truth_expected_path": {
+  "peak_month": 14,
+  "cum24": 190126.1998384626
+ },
+ "truth_field_path": {
+  "peak_month": 15,
+  "cum24": 190376
+ },
+ "main_months_used": 12,
+ "expected_main": {
+  "160000": {
+   "months_used": 12,
+   "K_set_ratio": 0.8,
+   "K": 160000.0,
+   "k": 0.3160958118607797,
+   "t0": 12.07036956290617,
+   "pred_peak_month": 13,
+   "peak_shift_months": -1,
+   "pred_cum24": 156397.96980687743,
+   "cum24_err_pct": -17.739916992104078,
+   "pred_cum24_over_K_pct": 97.74873112929839
+  },
+  "200000": {
+   "months_used": 12,
+   "K_set_ratio": 1.0,
+   "K": 200000.0,
+   "k": 0.2933276744628134,
+   "t0": 13.382506173408355,
+   "pred_peak_month": 14,
+   "peak_shift_months": 0,
+   "pred_cum24": 191496.60653303584,
+   "cum24_err_pct": 0.7207879270387574,
+   "pred_cum24_over_K_pct": 95.74830326651791
+  },
+  "240000": {
+   "months_used": 12,
+   "K_set_ratio": 1.2,
+   "K": 240000.0,
+   "k": 0.27989021227406774,
+   "t0": 14.443940335847744,
+   "pred_peak_month": 15,
+   "peak_shift_months": 1,
+   "pred_cum24": 224523.3542522837,
+   "cum24_err_pct": 18.091748766369943,
+   "pred_cum24_over_K_pct": 93.5513976051182
+  },
+  "free_K": {
+   "months_used": 12,
+   "K_set_ratio": "当てはめる",
+   "K": 128623.82913410846,
+   "k": 0.3490086201401283,
+   "t0": 10.788808703664545,
+   "pred_peak_month": 11,
+   "peak_shift_months": -3,
+   "pred_cum24": 127357.4295582538,
+   "cum24_err_pct": -33.01426648906841,
+   "pred_cum24_over_K_pct": 99.01542382591157
+  }
+ },
+ "field_main": {
+  "少なく置く（160,000）": {
+   "K": 160000.0,
+   "k": 0.3189250628383342,
+   "t0": 11.993006540265279,
+   "pred_peak_month": 12,
+   "peak_shift_months": -3,
+   "pred_cum24": 156598.0420385508,
+   "cum24_err_pct": -17.74276062184792
+  },
+  "正しく置く（200,000）": {
+   "K": 200000.0,
+   "k": 0.2955557628994609,
+   "t0": 13.300815408961112,
+   "pred_peak_month": 14,
+   "peak_shift_months": -1,
+   "pred_cum24": 191877.3948393955,
+   "cum24_err_pct": 0.7886471190672761
+  },
+  "多く置く（240,000）": {
+   "K": 240000.0,
+   "k": 0.28179232351988803,
+   "t0": 14.359311936023511,
+   "pred_peak_month": 15,
+   "peak_shift_months": 0,
+   "pred_cum24": 225120.78614621548,
+   "cum24_err_pct": 18.250612548963872
+  },
+  "天井も当てはめる": {
+   "K": 130195.49430192896,
+   "k": 0.35052329583624664,
+   "t0": 10.78748663671994,
+   "pred_peak_month": 11,
+   "peak_shift_months": -4,
+   "pred_cum24": 128939.34818761559,
+   "cum24_err_pct": -32.271216861571006
+  }
+ },
+ "runs": {
+  "n": 1000,
+  "seed": 1746,
+  "summary": [
+   {
+    "months_used": 12,
+    "setting": "少なく置く（160,000）",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": -2,
+    "shift_q50": -1,
+    "shift_q90": -1,
+    "shift_share_0_pct": 0.4,
+    "shift_share_plus1_pct": 0.0,
+    "shift_share_ge2_pct": 0.0,
+    "shift_share_le_minus1_pct": 99.6,
+    "err_q10": -17.813460581616148,
+    "err_q50": -17.741573916176677,
+    "err_q90": -17.658724342525122,
+    "err_mean": -17.739259031889265
+   },
+   {
+    "months_used": 12,
+    "setting": "正しく置く（200,000）",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": -1,
+    "shift_q50": 0,
+    "shift_q90": 0,
+    "shift_share_0_pct": 68.2,
+    "shift_share_plus1_pct": 0.5,
+    "shift_share_ge2_pct": 0.0,
+    "shift_share_le_minus1_pct": 31.3,
+    "err_q10": 0.6200162833969625,
+    "err_q50": 0.7212019190635299,
+    "err_q90": 0.8236482276428481,
+    "err_mean": 0.7209088230283203
+   },
+   {
+    "months_used": 12,
+    "setting": "多く置く（240,000）",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": 0,
+    "shift_q50": 1,
+    "shift_q90": 1,
+    "shift_share_0_pct": 31.3,
+    "shift_share_plus1_pct": 68.2,
+    "shift_share_ge2_pct": 0.5,
+    "shift_share_le_minus1_pct": 0.0,
+    "err_q10": 17.951343646509766,
+    "err_q50": 18.09288535139604,
+    "err_q90": 18.234485419121338,
+    "err_mean": 18.091301256891057
+   },
+   {
+    "months_used": 12,
+    "setting": "天井も当てはめる",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": -4,
+    "shift_q50": -3,
+    "shift_q90": -3,
+    "shift_share_0_pct": 0.0,
+    "shift_share_plus1_pct": 0.0,
+    "shift_share_ge2_pct": 0.0,
+    "shift_share_le_minus1_pct": 100.0,
+    "err_q10": -33.748967127946536,
+    "err_q50": -33.00292674807528,
+    "err_q90": -32.224494177543065,
+    "err_mean": -32.991213611625994
+   },
+   {
+    "months_used": 8,
+    "setting": "多く置く（240,000）",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": -1,
+    "shift_q50": 0,
+    "shift_q90": 0,
+    "shift_share_0_pct": 68.2,
+    "shift_share_plus1_pct": 0.5,
+    "shift_share_ge2_pct": 0.0,
+    "shift_share_le_minus1_pct": 31.3,
+    "err_q10": 22.8385741357072,
+    "err_q50": 22.984991360577766,
+    "err_q90": 23.136547570559387,
+    "err_mean": 22.986002655377092
+   },
+   {
+    "months_used": 16,
+    "setting": "多く置く（240,000）",
+    "runs": 1000,
+    "failed": 0,
+    "pinned": 0,
+    "shift_q10": 0,
+    "shift_q50": 1,
+    "shift_q90": 2,
+    "shift_share_0_pct": 12.5,
+    "shift_share_plus1_pct": 52.900000000000006,
+    "shift_share_ge2_pct": 34.599999999999994,
+    "shift_share_le_minus1_pct": 0.0,
+    "err_q10": 14.435761333121988,
+    "err_q50": 14.56454260131903,
+    "err_q90": 14.690751190210815,
+    "err_mean": 14.562915690084353
+   }
+  ],
+  "true_peak_month_counts": {
+   "13": 5,
+   "14": 682,
+   "15": 313
+  }
+ },
+ "check_scene2_seed1738_8months": {
+  "q10": 57835.69389294477,
+  "q50": 58974.853726987276,
+  "q90": 60196.451548810415,
+  "kbrief": {
+   "q10": 57815,
+   "q50": 58902,
+   "q90": 60084
+  }
+ }
+}

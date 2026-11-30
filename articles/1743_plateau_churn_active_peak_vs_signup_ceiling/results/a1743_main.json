@@ -1,0 +1,260 @@
+{
+ "field_check": {
+  "expected_peak_month": 14,
+  "expected_peak_new": 13496,
+  "expected_cum_at_peak": 105107,
+  "expected_cum_m13": 91611,
+  "expected_month_10pct": 6,
+  "expected_month_50pct": 14,
+  "expected_month_90pct": 22,
+  "expected_month_95pct": 24,
+  "expected_month_99pct": 30,
+  "expected_cum_m24": 190126,
+  "expected_cum_m36": 199716,
+  "field_new_m1": 2026,
+  "field_peak_month": 15,
+  "field_peak_new": 13438,
+  "field_cum_m24": 190376,
+  "field_cum_m36": 199700,
+  "field_cum_m60": 200000,
+  "all_match": true
+ },
+ "expected": {
+  "signup_cum_m24": 190126.1998384626,
+  "signup_cum_m36": 199716.22709030838,
+  "signup_cum_m60": 199999.79330364225,
+  "active_peak_month": 24,
+  "active_peak": 154687.3254305195,
+  "active_peak_pct_of_ceiling": 77.34366271525975,
+  "gap_ceiling_minus_active_peak": 45312.6745694805,
+  "gap_ceiling_minus_active_peak_pct": 22.65633728474025,
+  "signup_cum_at_active_peak": 190126.1998384626,
+  "gap_signup_cum_minus_active_at_peak": 35438.874407943105,
+  "active_m12": 72949.42950937636,
+  "active_m36": 129491.14340403084,
+  "active_m48": 101846.81504138476,
+  "active_m60": 79927.19148845471,
+  "active_m60_pct_of_ceiling": 39.96359574422736,
+  "active_m36_pct_of_signup": 64.83756742784705,
+  "active_m60_pct_of_signup": 39.96363704591846,
+  "new_m23": 4090.3548080097053,
+  "churn_m23": 3091.9601915345693,
+  "new_m24": 3181.276045325633,
+  "churn_m24": 3093.7465086103903,
+  "new_m25": 2445.3231299622526,
+  "churn_m25": 3080.778041037427,
+  "new_peak_month": 14,
+  "after_monthend_churn_reading": {
+   "peak_month": 24,
+   "peak": 151593.5789219091,
+   "m60": 78328.64765868562
+  },
+  "overread_m36_pct": 54.45071743321586,
+  "overread_m60_pct": 150.22773386062175
+ },
+ "scene7_check": {
+  "peak_month": 24,
+  "peak": 154687,
+  "m60": 79927,
+  "all_match": true
+ },
+ "field_example": {
+  "signup_cum_m24": 190376,
+  "signup_cum_m60": 200000,
+  "active_peak_month": 24,
+  "active_peak": 154986,
+  "active_peak_pct_of_ceiling": 77.493,
+  "active_m60": 80140,
+  "new_peak_month": 15
+ },
+ "rep1000": {
+  "n": 1000,
+  "active_peak_month": {
+   "q10": 23.0,
+   "q50": 24.0,
+   "q90": 24.0
+  },
+  "active_peak_month_share_pct": {
+   "23": 15.4,
+   "24": 84.6
+  },
+  "active_peak": {
+   "q10": 154455.0,
+   "q50": 154688.0,
+   "q90": 154925.0
+  },
+  "active_peak_mean": 154693.051,
+  "active_peak_min": 153806,
+  "active_peak_max": 155294,
+  "active_peak_pct_of_ceiling_q50": 77.34400000000001,
+  "active_m60": {
+   "q10": 79652.0,
+   "q50": 79933.0,
+   "q90": 80235.0
+  },
+  "signup_cum_m60": {
+   "q10": 199999.0,
+   "q50": 200000.0,
+   "q90": 200000.0
+  },
+  "signup_cum_m60_reached_ceiling_pct": 80.7,
+  "signup_cum_m60_min": 199997,
+  "signup_m_95pct": {
+   "q10": 24.0,
+   "q50": 24.0,
+   "q90": 25.0
+  }
+ },
+ "robust": [
+  {
+   "p_nei": 0.15,
+   "churn": 0.005,
+   "active_peak_month": 40,
+   "active_peak": 175694.437,
+   "active_peak_pct_of_ceiling": 87.8472,
+   "active_m60": 163258.398,
+   "signup_cum_at_peak": 195205.544,
+   "new_peak_month": 19
+  },
+  {
+   "p_nei": 0.15,
+   "churn": 0.01,
+   "active_peak_month": 36,
+   "active_peak": 160157.766,
+   "active_peak_pct_of_ceiling": 80.0789,
+   "active_m60": 133544.15,
+   "signup_cum_at_peak": 190621.43,
+   "new_peak_month": 19
+  },
+  {
+   "p_nei": 0.15,
+   "churn": 0.02,
+   "active_peak_month": 32,
+   "active_peak": 137709.587,
+   "active_peak_pct_of_ceiling": 68.8548,
+   "active_m60": 89741.369,
+   "signup_cum_at_peak": 182095.401,
+   "new_peak_month": 19
+  },
+  {
+   "p_nei": 0.15,
+   "churn": 0.03,
+   "active_peak_month": 30,
+   "active_peak": 121371.855,
+   "active_peak_pct_of_ceiling": 60.6859,
+   "active_m60": 60687.815,
+   "signup_cum_at_peak": 175621.024,
+   "new_peak_month": 19
+  },
+  {
+   "p_nei": 0.15,
+   "churn": 0.05,
+   "active_peak_month": 28,
+   "active_peak": 98273.017,
+   "active_peak_pct_of_ceiling": 49.1365,
+   "active_m60": 28370.981,
+   "signup_cum_at_peak": 167258.181,
+   "new_peak_month": 19
+  },
+  {
+   "p_nei": 0.25,
+   "churn": 0.005,
+   "active_peak_month": 28,
+   "active_peak": 183577.716,
+   "active_peak_pct_of_ceiling": 91.7889,
+   "active_m60": 159062.91,
+   "signup_cum_at_peak": 196901.766,
+   "new_peak_month": 14
+  },
+  {
+   "p_nei": 0.25,
+   "churn": 0.01,
+   "active_peak_month": 26,
+   "active_peak": 172210.511,
+   "active_peak_pct_of_ceiling": 86.1053,
+   "active_m60": 126480.226,
+   "signup_cum_at_peak": 194433.949,
+   "new_peak_month": 14
+  },
+  {
+   "p_nei": 0.25,
+   "churn": 0.02,
+   "active_peak_month": 24,
+   "active_peak": 154687.325,
+   "active_peak_pct_of_ceiling": 77.3437,
+   "active_m60": 79927.191,
+   "signup_cum_at_peak": 190126.2,
+   "new_peak_month": 14
+  },
+  {
+   "p_nei": 0.25,
+   "churn": 0.03,
+   "active_peak_month": 22,
+   "active_peak": 141106.23,
+   "active_peak_pct_of_ceiling": 70.5531,
+   "active_m60": 50476.809,
+   "signup_cum_at_peak": 182854.569,
+   "new_peak_month": 14
+  },
+  {
+   "p_nei": 0.25,
+   "churn": 0.05,
+   "active_peak_month": 21,
+   "active_peak": 120574.366,
+   "active_peak_pct_of_ceiling": 60.2872,
+   "active_m60": 20104.071,
+   "signup_cum_at_peak": 177672.582,
+   "new_peak_month": 14
+  },
+  {
+   "p_nei": 0.4,
+   "churn": 0.005,
+   "active_peak_month": 20,
+   "active_peak": 189140.873,
+   "active_peak_pct_of_ceiling": 94.5704,
+   "active_m60": 156210.767,
+   "signup_cum_at_peak": 198270.338,
+   "new_peak_month": 11
+  },
+  {
+   "p_nei": 0.4,
+   "churn": 0.01,
+   "active_peak_month": 19,
+   "active_peak": 181093.645,
+   "active_peak_pct_of_ceiling": 90.5468,
+   "active_m60": 121906.219,
+   "signup_cum_at_peak": 197096.939,
+   "new_peak_month": 11
+  },
+  {
+   "p_nei": 0.4,
+   "churn": 0.02,
+   "active_peak_month": 17,
+   "active_peak": 168123.807,
+   "active_peak_pct_of_ceiling": 84.0619,
+   "active_m60": 74053.705,
+   "signup_cum_at_peak": 192011.253,
+   "new_peak_month": 11
+  },
+  {
+   "p_nei": 0.4,
+   "churn": 0.03,
+   "active_peak_month": 17,
+   "active_peak": 157470.516,
+   "active_peak_pct_of_ceiling": 78.7353,
+   "active_m60": 44830.273,
+   "signup_cum_at_peak": 192011.253,
+   "new_peak_month": 11
+  },
+  {
+   "p_nei": 0.4,
+   "churn": 0.05,
+   "active_peak_month": 16,
+   "active_peak": 140460.174,
+   "active_peak_pct_of_ceiling": 70.2301,
+   "active_m60": 16257.181,
+   "signup_cum_at_peak": 187029.992,
+   "new_peak_month": 11
+  }
+ ]
+}
