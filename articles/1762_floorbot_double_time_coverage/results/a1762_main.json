@@ -1,0 +1,512 @@
+{
+ "field_seed": 1761,
+ "scene_seed": 1762,
+ "runs": 200,
+ "times_min": [
+  15,
+  30,
+  60,
+  120,
+  240
+ ],
+ "field_check": {
+  "shelf_left_x": [
+   1,
+   114,
+   158
+  ],
+  "blocked_cells": 348,
+  "shelf_cells": 300,
+  "leg_cells": 48,
+  "floor_cells": 19652,
+  "reachable_centers": 18719,
+  "sweepable_cells": 19638,
+  "unreachable_cells": 14,
+  "max_steps_from_dock": 193
+ },
+ "field_check_match": true,
+ "stuck_steps": 0,
+ "start_center_reachable": true,
+ "by_time": [
+  {
+   "minutes": 15,
+   "cov_mean": 29.70605458804359,
+   "cov_q50": 29.957225786739993,
+   "cov_q10": 27.803238619003974,
+   "pred_linear_from15": 29.70605458804359,
+   "pred_formula_from15": 29.706054588043585,
+   "left_actual": 70.29394541195641,
+   "left_formula_from15": 70.29394541195641,
+   "left_ratio_actual_to_formula": 1.0,
+   "formula15_minus_actual_pt": -3.552713678800501e-15,
+   "cov_edge": 19.496003761165962,
+   "cov_inner": 30.94623379589972,
+   "edge_cells": 2127,
+   "edge_share_of_sweepable": 10.831041857622976,
+   "edge_share_of_left": 12.404228384944576,
+   "ratio_to_half_time": NaN,
+   "pred_double_linear": NaN,
+   "pred_double_formula": NaN,
+   "double_linear_minus_actual_pt": NaN,
+   "double_formula_minus_actual_pt": NaN
+  },
+  {
+   "minutes": 30,
+   "cov_mean": 50.271132498217746,
+   "cov_q50": 50.56523067522151,
+   "cov_q10": 47.50992972807821,
+   "pred_linear_from15": 59.41210917608718,
+   "pred_formula_from15": 50.587612384208924,
+   "left_actual": 49.728867501782254,
+   "left_formula_from15": 49.41238761579108,
+   "left_ratio_actual_to_formula": 1.0064048693305812,
+   "formula15_minus_actual_pt": 0.3164798859911784,
+   "cov_edge": 34.52679830747532,
+   "cov_inner": 52.18354177374221,
+   "edge_cells": 2127,
+   "edge_share_of_sweepable": 10.831041857622976,
+   "edge_share_of_left": 14.260187768380428,
+   "ratio_to_half_time": 1.692285737549658,
+   "pred_double_linear": 59.41210917608718,
+   "pred_double_formula": 50.587612384208924,
+   "double_linear_minus_actual_pt": 9.140976677869432,
+   "double_formula_minus_actual_pt": 0.3164798859911784
+  },
+  {
+   "minutes": 60,
+   "cov_mean": 74.55008147469192,
+   "cov_q50": 74.82432019553926,
+   "cov_q10": 71.38201446175782,
+   "pred_linear_from15": 100.0,
+   "pred_formula_from15": 75.58415950106816,
+   "left_actual": 25.449918525308078,
+   "left_formula_from15": 24.41584049893184,
+   "left_ratio_actual_to_formula": 1.0423527515434694,
+   "formula15_minus_actual_pt": 1.0340780263762355,
+   "cov_edge": 56.2646920545369,
+   "cov_inner": 76.77114385243561,
+   "edge_cells": 2127,
+   "edge_share_of_sweepable": 10.831041857622976,
+   "edge_share_of_left": 18.61298497055237,
+   "ratio_to_half_time": 1.4829600561979568,
+   "pred_double_linear": 100.0,
+   "pred_double_formula": 75.27039736990184,
+   "double_linear_minus_actual_pt": 25.449918525308078,
+   "double_formula_minus_actual_pt": 0.7203158952099216
+  },
+  {
+   "minutes": 120,
+   "cov_mean": 92.85482228332825,
+   "cov_q50": 93.09501985945616,
+   "cov_q10": 91.50117119869641,
+   "pred_linear_from15": 100.0,
+   "pred_formula_from15": 94.0386673273072,
+   "left_actual": 7.145177716671753,
+   "left_formula_from15": 5.961332672692802,
+   "left_ratio_actual_to_formula": 1.1985873141087753,
+   "formula15_minus_actual_pt": 1.1838450439789483,
+   "cov_edge": 78.9283027738599,
+   "cov_inner": 94.54642795956826,
+   "edge_cells": 2127,
+   "edge_share_of_sweepable": 10.831041857622976,
+   "edge_share_of_left": 31.941603654582135,
+   "ratio_to_half_time": 1.2455361610147988,
+   "pred_double_linear": 100.0,
+   "pred_double_formula": 93.52301647055181,
+   "double_linear_minus_actual_pt": 7.145177716671753,
+   "double_formula_minus_actual_pt": 0.6681941872235626
+  },
+  {
+   "minutes": 240,
+   "cov_mean": 99.05418067012934,
+   "cov_q50": 99.07322537936653,
+   "cov_q10": 98.81352479885935,
+   "pred_linear_from15": 100.0,
+   "pred_formula_from15": 99.64462512765485,
+   "left_actual": 0.945819329870659,
+   "left_formula_from15": 0.35537487234514714,
+   "left_ratio_actual_to_formula": 2.6614693482100233,
+   "formula15_minus_actual_pt": 0.590444457525507,
+   "cov_edge": 93.87893747061588,
+   "cov_inner": 99.68279938324481,
+   "edge_cells": 2127,
+   "edge_share_of_sweepable": 10.831041857622976,
+   "edge_share_of_left": 70.09529449768517,
+   "ratio_to_half_time": 1.066763989573799,
+   "pred_double_linear": 100.0,
+   "pred_double_formula": 99.48946435397177,
+   "double_linear_minus_actual_pt": 0.945819329870659,
+   "double_formula_minus_actual_pt": 0.4352836838424281
+  }
+ ],
+ "cell_share_stats": {
+  "p60_mean": 0.7455008147469193,
+  "p60_q10": 0.675,
+  "p60_q50": 0.76,
+  "p60_q90": 0.82,
+  "p60_share_cells_below_50pct": 0.037834810062124455,
+  "p60_share_cells_ge_90pct": 0.0021896323454526937
+ },
+ "rounded": {
+  "cov_mean_pct": {
+   "15": 29.71,
+   "30": 50.27,
+   "60": 74.55,
+   "120": 92.85,
+   "240": 99.05
+  },
+  "cov_q10_pct": {
+   "15": 27.8,
+   "30": 47.51,
+   "60": 71.38,
+   "120": 91.5,
+   "240": 98.81
+  },
+  "cov_q50_pct": {
+   "15": 29.96,
+   "30": 50.57,
+   "60": 74.82,
+   "120": 93.1,
+   "240": 99.07
+  },
+  "ratio_to_half_time": {
+   "30": 1.692,
+   "60": 1.483,
+   "120": 1.246,
+   "240": 1.067
+  },
+  "pred_double_formula_pct": {
+   "30": 50.59,
+   "60": 75.27,
+   "120": 93.52,
+   "240": 99.49
+  },
+  "pred_formula_from15_pct": {
+   "15": 29.71,
+   "30": 50.59,
+   "60": 75.58,
+   "120": 94.04,
+   "240": 99.64
+  },
+  "left_pct": {
+   "15": 70.29,
+   "30": 49.73,
+   "60": 25.45,
+   "120": 7.15,
+   "240": 0.95
+  },
+  "double_linear_minus_actual_pt": {
+   "30": 9.14,
+   "60": 25.45,
+   "120": 7.15,
+   "240": 0.95
+  },
+  "double_formula_minus_actual_pt": {
+   "30": 0.32,
+   "60": 0.72,
+   "120": 0.67,
+   "240": 0.44
+  },
+  "formula15_minus_actual_pt": {
+   "15": 0.0,
+   "30": 0.32,
+   "60": 1.03,
+   "120": 1.18,
+   "240": 0.59
+  },
+  "left_formula_pct": {
+   "15": 70.29,
+   "30": 49.41,
+   "60": 24.42,
+   "120": 5.96,
+   "240": 0.36
+  },
+  "left_ratio": {
+   "15": 1.0,
+   "30": 1.01,
+   "60": 1.04,
+   "120": 1.2,
+   "240": 2.66
+  },
+  "cov_edge_pct": {
+   "15": 19.5,
+   "30": 34.53,
+   "60": 56.26,
+   "120": 78.93,
+   "240": 93.88
+  },
+  "cov_inner_pct": {
+   "15": 30.95,
+   "30": 52.18,
+   "60": 76.77,
+   "120": 94.55,
+   "240": 99.68
+  },
+  "edge_share_of_sweepable_pct": 10.83,
+  "edge_share_of_left_pct": {
+   "15": 12.4,
+   "30": 14.26,
+   "60": 18.61,
+   "120": 31.94,
+   "240": 70.1
+  },
+  "cell": {
+   "p60_mean": 74.55,
+   "p60_q10": 67.5,
+   "p60_q50": 76.0,
+   "p60_q90": 82.0,
+   "p60_share_cells_below_50pct": 3.78,
+   "p60_share_cells_ge_90pct": 0.22
+  },
+  "robust": {
+   "場の床（既定）": {
+    "15": {
+     "cov": 29.71,
+     "formula15": 29.71,
+     "ratio": null,
+     "left_ratio": 1.0,
+     "left": 70.29,
+     "left_formula15": 70.29,
+     "cov_edge": 19.5,
+     "cov_inner": 30.95,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 12.4
+    },
+    "30": {
+     "cov": 50.27,
+     "formula15": 50.59,
+     "ratio": 1.692,
+     "left_ratio": 1.01,
+     "left": 49.73,
+     "left_formula15": 49.41,
+     "cov_edge": 34.53,
+     "cov_inner": 52.18,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 14.26
+    },
+    "60": {
+     "cov": 74.55,
+     "formula15": 75.58,
+     "ratio": 1.483,
+     "left_ratio": 1.04,
+     "left": 25.45,
+     "left_formula15": 24.42,
+     "cov_edge": 56.26,
+     "cov_inner": 76.77,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 18.61
+    },
+    "120": {
+     "cov": 92.85,
+     "formula15": 94.04,
+     "ratio": 1.246,
+     "left_ratio": 1.2,
+     "left": 7.15,
+     "left_formula15": 5.96,
+     "cov_edge": 78.93,
+     "cov_inner": 94.55,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 31.94
+    },
+    "240": {
+     "cov": 99.05,
+     "formula15": 99.64,
+     "ratio": 1.067,
+     "left_ratio": 2.66,
+     "left": 0.95,
+     "left_formula15": 0.36,
+     "cov_edge": 93.88,
+     "cov_inner": 99.68,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 70.1
+    }
+   },
+   "棚も机もない床": {
+    "15": {
+     "cov": 30.59,
+     "formula15": 30.59,
+     "ratio": null,
+     "left_ratio": 1.0,
+     "left": 69.41,
+     "left_formula15": 69.41,
+     "cov_edge": 21.26,
+     "cov_inner": 31.18,
+     "edge_share_of_sweepable": 5.9,
+     "edge_share_of_left": 6.69
+    },
+    "30": {
+     "cov": 51.64,
+     "formula15": 51.83,
+     "ratio": 1.688,
+     "left_ratio": 1.0,
+     "left": 48.36,
+     "left_formula15": 48.17,
+     "cov_edge": 37.62,
+     "cov_inner": 52.52,
+     "edge_share_of_sweepable": 5.9,
+     "edge_share_of_left": 7.61
+    },
+    "60": {
+     "cov": 76.46,
+     "formula15": 76.79,
+     "ratio": 1.481,
+     "left_ratio": 1.01,
+     "left": 23.54,
+     "left_formula15": 23.21,
+     "cov_edge": 58.65,
+     "cov_inner": 77.57,
+     "edge_share_of_sweepable": 5.9,
+     "edge_share_of_left": 10.37
+    },
+    "120": {
+     "cov": 94.06,
+     "formula15": 94.61,
+     "ratio": 1.23,
+     "left_ratio": 1.1,
+     "left": 5.94,
+     "left_formula15": 5.39,
+     "cov_edge": 80.51,
+     "cov_inner": 94.91,
+     "edge_share_of_sweepable": 5.9,
+     "edge_share_of_left": 19.36
+    },
+    "240": {
+     "cov": 99.43,
+     "formula15": 99.71,
+     "ratio": 1.057,
+     "left_ratio": 1.96,
+     "left": 0.57,
+     "left_formula15": 0.29,
+     "cov_edge": 94.65,
+     "cov_inner": 99.73,
+     "edge_share_of_sweepable": 5.9,
+     "edge_share_of_left": 55.66
+    }
+   },
+   "出発を床の真ん中（100,45）に": {
+    "15": {
+     "cov": 29.7,
+     "formula15": 29.7,
+     "ratio": null,
+     "left_ratio": 1.0,
+     "left": 70.3,
+     "left_formula15": 70.3,
+     "cov_edge": 18.97,
+     "cov_inner": 31.0,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 12.48
+    },
+    "30": {
+     "cov": 50.14,
+     "formula15": 50.58,
+     "ratio": 1.688,
+     "left_ratio": 1.01,
+     "left": 49.86,
+     "left_formula15": 49.42,
+     "cov_edge": 34.38,
+     "cov_inner": 52.06,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 14.26
+    },
+    "60": {
+     "cov": 74.32,
+     "formula15": 75.57,
+     "ratio": 1.482,
+     "left_ratio": 1.05,
+     "left": 25.68,
+     "left_formula15": 24.43,
+     "cov_edge": 55.6,
+     "cov_inner": 76.59,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 18.72
+    },
+    "120": {
+     "cov": 92.75,
+     "formula15": 94.03,
+     "ratio": 1.248,
+     "left_ratio": 1.22,
+     "left": 7.25,
+     "left_formula15": 5.97,
+     "cov_edge": 78.75,
+     "cov_inner": 94.45,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 31.73
+    },
+    "240": {
+     "cov": 99.04,
+     "formula15": 99.64,
+     "ratio": 1.068,
+     "left_ratio": 2.69,
+     "left": 0.96,
+     "left_formula15": 0.36,
+     "cov_edge": 93.81,
+     "cov_inner": 99.68,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 70.03
+    }
+   },
+   "跳ね返りの振れ ±45度": {
+    "15": {
+     "cov": 27.14,
+     "formula15": 27.14,
+     "ratio": null,
+     "left_ratio": 1.0,
+     "left": 72.86,
+     "left_formula15": 72.86,
+     "cov_edge": 16.76,
+     "cov_inner": 28.41,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 12.38
+    },
+    "30": {
+     "cov": 46.43,
+     "formula15": 46.92,
+     "ratio": 1.711,
+     "left_ratio": 1.01,
+     "left": 53.57,
+     "left_formula15": 53.08,
+     "cov_edge": 30.15,
+     "cov_inner": 48.41,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 14.12
+    },
+    "60": {
+     "cov": 70.67,
+     "formula15": 71.83,
+     "ratio": 1.522,
+     "left_ratio": 1.04,
+     "left": 29.33,
+     "left_formula15": 28.17,
+     "cov_edge": 50.07,
+     "cov_inner": 73.18,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 18.44
+    },
+    "120": {
+     "cov": 91.03,
+     "formula15": 92.06,
+     "ratio": 1.288,
+     "left_ratio": 1.13,
+     "left": 8.97,
+     "left_formula15": 7.94,
+     "cov_edge": 73.57,
+     "cov_inner": 93.15,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 31.9
+    },
+    "240": {
+     "cov": 98.56,
+     "formula15": 99.37,
+     "ratio": 1.083,
+     "left_ratio": 2.28,
+     "left": 1.44,
+     "left_formula15": 0.63,
+     "cov_edge": 90.94,
+     "cov_inner": 99.49,
+     "edge_share_of_sweepable": 10.83,
+     "edge_share_of_left": 68.19
+    }
+   }
+  }
+ }
+}

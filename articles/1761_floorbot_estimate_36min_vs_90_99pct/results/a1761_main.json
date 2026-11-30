@@ -1,0 +1,172 @@
+{
+ "field_seed": 1761,
+ "scene_seed": 1761,
+ "runs": 200,
+ "max_min": 480,
+ "field_check": {
+  "shelf_left_x": [
+   1,
+   114,
+   158
+  ],
+  "blocked_cells": 348,
+  "shelf_cells": 300,
+  "leg_cells": 48,
+  "floor_cells": 19652,
+  "reachable_centers": 18719,
+  "sweepable_cells": 19638,
+  "unreachable_cells": 14,
+  "max_steps_from_dock": 193
+ },
+ "field_check_runs": {
+  "cov_mean_by_min": {
+   "15": 29.830838170893166,
+   "30": 50.141562277217645,
+   "60": 74.49887972298603,
+   "120": 92.9239993889398,
+   "240": 99.04730624299827,
+   "480": 99.90943578775843
+  },
+  "min90_mean": 103.465,
+  "min99_mean": 236.64
+ },
+ "field_check_expected": {
+  "shelf_left_x": [
+   1,
+   114,
+   158
+  ],
+  "blocked_cells": 348,
+  "floor_cells": 19652,
+  "reachable_centers": 18719,
+  "sweepable_cells": 19638,
+  "unreachable_cells": 14,
+  "max_steps_from_dock": 193,
+  "cov_pct_rounded": {
+   "15": 29.83,
+   "30": 50.14,
+   "60": 74.5,
+   "120": 92.92,
+   "240": 99.05,
+   "480": 99.91
+  },
+  "min90_mean_rounded": 103.5,
+  "min99_mean_rounded": 236.6
+ },
+ "field_check_match": true,
+ "main": {
+  "sweepable_cells": 19638,
+  "estimate_min": 36.36666666666667,
+  "cov60_mean": 74.49887972298603,
+  "cov60_q50": 74.89051838272736,
+  "cov60_q10": 71.73337407067929,
+  "min90_mean": 103.465,
+  "min90_q10": 98.0,
+  "min90_q50": 103.0,
+  "min90_q90": 111.0,
+  "min90_max": 130.0,
+  "min90_min": 93.0,
+  "min90_ratio": 2.845050412465628,
+  "runs_not_reach99": 0,
+  "min99_mean": 236.64,
+  "min99_q10": 220.0,
+  "min99_q50": 236.0,
+  "min99_q90": 253.0,
+  "min99_max": 307.0,
+  "min99_min": 205.0,
+  "min99_ratio": 6.5070577451879,
+  "cov_at_37min_mean": 57.23905183827274,
+  "stuck_steps": 0,
+  "min90_to_99_mean": 133.17499999999998
+ },
+ "new_cells_per_min_vs_540_pct": {
+  "1": 86.56111111111112,
+  "10": 66.83981481481482,
+  "30": 41.43055555555556,
+  "60": 20.86296296296295,
+  "120": 5.474074074074027,
+  "240": 0.4555555555555825,
+  "480": 0.02500000000002021
+ },
+ "left_pct_at_min": {
+  "36": 43.71320908442811,
+  "37": 42.760948161727256,
+  "60": 25.501120277013968,
+  "120": 7.076000611060195,
+  "240": 0.9526937570017253
+ },
+ "rounded": {
+  "estimate_min": 36.4,
+  "cov60_mean_pct": 74.5,
+  "cov60_q50_pct": 74.89,
+  "cov60_q10_pct": 71.73,
+  "cov37_mean_pct": 57.24,
+  "min90_mean": 103.5,
+  "min99_mean": 236.6,
+  "min90_ratio": 2.85,
+  "min99_ratio": 6.51,
+  "new_share_pct": {
+   "1": 86.56,
+   "10": 66.84,
+   "30": 41.43,
+   "60": 20.86,
+   "120": 5.47,
+   "240": 0.46,
+   "480": 0.03
+  },
+  "left_pct": {
+   "36": 43.71,
+   "37": 42.76,
+   "60": 25.5,
+   "120": 7.08,
+   "240": 0.95
+  },
+  "min90_to_99_mean": 133.2,
+  "robust": {
+   "場の床（既定）": {
+    "estimate_min": 36.4,
+    "min90_mean": 103.5,
+    "min99_mean": 236.6,
+    "cov60_mean": 74.5,
+    "sweepable_cells": 19638,
+    "stuck_steps": 0
+   },
+   "棚も机もない床": {
+    "estimate_min": 37.0,
+    "min90_mean": 97.6,
+    "min99_mean": 208.2,
+    "cov60_mean": 76.31,
+    "sweepable_cells": 19996,
+    "stuck_steps": 0
+   },
+   "跳ね返りの振れ ±45度": {
+    "estimate_min": 36.4,
+    "min90_mean": 114.2,
+    "min99_mean": 270.0,
+    "cov60_mean": 71.15,
+    "sweepable_cells": 19638,
+    "stuck_steps": 1
+   },
+   "跳ね返りの振れ ±180度": {
+    "estimate_min": 36.4,
+    "min90_mean": 102.7,
+    "min99_mean": 224.8,
+    "cov60_mean": 75.1,
+    "sweepable_cells": 19638,
+    "stuck_steps": 0
+   }
+  },
+  "robust_min90_ratio": {
+   "場の床（既定）": 2.85,
+   "棚も机もない床": 2.64,
+   "跳ね返りの振れ ±45度": 3.14,
+   "跳ね返りの振れ ±180度": 2.82
+  },
+  "robust_min99_ratio": {
+   "場の床（既定）": 6.51,
+   "棚も机もない床": 5.62,
+   "跳ね返りの振れ ±45度": 7.42,
+   "跳ね返りの振れ ±180度": 6.18
+  }
+ }
+}
