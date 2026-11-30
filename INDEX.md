@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1363本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1423本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -11,19 +11,19 @@
 | 手法 | 本数 |
 |---|---|
 | 予測・時系列 | 150 |
-| 因果推論・効果検証 | 97 |
+| 因果推論・効果検証 | 99 |
 | A/B テスト・実験 | 27 |
-| 統計の考え方（検定・区間・回帰） | 350 |
+| 統計の考え方（検定・区間・回帰） | 352 |
 | 機械学習・モデル評価 | 105 |
 | 顧客分析・生存分析 | 81 |
 | SQL・データ処理 | 95 |
 | Excel | 12 |
-| 集計の定義・KPI | 185 |
+| 集計の定義・KPI | 187 |
 | 可視化・報告・BI | 49 |
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 966 |
+| その他（記述・要因分解など） | 1020 |
 
 <details><summary><b>予測・時系列</b>（150本）</summary>
 
@@ -182,7 +182,7 @@
 
 </details>
 
-<details><summary><b>因果推論・効果検証</b>（97本）</summary>
+<details><summary><b>因果推論・効果検証</b>（99本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -283,6 +283,8 @@
 | 1376 | 季節のある月の数字で「その月としての過去最高」を数えると、すべての月を通した過去最高より何倍多く出るのか？ | [1376_record_same_month_vs_all](articles/1376_record_same_month_vs_all) |
 | 1597 | 給油の記録が1回抜けると、燃費はどれだけ良く見えるのか？ | [1597_fuel_missing_fill_record_spike](articles/1597_fuel_missing_fill_record_spike) |
 | 1629 | 展示会の区画の広さは、仕切りの板の内側と板の厚みの真ん中のどちらで測るかで、どれだけ違うのか？ | [1629_area_board_inside_vs_center](articles/1629_area_board_inside_vs_center) |
+| 1642 | 無地の盤をサイコロ1つで進むと、どのマスにも同じ割合で止まるのか？ | [1642_sugoroku_plain_board_stop_wave](articles/1642_sugoroku_plain_board_stop_wave) |
+| 1647 | 近道を1本足すと、すごろくの手数の真ん中と長引いた1割はどう動くのか？ | [1647_sugoroku_third_shortcut_median](articles/1647_sugoroku_third_shortcut_median) |
 
 </details>
 
@@ -320,7 +322,7 @@
 
 </details>
 
-<details><summary><b>統計の考え方（検定・区間・回帰）</b>（350本）</summary>
+<details><summary><b>統計の考え方（検定・区間・回帰）</b>（352本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -674,6 +676,8 @@
 | 1617 | 本当の平均の差をハンデにすると、1対1の勝つ割合は5割にそろうのか？ | [1617_handicap_mean_gap_skewed](articles/1617_handicap_mean_gap_skewed) |
 | 1634 | 曲がった壁の床を幅の平均×奥行きで出すと何%ずれるか？ | [1634_area_curved_wall_width_points](articles/1634_area_curved_wall_width_points) |
 | 1636 | 2人が測った区画の面積の一致を、相関で見るか、差の平均と幅で見るかで、結論はどう変わるのか？ | [1636_area_two_people_corr_vs_diff](articles/1636_area_two_people_corr_vs_diff) |
+| 1644 | 「3マス戻る」を1つ足すと、手数はどれだけ伸びるのか？ | [1644_sugoroku_add_back3_where](articles/1644_sugoroku_add_back3_where) |
+| 1681 | 5,000個を見本10個の重さで数えたずれは、どこから来るのか？ | [1681_countweigh_error_sources_split](articles/1681_countweigh_error_sources_split) |
 
 </details>
 
@@ -998,7 +1002,7 @@
 
 </details>
 
-<details><summary><b>集計の定義・KPI</b>（185本）</summary>
+<details><summary><b>集計の定義・KPI</b>（187本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -1187,6 +1191,8 @@
 | 1428 | 1品だけのかごを分母に入れるか除くかで、「Aを買ったかごのうちBも」の割合と持ち上げの度合いはどれだけ動くのか？ | [1428_basket_single_item_denominator](articles/1428_basket_single_item_denominator) |
 | 1455 | 再配達の依頼の締め切りを1時間ずらすと、当日に届く割合はどれだけ動くのか？ | [1455_absence_request_time_cutoff](articles/1455_absence_request_time_cutoff) |
 | 1497 | 組む相手の力の幅を±50点から±150点に広げると、待ちと力の差はどう動くか？ | [1497_match_width_wait_vs_gap](articles/1497_match_width_wait_vs_gap) |
+| 1655 | 休んだ人にあとで埋め合わせる決まりにすると、回数の偏りはどれだけ消え、何日のずれが残るのか？ | [1655_toban_makeup_gap_delay](articles/1655_toban_makeup_gap_delay) |
+| 1661 | 休業日の番を次の営業日に送るか、暦の上で飛ばすかで、当番の偏りはどう変わるのか？ | [1661_toban_holiday_send_vs_calendar](articles/1661_toban_holiday_send_vs_calendar) |
 
 </details>
 
@@ -1458,7 +1464,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（966本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（1020本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2428,6 +2434,60 @@
 | 1638 | 傾いた床を平らな図面で測ると、広さはどれだけ小さく出るのか？ | [1638_area_tilted_floor_plan_smaller](articles/1638_area_tilted_floor_plan_smaller) |
 | 1639 | 同じ200㎡でも、細長いほど周りの長さはどれだけ長くなるのか？ | [1639_area_same_200_perimeter_shape](articles/1639_area_same_200_perimeter_shape) |
 | 1640 | 斜め上から撮った写真の上で測ると、手前と奥でどれだけずれるのか？ | [1640_area_oblique_photo_near_far](articles/1640_area_oblique_photo_near_far) |
+| 1641 | 60マスを平均の目3.5で割った「17番で上がる」は、どれだけずれるのか？ | [1641_sugoroku_divide_by_mean_roll](articles/1641_sugoroku_divide_by_mean_roll) |
+| 1643 | サイコロ2つの合計で進むと、止まりやすいマスはどこにできるのか？ | [1643_sugoroku_two_dice_stop_peaks](articles/1643_sugoroku_two_dice_stop_peaks) |
+| 1645 | 「1回休み」と「3マス戻る」は、どちらが手数を伸ばすのか？ | [1645_sugoroku_rest_vs_back3_swap](articles/1645_sugoroku_rest_vs_back3_swap) |
+| 1646 | ちょうど60で上がる決まりは、最後に何番足踏みさせるのか？ | [1646_sugoroku_exact_finish_stall](articles/1646_sugoroku_exact_finish_stall) |
+| 1648 | 4人ですごろくを遊ぶと、最初の1人が上がるまでの巡は1人の平均の何割なのか？ | [1648_sugoroku_four_players_first_finish](articles/1648_sugoroku_four_players_first_finish) |
+| 1649 | すごろくの「1回休み」を、通ったら効くマスに替えると、休む回数は何倍になるのか？ | [1649_sugoroku_rest_pass_through](articles/1649_sugoroku_rest_pass_through) |
+| 1650 | 盤の長さを2倍にすると、すごろくの手数の平均も2倍になるのか？ | [1650_sugoroku_double_length_turns](articles/1650_sugoroku_double_length_turns) |
+| 1651 | 止まった回数で「よく止まるマス」を決めると、なぜ戻った先や近道の先が上に出るのか？ | [1651_sugoroku_stop_count_rank](articles/1651_sugoroku_stop_count_rank) |
+| 1652 | 「もう1回振る」マスを置くと、すごろくは速く進むのか？ | [1652_sugoroku_roll_again_turn_vs_roll](articles/1652_sugoroku_roll_again_turn_vs_roll) |
+| 1653 | 人数が5で割り切れる10人で当番を順に回すと、同じ人は同じ曜日に当たり続けるのか？ | [1653_toban_weekday_10_9_7](articles/1653_toban_weekday_10_9_7) |
+| 1654 | 休んだ人を飛ばして次の人に回すと、休みが全員同じ4%でも1年の回数はどれだけ偏るのか？ | [1654_toban_skip_absent_count_gap](articles/1654_toban_skip_absent_count_gap) |
+| 1656 | 毎日くじで1人選ぶと、1年でいちばん多く当たる人は平均の何倍になるのか？ | [1656_toban_lottery_max_share](articles/1656_toban_lottery_max_share) |
+| 1657 | あみだくじの横線が少ないと、引いた場所の真下の当たりに行きやすいのか？ | [1657_toban_amida_few_lines](articles/1657_toban_amida_few_lines) |
+| 1658 | 月曜と金曜の当番の重さを1.5（火〜木1.0）と置くと、回数がそろっていても重さの合計は偏るのか？ | [1658_toban_heavy_weekday_weight](articles/1658_toban_heavy_weekday_weight) |
+| 1659 | 年の途中から入った人の当番の回数は、何で割れば比べられるのか？ | [1659_toban_midyear_join_count](articles/1659_toban_midyear_join_count) |
+| 1660 | 9人を2人1組で順に回すと、同じ2人はどれだけ偏って組むのか？ | [1660_toban_pairs_rotation_bias](articles/1660_toban_pairs_rotation_bias) |
+| 1662 | 1週ずつ当番を回すと、1年の回数の差はどれだけ開くのか？ | [1662_toban_weekly_unit_gap](articles/1662_toban_weekly_unit_gap) |
+| 1663 | 当番表を前もって作るのとその日に決めるのとで、休みの代わりはどれだけ違うのか？ | [1663_toban_premade_table_substitute](articles/1663_toban_premade_table_substitute) |
+| 1664 | 回数の差を1年で数えるか月ごとに足すかで、当番の公平の見え方は変わるのか？ | [1664_toban_year_vs_month_gap](articles/1664_toban_year_vs_month_gap) |
+| 1665 | 400件の変更から原因を探すとき、1件ずつと半分ずつで確かめる回数は何回違うのか？ | [1665_halving_400_vs_800_checks](articles/1665_halving_400_vs_800_checks) |
+| 1666 | 組み立てが戻す変更の数で延びるとき、半分ずつの探し方はいつも1件ずつより速いのか？ | [1666_halving_build_time_recent_cause](articles/1666_halving_build_time_recent_cause) |
+| 1667 | 原因の変更が2件あると、半分ずつの探し方はどちらを見つけるのか？ | [1667_halving_two_causes_older_found](articles/1667_halving_two_causes_older_found) |
+| 1668 | 組み立てられない版が5%まざると、半分ずつに分けて確かめる探し方はどれだけ遅くなるのか？ | [1668_halving_unbuildable_versions](articles/1668_halving_unbuildable_versions) |
+| 1669 | 設定の候補を、ありそうな順と「ありそうな度合い÷手間」の順で確かめると、見つかるまでの時間はどれだけ違うのか？ | [1669_halving_ratio_order_settings](articles/1669_halving_ratio_order_settings) |
+| 1670 | 1回確かめて「ここではない」と出た設定の候補に、まだ原因がある見込みはどれだけ残るのか？ | [1670_halving_not_here_remaining](articles/1670_halving_not_here_remaining) |
+| 1671 | 不具合の原因を探す時間を、平均で見込むと何を読み違えるのか？ | [1671_halving_find_time_mean_vs_median](articles/1671_halving_find_time_mean_vs_median) |
+| 1672 | 前の不具合でありそうだった所から確かめる順は、原因の場所の偏りが変わるとどれだけ遅くなるのか？ | [1672_halving_old_prior_order_shift](articles/1672_halving_old_prior_order_shift) |
+| 1673 | 日の終わりの版しか確かめられないと、日の中を1件ずつと半分ずつで回数と時間はどれだけ違うのか？ | [1673_halving_day_end_versions_only](articles/1673_halving_day_end_versions_only) |
+| 1674 | 2人・3人で同じ回に別々の版を確かめると、時間は半分・3分の1になるのか？ | [1674_halving_parallel_people_rounds](articles/1674_halving_parallel_people_rounds) |
+| 1675 | 大きな変更ほど原因になりやすいとき、件数で半分に分けるのと、行数の合計で半分に分けるのとで、確かめる回数はどう違うのか？ | [1675_halving_split_by_lines](articles/1675_halving_split_by_lines) |
+| 1676 | 原因が設定の外にある見込みもあるとき、設定を何分探して見つからなければ外に切りかえるのがよいのか？ | [1676_halving_switch_outside_time](articles/1676_halving_switch_outside_time) |
+| 1677 | 1個の個体差を3%（0.06g）と置き、見本10個の重さで5,000個を数えると、個数は何個ずれるのか？ | [1677_countweigh_sample10_count_error](articles/1677_countweigh_sample10_count_error) |
+| 1678 | 個体差を3%と置き、見本を5〜100個に変えて5,000個を数えると、ずれはどれだけ減るのか？ | [1678_countweigh_sample_size_1pct](articles/1678_countweigh_sample_size_1pct) |
+| 1679 | 軽い品が上に集まる箱の上の500個から見本10個を取ると、5,000個の個数はどれだけ偏るのか？ | [1679_countweigh_top_layer_sample_bias](articles/1679_countweigh_top_layer_sample_bias) |
+| 1680 | 見本10個を1個数え違える回が2%あると、5,000個の個数のずれはどう見えるのか？ | [1680_countweigh_sample_miscount_2pct](articles/1680_countweigh_sample_miscount_2pct) |
+| 1682 | 容器の重さを表示の500gで引くと、5,000個の個数はどれだけずれるのか？ | [1682_countweigh_container_tare_500g](articles/1682_countweigh_container_tare_500g) |
+| 1683 | ロットがまざった箱を札のロットの見本で数えると、個数はどれだけずれるのか？ | [1683_countweigh_mixed_lots_share](articles/1683_countweigh_mixed_lots_share) |
+| 1684 | 1袋100個の袋で1個足りない袋を、重さで見分けられるのか？ | [1684_countweigh_bag_short_one](articles/1684_countweigh_bag_short_one) |
+| 1685 | 全体の目盛りが1gか10gかで、5,000個の個数のずれはどれだけ変わるのか？ | [1685_countweigh_scale_step_1g_10g](articles/1685_countweigh_scale_step_1g_10g) |
+| 1686 | 前のロットで決めた1個の重さを次のロットに使い回すと、個数のずれはどれだけ広がるのか？ | [1686_countweigh_prev_lot_unit_reuse](articles/1686_countweigh_prev_lot_unit_reuse) |
+| 1687 | 油や湿りで1個あたり1%重くなった品を乾いた見本で数えると、5,000個は何個多く出るのか？ | [1687_countweigh_wet_items_dry_sample](articles/1687_countweigh_wet_items_dry_sample) |
+| 1688 | 大きさの違う部品で、見本を「10個」で取るか「20g」で取るかで、個数のずれの割合はどう違うのか？ | [1688_countweigh_part_size_sample_rule](articles/1688_countweigh_part_size_sample_rule) |
+| 1689 | 1件ずつ取るか、10件まとめて取るかで、1件あたりの歩く道のりはどれだけ違い、20日分ごとにどれだけ振れるのか？ | [1689_picking_single_vs_batch10_sets](articles/1689_picking_single_vs_batch10_sets) |
+| 1690 | よく出る品を出口に近い区画から置くと、歩く道のりは何割減り、1件ずつと10件まとめでどれだけ違うのか？ | [1690_picking_popular_near_exit_batch](articles/1690_picking_popular_near_exit_batch) |
+| 1691 | 10件まとめを来た順で組むか、通る通路の重なる注文どうしで組むかで、1件あたりの道のりはどれだけ違うのか？ | [1691_picking_batch_by_aisle_overlap](articles/1691_picking_batch_by_aisle_overlap) |
+| 1692 | 通路10本の架空の倉庫で、通路を全部通り抜けるか、通路ごとに奥まで入って戻るかは、どちらが短いのか？ | [1692_picking_sshape_vs_return_by_items](articles/1692_picking_sshape_vs_return_by_items) |
+| 1693 | 通路10本・間隔3mの架空の倉庫で、区画どうしの距離をまっすぐで見積もると、歩く道のりをどれだけ少なく見るのか？ | [1693_picking_straight_vs_aisle_walk](articles/1693_picking_straight_vs_aisle_walk) |
+| 1694 | 架空の倉庫で1〜10品の注文を1件ずつ取るとき、いちばん近い区画へ順に回る決め方は、いちばん短い回り方よりどれだけ長いのか？ | [1694_picking_nearest_next_vs_shortest_tour](articles/1694_picking_nearest_next_vs_shortest_tour) |
+| 1695 | 棚の真ん中に横の通路を足すと（通路は2m延びる）、歩く道のりは変わるのか？ | [1695_picking_middle_cross_aisle_lines](articles/1695_picking_middle_cross_aisle_lines) |
+| 1696 | 1回に持てる量を40品と置くと、まとめる件数を増やしても道のりはどこで減らなくなるのか？ | [1696_picking_batch_k1_30_cap40](articles/1696_picking_batch_k1_30_cap40) |
+| 1697 | 1件の品数を平均の3品と見て1日の道のりを見込むと、どれだけずれるのか？ | [1697_picking_mean3_lines_daily_estimate](articles/1697_picking_mean3_lines_daily_estimate) |
+| 1698 | 400区画を通路10本×20m・5本×40m・20本×10mにすると、道のりはどう変わるのか？ | [1698_picking_aisle_shape_10x20_5x40_20x10](articles/1698_picking_aisle_shape_10x20_5x40_20x10) |
+| 1699 | まとめて取った品を後で注文ごとに分ける手間を入れると、何件まとめるのがいちばん短いのか？ | [1699_picking_sort_time_best_batch](articles/1699_picking_sort_time_best_batch) |
+| 1700 | 置き場所を「出る回数」の順で決めるか「出る個数」の順で決めるかで、歩く道のりはどれだけ違うのか？ | [1700_picking_layout_lines_vs_qty](articles/1700_picking_layout_lines_vs_qty) |
 
 </details>
 
@@ -2437,7 +2497,7 @@
 | 場面 | 本数 |
 |---|---|
 | 小売・店舗 | 249 |
-| EC・会員・Web | 143 |
+| EC・会員・Web | 147 |
 | マーケティング・広告 | 37 |
 | 需要予測・在庫 | 31 |
 | 業務の集計・報告 | 151 |
@@ -2701,7 +2761,7 @@
 
 </details>
 
-<details><summary><b>EC・会員・Web</b>（143本）</summary>
+<details><summary><b>EC・会員・Web</b>（147本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2848,6 +2908,10 @@
 | 1586 | 2つの品を交互に作り、もう片方の慣れが半分入ると、品ごとの記録で当てた減り方はどれだけ違って見えるのか？ | [1586_learning_two_items_shared_practice](articles/1586_learning_two_items_shared_practice) |
 | 1589 | 100個の注文の日数を「最初の10個の平均の時間×100個」で見込むと、何日長く出るのか？ | [1589_learning_first10_mean_days](articles/1589_learning_first10_mean_days) |
 | 1592 | 大きさの違う注文の記録を注文の回で並べると、慣れはどう見えるのか？ | [1592_learning_order_sizes_cum_vs_order](articles/1592_learning_order_sizes_cum_vs_order) |
+| 1691 | 10件まとめを来た順で組むか、通る通路の重なる注文どうしで組むかで、1件あたりの道のりはどれだけ違うのか？ | [1691_picking_batch_by_aisle_overlap](articles/1691_picking_batch_by_aisle_overlap) |
+| 1694 | 架空の倉庫で1〜10品の注文を1件ずつ取るとき、いちばん近い区画へ順に回る決め方は、いちばん短い回り方よりどれだけ長いのか？ | [1694_picking_nearest_next_vs_shortest_tour](articles/1694_picking_nearest_next_vs_shortest_tour) |
+| 1699 | まとめて取った品を後で注文ごとに分ける手間を入れると、何件まとめるのがいちばん短いのか？ | [1699_picking_sort_time_best_batch](articles/1699_picking_sort_time_best_batch) |
+| 1700 | 置き場所を「出る回数」の順で決めるか「出る個数」の順で決めるかで、歩く道のりはどれだけ違うのか？ | [1700_picking_layout_lines_vs_qty](articles/1700_picking_layout_lines_vs_qty) |
 
 </details>
 
