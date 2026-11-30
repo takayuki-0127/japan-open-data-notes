@@ -1,0 +1,266 @@
+{
+ "field_check": {
+  "rank1_3_rows": [
+   575,
+   1886,
+   400
+  ],
+  "phi_P01_P03": [
+   47.6398,
+   37.4504,
+   39.8361
+  ],
+  "clock_P01_P03": [
+   3.0631,
+   -2.4665,
+   0.086
+  ],
+  "day1_edits": 782,
+  "day1_first": {
+   "tms": 84033,
+   "term": "P10",
+   "row": 250,
+   "col": 3
+  },
+  "edits_total": 199747,
+  "edits_per_day": 798.988,
+  "conflicts_total": 733,
+  "conflicts_per_day": 2.932,
+  "lost_per_day": 2.984,
+  "by_terms": {
+   "2": 720,
+   "3": 13
+  },
+  "max_day": 12,
+  "q90_day": 5,
+  "top20_share": 0.439909235138913,
+  "sum_sq_rank_probs": 0.024585734661937003,
+  "matches_field_values": true
+ },
+ "formula": [
+  {
+   "table": "base",
+   "label": "2,000行×10列（もと）",
+   "rows": 2000,
+   "cols": 10,
+   "cells": 20000,
+   "sum_sq_rows": 0.024585734661937003,
+   "sum_sq_cells": 0.0024585734661937003,
+   "top20_share_pct": 43.9909235138913,
+   "rank_over_2000_share_pct": 0.0
+  },
+  {
+   "table": "rows2x",
+   "label": "4,000行×10列（行で2倍）",
+   "rows": 4000,
+   "cols": 10,
+   "cells": 40000,
+   "sum_sq_rows": 0.020897730309497233,
+   "sum_sq_cells": 0.0020897730309497233,
+   "top20_share_pct": 40.55440619298112,
+   "rank_over_2000_share_pct": 7.811878102138528
+  },
+  {
+   "table": "cols2x",
+   "label": "2,000行×20列（列で2倍）",
+   "rows": 2000,
+   "cols": 20,
+   "cells": 40000,
+   "sum_sq_rows": 0.024585734661937003,
+   "sum_sq_cells": 0.0012292867330968502,
+   "top20_share_pct": 43.9909235138913,
+   "rank_over_2000_share_pct": 0.0
+  }
+ ],
+ "formula_by_exponent": [
+  {
+   "exponent": 0.0,
+   "rows2x_vs_base": 0.5,
+   "rows4x_vs_base": 0.25,
+   "cols2x_vs_base": 0.5
+  },
+  {
+   "exponent": 0.5,
+   "rows2x_vs_base": 0.5372025338995959,
+   "rows4x_vs_base": 0.2876329938592775,
+   "cols2x_vs_base": 0.5
+  },
+  {
+   "exponent": 1.0,
+   "rows2x_vs_base": 0.849994136715815,
+   "rows4x_vs_base": 0.7313243467930963,
+   "cols2x_vs_base": 0.5
+  },
+  {
+   "exponent": 1.2,
+   "rows2x_vs_base": 0.9399412277429677,
+   "rows4x_vs_base": 0.8919473369180769,
+   "cols2x_vs_base": 0.5
+  }
+ ],
+ "duplicate_rows_ratio_formula": 0.5,
+ "by_table": [
+  {
+   "table": "base",
+   "label": "2,000行×10列（もと）",
+   "rows": 2000,
+   "cols": 10,
+   "edits": 200182,
+   "edits_per_day": 800.728,
+   "conflicts_per_day": 3.048,
+   "conflicts_total": 762,
+   "pairs_per_day": 3.124,
+   "same_cell_pairs_per_day": 747.368,
+   "lost_per_day": 3.096,
+   "clusters_3plus": 12,
+   "edits_on_top20_rows_pct": 44.06190366766243,
+   "edits_on_rank_over_2000_pct": 0.0,
+   "conflicts_per_day_vs_base": 1.0,
+   "pairs_per_day_vs_base": 1.0,
+   "same_cell_pairs_per_day_vs_base": 1.0,
+   "conflicts_cut_pct": 0.0,
+   "formula_vs_base": 1.0
+  },
+  {
+   "table": "rows2x",
+   "label": "4,000行×10列（行で2倍）",
+   "rows": 4000,
+   "cols": 10,
+   "edits": 200114,
+   "edits_per_day": 800.456,
+   "conflicts_per_day": 2.352,
+   "conflicts_total": 588,
+   "pairs_per_day": 2.416,
+   "same_cell_pairs_per_day": 634.268,
+   "lost_per_day": 2.396,
+   "clusters_3plus": 9,
+   "edits_on_top20_rows_pct": 40.66532076716272,
+   "edits_on_rank_over_2000_pct": 7.760576471411296,
+   "conflicts_per_day_vs_base": 0.7716535433070866,
+   "pairs_per_day_vs_base": 0.7733674775928296,
+   "same_cell_pairs_per_day_vs_base": 0.8486689288275655,
+   "conflicts_cut_pct": 22.83464566929134,
+   "formula_vs_base": 0.849994136715815
+  },
+  {
+   "table": "cols2x",
+   "label": "2,000行×20列（列で2倍）",
+   "rows": 2000,
+   "cols": 20,
+   "edits": 200182,
+   "edits_per_day": 800.728,
+   "conflicts_per_day": 1.476,
+   "conflicts_total": 369,
+   "pairs_per_day": 1.496,
+   "same_cell_pairs_per_day": 373.08,
+   "lost_per_day": 1.488,
+   "clusters_3plus": 3,
+   "edits_on_top20_rows_pct": 44.06190366766243,
+   "edits_on_rank_over_2000_pct": 0.0,
+   "conflicts_per_day_vs_base": 0.484251968503937,
+   "pairs_per_day_vs_base": 0.4788732394366197,
+   "same_cell_pairs_per_day_vs_base": 0.49919183053060867,
+   "conflicts_cut_pct": 51.574803149606296,
+   "formula_vs_base": 0.5
+  }
+ ],
+ "base_is_field_size": true,
+ "sets200": {
+  "conflicts_base": {
+   "mean": 3.0608,
+   "q10": 2.92,
+   "q50": 3.056,
+   "q90": 3.196,
+   "min": 2.696,
+   "max": 3.372
+  },
+  "pairs_base": {
+   "mean": 3.12778,
+   "q10": 2.988,
+   "q50": 3.124,
+   "q90": 3.284,
+   "min": 2.76,
+   "max": 3.468
+  },
+  "samecell_base": {
+   "mean": 747.26046,
+   "q10": 739.496,
+   "q50": 747.248,
+   "q90": 754.732,
+   "min": 728.14,
+   "max": 768.508
+  },
+  "conflicts_rows2x": {
+   "mean": 2.5930400000000002,
+   "q10": 2.468,
+   "q50": 2.596,
+   "q90": 2.712,
+   "min": 2.256,
+   "max": 2.832
+  },
+  "pairs_rows2x": {
+   "mean": 2.6445600000000002,
+   "q10": 2.512,
+   "q50": 2.644,
+   "q90": 2.776,
+   "min": 2.312,
+   "max": 2.912
+  },
+  "samecell_rows2x": {
+   "mean": 635.3709600000001,
+   "q10": 628.84,
+   "q50": 635.172,
+   "q90": 642.464,
+   "min": 617.936,
+   "max": 654.036
+  },
+  "conflicts_cols2x": {
+   "mean": 1.54798,
+   "q10": 1.44,
+   "q50": 1.544,
+   "q90": 1.656,
+   "min": 1.316,
+   "max": 1.752
+  },
+  "pairs_cols2x": {
+   "mean": 1.5641199999999997,
+   "q10": 1.448,
+   "q50": 1.564,
+   "q90": 1.668,
+   "min": 1.34,
+   "max": 1.756
+  },
+  "samecell_cols2x": {
+   "mean": 373.71526,
+   "q10": 369.652,
+   "q50": 373.616,
+   "q90": 377.936,
+   "min": 365.172,
+   "max": 384.208
+  },
+  "ratio_rows2x": {
+   "mean": 0.8479265922088248,
+   "q10": 0.7999999999999999,
+   "q50": 0.8484848484848485,
+   "q90": 0.8899204244031831,
+   "min": 0.734282325029656,
+   "max": 0.9554896142433235
+  },
+  "ratio_cols2x": {
+   "mean": 0.5057351560448854,
+   "q10": 0.4792503346720214,
+   "q50": 0.5049504950495048,
+   "q90": 0.5309973045822103,
+   "min": 0.45490716180371354,
+   "max": 0.5578947368421052
+  },
+  "ratio_of_means_rows2x": 0.8471772085729222,
+  "pairs_ratio_of_means_rows2x": 0.8455070369399383,
+  "samecell_ratio_of_means_rows2x": 0.8502670675228823,
+  "ratio_of_means_cols2x": 0.5057435964453737,
+  "pairs_ratio_of_means_cols2x": 0.5000735345836343,
+  "samecell_ratio_of_means_cols2x": 0.5001137889725893,
+  "sets_rows2x_cut_less_than_cols2x_pct": 100.0,
+  "sets_rows2x_not_reduced_pct": 0.0
+ }
+}
