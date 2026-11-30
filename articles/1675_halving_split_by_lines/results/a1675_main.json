@@ -1,0 +1,191 @@
+{
+ "no": 1675,
+ "field_check": {
+  "cost": [
+   7,
+   2,
+   1,
+   14,
+   15,
+   9,
+   17,
+   20,
+   14,
+   25,
+   17,
+   28,
+   12,
+   6,
+   22,
+   3,
+   6,
+   12,
+   26,
+   29
+  ],
+  "cost_sum": 285,
+  "cost_mean": 14.25,
+  "prior_rank1_pct": 25.079532512927884,
+  "prior_rank2_pct": 18.80964938469591,
+  "lines_min": 1,
+  "lines_max": 281,
+  "lines_median_np": 23.0,
+  "lines_median_rule": 23.0,
+  "lines_sum": 14411,
+  "linear_mean_400": 200.4975,
+  "halving_mean_400": 8.72,
+  "halving_min_400": 8,
+  "halving_max_400": 9,
+  "halving_mean_800": 9.72,
+  "matches_common_field": true
+ },
+ "n_changes": 400,
+ "check_min": 15,
+ "n_sim": 10000,
+ "exact": {
+  "cause_by_lines": {
+   "by_count": {
+    "mean": 8.699326903060161,
+    "min": 8,
+    "max": 9,
+    "q10": 8,
+    "q50": 9,
+    "q90": 9,
+    "time_min_mean": 130.48990354590242,
+    "time_min_max": 135
+   },
+   "by_lines": {
+    "mean": 8.245784470196377,
+    "min": 6,
+    "max": 11,
+    "q10": 7,
+    "q50": 8,
+    "q90": 10,
+    "time_min_mean": 123.68676705294564,
+    "time_min_max": 165
+   },
+   "lower_bound_bits": 7.993358869048184
+  },
+  "cause_uniform": {
+   "by_count": {
+    "mean": 8.719999999999999,
+    "min": 8,
+    "max": 9,
+    "q10": 8,
+    "q50": 9,
+    "q90": 9,
+    "time_min_mean": 130.79999999999998,
+    "time_min_max": 135
+   },
+   "by_lines": {
+    "mean": 8.9925,
+    "min": 6,
+    "max": 11,
+    "q10": 8,
+    "q50": 9,
+    "q90": 10,
+    "time_min_mean": 134.8875,
+    "time_min_max": 165
+   },
+   "lower_bound_bits": 8.643856189774725
+  },
+  "diff_mean_lines_minus_count_cause_by_lines": -0.4535424328637845,
+  "diff_mean_lines_minus_count_cause_uniform": 0.27250000000000085
+ },
+ "groups": {
+  "share_changes_more_pct": 42.5,
+  "share_changes_fewer_pct": 25.75,
+  "share_changes_same_pct": 31.75,
+  "mean_checks_by_lines_small_half": 9.573529411764707,
+  "mean_checks_by_lines_large_half": 8.387755102040817,
+  "mean_checks_by_count_small_half": 8.71078431372549,
+  "mean_checks_by_count_large_half": 8.729591836734693,
+  "lines_of_max_checks_by_lines": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   11,
+   14,
+   15,
+   17
+  ],
+  "n_changes_at_max_by_lines": 28,
+  "share_pct_cause_at_max_by_lines": 1.4155853167719104,
+  "share_pct_cause_over9_by_lines": 10.505863576434667,
+  "n_changes_over9_by_lines": 122
+ },
+ "sim": {
+  "by_count": {
+   "mean": 8.6969,
+   "max": 9,
+   "q90": 9
+  },
+  "by_lines": {
+   "mean": 8.2546,
+   "max": 11,
+   "q90": 10
+  },
+  "share_by_lines_more_pct": 17.53,
+  "share_by_lines_fewer_pct": 51.33
+ },
+ "n_fields_per_sigma": 200,
+ "robust_sigma": [
+  {
+   "sigma": 0.5,
+   "mean_by_count": 8.720505395506953,
+   "mean_by_lines": 8.561664623810437,
+   "max_by_count_mean": 9.0,
+   "max_by_lines_mean": 10.12,
+   "max_by_lines_lo": 10,
+   "max_by_lines_hi": 11,
+   "mean_by_lines_if_uniform": 8.774775,
+   "lower_bound_bits": 8.46175862345087,
+   "share_lines_mean_smaller_pct": 100.0,
+   "share_lines_max_larger_pct": 100.0
+  },
+  {
+   "sigma": 1.0,
+   "mean_by_count": 8.71979487330916,
+   "mean_by_lines": 8.158475376706804,
+   "max_by_count_mean": 9.0,
+   "max_by_lines_mean": 11.42,
+   "max_by_lines_lo": 11,
+   "max_by_lines_hi": 13,
+   "mean_by_lines_if_uniform": 9.0167625,
+   "lower_bound_bits": 7.92375262666925,
+   "share_lines_mean_smaller_pct": 100.0,
+   "share_lines_max_larger_pct": 100.0
+  },
+  {
+   "sigma": 1.5,
+   "mean_by_count": 8.724267498789033,
+   "mean_by_lines": 7.507120500515666,
+   "max_by_count_mean": 9.0,
+   "max_by_lines_mean": 12.69,
+   "max_by_lines_lo": 12,
+   "max_by_lines_hi": 15,
+   "mean_by_lines_if_uniform": 9.372787500000001,
+   "lower_bound_bits": 7.141952599857842,
+   "share_lines_mean_smaller_pct": 100.0,
+   "share_lines_max_larger_pct": 100.0
+  },
+  {
+   "sigma": 2.0,
+   "mean_by_count": 8.72808622496304,
+   "mean_by_lines": 7.110076841424261,
+   "max_by_count_mean": 9.0,
+   "max_by_lines_mean": 13.7,
+   "max_by_lines_lo": 12,
+   "max_by_lines_hi": 16,
+   "mean_by_lines_if_uniform": 9.651775,
+   "lower_bound_bits": 6.659199904814001,
+   "share_lines_mean_smaller_pct": 100.0,
+   "share_lines_max_larger_pct": 100.0
+  }
+ ]
+}
