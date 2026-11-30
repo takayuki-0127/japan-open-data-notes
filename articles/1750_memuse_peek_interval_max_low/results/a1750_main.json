@@ -1,0 +1,151 @@
+{
+ "field_check": {
+  "expected": {
+   "hour1_n": 71723,
+   "first_t_ms": 75,
+   "first_size_mb": 69,
+   "first_dur_ms": 1054,
+   "total_n": 14395948,
+   "size_mean_mb": 28.054536,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms": 500.671,
+   "usage_mean_mb": 860.941,
+   "hourly_max_mean_mb": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "got": {
+   "hour1_n": 71723,
+   "first_t_ms": 75,
+   "first_size_mb": 69,
+   "first_dur_ms": 1054,
+   "total_n": 14395948,
+   "size_mean_mb": 28.054536,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms": 500.671,
+   "usage_mean_mb": 860.941,
+   "hourly_max_mean_mb": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "all_match": true
+ },
+ "scene_seed": 1750,
+ "true": {
+  "true_max_mean_mb": 2144.005,
+  "true_max_q50_mb": 2114.0,
+  "true_max_q90_mb": 2347.0,
+  "true_mean_mean_mb": 860.9412757725989,
+  "ms_ge90pct_of_max_mean": 897.055,
+  "ms_ge90pct_of_max_q50": 662,
+  "ms_ge95pct_of_max_mean": 269.355,
+  "ms_ge95pct_of_max_q50": 213,
+  "share_ms_ge90pct_of_max_pct": 0.025340536723163838,
+  "true_max_offset_ge900_pct": 93.5,
+  "true_max_offset_q50_ms": 973
+ },
+ "by_interval": {
+  "random": {
+   "1s": {
+    "peek_max_mean_mb": 1917.05,
+    "ratio_mean": 0.896560305558642,
+    "ratio_sd": 0.06035155262346747,
+    "ratio_min": 0.6692456479690522,
+    "ratio_q10": 0.8210116731517509,
+    "ratio_q50": 0.8946845504222554,
+    "ratio_q90": 0.9725085910652921,
+    "ratio_max": 1.0,
+    "shortfall_mean_mb": 226.955,
+    "hours_ratio_ge95_pct": 20.5,
+    "hours_ratio_lt80_pct": 6.0,
+    "hours_hit_true_max": 9,
+    "n_peeks_per_hour": 3540,
+    "peek_mean_of_values_mb": 861.1267189265537
+   },
+   "10s": {
+    "peek_max_mean_mb": 1687.2,
+    "ratio_mean": 0.7903566647655209,
+    "ratio_sd": 0.07547110048396961,
+    "ratio_min": 0.6032774390243902,
+    "ratio_q10": 0.7035051546391753,
+    "ratio_q50": 0.787636669470143,
+    "ratio_q90": 0.8842250922509225,
+    "ratio_max": 0.9821063394683026,
+    "shortfall_mean_mb": 456.805,
+    "hours_ratio_ge95_pct": 3.0,
+    "hours_ratio_lt80_pct": 56.00000000000001,
+    "hours_hit_true_max": 0,
+    "n_peeks_per_hour": 354,
+    "peek_mean_of_values_mb": 861.8442937853107
+   },
+   "60s": {
+    "peek_max_mean_mb": 1482.865,
+    "ratio_mean": 0.6947233625603717,
+    "ratio_sd": 0.07668957833756868,
+    "ratio_min": 0.4912006257332812,
+    "ratio_q10": 0.5991983967935872,
+    "ratio_q50": 0.6960176991150443,
+    "ratio_q90": 0.7894461859979102,
+    "ratio_max": 0.959485224022879,
+    "shortfall_mean_mb": 661.14,
+    "hours_ratio_ge95_pct": 0.5,
+    "hours_ratio_lt80_pct": 92.5,
+    "hours_hit_true_max": 0,
+    "n_peeks_per_hour": 59,
+    "peek_mean_of_values_mb": 862.3231355932204
+   }
+  },
+  "fixed_x370": {
+   "1s": {
+    "peek_max_mean_mb": 1610.675,
+    "ratio_mean": 0.7528238910500044,
+    "ratio_sd": 0.052126437113212354,
+    "ratio_min": 0.5702127659574469,
+    "ratio_q10": 0.6941176470588235,
+    "ratio_q50": 0.7487203350395533,
+    "ratio_q90": 0.8294297352342159,
+    "ratio_max": 0.8819848010728655,
+    "shortfall_mean_mb": 533.33,
+    "hours_ratio_ge95_pct": 0.0,
+    "hours_ratio_lt80_pct": 81.5,
+    "hours_hit_true_max": 0
+   },
+   "10s": {
+    "peek_max_mean_mb": 1399.96,
+    "ratio_mean": 0.6557609722919101,
+    "ratio_sd": 0.06711493357427428,
+    "ratio_min": 0.5074563272262462,
+    "ratio_q10": 0.570497906002792,
+    "ratio_q50": 0.6490900606626225,
+    "ratio_q90": 0.7453302961275626,
+    "ratio_max": 0.8425572519083969,
+    "shortfall_mean_mb": 744.045,
+    "hours_ratio_ge95_pct": 0.0,
+    "hours_ratio_lt80_pct": 98.5,
+    "hours_hit_true_max": 0
+   },
+   "60s": {
+    "peek_max_mean_mb": 1234.32,
+    "ratio_mean": 0.5781956201296921,
+    "ratio_sd": 0.06504042529909636,
+    "ratio_min": 0.4423152131403989,
+    "ratio_q10": 0.49217221135029354,
+    "ratio_q50": 0.5730541647701412,
+    "ratio_q90": 0.6634171369933299,
+    "ratio_max": 0.7876543209876543,
+    "shortfall_mean_mb": 909.685,
+    "hours_ratio_ge95_pct": 0.0,
+    "hours_ratio_lt80_pct": 100.0,
+    "hours_hit_true_max": 0
+   }
+  }
+ },
+ "within_second_profile": {
+  "mean_usage_at_offset0_mb": 580.7357923728814,
+  "mean_usage_at_offset370_mb": 788.2460211864408,
+  "mean_usage_at_offset999_mb": 1141.0921341807907,
+  "mean_usage_all_mb": 860.9412757725988
+ }
+}

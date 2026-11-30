@@ -1,0 +1,160 @@
+{
+ "field_check": {
+  "expected": {
+   "hour1_n": 71723,
+   "first_t_ms": 75,
+   "first_size_mb": 69,
+   "first_dur_ms": 1054,
+   "total_n": 14395948,
+   "size_mean_mb": 28.054536,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms": 500.671,
+   "usage_mean_mb": 860.941,
+   "hourly_max_mean_mb": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "got": {
+   "hour1_n": 71723,
+   "first_t_ms": 75,
+   "first_size_mb": 69,
+   "first_dur_ms": 1054,
+   "total_n": 14395948,
+   "size_mean_mb": 28.054536,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms": 500.671,
+   "usage_mean_mb": 860.941,
+   "hourly_max_mean_mb": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "all_match": true
+ },
+ "peek_offset_ms": 370,
+ "by_test": {
+  "10min": {
+   "test_seconds": 600,
+   "n_points": 600,
+   "threshold_q95_noleak_mb_per_s": 0.062201117225325626,
+   "noleak_slope_mean": -0.004934911763643787,
+   "noleak_slope_sd": 0.039390270397247476,
+   "noleak_over_threshold_pct": 5.0,
+   "leak0.001": {
+    "detected_pct": 9.5,
+    "slope_mean": 0.015039578014661152,
+    "slope_sd": 0.03940215672850907,
+    "slope_diff_mean": 0.01997448977830494,
+    "slope_diff_min": 0.019376396934435908,
+    "slope_diff_max": 0.02050387859410719,
+    "leak_slope_over_noleak_sd": 0.5070919690792659,
+    "leak_mb_over_test_mean": 11.984693866982964
+   },
+   "leak0.01": {
+    "detected_pct": 100.0,
+    "slope_mean": 0.19480998601940563,
+    "slope_sd": 0.039553827107860026,
+    "slope_diff_mean": 0.19974489778304944,
+    "slope_diff_min": 0.19376396934435927,
+    "slope_diff_max": 0.20503878594107208,
+    "leak_slope_over_noleak_sd": 5.0709196907926595,
+    "leak_mb_over_test_mean": 119.84693866982965
+   }
+  },
+  "20min": {
+   "test_seconds": 1200,
+   "n_points": 1200,
+   "threshold_q95_noleak_mb_per_s": 0.025129673701162297,
+   "noleak_slope_mean": -0.000434450041284751,
+   "noleak_slope_sd": 0.014683166031444036,
+   "noleak_over_threshold_pct": 5.0,
+   "leak0.001": {
+    "detected_pct": 36.5,
+    "slope_mean": 0.01953951617867443,
+    "slope_sd": 0.014691988249172507,
+    "slope_diff_mean": 0.019973966219959182,
+    "slope_diff_min": 0.019605890184645952,
+    "slope_diff_max": 0.020288943308293964,
+    "leak_slope_over_noleak_sd": 1.3603310196986729,
+    "leak_mb_over_test_mean": 23.96875946395102
+   },
+   "leak0.01": {
+    "detected_pct": 100.0,
+    "slope_mean": 0.19930521215830704,
+    "slope_sd": 0.014831561988116361,
+    "slope_diff_mean": 0.1997396621995918,
+    "slope_diff_min": 0.1960589018464596,
+    "slope_diff_max": 0.20288943308293966,
+    "leak_slope_over_noleak_sd": 13.603310196986728,
+    "leak_mb_over_test_mean": 239.68759463951014
+   }
+  },
+  "30min": {
+   "test_seconds": 1800,
+   "n_points": 1800,
+   "threshold_q95_noleak_mb_per_s": 0.014144864448003435,
+   "noleak_slope_mean": 0.00034083813503234603,
+   "noleak_slope_sd": 0.007896085278268263,
+   "noleak_over_threshold_pct": 5.0,
+   "leak0.001": {
+    "detected_pct": 76.5,
+    "slope_mean": 0.02032592312420982,
+    "slope_sd": 0.007900293829665377,
+    "slope_diff_mean": 0.01998508498917747,
+    "slope_diff_min": 0.01964979703183037,
+    "slope_diff_max": 0.020266055781704467,
+    "leak_slope_over_noleak_sd": 2.5310117969699175,
+    "leak_mb_over_test_mean": 35.973152980519444
+   },
+   "leak0.01": {
+    "detected_pct": 100.0,
+    "slope_mean": 0.20019168802680704,
+    "slope_sd": 0.008008850051527317,
+    "slope_diff_mean": 0.1998508498917747,
+    "slope_diff_min": 0.19649797031830363,
+    "slope_diff_max": 0.20266055781704462,
+    "leak_slope_over_noleak_sd": 25.310117969699178,
+    "leak_mb_over_test_mean": 359.73152980519444
+   }
+  },
+  "59min": {
+   "test_seconds": 3540,
+   "n_points": 3540,
+   "threshold_q95_noleak_mb_per_s": 0.004995741740809758,
+   "noleak_slope_mean": 3.156768348935014e-05,
+   "noleak_slope_sd": 0.003085068395573697,
+   "noleak_over_threshold_pct": 5.0,
+   "leak0.001": {
+    "detected_pct": 100.0,
+    "slope_mean": 0.020030446008136603,
+    "slope_sd": 0.0030842053920007786,
+    "slope_diff_mean": 0.019998878324647255,
+    "slope_diff_min": 0.019808628569902863,
+    "slope_diff_max": 0.020187247534162595,
+    "leak_slope_over_noleak_sd": 6.482474862904386,
+    "leak_mb_over_test_mean": 70.79602926925128
+   },
+   "leak0.01": {
+    "detected_pct": 100.0,
+    "slope_mean": 0.20002035092996187,
+    "slope_sd": 0.0031679492463896576,
+    "slope_diff_mean": 0.19998878324647254,
+    "slope_diff_min": 0.1980862856990286,
+    "slope_diff_max": 0.20187247534162592,
+    "leak_slope_over_noleak_sd": 64.82474862904385,
+    "leak_mb_over_test_mean": 707.9602926925128
+   }
+  }
+ },
+ "leak_at_hour_end": {
+  "leak0.001_mb_at_hour_end_mean": 71.950085,
+  "leak0.01_mb_at_hour_end_mean": 719.50085
+ },
+ "formula_leak_slope_mb_per_s": {
+  "leak0.001": 0.02,
+  "leak0.01": 0.2
+ },
+ "true_usage_mean_mb": 860.9412757725989,
+ "true_max_mean_mb": 2144.005
+}

@@ -1,0 +1,126 @@
+{
+ "field_check": {
+  "expected": {
+   "hour1_n": 71723,
+   "hour1_first_t_ms": 75,
+   "hour1_first_size_mb": 69,
+   "hour1_first_dur_ms": 1054,
+   "n_total": 14395948,
+   "size_mean_mb_3dp": 28.055,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms_3dp": 500.671,
+   "usage_mean_mb_3dp": 860.941,
+   "hourly_max_mean_mb_3dp": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "got": {
+   "hour1_n": 71723,
+   "hour1_first_t_ms": 75,
+   "hour1_first_size_mb": 69,
+   "hour1_first_dur_ms": 1054,
+   "n_total": 14395948,
+   "size_mean_mb_3dp": 28.055,
+   "size_max_mb": 1326,
+   "size_q99_mb": 129,
+   "dur_mean_ms_3dp": 500.671,
+   "usage_mean_mb_3dp": 860.941,
+   "hourly_max_mean_mb_3dp": 2144.005,
+   "hourly_max_min_mb": 1859,
+   "hourly_max_max_mb": 2624
+  },
+  "all_match": true,
+  "size_mean_mb_raw": 28.054536109744213,
+  "dur_mean_ms_raw": 500.6707390162843
+ },
+ "cap_mb": 2048,
+ "main": {
+  "rejected": 726,
+  "rejected_per_hour": 3.63,
+  "share_rem_700_999_pct": 93.52617079889806,
+  "share_rem_0_299_pct": 0.13774104683195593,
+  "rejected_secs": 284,
+  "secs_top10pct_share_pct": 69.71830985915493,
+  "secs_top1pct_share_pct": 28.87323943661972,
+  "secs_more_median": 121.0,
+  "size_median_mb": 31.0,
+  "hours_with_rejects": 145,
+  "rejected_secs_per_hour": 1.42,
+  "rejected_per_sec_mean": 2.556338028169014,
+  "sec_count_of_rejected_secs_mean": 27.996478873239436,
+  "sec_count_all_mean": 19.994916666666665,
+  "pending_at_reject_mean_mb": 1150.84435261708,
+  "pending_all_mean_mb": 280.16791487570623,
+  "usage_before_at_reject_mean_mb": 2019.4545454545455,
+  "size_rejected_mean_mb": 57.57988980716254,
+  "share_rem_900_999_pct": 59.22865013774105,
+  "secs_more_median_share_pct": 3.4180790960451977
+ },
+ "baseline_if_random": {
+  "arrivals_rem_700_999_pct": 29.99963055581712,
+  "arrivals_rem_0_299_pct": 29.993774547641028,
+  "arrivals_rem_900_999_pct": 9.990420587831611,
+  "secs_top10pct_share_pct": 11.150141242937853,
+  "secs_top1pct_share_pct": 1.296045197740113,
+  "arrivals_in_top10pct_secs_pct": 15.579750813783813,
+  "arrivals_in_top1pct_secs_pct": 2.0991846727144847,
+  "sec_count_all_mean": 19.994916666666665
+ },
+ "ratios": {
+  "rem_700_999_vs_random": 3.1175774189913397,
+  "pending_at_reject_vs_all": 4.107695033985747,
+  "top10_secs_vs_all_secs": 6.2526840100175685,
+  "top10_secs_vs_arrival_secs": 4.474930998092301,
+  "rejected_1900_vs_2200": 15.18131868131868
+ },
+ "robust_by_cap": {
+  "1900": {
+   "rejected": 2763,
+   "rejected_per_hour": 13.815,
+   "share_rem_700_999_pct": 92.9062613101701,
+   "share_rem_0_299_pct": 0.036192544335866814,
+   "rejected_secs": 1051,
+   "secs_top10pct_share_pct": 68.79162702188391,
+   "secs_top1pct_share_pct": 27.783063748810655,
+   "secs_more_median": 129.0,
+   "size_median_mb": 32.0
+  },
+  "2200": {
+   "rejected": 182,
+   "rejected_per_hour": 0.91,
+   "share_rem_700_999_pct": 94.5054945054945,
+   "share_rem_0_299_pct": 0.0,
+   "rejected_secs": 74,
+   "secs_top10pct_share_pct": 75.67567567567568,
+   "secs_top1pct_share_pct": 39.189189189189186,
+   "secs_more_median": 106.0,
+   "size_median_mb": 35.0
+  },
+  "2048": {
+   "rejected": 726,
+   "rejected_per_hour": 3.63,
+   "share_rem_700_999_pct": 93.52617079889806,
+   "share_rem_0_299_pct": 0.13774104683195593,
+   "rejected_secs": 284,
+   "secs_top10pct_share_pct": 69.71830985915493,
+   "secs_top1pct_share_pct": 28.87323943661972,
+   "secs_more_median": 121.0,
+   "size_median_mb": 31.0
+  }
+ },
+ "rounded": {
+  "share_rem_700_999_pct": 93.53,
+  "arrivals_rem_700_999_pct": 30.0,
+  "secs_top10pct_share_pct": 69.72,
+  "base_secs_top10pct_share_pct": 11.15,
+  "base_arrivals_in_top10pct_secs_pct": 15.58,
+  "rejected_per_hour": 3.63,
+  "pending_at_reject_mean_mb": 1150.844,
+  "pending_all_mean_mb": 280.168
+ },
+ "notes": {
+  "sec_more": "その秒より件数の多い秒の数（60〜3,599秒の3,540秒の中。同じ件数の秒は同じ位置）。上位10%＝この数が354未満",
+  "rejects_counted": "上限は1時間の初めから置き、数えるのは60,000ms 以後に来た処理"
+ }
+}
