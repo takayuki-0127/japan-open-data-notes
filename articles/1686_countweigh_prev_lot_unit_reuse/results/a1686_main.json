@@ -1,0 +1,102 @@
+{
+ "field_check": {
+  "lots_a_mean": 1.999633,
+  "lightest_lot": 4,
+  "lightest_g": 1.955359,
+  "heaviest_lot": 5,
+  "heaviest_g": 2.046943,
+  "tare_mean": 499.2621,
+  "tare_sd": 5.1817,
+  "lots_b_mean": 0.499831,
+  "lots_c_mean": 8.01257
+ },
+ "field_check_ok": true,
+ "seed_field": 1677,
+ "seed_scene": 1686,
+ "reps": 10000,
+ "n": 5000,
+ "m": 10,
+ "main": {
+  "reuse": {
+   "mean": 0.5733,
+   "sd": 95.7934,
+   "abs_median": 61.0,
+   "abs_q90": 153.1,
+   "share_over_1pct": 0.5764,
+   "min": -256.0,
+   "max": 408.0,
+   "reps": 10000
+  },
+  "fresh": {
+   "mean": 0.9439,
+   "sd": 47.3421,
+   "abs_median": 32.0,
+   "abs_q90": 79.0,
+   "share_over_1pct": 0.2899,
+   "min": -160.0,
+   "max": 155.0,
+   "reps": 10000
+  },
+  "true_prev_mean": {
+   "mean": -0.3579,
+   "sd": 83.2175,
+   "abs_median": 55.0,
+   "abs_q90": 132.0,
+   "share_over_1pct": 0.5785,
+   "min": -140.0,
+   "max": 241.0,
+   "reps": 10000
+  }
+ },
+ "compare": {
+  "sd_ratio_reuse_over_fresh": 2.0234,
+  "q90_ratio_reuse_over_fresh": 1.938,
+  "over1pct_point_diff": 28.65,
+  "share_reuse_worse": 0.6877,
+  "share_same": 0.0128,
+  "share_reuse_better": 0.2995,
+  "sqrt_sd_fresh2_plus_true_prev2": 95.7415,
+  "reuse_excl_pair4to5": {
+   "mean": -12.0668,
+   "sd": 79.9079,
+   "abs_median": 57.0,
+   "abs_q90": 132.0,
+   "share_over_1pct": 0.5537,
+   "min": -256.0,
+   "max": 242.0,
+   "reps": 9491
+  },
+  "fresh_excl_pair4to5": {
+   "mean": 1.0047,
+   "sd": 47.4201,
+   "abs_median": 32.0,
+   "abs_q90": 79.0,
+   "share_over_1pct": 0.2911,
+   "min": -160.0,
+   "max": 155.0,
+   "reps": 9491
+  }
+ },
+ "formula": {
+  "lot_diff_sd_field_g": 0.034,
+  "lot_diff_sd_model_g": 0.0283,
+  "pair_formula_dev_mean": 0.4622,
+  "pair_formula_dev_sd": 85.6179,
+  "pair_formula_dev_min": -134.2461,
+  "pair_formula_dev_max": 234.1886,
+  "pairs_formula_over_50": 11,
+  "sample_rel_sd_pct": 0.9487,
+  "lot_diff_rel_sd_pct": 1.4142,
+  "sample_reuse_rel_sd_pct_model": 1.7029,
+  "sample_reuse_sd_count_model": 85.1469,
+  "sample_only_sd_count_model": 47.4342
+ },
+ "robust_sd_ratio": {
+  "lotsd0.01_m10": 1.3248,
+  "lotsd0.01_m50": 2.1965,
+  "lotsd0.02_m10": 2.0234,
+  "lotsd0.02_m50": 4.05,
+  "lotsd0.04_m10": 3.683,
+  "lotsd0.04_m50": 7.9668
+ }
+}
