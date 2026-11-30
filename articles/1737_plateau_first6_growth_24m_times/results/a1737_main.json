@@ -1,0 +1,434 @@
+{
+ "field_check": {
+  "expected": {
+   "field_new_m1": 2026,
+   "field_peak_month": 15,
+   "field_peak_new": 13438,
+   "field_cum_m24": 190376,
+   "field_cum_m36": 199700,
+   "field_cum_m60": 200000,
+   "exp_peak_month": 14,
+   "exp_peak_new": 13496,
+   "exp_cum_peak": 105107,
+   "exp_cum_peak_pct": 52.55,
+   "exp_cum_m13": 91611,
+   "exp_reach_month": {
+    "10": 6,
+    "50": 14,
+    "90": 22,
+    "95": 24,
+    "99": 30
+   },
+   "exp_cum_m24": 190126,
+   "exp_cum_m36": 199716,
+   "s1_growth_pct": 58.01,
+   "s1_proj_m24": 94206676,
+   "s1_ratio_m24": 495.5,
+   "s5_mom_pct_m2_m3_m4": [
+    123.7,
+    68.1,
+    49.6
+   ],
+   "s7_active_peak_month": 24,
+   "s7_active_peak": 154687,
+   "s7_active_m60": 79927,
+   "s9_peak1_month": 12,
+   "s9_peak1_new": 11108,
+   "s9_cum_m17": 109545,
+   "s9_peak2_month": 37,
+   "s9_peak2_new": 4202,
+   "s11_inner_share_pct": {
+    "1": 0.0,
+    "3": 35.9,
+    "6": 66.4,
+    "10": 84.8,
+    "14": 92.0,
+    "24": 95.9
+   },
+   "s12_week_peak": 55,
+   "s12_week_peak_new": 3155
+  },
+  "got": {
+   "field_new_m1": 2026,
+   "field_peak_month": 15,
+   "field_peak_new": 13438,
+   "field_cum_m24": 190376,
+   "field_cum_m36": 199700,
+   "field_cum_m60": 200000,
+   "exp_peak_month": 14,
+   "exp_peak_new": 13496,
+   "exp_cum_peak": 105107,
+   "exp_cum_peak_pct": 52.55,
+   "exp_cum_m13": 91611,
+   "exp_reach_month": {
+    "10": 6,
+    "50": 14,
+    "90": 22,
+    "95": 24,
+    "99": 30
+   },
+   "exp_cum_m24": 190126,
+   "exp_cum_m36": 199716,
+   "s1_growth_pct": 58.01,
+   "s1_proj_m24": 94206676,
+   "s1_ratio_m24": 495.5,
+   "s5_mom_pct_m2_m3_m4": [
+    123.7,
+    68.1,
+    49.6
+   ],
+   "s7_active_peak_month": 24,
+   "s7_active_peak": 154687,
+   "s7_active_m60": 79927,
+   "s9_peak1_month": 12,
+   "s9_peak1_new": 11108,
+   "s9_cum_m17": 109545,
+   "s9_peak2_month": 37,
+   "s9_peak2_new": 4202,
+   "s11_inner_share_pct": {
+    "1": 0.0,
+    "3": 35.9,
+    "6": 66.4,
+    "10": 84.8,
+    "14": 92.0,
+    "24": 95.9
+   },
+   "s12_week_peak": 55,
+   "s12_week_peak_new": 3155
+  },
+  "match": {
+   "field_new_m1": true,
+   "field_peak_month": true,
+   "field_peak_new": true,
+   "field_cum_m24": true,
+   "field_cum_m36": true,
+   "field_cum_m60": true,
+   "exp_peak_month": true,
+   "exp_peak_new": true,
+   "exp_cum_peak": true,
+   "exp_cum_peak_pct": true,
+   "exp_cum_m13": true,
+   "exp_reach_month": true,
+   "exp_cum_m24": true,
+   "exp_cum_m36": true,
+   "s1_growth_pct": true,
+   "s1_proj_m24": true,
+   "s1_ratio_m24": true,
+   "s5_mom_pct_m2_m3_m4": true,
+   "s7_active_peak_month": true,
+   "s7_active_peak": true,
+   "s7_active_m60": true,
+   "s9_peak1_month": true,
+   "s9_peak1_new": true,
+   "s9_cum_m17": true,
+   "s9_peak2_month": true,
+   "s9_peak2_new": true,
+   "s11_inner_share_pct": true,
+   "s12_week_peak": true,
+   "s12_week_peak_new": true
+  },
+  "all_match": true,
+  "note_s7": "使っている人を、その月の新規を足した時点で数える（やめる2%はそのあと月の終わりに引く）と、確かめの値と一致した。やめたあとの人数で数えると山は151,594人で合わない"
+ },
+ "expected": {
+  "growth_pct": 58.00927192941528,
+  "proj_m24": 94206675.82408045,
+  "actual_m24": 190126.1998384626,
+  "ratio_m24": 495.4954966970439,
+  "proj_m12": 388947.3493325043,
+  "actual_m12": 78475.01806772225,
+  "ratio_m12": 4.956320608895574,
+  "ratio_m7": 1.4192038736250154,
+  "ratio_m8": 1.755914875755543,
+  "first_month_proj_over_cap": 11,
+  "actual_cum_at_that_month": 66074.44185554379,
+  "actual_cum_at_that_month_pct": 33.03722092777189
+ },
+ "expected_first_month_ratio_over": {
+  "1.5": 8,
+  "2.0": 9,
+  "10.0": 15
+ },
+ "field": {
+  "growth_pct": 57.9317120905487,
+  "proj_m24": 93745028.98630346,
+  "actual_m24": 190376.0,
+  "ratio_m24": 492.4204153165497,
+  "proj_m12": 389328.4369956181,
+  "actual_m12": 79423.0,
+  "ratio_m12": 4.901960855112727,
+  "ratio_m7": 1.413563506101404,
+  "ratio_m8": 1.7461553109277992,
+  "first_month_proj_over_cap": 11,
+  "actual_cum_at_that_month": 66996.0,
+  "actual_cum_at_that_month_pct": 33.498
+ },
+ "reps1000": {
+  "growth_pct": {
+   "mean": 57.997191813190355,
+   "q10": 57.25091890914913,
+   "q50": 58.00122772049461,
+   "q90": 58.71031550399009,
+   "min": 56.29936865404357,
+   "max": 59.62652822949652
+  },
+  "proj_m24": {
+   "mean": 94254961.05829257,
+   "q10": 86279027.28291681,
+   "q50": 94138080.54418856,
+   "q90": 102872834.70355111,
+   "min": 75062033.07374087,
+   "max": 115550178.09503753
+  },
+  "actual_m24": {
+   "mean": 190121.906,
+   "q10": 189891.0,
+   "q50": 190123.0,
+   "q90": 190350.0,
+   "min": 189521.0,
+   "max": 190643.0
+  },
+  "ratio_m24": {
+   "mean": 495.7578902396173,
+   "q10": 453.8303107394073,
+   "q50": 495.15991710681567,
+   "q90": 540.886837648322,
+   "min": 395.70061822588417,
+   "max": 607.283065973478
+  },
+  "share_ratio_ge_100_pct": 100.0,
+  "field_ratio_le_share_pct": 46.6
+ },
+ "window_horizon": [
+  {
+   "window": 4,
+   "horizon": 12,
+   "expected_ratio": 15.080514606495525,
+   "reps_q10": 14.126874116556241,
+   "reps_q50": 15.036017635576592,
+   "reps_q90": 16.113954158199707
+  },
+  {
+   "window": 4,
+   "horizon": 18,
+   "expected_ratio": 235.3108613742901,
+   "reps_q10": 210.50270230641596,
+   "reps_q50": 234.773127948718,
+   "reps_q90": 263.8597642076485
+  },
+  {
+   "window": 4,
+   "horizon": 24,
+   "expected_ratio": 5842.191408685182,
+   "reps_q10": 4984.735961522506,
+   "reps_q50": 5829.3499142248465,
+   "reps_q90": 6863.540391224721
+  },
+  {
+   "window": 4,
+   "horizon": 36,
+   "expected_ratio": 5220048.7634692425,
+   "reps_q10": 4066081.995279936,
+   "reps_q50": 5206675.747190011,
+   "reps_q90": 6748957.134103772
+  },
+  {
+   "window": 5,
+   "horizon": 12,
+   "expected_ratio": 7.897012376888897,
+   "reps_q10": 7.544364456341118,
+   "reps_q50": 7.89005088485134,
+   "reps_q90": 8.258051210943023
+  },
+  {
+   "window": 5,
+   "horizon": 18,
+   "expected_ratio": 83.58274401546576,
+   "reps_q10": 77.19487991701169,
+   "reps_q50": 83.37950079076379,
+   "reps_q90": 90.6266071714523
+  },
+  {
+   "window": 5,
+   "horizon": 24,
+   "expected_ratio": 1407.5973069246463,
+   "reps_q10": 1257.9624446613052,
+   "reps_q50": 1403.7268810521307,
+   "reps_q90": 1581.0355135720092
+  },
+  {
+   "window": 5,
+   "horizon": 36,
+   "expected_ratio": 578672.9662670704,
+   "reps_q10": 483326.49812531326,
+   "reps_q50": 576247.6992277498,
+   "reps_q90": 696919.0925415141
+  },
+  {
+   "window": 6,
+   "horizon": 12,
+   "expected_ratio": 4.956320608895574,
+   "reps_q10": 4.79717921022824,
+   "reps_q50": 4.95510012398512,
+   "reps_q90": 5.114234843777713
+  },
+  {
+   "window": 6,
+   "horizon": 18,
+   "expected_ratio": 39.28670028706097,
+   "reps_q10": 36.95202116943606,
+   "reps_q50": 39.2942594395923,
+   "reps_q90": 41.74194405664809
+  },
+  {
+   "window": 6,
+   "horizon": 24,
+   "expected_ratio": 495.4954966970439,
+   "reps_q10": 453.8303107394073,
+   "reps_q50": 495.15991710681567,
+   "reps_q90": 540.886837648322
+  },
+  {
+   "window": 6,
+   "horizon": 36,
+   "expected_ratio": 114250.7842644465,
+   "reps_q10": 99124.80725831911,
+   "reps_q50": 114107.13806808571,
+   "reps_q90": 131306.98863508497
+  },
+  {
+   "window": 8,
+   "horizon": 12,
+   "expected_ratio": 2.6601067319825287,
+   "reps_q10": 2.6120660775499993,
+   "reps_q50": 2.65922223765456,
+   "reps_q90": 2.7053156010975785
+  },
+  {
+   "window": 8,
+   "horizon": 18,
+   "expected_ratio": 14.042091065567114,
+   "reps_q10": 13.525018777723357,
+   "reps_q50": 14.032935468006963,
+   "reps_q90": 14.552028260593694
+  },
+  {
+   "window": 8,
+   "horizon": 24,
+   "expected_ratio": 117.94309069055355,
+   "reps_q10": 111.42808702310874,
+   "reps_q50": 117.7988064702135,
+   "reps_q90": 124.28064488197563
+  },
+  {
+   "window": 8,
+   "horizon": 36,
+   "expected_ratio": 12061.049626154747,
+   "reps_q10": 10958.573585302287,
+   "reps_q50": 12045.26793057428,
+   "reps_q90": 13156.736627260141
+  },
+  {
+   "window": 10,
+   "horizon": 12,
+   "expected_ratio": 1.789990884921039,
+   "reps_q10": 1.7715633619021103,
+   "reps_q50": 1.7896366475194776,
+   "reps_q90": 1.8064094177495222
+  },
+  {
+   "window": 10,
+   "horizon": 18,
+   "expected_ratio": 7.147055161027805,
+   "reps_q10": 6.975756443991713,
+   "reps_q50": 7.142687173786794,
+   "reps_q90": 7.309358563621278
+  },
+  {
+   "window": 10,
+   "horizon": 24,
+   "expected_ratio": 45.405811795520485,
+   "reps_q10": 43.71604212501808,
+   "reps_q50": 45.37142536873806,
+   "reps_q90": 47.02825400992949
+  },
+  {
+   "window": 10,
+   "horizon": 36,
+   "expected_ratio": 2656.508611610428,
+   "reps_q10": 2489.2387749779036,
+   "reps_q50": 2652.0383101154844,
+   "reps_q90": 2820.6093746158704
+  },
+  {
+   "window": 12,
+   "horizon": 18,
+   "expected_ratio": 4.38274126645138,
+   "reps_q10": 4.31563917806343,
+   "reps_q50": 4.380474237045334,
+   "reps_q90": 4.45027976303231
+  },
+  {
+   "window": 12,
+   "horizon": 24,
+   "expected_ratio": 22.525629756112114,
+   "reps_q10": 21.95953106949527,
+   "reps_q50": 22.505425889168446,
+   "reps_q90": 23.11195431046562
+  },
+  {
+   "window": 12,
+   "horizon": 36,
+   "expected_ratio": 862.522276806619,
+   "reps_q10": 822.1115204351571,
+   "reps_q50": 861.2458766799855,
+   "reps_q90": 903.278944383089
+  }
+ ],
+ "robust_params": [
+  {
+   "name": "外0.005・まわり0.25",
+   "a": 0.005,
+   "b": 0.25,
+   "growth_pct": 58.88685063383361,
+   "proj_m24": 53371654.54753286,
+   "actual_m24": 175560.23576123838,
+   "ratio_m24": 304.0076490904137,
+   "peak_month": 18,
+   "cum_m6_pct": 5.472047336081646
+  },
+  {
+   "name": "外0.02・まわり0.25",
+   "a": 0.02,
+   "b": 0.25,
+   "growth_pct": 56.2942403362827,
+   "proj_m24": 147279331.83095026,
+   "actual_m24": 196705.87104295153,
+   "ratio_m24": 748.7287036734721,
+   "peak_month": 11,
+   "cum_m6_pct": 20.141622717385616
+  },
+  {
+   "name": "外0.01・まわり0.20",
+   "a": 0.01,
+   "b": 0.2,
+   "growth_pct": 54.31392377338759,
+   "proj_m24": 54714711.60267835,
+   "actual_m24": 173891.48904331322,
+   "ratio_m24": 314.648588632477,
+   "peak_month": 16,
+   "cum_m6_pct": 9.457090845695287
+  },
+  {
+   "name": "外0.01・まわり0.35",
+   "a": 0.01,
+   "b": 0.35,
+   "growth_pct": 65.5252115259912,
+   "proj_m24": 273716187.16407365,
+   "actual_m24": 199126.4590928953,
+   "ratio_m24": 1374.5847157176695,
+   "peak_month": 12,
+   "cum_m6_pct": 13.411860367637157
+  }
+ ]
+}
