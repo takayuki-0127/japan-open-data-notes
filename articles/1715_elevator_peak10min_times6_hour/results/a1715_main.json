@@ -1,0 +1,371 @@
+{
+ "field_check": {
+  "m1_first3_ticks": {
+   "expected": [
+    62,
+    127,
+    182
+   ],
+   "got": [
+    62,
+    127,
+    182
+   ],
+   "match": true
+  },
+  "m1_first3_dest": {
+   "expected": [
+    11,
+    12,
+    9
+   ],
+   "got": [
+    11,
+    12,
+    9
+   ],
+   "match": true
+  },
+  "m1_dest_sum": {
+   "expected": 6114,
+   "got": 6114,
+   "match": true
+  },
+  "n1_first3_ticks": {
+   "expected": [
+    22,
+    24,
+    62
+   ],
+   "got": [
+    22,
+    24,
+    62
+   ],
+   "match": true
+  },
+  "n1_first3_from": {
+   "expected": [
+    1,
+    10,
+    1
+   ],
+   "got": [
+    1,
+    10,
+    1
+   ],
+   "match": true
+  },
+  "n1_first3_to": {
+   "expected": [
+    4,
+    7,
+    7
+   ],
+   "got": [
+    4,
+    7,
+    7
+   ],
+   "match": true
+  },
+  "p1_in_peak": {
+   "expected": 330,
+   "got": 330,
+   "match": true
+  },
+  "wait_mean": {
+   "expected": 5.483,
+   "got": 5.482700757575757,
+   "match": true
+  },
+  "wait_gt0_pct": {
+   "expected": 47.39,
+   "got": 47.39393939393939,
+   "match": true
+  },
+  "wait_ge30_pct": {
+   "expected": 2.57,
+   "got": 2.568181818181818,
+   "match": true
+  },
+  "wait_max": {
+   "expected": 54.5,
+   "got": 54.5,
+   "match": true
+  },
+  "depart_mean": {
+   "expected": 11.78,
+   "got": 11.781496212121212,
+   "match": true
+  },
+  "arrive_mean": {
+   "expected": 37.19,
+   "got": 37.190056818181816,
+   "match": true
+  },
+  "trips": {
+   "expected": 5988,
+   "got": 5988,
+   "match": true
+  },
+  "riders_mean": {
+   "expected": 4.409,
+   "got": 4.408817635270541,
+   "match": true
+  },
+  "stops_mean": {
+   "expected": 3.521,
+   "got": 3.5210420841683367,
+   "match": true
+  },
+  "top_mean": {
+   "expected": 9.865,
+   "got": 9.864896459585838,
+   "match": true
+  },
+  "cycle_mean": {
+   "expected": 60.99,
+   "got": 60.99465597862392,
+   "match": true
+  },
+  "cars3_wait": {
+   "expected": 11.719,
+   "got": 11.71896212121212,
+   "match": true
+  },
+  "cars3_ge30_pct": {
+   "expected": 12.43,
+   "got": 12.428030303030303,
+   "match": true
+  },
+  "cars5_wait": {
+   "expected": 2.065,
+   "got": 2.0652500000000003,
+   "match": true
+  },
+  "cars6_wait": {
+   "expected": 0.592,
+   "got": 0.5923636363636363,
+   "match": true
+  },
+  "peak_wait": {
+   "expected": 10.233,
+   "got": 10.233310606060607,
+   "match": true
+  },
+  "peak_ge30_pct": {
+   "expected": 11.69,
+   "got": 11.68939393939394,
+   "match": true
+  },
+  "noon_wait": {
+   "expected": 12.638,
+   "got": 12.917261261261261,
+   "match": false
+  },
+  "noon_ge30_pct": {
+   "expected": 10.36,
+   "got": 11.072072072072071,
+   "match": false
+  },
+  "noon_arrive": {
+   "expected": 35.94,
+   "got": 36.56104954954955,
+   "match": false
+  },
+  "noon_stops_per_day": {
+   "expected": 919.5,
+   "got": 911.5666666666667,
+   "match": false
+  }
+ },
+ "field_no_peak": {
+  "grid5": {
+   "max_people_mean": 87.66666666666667,
+   "estimate_mean": 1052.0,
+   "over_pct_mean": 19.545454545454543,
+   "over_pct_min": 6.363636363636371,
+   "over_pct_max": 33.63636363636364
+  },
+  "grid10": {
+   "max_people_mean": 162.56666666666666,
+   "estimate_mean": 975.4,
+   "over_pct_mean": 10.840909090909092,
+   "over_pct_min": 4.318181818181821,
+   "over_pct_max": 17.954545454545446
+  },
+  "grid15": {
+   "max_people_mean": 234.36666666666667,
+   "estimate_mean": 937.4666666666667,
+   "over_pct_mean": 6.530303030303031,
+   "over_pct_min": 0.9090909090909038,
+   "over_pct_max": 13.636363636363647
+  },
+  "grid20": {
+   "max_people_mean": 307.0,
+   "estimate_mean": 921.0,
+   "over_pct_mean": 4.659090909090911,
+   "over_pct_min": 0.9090909090909038,
+   "over_pct_max": 12.159090909090908
+  },
+  "grid30": {
+   "max_people_mean": 452.93333333333334,
+   "estimate_mean": 905.8666666666667,
+   "over_pct_mean": 2.939393939393939,
+   "over_pct_min": 0.2272727272727204,
+   "over_pct_max": 8.4090909090909
+  },
+  "slide10": {
+   "max_people_mean": 169.4,
+   "estimate_mean": 1016.4,
+   "over_pct_mean": 15.500000000000005,
+   "over_pct_min": 7.045454545454555,
+   "over_pct_max": 23.409090909090914
+  },
+  "busiest_slot_counts": {
+   "8:00": 4,
+   "8:10": 4,
+   "8:20": 2,
+   "8:30": 7,
+   "8:40": 4,
+   "8:50": 9
+  },
+  "slot10_mean_people": 146.66666666666666,
+  "slot10_sd_all": 11.00706843603489
+ },
+ "field_peak": {
+  "grid5": {
+   "max_people_mean": 172.86666666666667,
+   "estimate_mean": 2074.4,
+   "over_pct_mean": 135.72727272727272,
+   "over_pct_min": 125.0,
+   "over_pct_max": 153.63636363636363
+  },
+  "grid10": {
+   "max_people_mean": 330.0,
+   "estimate_mean": 1980.0,
+   "over_pct_mean": 125.0,
+   "over_pct_min": 125.0,
+   "over_pct_max": 125.0
+  },
+  "grid15": {
+   "max_people_mean": 286.93333333333334,
+   "estimate_mean": 1147.7333333333333,
+   "over_pct_mean": 30.424242424242422,
+   "over_pct_min": 23.636363636363633,
+   "over_pct_max": 39.090909090909086
+  },
+  "grid20": {
+   "max_people_mean": 440.6333333333333,
+   "estimate_mean": 1321.9,
+   "over_pct_mean": 50.21590909090909,
+   "over_pct_min": 43.863636363636374,
+   "over_pct_max": 60.56818181818182
+  },
+  "grid30": {
+   "max_people_mean": 551.2,
+   "estimate_mean": 1102.4,
+   "over_pct_mean": 25.272727272727277,
+   "over_pct_min": 20.227272727272737,
+   "over_pct_max": 33.4090909090909
+  },
+  "slide10": {
+   "max_people_mean": 331.03333333333336,
+   "estimate_mean": 1986.2,
+   "over_pct_mean": 125.70454545454544,
+   "over_pct_min": 125.0,
+   "over_pct_max": 129.0909090909091
+  },
+  "busiest_slot_counts": {
+   "8:00": 0,
+   "8:10": 0,
+   "8:20": 0,
+   "8:30": 0,
+   "8:40": 30,
+   "8:50": 0
+  },
+  "slot_840_people_mean": 330.0,
+  "outside_slot_mean_people": 110.0
+ },
+ "field_wait_no_peak": 5.482700757575757,
+ "sets200": {
+  "no_peak_grid10_over_pct": {
+   "mean": 10.607045454545455,
+   "min": 8.431818181818183,
+   "max": 12.522727272727272,
+   "q05": 9.318181818181818,
+   "q95": 11.977272727272727
+  },
+  "no_peak_slide10_over_pct": {
+   "mean": 16.50193181818182,
+   "min": 14.522727272727272,
+   "max": 19.250000000000004,
+   "q05": 15.363636363636365,
+   "q95": 17.704545454545453
+  },
+  "peak_grid10_over_pct": {
+   "mean": 125.0,
+   "min": 125.0,
+   "max": 125.0,
+   "q05": 125.0,
+   "q95": 125.0
+  },
+  "peak_slide10_over_pct": {
+   "mean": 125.58295454545454,
+   "min": 125.24999999999999,
+   "max": 125.90909090909092,
+   "q05": 125.38636363636364,
+   "q95": 125.79545454545453
+  }
+ },
+ "days6000": {
+  "no_peak": {
+   "over_pct_mean": 10.607045454545455,
+   "over_pct_min": 0.9090909090909038,
+   "over_pct_max": 31.590909090909093,
+   "q10": 5.681818181818188,
+   "q50": 9.772727272727266,
+   "q90": 16.5909090909091,
+   "share_ge5_pct": 95.35,
+   "share_ge10_pct": 49.916666666666664,
+   "share_ge20_pct": 2.566666666666667
+  },
+  "peak": {
+   "over_pct_mean": 125.0,
+   "over_pct_min": 125.0,
+   "over_pct_max": 125.0,
+   "share_eq125_pct": 100.0,
+   "share_gt330_pct": 0.0
+  }
+ },
+ "robust_people": {
+  "40": {
+   "people": 440,
+   "over_pct_mean": 14.955227272727273,
+   "over_pct_max": 43.18181818181819
+  },
+  "60": {
+   "people": 660,
+   "over_pct_mean": 12.210454545454544,
+   "over_pct_max": 42.72727272727273
+  },
+  "100": {
+   "people": 1100,
+   "over_pct_mean": 9.396454545454546,
+   "over_pct_max": 29.81818181818181
+  },
+  "160": {
+   "people": 1760,
+   "over_pct_mean": 7.528977272727275,
+   "over_pct_max": 23.409090909090914
+  },
+  "80": {
+   "people": 880,
+   "over_pct_mean": 10.607045454545455,
+   "over_pct_max": 31.590909090909093,
+   "note": "200組の6,000日"
+  }
+ }
+}

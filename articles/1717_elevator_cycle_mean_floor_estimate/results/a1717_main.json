@@ -1,0 +1,559 @@
+{
+ "field_check": {
+  "morning_day1_first3_t": {
+   "expected": [
+    62,
+    127,
+    182
+   ],
+   "got": [
+    62,
+    127,
+    182
+   ],
+   "match": true
+  },
+  "morning_day1_first3_dest": {
+   "expected": [
+    11,
+    12,
+    9
+   ],
+   "got": [
+    11,
+    12,
+    9
+   ],
+   "match": true
+  },
+  "morning_day1_dest_sum": {
+   "expected": 6114,
+   "got": 6114,
+   "match": true
+  },
+  "noon_day1_first3": {
+   "expected": [
+    [
+     22,
+     1,
+     4
+    ],
+    [
+     24,
+     10,
+     7
+    ],
+    [
+     62,
+     1,
+     7
+    ]
+   ],
+   "got": [
+    [
+     22,
+     1,
+     4
+    ],
+    [
+     24,
+     10,
+     7
+    ],
+    [
+     62,
+     1,
+     7
+    ]
+   ],
+   "match": true
+  },
+  "peak_day1_in_peak": {
+   "expected": 330,
+   "got": 330,
+   "match": true
+  },
+  "wait_mean_s": {
+   "expected": 5.483,
+   "got": 5.482700757575758,
+   "match": true
+  },
+  "wait_pos_pct": {
+   "expected": 47.39,
+   "got": 47.39393939393939,
+   "match": true
+  },
+  "wait_ge30_pct": {
+   "expected": 2.57,
+   "got": 2.568181818181818,
+   "match": true
+  },
+  "wait_max_s": {
+   "expected": 54.5,
+   "got": 54.5,
+   "match": true
+  },
+  "to_dep_mean_s": {
+   "expected": 11.78,
+   "got": 11.781496212121212,
+   "match": true
+  },
+  "to_arr_mean_s": {
+   "expected": 37.19,
+   "got": 37.190056818181816,
+   "match": true
+  },
+  "trips": {
+   "expected": 5988,
+   "got": 5988,
+   "match": true
+  },
+  "riders_mean": {
+   "expected": 4.409,
+   "got": 4.408817635270541,
+   "match": true
+  },
+  "stops_mean": {
+   "expected": 3.521,
+   "got": 3.5210420841683367,
+   "match": true
+  },
+  "top_mean": {
+   "expected": 9.865,
+   "got": 9.864896459585838,
+   "match": true
+  },
+  "cycle_mean_s": {
+   "expected": 60.99,
+   "got": 60.99465597862392,
+   "match": true
+  }
+ },
+ "noon_check": {
+  "noon_wait_mean_s": {
+   "expected": 12.638,
+   "got": 12.917261261261263,
+   "match": false
+  },
+  "noon_wait_ge30_pct": {
+   "expected": 10.36,
+   "got": 11.072072072072071,
+   "match": false
+  },
+  "noon_to_arr_mean_s": {
+   "expected": 35.94,
+   "got": 36.56104954954955,
+   "match": false
+  },
+  "noon_stops_per_day": {
+   "expected": 919.5,
+   "got": 911.5666666666667,
+   "match": false
+  }
+ },
+ "base": {
+  "cycle_mean_s": 60.99465597862392,
+  "top_mean": 9.864896459585838,
+  "stops_mean": 3.5210420841683367,
+  "riders_mean": 4.408817635270541,
+  "trips": 5988,
+  "move_s": 35.45958583834335,
+  "door_s": 21.126252505010022,
+  "alight_s": 4.408817635270541,
+  "identity_gap_s": 7.105427357601002e-15,
+  "estimate_s": 45.12625250501002,
+  "gap_s": 15.868403473613895,
+  "gap_pct_of_actual": 26.01605537241674,
+  "top_extra_s": 11.45958583834335,
+  "top_extra_share_pct": 72.21637549989474,
+  "alight_share_pct": 27.78362450010524,
+  "rider_dest_mean": 6.984545454545454,
+  "trip_gap_min_s": -19.0,
+  "trip_gap_max_s": 36.0,
+  "trip_gap_min_example": {
+   "riders": 1,
+   "stops": 1,
+   "top": 2,
+   "cycle_s": 11.0,
+   "estimate_s": 30.0
+  },
+  "trip_share_under_estimate_pct": 88.97795591182364,
+  "trip_share_top_ge_10_pct": 67.45156980627922
+ },
+ "by_riders": [
+  {
+   "L": 1,
+   "top": 7.0,
+   "stops": 1.0000000000000004,
+   "cycle_s": 31.000000000000004,
+   "estimate_s": 30.000000000000004,
+   "gap_s": 1.0,
+   "gap_pct_of_actual": 3.225806451612903,
+   "top_extra_s": 0.0,
+   "alight_s": 1.0,
+   "field_trips": 630,
+   "field_cycle_s": 30.86031746031746,
+   "field_top": 6.965079365079365
+  },
+  {
+   "L": 2,
+   "top": 8.818181818181818,
+   "stops": 1.90909090909091,
+   "cycle_s": 44.727272727272734,
+   "estimate_s": 35.45454545454546,
+   "gap_s": 9.272727272727273,
+   "gap_pct_of_actual": 20.73170731707317,
+   "top_extra_s": 7.272727272727273,
+   "alight_s": 2.0,
+   "field_trips": 1111,
+   "field_cycle_s": 44.99189918991899,
+   "field_top": 8.888388838883888
+  },
+  {
+   "L": 3,
+   "top": 9.727272727272727,
+   "stops": 2.735537190082646,
+   "cycle_s": 54.32231404958678,
+   "estimate_s": 40.41322314049587,
+   "gap_s": 13.909090909090907,
+   "gap_pct_of_actual": 25.604746691008668,
+   "top_extra_s": 10.909090909090907,
+   "alight_s": 3.0,
+   "field_trips": 1100,
+   "field_cycle_s": 54.54727272727273,
+   "field_top": 9.791818181818181
+  },
+  {
+   "L": 4,
+   "top": 10.269722013523666,
+   "stops": 3.4868519909842233,
+   "cycle_s": 62.0,
+   "estimate_s": 44.92111194590534,
+   "gap_s": 17.078888054094662,
+   "gap_pct_of_actual": 27.54659363563655,
+   "top_extra_s": 13.078888054094662,
+   "alight_s": 4.0,
+   "field_trips": 913,
+   "field_cycle_s": 62.024096385542165,
+   "field_top": 10.219058050383351
+  },
+  {
+   "L": 5,
+   "top": 10.62885048835462,
+   "stops": 4.169865446349295,
+   "cycle_s": 68.53459463151425,
+   "estimate_s": 49.01919267809577,
+   "gap_s": 19.515401953418483,
+   "gap_pct_of_actual": 28.47525699735403,
+   "top_extra_s": 14.515401953418483,
+   "alight_s": 5.0,
+   "field_trips": 667,
+   "field_cycle_s": 68.39730134932533,
+   "field_top": 10.649175412293854
+  },
+  {
+   "L": 6,
+   "top": 10.883241954411957,
+   "stops": 4.79078676940845,
+   "cycle_s": 74.27768843409854,
+   "estimate_s": 52.7447206164507,
+   "gap_s": 21.532967817647837,
+   "gap_pct_of_actual": 28.989819515927117,
+   "top_extra_s": 15.53296781764783,
+   "alight_s": 6.0,
+   "field_trips": 424,
+   "field_cycle_s": 74.9245283018868,
+   "field_top": 10.964622641509434
+  },
+  {
+   "L": 7,
+   "top": 11.072188313018858,
+   "stops": 5.355260699462226,
+   "cycle_s": 79.42031744884878,
+   "estimate_s": 56.131564196773354,
+   "gap_s": 23.288753252075423,
+   "gap_pct_of_actual": 29.323420001531357,
+   "top_extra_s": 16.28875325207543,
+   "alight_s": 7.0,
+   "field_trips": 294,
+   "field_cycle_s": 79.38095238095238,
+   "field_top": 11.04421768707483
+  },
+  {
+   "L": 8,
+   "top": 11.217520952630835,
+   "stops": 5.868418817692934,
+   "cycle_s": 84.08059671668094,
+   "estimate_s": 59.210512906157604,
+   "gap_s": 24.87008381052334,
+   "gap_pct_of_actual": 29.57886216522213,
+   "top_extra_s": 16.87008381052334,
+   "alight_s": 8.0,
+   "field_trips": 224,
+   "field_cycle_s": 84.33035714285714,
+   "field_top": 11.25
+  },
+  {
+   "L": 9,
+   "top": 11.33234100526957,
+   "stops": 6.334926197902668,
+   "cycle_s": 88.33892120849428,
+   "estimate_s": 62.00955718741601,
+   "gap_s": 26.329364021078277,
+   "gap_pct_of_actual": 29.804941763932884,
+   "top_extra_s": 17.329364021078277,
+   "alight_s": 9.0,
+   "field_trips": 186,
+   "field_cycle_s": 88.16129032258064,
+   "field_top": 11.32258064516129
+  },
+  {
+   "L": 10,
+   "top": 11.424987555455873,
+   "stops": 6.7590238162751515,
+   "cycle_s": 92.25409311947439,
+   "estimate_s": 64.5541428976509,
+   "gap_s": 27.699950221823485,
+   "gap_pct_of_actual": 30.025714074225895,
+   "top_extra_s": 17.699950221823492,
+   "alight_s": 10.0,
+   "field_trips": 136,
+   "field_cycle_s": 92.52941176470588,
+   "field_top": 11.397058823529411
+  },
+  {
+   "L": 11,
+   "top": 11.501021744676184,
+   "stops": 7.144567105704684,
+   "cycle_s": 95.87148961293283,
+   "estimate_s": 66.8674026342281,
+   "gap_s": 29.004086978704734,
+   "gap_pct_of_actual": 30.253088896192715,
+   "top_extra_s": 18.004086978704734,
+   "alight_s": 11.0,
+   "field_trips": 100,
+   "field_cycle_s": 96.64,
+   "field_top": 11.55
+  },
+  {
+   "L": 12,
+   "top": 11.564295127371466,
+   "stops": 7.495061005186076,
+   "cycle_s": 99.22754654060232,
+   "estimate_s": 68.97036603111646,
+   "gap_s": 30.257180509485863,
+   "gap_pct_of_actual": 30.49272260007468,
+   "top_extra_s": 18.257180509485863,
+   "alight_s": 12.0,
+   "field_trips": 74,
+   "field_cycle_s": 99.1891891891892,
+   "field_top": 11.68918918918919
+  },
+  {
+   "L": 13,
+   "top": 11.617560152687307,
+   "stops": 7.813691822896433,
+   "cycle_s": 102.35239154812783,
+   "estimate_s": 70.8821509373786,
+   "gap_s": 31.47024061074923,
+   "gap_pct_of_actual": 30.746951912649145,
+   "top_extra_s": 18.47024061074923,
+   "alight_s": 13.0,
+   "field_trips": 46,
+   "field_cycle_s": 101.0,
+   "field_top": 11.58695652173913
+  },
+  {
+   "L": 14,
+   "top": 11.662836447496746,
+   "stops": 8.10335620263312,
+   "cycle_s": 105.27148300578571,
+   "estimate_s": 72.62013721579872,
+   "gap_s": 32.65134578998699,
+   "gap_pct_of_actual": 31.016325464126382,
+   "top_extra_s": 18.651345789986983,
+   "alight_s": 14.0,
+   "field_trips": 29,
+   "field_cycle_s": 105.03448275862068,
+   "field_top": 11.758620689655173
+  },
+  {
+   "L": 15,
+   "top": 11.701639738451552,
+   "stops": 8.366687456939202,
+   "cycle_s": 108.00668369544141,
+   "estimate_s": 74.20012474163521,
+   "gap_s": 33.8065589538062,
+   "gap_pct_of_actual": 31.3004323409599,
+   "top_extra_s": 18.80655895380621,
+   "alight_s": 15.0,
+   "field_trips": 23,
+   "field_cycle_s": 108.30434782608695,
+   "field_top": 11.869565217391305
+  },
+  {
+   "L": 16,
+   "top": 11.735129974253486,
+   "stops": 8.606079506308365,
+   "cycle_s": 110.57699693486413,
+   "estimate_s": 75.6364770378502,
+   "gap_s": 34.94051989701393,
+   "gap_pct_of_actual": 31.598362105633775,
+   "top_extra_s": 18.940519897013942,
+   "alight_s": 16.0,
+   "field_trips": 31,
+   "field_cycle_s": 109.41935483870968,
+   "field_top": 11.774193548387096
+  }
+ ],
+ "conditions": [
+  {
+   "cycle_mean_s": 72.07390873015873,
+   "top_mean": 10.390128968253968,
+   "stops_mean": 4.660962301587301,
+   "riders_mean": 6.5476190476190474,
+   "trips": 4032,
+   "move_s": 37.56051587301587,
+   "door_s": 27.96577380952381,
+   "alight_s": 6.5476190476190474,
+   "identity_gap_s": 0.0,
+   "estimate_s": 51.96577380952381,
+   "gap_s": 20.108134920634924,
+   "gap_pct_of_actual": 27.899326226247585,
+   "top_extra_s": 13.560515873015873,
+   "top_extra_share_pct": 67.43795944545857,
+   "alight_share_pct": 32.56204055454141,
+   "name": "cars3"
+  },
+  {
+   "cycle_mean_s": 60.99465597862392,
+   "top_mean": 9.864896459585838,
+   "stops_mean": 3.5210420841683367,
+   "riders_mean": 4.408817635270541,
+   "trips": 5988,
+   "move_s": 35.45958583834335,
+   "door_s": 21.126252505010022,
+   "alight_s": 4.408817635270541,
+   "identity_gap_s": 7.105427357601002e-15,
+   "estimate_s": 45.12625250501002,
+   "gap_s": 15.868403473613895,
+   "gap_pct_of_actual": 26.01605537241674,
+   "top_extra_s": 11.45958583834335,
+   "top_extra_share_pct": 72.21637549989474,
+   "alight_share_pct": 27.78362450010524,
+   "rider_dest_mean": 6.984545454545454,
+   "trip_gap_min_s": -19.0,
+   "trip_gap_max_s": 36.0,
+   "trip_gap_min_example": {
+    "riders": 1,
+    "stops": 1,
+    "top": 2,
+    "cycle_s": 11.0,
+    "estimate_s": 30.0
+   },
+   "trip_share_under_estimate_pct": 88.97795591182364,
+   "trip_share_top_ge_10_pct": 67.45156980627922,
+   "name": "cars4"
+  },
+  {
+   "cycle_mean_s": 54.585203231183485,
+   "top_mean": 9.460828311321965,
+   "stops_mean": 2.8928067700987308,
+   "riders_mean": 3.385049365303244,
+   "trips": 7799,
+   "move_s": 33.84331324528786,
+   "door_s": 17.356840620592386,
+   "alight_s": 3.385049365303244,
+   "identity_gap_s": -7.105427357601002e-15,
+   "estimate_s": 41.356840620592386,
+   "gap_s": 13.228362610591098,
+   "gap_pct_of_actual": 24.234337929576466,
+   "top_extra_s": 9.84331324528786,
+   "top_extra_share_pct": 74.41066997518614,
+   "alight_share_pct": 25.5893300248139,
+   "name": "cars5"
+  },
+  {
+   "cycle_mean_s": 51.09679536257246,
+   "top_mean": 9.209231105763973,
+   "stops_mean": 2.5620693426665206,
+   "riders_mean": 2.887454883517445,
+   "trips": 9143,
+   "move_s": 32.83692442305589,
+   "door_s": 15.372416055999125,
+   "alight_s": 2.887454883517445,
+   "identity_gap_s": 0.0,
+   "estimate_s": 39.372416055999125,
+   "gap_s": 11.724379306573333,
+   "gap_pct_of_actual": 22.945429793354993,
+   "top_extra_s": 8.83692442305589,
+   "top_extra_share_pct": 75.37221538117096,
+   "alight_share_pct": 24.62778461882906,
+   "name": "cars6"
+  },
+  {
+   "cycle_mean_s": 55.814471243042675,
+   "top_mean": 9.416012558869701,
+   "stops_mean": 3.0637933495076353,
+   "riders_mean": 3.767660910518053,
+   "trips": 7007,
+   "move_s": 33.664050235478804,
+   "door_s": 18.38276009704581,
+   "alight_s": 3.767660910518053,
+   "identity_gap_s": 7.105427357601002e-15,
+   "estimate_s": 42.38276009704581,
+   "gap_s": 13.431711145996864,
+   "gap_pct_of_actual": 24.064925899788292,
+   "top_extra_s": 9.664050235478804,
+   "top_extra_share_pct": 71.94950911640949,
+   "alight_share_pct": 28.050490883590452,
+   "name": "depart4"
+  },
+  {
+   "cycle_mean_s": 68.95885207849757,
+   "top_mean": 10.401983540831399,
+   "stops_mean": 4.296687064781599,
+   "riders_mean": 5.57079552648238,
+   "trips": 4739,
+   "move_s": 37.607934163325595,
+   "door_s": 25.780122388689595,
+   "alight_s": 5.57079552648238,
+   "identity_gap_s": 0.0,
+   "estimate_s": 49.78012238868959,
+   "gap_s": 19.17872968980798,
+   "gap_pct_of_actual": 27.81184592222672,
+   "top_extra_s": 13.607934163325595,
+   "top_extra_share_pct": 70.95326115658831,
+   "alight_share_pct": 29.046738843411664,
+   "name": "depart16"
+  }
+ ],
+ "resim": {
+  "sets": 200,
+  "seed": 1717,
+  "cycle_mean_s_min": 60.351400629869055,
+  "cycle_mean_s_max": 61.36469398077896,
+  "cycle_mean_s_mean": 60.85050849155492,
+  "estimate_s_min": 44.85728493286922,
+  "estimate_s_max": 45.32000671930119,
+  "estimate_s_mean": 45.08983596294015,
+  "gap_s_min": 15.430654515327262,
+  "gap_s_max": 16.129489124936775,
+  "gap_s_mean": 15.760672528614764,
+  "gap_pct_of_actual_min": 25.553610335157213,
+  "gap_pct_of_actual_max": 26.284640366639746,
+  "gap_pct_of_actual_mean": 25.900210612317323,
+  "top_mean_min": 9.764011308830867,
+  "top_mean_max": 9.9195751138088,
+  "top_mean_mean": 9.83770262893821,
+  "stops_mean_min": 3.4762141554782033,
+  "stops_mean_max": 3.5533344532168654,
+  "stops_mean_mean": 3.514972660490024,
+  "riders_mean_min": 4.374482187241093,
+  "riders_mean_max": 4.451188669701568,
+  "riders_mean_mean": 4.409862012861923,
+  "top_extra_share_pct_min": 71.57622739018088,
+  "top_extra_share_pct_max": 72.50687328167957,
+  "top_extra_share_pct_mean": 72.01834692113215
+ }
+}
