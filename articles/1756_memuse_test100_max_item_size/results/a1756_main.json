@@ -1,0 +1,100 @@
+{
+ "field_check": {
+  "expected": {
+   "hour1_n": 71723,
+   "first_t": 75,
+   "first_size": 69,
+   "first_dur": 1054,
+   "n_all": 14395948,
+   "size_mean": 28.054536,
+   "size_max": 1326,
+   "size_q99": 129,
+   "dur_mean": 500.671,
+   "usage_mean": 860.941,
+   "hourmax_mean": 2144.005,
+   "hourmax_min": 1859,
+   "hourmax_max": 2624
+  },
+  "got": {
+   "hour1_n": 71723,
+   "first_t": 75,
+   "first_size": 69,
+   "first_dur": 1054,
+   "n_all": 14395948,
+   "size_mean": 28.054536,
+   "size_max": 1326,
+   "size_q99": 129,
+   "dur_mean": 500.671,
+   "usage_mean": 860.941,
+   "hourmax_mean": 2144.005,
+   "hourmax_min": 1859,
+   "hourmax_max": 2624
+  },
+  "match": true
+ },
+ "scene": "場面8：試験。場面の乱数で量だけを100件引くことを200回（確かめ1,000件・10,000件）。場の各時間の60秒以後に来た処理の1件の最大とくらべる",
+ "draw_order": "種1756の生成器1つから、100件×200回 → 1,000件×200回 → 10,000件×200回の順に rng.standard_normal(n) を引く",
+ "hour": {
+  "hour_max_mean": 628.485,
+  "hour_max_q50": 598.0,
+  "hour_max_q90": 817.0,
+  "hour_max_min": 405,
+  "hour_max_max": 1326,
+  "hour_n_mean": 70782.005,
+  "median_max_formula_at_mean_n": 609,
+  "field_q99": 129.0,
+  "field_q999": 237.0,
+  "field_q9999": 392.0,
+  "field_median": 21.0,
+  "field_mean": 28.053490784840015,
+  "field_n": 14156401,
+  "hour_max_mean_over_field_median": 29.927857142857142
+ },
+ "tests": {
+  "100": {
+   "test_max_mean": 161.515,
+   "test_max_q50": 144.0,
+   "test_max_q90": 236.0,
+   "test_max_min": 70,
+   "test_max_max": 545,
+   "median_max_formula": 144,
+   "ratio_test_to_hour_mean": 0.2670160759980942,
+   "ratio_test_to_hour_q50": 0.24013722126929674,
+   "ratio_test_to_hour_q90": 0.4180451127819549,
+   "hours_test_ge_hour": 0,
+   "items_over_test_max_per_hour_mean": 674.62,
+   "items_over_test_max_per_hour_q50": 473.0,
+   "share_field_items_le_test_max_mean": 0.9904625289294927
+  },
+  "1000": {
+   "test_max_mean": 276.715,
+   "test_max_q50": 262.0,
+   "test_max_q90": 377.0,
+   "test_max_min": 154,
+   "test_max_max": 892,
+   "median_max_formula": 259,
+   "ratio_test_to_hour_mean": 0.45820344608866476,
+   "ratio_test_to_hour_q50": 0.42473118279569894,
+   "ratio_test_to_hour_q90": 0.6502242152466368,
+   "hours_test_ge_hour": 2,
+   "items_over_test_max_per_hour_mean": 70.19,
+   "items_over_test_max_per_hour_q50": 44.0,
+   "share_field_items_le_test_max_mean": 0.999007798309754
+  },
+  "10000": {
+   "test_max_mean": 448.84,
+   "test_max_q50": 421.0,
+   "test_max_q90": 576.0,
+   "test_max_min": 260,
+   "test_max_max": 1327,
+   "median_max_formula": 422,
+   "ratio_test_to_hour_mean": 0.7380337663569249,
+   "ratio_test_to_hour_q50": 0.6975683890577508,
+   "ratio_test_to_hour_q90": 1.0038461538461538,
+   "hours_test_ge_hour": 21,
+   "items_over_test_max_per_hour_mean": 7.15,
+   "items_over_test_max_per_hour_q50": 5.0,
+   "share_field_items_le_test_max_mean": 0.9998990212978566
+  }
+ }
+}

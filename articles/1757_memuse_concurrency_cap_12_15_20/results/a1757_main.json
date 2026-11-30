@@ -1,0 +1,177 @@
+{
+ "field_check": {
+  "expected": {
+   "hour1_n": 71723,
+   "first_t": 75,
+   "first_size": 69,
+   "first_dur": 1054,
+   "n_all": 14395948,
+   "size_mean": 28.054536,
+   "size_max": 1326,
+   "size_q99": 129,
+   "dur_mean": 500.671,
+   "usage_mean": 860.941,
+   "hourmax_mean": 2144.005,
+   "hourmax_min": 1859,
+   "hourmax_max": 2624
+  },
+  "got": {
+   "hour1_n": 71723,
+   "first_t": 75,
+   "first_size": 69,
+   "first_dur": 1054,
+   "n_all": 14395948,
+   "size_mean": 28.054536,
+   "size_max": 1326,
+   "size_q99": 129,
+   "dur_mean": 500.671,
+   "usage_mean": 860.941,
+   "hourmax_mean": 2144.005,
+   "hourmax_min": 1859,
+   "hourmax_max": 2624
+  },
+  "match": true
+ },
+ "scene": "場面9：同時に動く件数の上限 c＝12・15・20。既定は上限なし",
+ "wait_rule": "待ち＝始まった時刻−来た時刻。60秒以後に来て3,600,000ms より前に始まった処理で、200時間をまとめて数える",
+ "summary": {
+  "none": {
+   "max": {
+    "mean": 2144.005,
+    "q50": 2114.0,
+    "q90": 2347.0,
+    "min": 1859.0,
+    "max": 2624.0
+   },
+   "mean": {
+    "mean": 860.9412757725989,
+    "q50": 860.813947740113,
+    "q90": 864.7528299435028,
+    "min": 851.0043440677966,
+    "max": 871.471259039548
+   },
+   "conc_max": {
+    "mean": 26.26,
+    "q50": 26.0,
+    "q90": 28.0,
+    "min": 24.0,
+    "max": 33.0
+   },
+   "conc_mean": {
+    "mean": 10.01108313418079,
+    "q50": 10.009587288135593,
+    "q90": 10.081538700564971,
+    "min": 9.878580508474576,
+    "max": 10.1273104519774
+   },
+   "at_max_active_mean": 627.41,
+   "at_max_pend_mean": 1216.595,
+   "at_max_pend_share_of_max": 0.5674290404809453,
+   "at_max_active_share_of_max": 0.29198552648111814,
+   "hours_conc_max_ge": {
+    "12": 200,
+    "15": 200,
+    "20": 200
+   }
+  },
+  "12": {
+   "max": {
+    "mean": 2091.395,
+    "q50": 2070.0,
+    "q90": 2278.0,
+    "min": 1879.0,
+    "max": 2657.0
+   },
+   "mean": {
+    "mean": 860.9176016751412,
+    "q50": 860.7396906779661,
+    "q90": 865.0100923728813,
+    "min": 850.4379598870056,
+    "max": 870.1627059322034
+   },
+   "max_ratio_to_none_mean": 0.9780304164175607,
+   "max_drop_mb_mean": 52.61,
+   "mean_ratio_to_none_mean": 0.9999725065336361,
+   "hours_max_lower": 117,
+   "hours_max_same": 13,
+   "hours_max_higher": 70,
+   "wait_n": 14156037,
+   "wait_mean_ms": 113.64470974468348,
+   "wait_q90_ms": 380.0,
+   "wait_q99_ms": 959.0,
+   "wait_max_ms": 3241,
+   "waited_share": 0.45075744009428625,
+   "wait_mean_of_waited_ms": 252.1194319519431,
+   "wait_q50_of_waited_ms": 175.0,
+   "wait_q90_of_waited_ms": 581.0,
+   "hour_wait_max_mean_ms": 1847.525,
+   "dropped_after_hour_total": 364
+  },
+  "15": {
+   "max": {
+    "mean": 2120.93,
+    "q50": 2096.0,
+    "q90": 2310.0,
+    "min": 1871.0,
+    "max": 2603.0
+   },
+   "mean": {
+    "mean": 860.9642945451977,
+    "q50": 860.7649005649718,
+    "q90": 864.8730197740113,
+    "min": 851.0526539548023,
+    "max": 870.9036358757062
+   },
+   "max_ratio_to_none_mean": 0.990353952891212,
+   "max_drop_mb_mean": 23.075,
+   "mean_ratio_to_none_mean": 1.000026829356353,
+   "hours_max_lower": 73,
+   "hours_max_same": 88,
+   "hours_max_higher": 39,
+   "wait_n": 14156372,
+   "wait_mean_ms": 10.22373380693867,
+   "wait_q90_ms": 2.0,
+   "wait_q99_ms": 233.0,
+   "wait_max_ms": 1248,
+   "waited_share": 0.101851943421662,
+   "wait_mean_of_waited_ms": 100.37838713212295,
+   "wait_q50_of_waited_ms": 70.0,
+   "wait_q90_of_waited_ms": 231.0,
+   "hour_wait_max_mean_ms": 717.215,
+   "dropped_after_hour_total": 29
+  },
+  "20": {
+   "max": {
+    "mean": 2142.42,
+    "q50": 2116.0,
+    "q90": 2340.0,
+    "min": 1859.0,
+    "max": 2624.0
+   },
+   "mean": {
+    "mean": 860.9412489590395,
+    "q50": 860.8026127118644,
+    "q90": 864.7796833333333,
+    "min": 850.9771615819209,
+    "max": 871.4496694915255
+   },
+   "max_ratio_to_none_mean": 0.9994867880065712,
+   "max_drop_mb_mean": 1.585,
+   "mean_ratio_to_none_mean": 0.9999999824125639,
+   "hours_max_lower": 7,
+   "hours_max_same": 184,
+   "hours_max_higher": 9,
+   "wait_n": 14156401,
+   "wait_mean_ms": 0.188575118774892,
+   "wait_q90_ms": 0.0,
+   "wait_q99_ms": 0.0,
+   "wait_max_ms": 508,
+   "waited_share": 0.003714432785564636,
+   "wait_mean_of_waited_ms": 50.76821406157884,
+   "wait_q50_of_waited_ms": 36.0,
+   "wait_q90_of_waited_ms": 116.0,
+   "hour_wait_max_mean_ms": 239.275,
+   "dropped_after_hour_total": 0
+  }
+ }
+}
