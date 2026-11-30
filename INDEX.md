@@ -1,6 +1,6 @@
 # 索引（手法別・業務の場面別）
 
-[README](README.md) の記事（看板記事 457本＋記事の一覧 1423本）を、手法と業務の場面で引けるようにした索引です。
+[README](README.md) の記事（看板記事 457本＋記事の一覧 1459本）を、手法と業務の場面で引けるようにした索引です。
 
 - 題名と手法の言葉で機械的に分けたものなので、1本が複数の区分に入ることも、うまく入らないこともあります
 - 「F」で始まるのは看板記事（長めの分析。多くは公開データを使う）。数字だけの番号は、短い記事（実務の型・手法の解説など。架空のデータを使うものが多い）です
@@ -23,7 +23,7 @@
 | 保険数理・リスク | 73 |
 | テキスト・ネットワーク・空間 | 21 |
 | 再現性・振り返り | 97 |
-| その他（記述・要因分解など） | 1020 |
+| その他（記述・要因分解など） | 1056 |
 
 <details><summary><b>予測・時系列</b>（150本）</summary>
 
@@ -1464,7 +1464,7 @@
 
 </details>
 
-<details><summary><b>その他（記述・要因分解など）</b>（1020本）</summary>
+<details><summary><b>その他（記述・要因分解など）</b>（1056本）</summary>
 
 | # | 問い | フォルダ |
 |---|---|---|
@@ -2488,6 +2488,42 @@
 | 1698 | 400区画を通路10本×20m・5本×40m・20本×10mにすると、道のりはどう変わるのか？ | [1698_picking_aisle_shape_10x20_5x40_20x10](articles/1698_picking_aisle_shape_10x20_5x40_20x10) |
 | 1699 | まとめて取った品を後で注文ごとに分ける手間を入れると、何件まとめるのがいちばん短いのか？ | [1699_picking_sort_time_best_batch](articles/1699_picking_sort_time_best_batch) |
 | 1700 | 置き場所を「出る回数」の順で決めるか「出る個数」の順で決めるかで、歩く道のりはどれだけ違うのか？ | [1700_picking_layout_lines_vs_qty](articles/1700_picking_layout_lines_vs_qty) |
+| 1701 | 設定10項目（3通り8つ・2通り2つ）の組み合わせ26,244件で、2つずつの値の組352組を全部含むテストは何件か？ | [1701_combitest_all_26244_vs_pairs_min](articles/1701_combitest_all_26244_vs_pairs_min) |
+| 1702 | 2つずつの値の組を100%含むテスト20件は、3項目がそろって起きる不具合5件のうち何件を見逃すのか？ | [1702_combitest_pairs_miss_3way_faults](articles/1702_combitest_pairs_miss_3way_faults) |
+| 1703 | 同じ20件のテストを、でたらめに選ぶのと2つずつの値の組をそろえて選ぶのとで何が違うのか？ | [1703_combitest_random_vs_paircover_same_n](articles/1703_combitest_random_vs_paircover_same_n) |
+| 1704 | 組み合わせてはいけない組が2つあると、含めるべき組の数とテストの件数はどう変わるのか？ | [1704_combitest_forbidden_pairs_350_tests](articles/1704_combitest_forbidden_pairs_350_tests) |
+| 1705 | 項目を1つ足すと全部の組み合わせは3倍になるが、組をそろえたテストは何件増えるのか？ | [1705_combitest_add_item11_tests_increase](articles/1705_combitest_add_item11_tests_increase) |
+| 1706 | 値の数の多い項目が1つあると、テストの件数はなぜ「その値の数×2番目に多い値の数」より少なくならず、作ったテストはその下限にどこまで近づくのか？ | [1706_combitest_big_item_lower_bound](articles/1706_combitest_big_item_lower_bound) |
+| 1707 | 3つずつの組までそろえると、件数はどれだけ増え、3項目の不具合の見逃しはどれだけ減るのか？ | [1707_combitest_3way_tests_vs_misses](articles/1707_combitest_3way_tests_vs_misses) |
+| 1708 | 組をそろえたテストが全部通ったとき、一度も試していない3つずつ・4つずつの値の組は何割か？ | [1708_combitest_pairs_pass_untested_3_4way](articles/1708_combitest_pairs_pass_untested_3_4way) |
+| 1709 | 作り方で、2つずつの組をそろえるテストの件数はどれだけ違うのか？ | [1709_combitest_build_rule_test_count](articles/1709_combitest_build_rule_test_count) |
+| 1710 | よく使われる値に重みを付けてテストを選ぶと、使う人が出会う見逃しは減るのか？ | [1710_combitest_weighted_tests_user_missed](articles/1710_combitest_weighted_tests_user_missed) |
+| 1711 | 組をそろえた20件のテストで、落ちたテストからどの2つの組のせいかを見分けられるのか？ | [1711_combitest_failed_tests_which_pair](articles/1711_combitest_failed_tests_which_pair) |
+| 1712 | 項目が1つ増えたあと、前のテストに足して作るか、作り直すかで、件数はどれだけ違うのか？ | [1712_combitest_add_item_extend_vs_rebuild](articles/1712_combitest_add_item_extend_vs_rebuild) |
+| 1713 | 朝の平均の待ちが5秒ほどでも、30秒以上待つ人は何%いて、0秒で乗れる人と待つ人はどう分かれているのか？ | [1713_elevator_morning_wait_zero_vs_30s](articles/1713_elevator_morning_wait_zero_vs_30s) |
+| 1714 | かごを4台から5台・6台に足すと、朝の待ちはどれだけ縮み、何台目から縮み方が小さくなるのか？ | [1714_elevator_add_cars_wait_shrink](articles/1714_elevator_add_cars_wait_shrink) |
+| 1715 | いちばん混む10分の人数を6倍して1時間の人数を見込むと、山のない朝と山のある朝で、それぞれどれだけ多く見込むのか？ | [1715_elevator_peak10min_times6_hour](articles/1715_elevator_peak10min_times6_hour) |
+| 1716 | 1回の上りに8人・12人・16人乗ると、かごは何階に止まり、なぜ人数に比例しないのか？ | [1716_elevator_riders_stops_8_12_16](articles/1716_elevator_riders_stops_8_12_16) |
+| 1717 | 1周の時間を「行き先の階の平均」と「止まる階の数の平均」で見込むと、何を読み落とすのか？ | [1717_elevator_cycle_mean_floor_estimate](articles/1717_elevator_cycle_mean_floor_estimate) |
+| 1718 | 2〜7階用に2台、8〜12階用に2台と分けると、待ちとかごの中の時間はどう変わり、着くまでは縮むのか？ | [1718_elevator_low_high_zone_split](articles/1718_elevator_low_high_zone_split) |
+| 1719 | 待ち時間を「乗れるまで」「出発するまで」「着くまで」のどれで数えるかで、1階で扉を閉めるまでの時間の良し悪しは入れかわるのか？ | [1719_elevator_door_hold_wait_definition](articles/1719_elevator_door_hold_wait_definition) |
+| 1720 | 2階に行く人と12階に行く人で、乗ってから着くまでの時間は何倍違うのか？ | [1720_elevator_floor2_vs_floor12_arrival](articles/1720_elevator_floor2_vs_floor12_arrival) |
+| 1721 | 昼に、用のないかごをその階で待たせるか1階に戻すかで、1階から上る人と下る人の待ちはどれだけ違うのか？ | [1721_elevator_lunch_park_vs_lobby_return](articles/1721_elevator_lunch_park_vs_lobby_return) |
+| 1722 | 昼の上下がまざる時間の待ちを、朝の1周から「1周÷台数÷2」で見込むと、どれだけ外れるのか？ | [1722_elevator_noon_wait_from_morning_cycle](articles/1722_elevator_noon_wait_from_morning_cycle) |
+| 1723 | 昼に上と下の両方のボタンを押す人が1割いると、止まる回数と全員の待ちはどれだけ増えるのか？ | [1723_elevator_noon_both_buttons_stops](articles/1723_elevator_noon_both_buttons_stops) |
+| 1724 | 乗る前に行き先を入れて同じ行き先の人をまとめると、止まる階の数が減る分と待ちが延びる分はどう釣り合うのか？ | [1724_elevator_dest_grouping_stops_vs_wait](articles/1724_elevator_dest_grouping_stops_vs_wait) |
+| 1725 | 書き換える人を10人から20人・40人にすると、同じセルの衝突は何倍になり、人数の2倍より速く増えるのはなぜか？ | [1725_coedit_users_10_20_40_conflicts](articles/1725_coedit_users_10_20_40_conflicts) |
+| 1726 | 送る間隔を60秒から10秒にすると、衝突は6分の1になるのか、300秒にすると5倍になるのか？ | [1726_coedit_send_interval_10_60_300](articles/1726_coedit_send_interval_10_60_300) |
+| 1727 | 衝突の件数と、上書きで消えた編集の件数は同じなのか、3台以上が重なるとどれだけ食い違うのか？ | [1727_coedit_conflicts_vs_lost_edits](articles/1727_coedit_conflicts_vs_lost_edits) |
+| 1728 | 端末の時計の時刻で後の方を残すと、本当は先の編集が残るのはどれだけか？ | [1728_coedit_clock_vs_arrival_keep_earlier](articles/1728_coedit_clock_vs_arrival_keep_earlier) |
+| 1729 | 空の行の足し・消しがまざると、行の番号で指した編集が別の行に当たるのは何件か？ | [1729_coedit_row_insert_shift_vs_conflict](articles/1729_coedit_row_insert_shift_vs_conflict) |
+| 1730 | よく書き換えられる行に偏ると、衝突はどの行も同じ割合のときの何倍になるのか？ | [1730_coedit_hot_rows_conflict_multiplier](articles/1730_coedit_hot_rows_conflict_multiplier) |
+| 1731 | 衝突をセルごとに数えるか、行ごとか、表まるごとかで、件数は何倍違うのか？ | [1731_coedit_cell_row_table_count_unit](articles/1731_coedit_cell_row_table_count_unit) |
+| 1732 | 1人が1時間つながらずにまとめて送ると、消えるのはその人の編集なのか、ほかの人の編集なのか？ | [1732_coedit_offline_hour_whose_edits_lost](articles/1732_coedit_offline_hour_whose_edits_lost) |
+| 1733 | 1日の衝突の平均の件数で「1日◯件」と見込むと、多い日はどれだけ外れ、何日に1日はその倍を超えるのか？ | [1733_coedit_daily_mean_vs_heavy_days](articles/1733_coedit_daily_mean_vs_heavy_days) |
+| 1734 | 全員が毎分同じ時刻に送る決まりと、端末ごとに送る時刻がずれている決まりで、衝突の件数はどちらが多いのか？ | [1734_coedit_send_same_time_vs_staggered](articles/1734_coedit_send_same_time_vs_staggered) |
+| 1735 | 選ぶ値が少ない列では、衝突で「消えた」編集のうち、同じ値で上書きされて表の値が変わらないものは何割あるのか？ | [1735_coedit_same_value_overwrite_share](articles/1735_coedit_same_value_overwrite_share) |
+| 1736 | 表を行で2倍にするのと列で2倍にするのとで、同じ編集の数でも衝突はそれぞれ何割減るのか？ | [1736_coedit_double_rows_vs_cols](articles/1736_coedit_double_rows_vs_cols) |
 
 </details>
 
