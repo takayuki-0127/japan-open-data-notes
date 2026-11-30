@@ -1,0 +1,217 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_found": 4,
+  "base_triples_covered": 1738,
+  "all_match": true
+ },
+ "all_combinations": {
+  "10": 26244,
+  "11": 78732,
+  "ratio": 3.0
+ },
+ "pairs": {
+  "10": 352,
+  "11": 436,
+  "added": 84,
+  "ratio": 1.2386
+ },
+ "pairs_per_test": {
+  "10": 45,
+  "11": 55
+ },
+ "lower_bound": 9,
+ "base_tests_10items": 20,
+ "rebuild": {
+  "10": {
+   "mean": 19.13,
+   "min": 18,
+   "max": 21
+  },
+  "11": {
+   "mean": 20.39,
+   "min": 18,
+   "max": 23
+  },
+  "mean_diff": 1.26,
+  "ratio": 1.0659
+ },
+ "share_first9_pct": {
+  "10": 82.44,
+  "11": 81.41
+ },
+ "robust": [
+  {
+   "condition": "10項目",
+   "items": 10,
+   "all_combinations": 26244,
+   "pairs": 352,
+   "pairs_per_test": 45,
+   "count_bound": 8,
+   "lower_bound": 9,
+   "mean": 19.13,
+   "min": 18,
+   "max": 21
+  },
+  {
+   "condition": "11項目",
+   "items": 11,
+   "all_combinations": 78732,
+   "pairs": 436,
+   "pairs_per_test": 55,
+   "count_bound": 8,
+   "lower_bound": 9,
+   "mean": 20.39,
+   "min": 18,
+   "max": 23
+  },
+  {
+   "condition": "12項目",
+   "items": 12,
+   "all_combinations": 236196,
+   "pairs": 529,
+   "pairs_per_test": 66,
+   "count_bound": 9,
+   "lower_bound": 9,
+   "mean": 21.38,
+   "min": 19,
+   "max": 23
+  },
+  {
+   "condition": "13項目",
+   "items": 13,
+   "all_combinations": 708588,
+   "pairs": 631,
+   "pairs_per_test": 78,
+   "count_bound": 9,
+   "lower_bound": 9,
+   "mean": 22.43,
+   "min": 21,
+   "max": 24
+  },
+  {
+   "condition": "14項目",
+   "items": 14,
+   "all_combinations": 2125764,
+   "pairs": 742,
+   "pairs_per_test": 91,
+   "count_bound": 9,
+   "lower_bound": 9,
+   "mean": 23.18,
+   "min": 21,
+   "max": 25
+  },
+  {
+   "condition": "15項目",
+   "items": 15,
+   "all_combinations": 6377292,
+   "pairs": 862,
+   "pairs_per_test": 105,
+   "count_bound": 9,
+   "lower_bound": 9,
+   "mean": 24.08,
+   "min": 22,
+   "max": 26
+  },
+  {
+   "condition": "16項目",
+   "items": 16,
+   "all_combinations": 19131876,
+   "pairs": 991,
+   "pairs_per_test": 120,
+   "count_bound": 9,
+   "lower_bound": 9,
+   "mean": 24.94,
+   "min": 23,
+   "max": 27
+  },
+  {
+   "condition": "11項目（2通り）",
+   "items": 11,
+   "all_combinations": 52488,
+   "pairs": 408,
+   "pairs_per_test": 55,
+   "count_bound": 8,
+   "lower_bound": 9,
+   "mean": 19.41,
+   "min": 18,
+   "max": 22
+  }
+ ],
+ "robust_16": {
+  "all_ratio_vs10": 729,
+  "mean": 24.94,
+  "mean_ratio_vs10": 1.3037
+ },
+ "example_tests_11items": 21,
+ "per_added_item_mean_increase_10to16": 0.97,
+ "count_table": {
+  "10項目": {
+   "18": 21,
+   "19": 46,
+   "20": 32,
+   "21": 1
+  },
+  "11項目": {
+   "18": 1,
+   "19": 13,
+   "20": 41,
+   "21": 37,
+   "22": 7,
+   "23": 1
+  }
+ },
+ "item11_2levels": {
+  "pairs_added": 56,
+  "mean": 19.41,
+  "mean_diff_vs10": 0.28
+ }
+}

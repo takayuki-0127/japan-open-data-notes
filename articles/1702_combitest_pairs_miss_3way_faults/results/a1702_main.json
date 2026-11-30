@@ -1,0 +1,145 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738
+ },
+ "field_expected_match": true,
+ "base": {
+  "tests": 20,
+  "singles_found": 10,
+  "pairs_found": 20,
+  "triples_found": 4,
+  "triples_missed": [
+   "項目7=2・項目8=2・項目10=2"
+  ],
+  "triples_found_list": [
+   {
+    "fault": "項目1=3・項目4=2・項目5=3",
+    "failing_tests": 1
+   },
+   {
+    "fault": "項目1=2・項目2=2・項目8=1",
+    "failing_tests": 1
+   },
+   {
+    "fault": "項目2=2・項目4=2・項目7=2",
+    "failing_tests": 1
+   },
+   {
+    "fault": "項目7=2・項目8=2・項目10=2",
+    "failing_tests": 0
+   },
+   {
+    "fault": "項目6=3・項目8=2・項目10=2",
+    "failing_tests": 2
+   }
+  ],
+  "triples_covered": 1738,
+  "triples_total": 2616,
+  "triples_covered_pct": 66.44,
+  "tests_failing_any": 20,
+  "tests_failing_by_singles": 20,
+  "expected_miss_from_coverage": 1.6781
+ },
+ "rebuild": {
+  "reps": 100,
+  "tests_mean": 19.14,
+  "tests_min": 17,
+  "tests_max": 21,
+  "missed_mean": 1.78,
+  "missed_min": 0,
+  "missed_max": 5,
+  "missed_dist": {
+   "0": 11,
+   "1": 32,
+   "2": 34,
+   "3": 15,
+   "4": 7,
+   "5": 1
+  },
+  "share_missed_ge1_pct": 89.0,
+  "share_missed_0_pct": 11.0,
+  "triples_covered_mean": 1718.69,
+  "triples_covered_pct_mean": 65.7,
+  "triples_covered_min": 1633,
+  "triples_covered_max": 1813,
+  "expected_miss_from_mean_coverage": 1.715,
+  "per_fault_miss_pct": {
+   "項目1=3・項目4=2・項目5=3": 45.0,
+   "項目1=2・項目2=2・項目8=1": 40.0,
+   "項目2=2・項目4=2・項目7=2": 38.0,
+   "項目7=2・項目8=2・項目10=2": 28.0,
+   "項目6=3・項目8=2・項目10=2": 27.0
+  },
+  "singles_always_found": true,
+  "pairs_always_found": true
+ },
+ "replace_faults": {
+  "sets": 1000,
+  "missed_mean": 2.005,
+  "missed_min": 0,
+  "missed_max": 5,
+  "missed_dist": {
+   "0": 81,
+   "1": 245,
+   "2": 353,
+   "3": 240,
+   "4": 71,
+   "5": 10
+  },
+  "share_missed_ge1_pct": 91.9,
+  "share_missed_0_pct": 8.1,
+  "share_missed_ge3_pct": 32.1,
+  "eligible_triples": 407,
+  "eligible_covered": 245,
+  "eligible_covered_pct": 60.2,
+  "expected_miss_formula": 1.9884
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "singles_1based": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_faults_found": 4,
+  "base_triples_covered": 1738
+ },
+ "field_expected_match": true,
+ "base": {
+  "pairs_cov": 352,
+  "triples_cov": 1738,
+  "singles": 10,
+  "pairs": 20,
+  "triples": 4,
+  "pairs_cov_pct": 100.0,
+  "triples_cov_pct": 66.44
+ },
+ "random_N20": {
+  "N": 20.0,
+  "reps": 1000.0,
+  "pairs_cov_pct_mean": 92.48,
+  "pairs_cov_pct_min": 82.95,
+  "pairs_cov_pct_max": 97.16,
+  "share_all_pairs_pct": 0.0,
+  "triples_cov_pct_mean": 59.95,
+  "singles_mean": 10.0,
+  "share_singles_all_pct": 100.0,
+  "share_singles_missed_ge1_pct": 0.0,
+  "pairs_mean": 18.563,
+  "share_pairs_all_pct": 24.9,
+  "triples_mean": 2.973,
+  "share_triples_ge4_pct": 34.0,
+  "share_triples_all_pct": 8.2,
+  "formula_pairs_cov_pct": 92.5032,
+  "formula_singles": 9.9976,
+  "formula_pairs": 18.586,
+  "formula_triples": 2.9527
+ },
+ "random_N20_detail": {
+  "pairs_found_dist": {
+   "14": 8,
+   "15": 12,
+   "16": 42,
+   "17": 118,
+   "18": 236,
+   "19": 335,
+   "20": 249
+  },
+  "triples_found_dist": {
+   "0": 12,
+   "1": 89,
+   "2": 235,
+   "3": 324,
+   "4": 258,
+   "5": 82
+  },
+  "singles_found_dist": {
+   "10": 1000
+  },
+  "pairs_missed_mean": 1.437,
+  "share_random_triples_gt_base_pct": 8.2,
+  "share_random_triples_eq_base_pct": 25.8,
+  "share_random_triples_lt_base_pct": 66.0,
+  "share_random_triples_cov_ge_base_pct": 0.1,
+  "random_triples_cov_min": 1363,
+  "random_triples_cov_max": 1739
+ },
+ "formula_N20": {
+  "pairs_cov_pct": 92.5032,
+  "singles": 9.9976,
+  "pairs": 18.586,
+  "triples": 2.9527,
+  "miss_one_value_of_3": 0.0003,
+  "miss_one_3x3_pair": 0.0947,
+  "miss_one_3x3x3_triple": 0.47
+ },
+ "paircover_rebuild": {
+  "reps": 100,
+  "tests_mean": 19.19,
+  "tests_min": 17,
+  "tests_max": 21,
+  "singles_mean": 10.0,
+  "pairs_mean": 20.0,
+  "triples_mean": 3.45,
+  "triples_min": 1,
+  "triples_max": 5,
+  "triples_cov_pct_mean": 65.67,
+  "tests20": {
+   "reps": 30,
+   "triples_mean": 3.4667,
+   "triples_cov_pct_mean": 67.0
+  }
+ },
+ "random_by_n": [
+  {
+   "N": 10,
+   "reps": 1000,
+   "pairs_cov_pct_mean": 73.46,
+   "pairs_cov_pct_min": 61.36,
+   "pairs_cov_pct_max": 84.09,
+   "share_all_pairs_pct": 0.0,
+   "triples_cov_pct_mean": 37.08,
+   "singles_mean": 9.856,
+   "share_singles_all_pct": 86.9,
+   "share_singles_missed_ge1_pct": 13.1,
+   "pairs_mean": 14.882,
+   "share_pairs_all_pct": 0.3,
+   "triples_mean": 1.814,
+   "share_triples_ge4_pct": 7.4,
+   "share_triples_all_pct": 0.8,
+   "formula_pairs_cov_pct": 73.4914,
+   "formula_singles": 9.8594,
+   "formula_pairs": 14.8674,
+   "formula_triples": 1.8141
+  },
+  {
+   "N": 20,
+   "reps": 1000,
+   "pairs_cov_pct_mean": 92.48,
+   "pairs_cov_pct_min": 82.95,
+   "pairs_cov_pct_max": 97.16,
+   "share_all_pairs_pct": 0.0,
+   "triples_cov_pct_mean": 59.95,
+   "singles_mean": 10.0,
+   "share_singles_all_pct": 100.0,
+   "share_singles_missed_ge1_pct": 0.0,
+   "pairs_mean": 18.563,
+   "share_pairs_all_pct": 24.9,
+   "triples_mean": 2.973,
+   "share_triples_ge4_pct": 34.0,
+   "share_triples_all_pct": 8.2,
+   "formula_pairs_cov_pct": 92.5032,
+   "formula_singles": 9.9976,
+   "formula_pairs": 18.586,
+   "formula_triples": 2.9527
+  },
+  {
+   "N": 40,
+   "reps": 1000,
+   "pairs_cov_pct_mean": 99.36,
+   "pairs_cov_pct_min": 96.31,
+   "pairs_cov_pct_max": 100.0,
+   "share_all_pairs_pct": 13.7,
+   "triples_cov_pct_mean": 83.19,
+   "singles_mean": 10.0,
+   "share_singles_all_pct": 100.0,
+   "share_singles_missed_ge1_pct": 0.0,
+   "pairs_mean": 19.892,
+   "share_pairs_all_pct": 89.6,
+   "triples_mean": 4.175,
+   "share_triples_ge4_pct": 80.8,
+   "share_triples_all_pct": 41.2,
+   "formula_pairs_cov_pct": 99.3401,
+   "formula_singles": 10.0,
+   "formula_pairs": 19.8788,
+   "formula_triples": 4.1349
+  },
+  {
+   "N": 80,
+   "reps": 1000,
+   "pairs_cov_pct_mean": 99.99,
+   "pairs_cov_pct_min": 99.43,
+   "pairs_cov_pct_max": 100.0,
+   "share_all_pairs_pct": 97.4,
+   "triples_cov_pct_mean": 96.78,
+   "singles_mean": 10.0,
+   "share_singles_all_pct": 100.0,
+   "share_singles_missed_ge1_pct": 0.0,
+   "pairs_mean": 19.999,
+   "share_pairs_all_pct": 99.9,
+   "triples_mean": 4.851,
+   "share_triples_ge4_pct": 99.2,
+   "share_triples_all_pct": 85.9,
+   "formula_pairs_cov_pct": 99.9943,
+   "formula_singles": 10.0,
+   "formula_pairs": 19.999,
+   "formula_triples": 4.8336
+  }
+ ],
+ "random_need_all_pairs": {
+  "reps": 1000,
+  "mean": 51.604,
+  "median": 50.0,
+  "q10": 40.0,
+  "q90": 66.0,
+  "min": 30,
+  "max": 115,
+  "mean_over_base": 2.5802
+ }
+}

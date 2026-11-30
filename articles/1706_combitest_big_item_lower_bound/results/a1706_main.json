@@ -1,0 +1,256 @@
+{
+ "field_check": {
+  "n_all": 26244,
+  "pairs": 352,
+  "triples": 2616,
+  "quads": 12726,
+  "allowed_all": 19440,
+  "allowed_pairs": 350,
+  "singles": [
+   [
+    10,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    6,
+    2
+   ]
+  ],
+  "base_tests": 20,
+  "base_triple_found": 4,
+  "base_triples_covered": 1738,
+  "all_match": true
+ },
+ "why": "項目1と項目2の値の組は L1×L2 組あり、1件のテストはそのうちちょうど1組しか含まないので、全部を含むには L1×L2 件以上要る（式どおり）",
+ "conditions": [
+  {
+   "condition": "項目1が3通り",
+   "item1_levels": 3,
+   "item2_levels": 3,
+   "all_combinations": 26244,
+   "pairs": 352,
+   "count_bound": 8,
+   "lower_bound": 9,
+   "mean": 19.26,
+   "min": 17,
+   "max": 21,
+   "mean_over_bound": 2.14,
+   "mean_extra": 10.26,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 10.26
+  },
+  {
+   "condition": "項目1が4通り",
+   "item1_levels": 4,
+   "item2_levels": 3,
+   "all_combinations": 34992,
+   "pairs": 377,
+   "count_bound": 9,
+   "lower_bound": 12,
+   "mean": 21.67,
+   "min": 20,
+   "max": 24,
+   "mean_over_bound": 1.8058,
+   "mean_extra": 9.67,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 9.67
+  },
+  {
+   "condition": "項目1が6通り",
+   "item1_levels": 6,
+   "item2_levels": 3,
+   "all_combinations": 52488,
+   "pairs": 427,
+   "count_bound": 10,
+   "lower_bound": 18,
+   "mean": 28.92,
+   "min": 26,
+   "max": 32,
+   "mean_over_bound": 1.6067,
+   "mean_extra": 10.92,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 10.92
+  },
+  {
+   "condition": "項目1が8通り",
+   "item1_levels": 8,
+   "item2_levels": 3,
+   "all_combinations": 69984,
+   "pairs": 477,
+   "count_bound": 11,
+   "lower_bound": 24,
+   "mean": 37.35,
+   "min": 34,
+   "max": 40,
+   "mean_over_bound": 1.5563,
+   "mean_extra": 13.35,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 13.35
+  },
+  {
+   "condition": "項目1が10通り",
+   "item1_levels": 10,
+   "item2_levels": 3,
+   "all_combinations": 87480,
+   "pairs": 527,
+   "count_bound": 12,
+   "lower_bound": 30,
+   "mean": 45.5,
+   "min": 42,
+   "max": 49,
+   "mean_over_bound": 1.5167,
+   "mean_extra": 15.5,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 15.5
+  },
+  {
+   "condition": "項目1が10通り・項目2が4通り",
+   "item1_levels": 10,
+   "item2_levels": 4,
+   "all_combinations": 116640,
+   "pairs": 559,
+   "count_bound": 13,
+   "lower_bound": 40,
+   "mean": 49.41,
+   "min": 46,
+   "max": 54,
+   "mean_over_bound": 1.2352,
+   "mean_extra": 9.41,
+   "hit_bound_pct": 0.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 9.41
+  },
+  {
+   "condition": "項目1が10通り・項目2が6通り",
+   "item1_levels": 10,
+   "item2_levels": 6,
+   "all_combinations": 174960,
+   "pairs": 623,
+   "count_bound": 14,
+   "lower_bound": 60,
+   "mean": 64.03,
+   "min": 60,
+   "max": 68,
+   "mean_over_bound": 1.0672,
+   "mean_extra": 4.03,
+   "hit_bound_pct": 1.0,
+   "below_bound_reps": 0,
+   "item12_extra_tests_mean": 4.03
+  }
+ ],
+ "L3": {
+  "condition": "項目1が3通り",
+  "item1_levels": 3,
+  "item2_levels": 3,
+  "all_combinations": 26244,
+  "pairs": 352,
+  "count_bound": 8,
+  "lower_bound": 9,
+  "mean": 19.26,
+  "min": 17,
+  "max": 21,
+  "mean_over_bound": 2.14,
+  "mean_extra": 10.26,
+  "hit_bound_pct": 0.0,
+  "below_bound_reps": 0,
+  "item12_extra_tests_mean": 10.26
+ },
+ "L10": {
+  "condition": "項目1が10通り",
+  "item1_levels": 10,
+  "item2_levels": 3,
+  "all_combinations": 87480,
+  "pairs": 527,
+  "count_bound": 12,
+  "lower_bound": 30,
+  "mean": 45.5,
+  "min": 42,
+  "max": 49,
+  "mean_over_bound": 1.5167,
+  "mean_extra": 15.5,
+  "hit_bound_pct": 0.0,
+  "below_bound_reps": 0,
+  "item12_extra_tests_mean": 15.5
+ },
+ "item1_10_rep1": {
+  "tests": 48,
+  "item12_min": 1,
+  "item12_max": 3,
+  "item12_cells_2plus": 15,
+  "tests_over_bound": 18
+ },
+ "below_bound_total": 0,
+ "bound_construct": [
+  {
+   "item1_levels": 4,
+   "lower_bound": 12,
+   "found": false,
+   "try_no": null,
+   "tests": null,
+   "pairs_covered": null
+  },
+  {
+   "item1_levels": 6,
+   "lower_bound": 18,
+   "found": false,
+   "try_no": null,
+   "tests": null,
+   "pairs_covered": null
+  },
+  {
+   "item1_levels": 8,
+   "lower_bound": 24,
+   "found": true,
+   "try_no": 763,
+   "tests": 24,
+   "pairs_covered": 477
+  },
+  {
+   "item1_levels": 10,
+   "lower_bound": 30,
+   "found": true,
+   "try_no": 9,
+   "tests": 30,
+   "pairs_covered": 527
+  }
+ ],
+ "nine_tests_max_3level_items": 4,
+ "three_level_items_in_field": 8
+}
