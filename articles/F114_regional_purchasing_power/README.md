@@ -120,4 +120,4 @@ python src/04_図.py        # figures/ に図5枚
 - 総務省統計局「家計調査」2024年 家計収支編（総世帯 第7表、単身世帯 第8表）（e-Stat、https://www.e-stat.go.jp/stat-search/files?toukei=00200561）を加工して作成
 - 総務省統計局「社会・人口統計体系」都道府県・市区町村データ（e-Stat）を加工して作成
 - 内閣府 経済社会総合研究所「県民経済計算」を加工して作成
-- note 記事：（公開後に記入）
+- note 記事：https://note.com/takayukimatsuura/n/n34597f220d4e
