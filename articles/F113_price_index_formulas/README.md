@@ -121,4 +121,4 @@ python src/04_図.py        # figures/ に図5枚
 
 - 総務省統計局「家計調査」（年報2024年 品目分類 第5表 時系列、e-Stat、https://www.e-stat.go.jp/stat-search/files?toukei=00200561）を加工して作成
 - 総務省統計局「消費者物価指数 2020年基準 長期時系列」（e-Stat、https://www.e-stat.go.jp/）を加工して作成
-- note 記事：（公開後に記入）
+- note 記事：https://note.com/takayukimatsuura/n/n37e710a892c8
