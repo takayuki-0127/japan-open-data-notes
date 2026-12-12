@@ -202,4 +202,4 @@ python src/04_図.py            # figures/ に図5枚
 ## 出典
 
 - 厚生労働省「国民生活基礎調査」（令和7年 所得・貯蓄 年次推移 第1・2・6・7表、e-Stat、https://www.e-stat.go.jp/stat-search/files?toukei=00450061）を加工して作成
-- note 記事：（公開後に記入）
+- note 記事：https://note.com/takayukimatsuura/n/n3cbd5095390a
