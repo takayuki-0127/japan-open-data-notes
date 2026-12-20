@@ -1,0 +1,423 @@
+{
+ "field_check": {
+  "expected": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "got": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "name": "基本（3組・5分おき・速い組から）",
+   "total": {
+    "mean": 839605.315,
+    "q10": 827274.0,
+    "q50": 839952.0,
+    "q90": 850417.0
+   },
+   "net": {
+    "mean": 676102.035,
+    "q10": 664659.0,
+    "q50": 676129.0,
+    "q90": 687462.0
+   },
+   "missed": {
+    "mean": 163503.28,
+    "q10": 159944.0,
+    "q50": 163630.0,
+    "q90": 167278.0
+   },
+   "missed_share_pct": {
+    "mean": 19.475455517788873,
+    "q10": 18.979065159852215,
+    "q50": 19.493033541504523,
+    "q90": 19.90479540280148
+   },
+   "missed_share_of_means_pct": 19.47382622274133,
+   "total_by_section_mean": [
+    235690.965,
+    167402.27,
+    117441.47,
+    86704.52,
+    0.0,
+    61248.385,
+    51068.19,
+    44537.035,
+    39741.47,
+    35771.01
+   ]
+  },
+  "one": {
+   "name": "一斉",
+   "total": {
+    "mean": 1722339.295,
+    "q10": 1694050.0,
+    "q50": 1720480.0,
+    "q90": 1750762.0
+   },
+   "net": {
+    "mean": 1618655.005,
+    "q10": 1589462.0,
+    "q50": 1617702.0,
+    "q90": 1649326.0
+   },
+   "missed": {
+    "mean": 103684.29,
+    "q10": 101356.0,
+    "q50": 103666.0,
+    "q90": 105986.0
+   },
+   "missed_share_pct": {
+    "mean": 6.021220624977497,
+    "q10": 5.8336363269098745,
+    "q50": 6.027589204489203,
+    "q90": 6.18823873027059
+   },
+   "missed_share_of_means_pct": 6.019968905139573,
+   "total_by_section_mean": [
+    417890.405,
+    349396.84,
+    281370.11,
+    219472.345,
+    0.0,
+    124289.835,
+    102808.635,
+    87034.025,
+    74899.805,
+    65177.295
+   ]
+  },
+  "events": 200,
+  "pair_swaps_first20": {
+   "base": {
+    "pairs_by_swaps_mean": [
+     3780833.7,
+     645748.4,
+     33078.4,
+     29762.5,
+     5812.6,
+     2633.1,
+     507.75,
+     109.75,
+     12.8,
+     1.0,
+     0.0
+    ],
+    "pairs_ever_swapped_mean": 717666.3,
+    "pairs_swapped_even_times_mean": 39411.55,
+    "pairs_swapped_odd_times_mean": 678254.75,
+    "pairs_swapped_2plus_mean": 71917.90000000001,
+    "share_of_ever_swapped_pct": {
+     "1": 89.97892195857601,
+     "2": 4.609161667476932,
+     "3": 4.147122416086696,
+     "4": 0.8099307435781783,
+     "5": 0.36689753998480906,
+     "6": 0.07075015226436018,
+     "7": 0.015292622769105918,
+     "8": 0.0017835587375358156,
+     "9": 0.0001393405263699856,
+     "10": 0.0
+    },
+    "check_sum_swaps_minus_total": 0,
+    "check_odd_minus_net": 0
+   },
+   "one": {
+    "pairs_by_swaps_mean": [
+     2861428.0,
+     1590642.85,
+     20903.0,
+     20281.9,
+     3357.6,
+     1537.9,
+     277.5,
+     64.85,
+     6.0,
+     0.4,
+     0.0
+    ],
+    "pairs_ever_swapped_mean": 1637072.0,
+    "pairs_swapped_even_times_mean": 24544.1,
+    "pairs_swapped_odd_times_mean": 1612527.9,
+    "pairs_swapped_2plus_mean": 46429.15,
+    "share_of_ever_swapped_pct": {
+     "1": 97.16389077572641,
+     "2": 1.276852820156963,
+     "3": 1.2389131327149938,
+     "4": 0.2050978820723829,
+     "5": 0.0939421112816052,
+     "6": 0.01695099543575359,
+     "7": 0.003961340735166199,
+     "8": 0.00036650800942169924,
+     "9": 2.4433867294779947e-05,
+     "10": 0.0
+    },
+    "check_sum_swaps_minus_total": 0,
+    "check_odd_minus_net": 0
+   },
+   "events": 20
+  }
+ },
+ "robust": [
+  {
+   "variant": "基本（主な比べ、振れ0.05）",
+   "total": 839605.315,
+   "net": 676102.035,
+   "missed": 163503.2799999999,
+   "missed_share_mean_of_event": 0.19475455517788873,
+   "missed_share_of_means": 0.1947382622274133
+  },
+  {
+   "variant": "一斉（主な比べ、振れ0.05）",
+   "total": 1722339.295,
+   "net": 1618655.005,
+   "missed": 103684.29000000004,
+   "missed_share_mean_of_event": 0.06021220624977497,
+   "missed_share_of_means": 0.06019968905139572
+  },
+  {
+   "variant": "基本・1kmごとの振れ0",
+   "total": 670829.925,
+   "net": 670829.925,
+   "missed": 0.0,
+   "missed_share_mean_of_event": 0.0,
+   "missed_share_of_means": 0.0,
+   "km_lsd": 0.0
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0",
+   "total": 1616204.87,
+   "net": 1616204.87,
+   "missed": 0.0,
+   "missed_share_mean_of_event": 0.0,
+   "missed_share_of_means": 0.0,
+   "km_lsd": 0.0
+  },
+  {
+   "variant": "基本・1kmごとの振れ0.025",
+   "total": 720537.995,
+   "net": 672141.805,
+   "missed": 48396.189999999944,
+   "missed_share_mean_of_event": 0.06717839059973742,
+   "missed_share_of_means": 0.0671667425393715,
+   "km_lsd": 0.025
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0.025",
+   "total": 1644115.385,
+   "net": 1616518.725,
+   "missed": 27596.659999999916,
+   "missed_share_mean_of_event": 0.0167895177336226,
+   "missed_share_of_means": 0.01678511146588413,
+   "km_lsd": 0.025
+  },
+  {
+   "variant": "基本・1kmごとの振れ0.1",
+   "total": 1161283.03,
+   "net": 691744.22,
+   "missed": 469538.81000000006,
+   "missed_share_mean_of_event": 0.40433082002362675,
+   "missed_share_of_means": 0.40432762545406353,
+   "km_lsd": 0.1
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0.1",
+   "total": 1988144.15,
+   "net": 1628531.34,
+   "missed": 359612.8099999998,
+   "missed_share_mean_of_event": 0.1808982169645878,
+   "missed_share_of_means": 0.18087864001209364,
+   "km_lsd": 0.1
+  },
+  {
+   "variant": "6組・5分おき",
+   "total": 556762.825,
+   "net": 404924.035,
+   "missed": 151838.78999999998,
+   "missed_share_mean_of_event": 0.27272794288602564,
+   "missed_share_of_means": 0.27271718437738723
+  },
+  {
+   "variant": "場の種235901（基本）",
+   "total": 841533.4,
+   "net": 678099.23,
+   "missed": 163434.17000000004,
+   "missed_share_mean_of_event": 0.19422660478106069,
+   "missed_share_of_means": 0.1942099624328637
+  },
+  {
+   "variant": "場の種235902（基本）",
+   "total": 841382.36,
+   "net": 677805.17,
+   "missed": 163577.18999999994,
+   "missed_share_mean_of_event": 0.1944318923938603,
+   "missed_share_of_means": 0.19441480803091704
+  },
+  {
+   "variant": "場の種235903（基本）",
+   "total": 840616.265,
+   "net": 677162.785,
+   "missed": 163453.47999999998,
+   "missed_share_mean_of_event": 0.19446654787801357,
+   "missed_share_of_means": 0.1944448219783137
+  },
+  {
+   "variant": "場の種235904（基本）",
+   "total": 841904.2,
+   "net": 678300.88,
+   "missed": 163603.31999999995,
+   "missed_share_mean_of_event": 0.19434871357893502,
+   "missed_share_of_means": 0.1943253401040166
+  },
+  {
+   "variant": "場の種235905（基本）",
+   "total": 840015.205,
+   "net": 676603.985,
+   "missed": 163411.21999999997,
+   "missed_share_mean_of_event": 0.19455651151652448,
+   "missed_share_of_means": 0.19453364537609763
+  }
+ ],
+ "by_km_lsd": [
+  {
+   "variant": "基本・1kmごとの振れ0",
+   "total": 670829.925,
+   "net": 670829.925,
+   "missed": 0.0,
+   "missed_share_mean_of_event": 0.0,
+   "missed_share_of_means": 0.0,
+   "km_lsd": 0.0
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0",
+   "total": 1616204.87,
+   "net": 1616204.87,
+   "missed": 0.0,
+   "missed_share_mean_of_event": 0.0,
+   "missed_share_of_means": 0.0,
+   "km_lsd": 0.0
+  },
+  {
+   "variant": "基本・1kmごとの振れ0.025",
+   "total": 720537.995,
+   "net": 672141.805,
+   "missed": 48396.189999999944,
+   "missed_share_mean_of_event": 0.06717839059973742,
+   "missed_share_of_means": 0.0671667425393715,
+   "km_lsd": 0.025
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0.025",
+   "total": 1644115.385,
+   "net": 1616518.725,
+   "missed": 27596.659999999916,
+   "missed_share_mean_of_event": 0.0167895177336226,
+   "missed_share_of_means": 0.01678511146588413,
+   "km_lsd": 0.025
+  },
+  {
+   "variant": "基本・1kmごとの振れ0.05",
+   "total": 839605.315,
+   "net": 676102.035,
+   "missed": 163503.2799999999,
+   "missed_share_mean_of_event": 0.19475455517788873,
+   "missed_share_of_means": 0.1947382622274133,
+   "km_lsd": 0.05
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0.05",
+   "total": 1722339.295,
+   "net": 1618655.005,
+   "missed": 103684.29000000004,
+   "missed_share_mean_of_event": 0.06021220624977497,
+   "missed_share_of_means": 0.06019968905139572,
+   "km_lsd": 0.05
+  },
+  {
+   "variant": "基本・1kmごとの振れ0.1",
+   "total": 1161283.03,
+   "net": 691744.22,
+   "missed": 469538.81000000006,
+   "missed_share_mean_of_event": 0.40433082002362675,
+   "missed_share_of_means": 0.40432762545406353,
+   "km_lsd": 0.1
+  },
+  {
+   "variant": "一斉・1kmごとの振れ0.1",
+   "total": 1988144.15,
+   "net": 1628531.34,
+   "missed": 359612.8099999998,
+   "missed_share_mean_of_event": 0.1808982169645878,
+   "missed_share_of_means": 0.18087864001209364,
+   "km_lsd": 0.1
+  }
+ ]
+}

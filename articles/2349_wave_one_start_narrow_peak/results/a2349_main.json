@@ -1,0 +1,300 @@
+{
+ "field_check": {
+  "expected": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "got": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "all_equal": true
+ },
+ "main": {
+  "light_equals_simulate_ev1_3": [
+   true,
+   true,
+   true
+  ],
+  "one_peak": {
+   "mean": 1493.105,
+   "q10": 1456.0,
+   "q50": 1493.0,
+   "q90": 1529.0,
+   "min": 1433.0,
+   "max": 1561.0
+  },
+  "one_peak_t_min": {
+   "mean": 36.06583333333333,
+   "q10": 35.333333333333336,
+   "q50": 36.0,
+   "q90": 36.666666666666664,
+   "min": 34.666666666666664,
+   "max": 37.666666666666664
+  },
+  "passable_peak": {
+   "mean": 1115.71,
+   "q10": 1081.0,
+   "q50": 1114.0,
+   "q90": 1152.0,
+   "min": 1051.0,
+   "max": 1180.0
+  },
+  "passable_peak_t_min": {
+   "mean": 33.43333333333334,
+   "q10": 32.666666666666664,
+   "q50": 33.5,
+   "q90": 34.166666666666664,
+   "min": 31.333333333333332,
+   "max": 35.0
+  },
+  "gap0_peak": {
+   "mean": 1415.575,
+   "q10": 1366.0,
+   "q50": 1418.0,
+   "q90": 1455.0,
+   "min": 1336.0,
+   "max": 1511.0
+  },
+  "gap0_peak_t_min": {
+   "mean": 34.619166666666665,
+   "q10": 33.5,
+   "q50": 34.5,
+   "q90": 35.833333333333336,
+   "min": 32.166666666666664,
+   "max": 37.666666666666664
+  },
+  "one_minus_passable": {
+   "mean": 377.395,
+   "q10": 342.0,
+   "q50": 373.0,
+   "q90": 415.0,
+   "min": 307.0,
+   "max": 458.0
+  },
+  "part_no_pass": 299.865,
+  "part_exit_cap": 77.52999999999997,
+  "share_part_no_pass": 0.7945653757998914,
+  "events_one_gt_passable": 200,
+  "one_over_passable_ratio_of_means": 1.3382554606483763,
+  "one_peak_share_of_3000": 0.49770166666666665,
+  "line_last_cross_min_mean": 12.495833333333335,
+  "ev1": {
+   "one_peak": 1512,
+   "one_peak_t_min": 35.5,
+   "passable_peak": 1152,
+   "passable_peak_t_min": 33.333333333333336,
+   "gap0_peak": 1438,
+   "gap0_peak_t_min": 35.166666666666664
+  }
+ },
+ "robust": [
+  {
+   "variant": "共通の場（出口の間0.5秒・線1秒に4人）",
+   "peak_mean": 1493.105,
+   "q10": 1456.0,
+   "q90": 1529.0,
+   "peak_t_min_mean": 36.06583333333333,
+   "diff_vs_base": 0.0
+  },
+  {
+   "variant": "出口の間0秒（追い越せないだけ）",
+   "peak_mean": 1415.575,
+   "q10": 1366.0,
+   "q90": 1455.0,
+   "peak_t_min_mean": 34.619166666666665,
+   "diff_vs_base": -77.52999999999997
+  },
+  {
+   "variant": "出口の間0.25秒",
+   "peak_mean": 1422.175,
+   "q10": 1378.0,
+   "q90": 1467.0,
+   "peak_t_min_mean": 34.66583333333333,
+   "diff_vs_base": -70.93000000000006
+  },
+  {
+   "variant": "出口の間1.0秒",
+   "peak_mean": 1943.93,
+   "q10": 1921.0,
+   "q90": 1968.0,
+   "peak_t_min_mean": 39.1,
+   "diff_vs_base": 450.82500000000005
+  },
+  {
+   "variant": "線1秒に2人",
+   "peak_mean": 1075.725,
+   "q10": 1032.0,
+   "q90": 1127.0,
+   "peak_t_min_mean": 44.50916666666666,
+   "diff_vs_base": -417.3800000000001
+  },
+  {
+   "variant": "線1秒に8人",
+   "peak_mean": 1694.12,
+   "q10": 1656.0,
+   "q90": 1729.0,
+   "peak_t_min_mean": 32.31166666666667,
+   "diff_vs_base": 201.01499999999987
+  },
+  {
+   "variant": "狭い区間でも追い越せる",
+   "peak_mean": 1115.71,
+   "q10": 1081.0,
+   "q90": 1152.0,
+   "peak_t_min_mean": 33.43333333333334,
+   "diff_vs_base": -377.395
+  },
+  {
+   "variant": "場を作り直す（seed 234901）",
+   "peak_mean": 1499.48,
+   "q10": 1461.0,
+   "q90": 1537.0,
+   "peak_t_min_mean": 35.899166666666666,
+   "diff_vs_base": 6.375
+  },
+  {
+   "variant": "場を作り直す（seed 234902）",
+   "peak_mean": 1500.59,
+   "q10": 1461.0,
+   "q90": 1540.0,
+   "peak_t_min_mean": 35.935,
+   "diff_vs_base": 7.4849999999999
+  },
+  {
+   "variant": "場を作り直す（seed 234903）",
+   "peak_mean": 1495.385,
+   "q10": 1456.0,
+   "q90": 1544.0,
+   "peak_t_min_mean": 36.0,
+   "diff_vs_base": 2.2799999999999727
+  },
+  {
+   "variant": "場を作り直す（seed 234904）",
+   "peak_mean": 1498.5,
+   "q10": 1455.0,
+   "q90": 1544.0,
+   "peak_t_min_mean": 35.9475,
+   "diff_vs_base": 5.394999999999982
+  },
+  {
+   "variant": "場を作り直す（seed 234905）",
+   "peak_mean": 1498.87,
+   "q10": 1458.0,
+   "q90": 1532.0,
+   "peak_t_min_mean": 35.91666666666667,
+   "diff_vs_base": 5.764999999999873
+  }
+ ],
+ "by_seed": [
+  {
+   "seed": 234901,
+   "peak_mean": 1499.48,
+   "q10": 1461.0,
+   "q90": 1537.0,
+   "peak_t_min_mean": 35.899166666666666,
+   "passable_peak_mean": 1120.27,
+   "one_minus_passable": 379.21000000000004
+  },
+  {
+   "seed": 234902,
+   "peak_mean": 1500.59,
+   "q10": 1461.0,
+   "q90": 1540.0,
+   "peak_t_min_mean": 35.935,
+   "passable_peak_mean": 1122.33,
+   "one_minus_passable": 378.26
+  },
+  {
+   "seed": 234903,
+   "peak_mean": 1495.385,
+   "q10": 1456.0,
+   "q90": 1544.0,
+   "peak_t_min_mean": 36.0,
+   "passable_peak_mean": 1117.475,
+   "one_minus_passable": 377.9100000000001
+  },
+  {
+   "seed": 234904,
+   "peak_mean": 1498.5,
+   "q10": 1455.0,
+   "q90": 1544.0,
+   "peak_t_min_mean": 35.9475,
+   "passable_peak_mean": 1119.265,
+   "one_minus_passable": 379.2349999999999
+  },
+  {
+   "seed": 234905,
+   "peak_mean": 1498.87,
+   "q10": 1458.0,
+   "q90": 1532.0,
+   "peak_t_min_mean": 35.91666666666667,
+   "passable_peak_mean": 1119.215,
+   "one_minus_passable": 379.655
+  }
+ ]
+}

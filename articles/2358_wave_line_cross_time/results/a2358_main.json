@@ -1,0 +1,1139 @@
+{
+ "field_check": {
+  "expected": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "got": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "groups": 1,
+   "interval_min": 0.0,
+   "line_rate": 4.0,
+   "last_cross_s": {
+    "mean": 749.75,
+    "q10": 749.75,
+    "q50": 749.75,
+    "q90": 749.75
+   },
+   "wait_mean_s": {
+    "mean": 374.875,
+    "q10": 374.875,
+    "q50": 374.875,
+    "q90": 374.875
+   },
+   "wait_max_s": {
+    "mean": 749.75,
+    "q10": 749.75,
+    "q50": 749.75,
+    "q90": 749.75
+   },
+   "group_done_from_own_signal_s_mean": [
+    749.75
+   ],
+   "name": "一斉",
+   "formula": {
+    "last_cross_s": 749.75,
+    "wait_mean_s": 374.875,
+    "group_cross_s": 749.75
+   },
+   "sim_minus_formula_last_s": 0.0,
+   "sim_minus_formula_wait_s": 0.0
+  },
+  {
+   "groups": 3,
+   "interval_min": 5.0,
+   "line_rate": 4.0,
+   "last_cross_s": {
+    "mean": 849.75,
+    "q10": 849.75,
+    "q50": 849.75,
+    "q90": 849.75
+   },
+   "wait_mean_s": {
+    "mean": 124.875,
+    "q10": 124.875,
+    "q50": 124.875,
+    "q90": 124.875
+   },
+   "wait_max_s": {
+    "mean": 249.75,
+    "q10": 249.75,
+    "q50": 249.75,
+    "q90": 249.75
+   },
+   "group_done_from_own_signal_s_mean": [
+    249.75,
+    249.75,
+    249.75
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 50.25,
+      "q10": 50.25,
+      "q50": 50.25,
+      "q90": 50.25
+     },
+     "km1_gap_s": {
+      "mean": -45.084969969337955,
+      "q10": -68.87710373531615,
+      "q50": -44.70422577343413,
+      "q90": -17.67134132212152
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 11.79,
+      "q10": 3.0,
+      "q50": 9.0,
+      "q90": 24.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 50.25,
+      "q10": 50.25,
+      "q50": 50.25,
+      "q90": 50.25
+     },
+     "km1_gap_s": {
+      "mean": -64.79613969805276,
+      "q10": -90.18810434228374,
+      "q50": -64.25921918010965,
+      "q90": -37.055300458217516
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 23.35,
+      "q10": 8.0,
+      "q50": 20.0,
+      "q90": 43.0
+     }
+    }
+   ],
+   "name": "3組・5分おき",
+   "formula": {
+    "last_cross_s": 849.75,
+    "wait_mean_s": 124.875,
+    "group_cross_s": 249.75
+   },
+   "sim_minus_formula_last_s": 0.0,
+   "sim_minus_formula_wait_s": 0.0
+  },
+  {
+   "groups": 3,
+   "interval_min": 10.0,
+   "line_rate": 4.0,
+   "last_cross_s": {
+    "mean": 1449.75,
+    "q10": 1449.75,
+    "q50": 1449.75,
+    "q90": 1449.75
+   },
+   "wait_mean_s": {
+    "mean": 124.875,
+    "q10": 124.875,
+    "q50": 124.875,
+    "q90": 124.875
+   },
+   "wait_max_s": {
+    "mean": 249.75,
+    "q10": 249.75,
+    "q50": 249.75,
+    "q90": 249.75
+   },
+   "group_done_from_own_signal_s_mean": [
+    249.75,
+    249.75,
+    249.75
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 350.25,
+      "q10": 350.25,
+      "q50": 350.25,
+      "q90": 350.25
+     },
+     "km1_gap_s": {
+      "mean": 254.91503003066202,
+      "q10": 231.12289626468385,
+      "q50": 255.29577422656587,
+      "q90": 282.3286586778785
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 350.25,
+      "q10": 350.25,
+      "q50": 350.25,
+      "q90": 350.25
+     },
+     "km1_gap_s": {
+      "mean": 235.20386030194723,
+      "q10": 209.81189565771638,
+      "q50": 235.74078081989046,
+      "q90": 262.9446995417825
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    }
+   ],
+   "name": "3組・10分おき",
+   "formula": {
+    "last_cross_s": 1449.75,
+    "wait_mean_s": 124.875,
+    "group_cross_s": 249.75
+   },
+   "sim_minus_formula_last_s": 0.0,
+   "sim_minus_formula_wait_s": 0.0
+  },
+  {
+   "groups": 6,
+   "interval_min": 5.0,
+   "line_rate": 4.0,
+   "last_cross_s": {
+    "mean": 1624.75,
+    "q10": 1624.75,
+    "q50": 1624.75,
+    "q90": 1624.75
+   },
+   "wait_mean_s": {
+    "mean": 62.375,
+    "q10": 62.375,
+    "q50": 62.375,
+    "q90": 62.375
+   },
+   "wait_max_s": {
+    "mean": 124.75,
+    "q10": 124.75,
+    "q50": 124.75,
+    "q90": 124.75
+   },
+   "group_done_from_own_signal_s_mean": [
+    124.75,
+    124.75,
+    124.75,
+    124.75,
+    124.75,
+    124.75
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 175.25,
+      "q10": 175.25,
+      "q50": 175.25,
+      "q90": 175.25
+     },
+     "km1_gap_s": {
+      "mean": 86.98947558069759,
+      "q10": 61.0873775937676,
+      "q50": 89.6708269414869,
+      "q90": 109.44962305152592
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 175.25,
+      "q10": 175.25,
+      "q50": 175.25,
+      "q90": 175.25
+     },
+     "km1_gap_s": {
+      "mean": 66.66101501206154,
+      "q10": 41.67060280930059,
+      "q50": 67.53012825412065,
+      "q90": 92.26771942910705
+     },
+     "km1_overlap_runs_pct": 0.5,
+     "km1_earlier_still_behind": {
+      "mean": 0.005,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 2,
+     "later_group": 3,
+     "line_gap_s": {
+      "mean": 175.25,
+      "q10": 175.25,
+      "q50": 175.25,
+      "q90": 175.25
+     },
+     "km1_gap_s": {
+      "mean": 55.39487719676253,
+      "q10": 30.407495776129963,
+      "q50": 58.29575741044778,
+      "q90": 79.52566273635307
+     },
+     "km1_overlap_runs_pct": 1.5,
+     "km1_earlier_still_behind": {
+      "mean": 0.015,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 3,
+     "later_group": 4,
+     "line_gap_s": {
+      "mean": 175.25,
+      "q10": 175.25,
+      "q50": 175.25,
+      "q90": 175.25
+     },
+     "km1_gap_s": {
+      "mean": 44.552021741343964,
+      "q10": 17.28208882031163,
+      "q50": 45.33124581388415,
+      "q90": 70.30495573599046
+     },
+     "km1_overlap_runs_pct": 3.5000000000000004,
+     "km1_earlier_still_behind": {
+      "mean": 0.035,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 4,
+     "later_group": 5,
+     "line_gap_s": {
+      "mean": 175.25,
+      "q10": 175.25,
+      "q50": 175.25,
+      "q90": 175.25
+     },
+     "km1_gap_s": {
+      "mean": 40.93107992424264,
+      "q10": 7.465572156806957,
+      "q50": 43.20080607857608,
+      "q90": 72.25506072093526
+     },
+     "km1_overlap_runs_pct": 7.000000000000001,
+     "km1_earlier_still_behind": {
+      "mean": 0.08,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    }
+   ],
+   "name": "6組・5分おき",
+   "formula": {
+    "last_cross_s": 1624.75,
+    "wait_mean_s": 62.375,
+    "group_cross_s": 124.75
+   },
+   "sim_minus_formula_last_s": 0.0,
+   "sim_minus_formula_wait_s": 0.0
+  }
+ ],
+ "robust_line_rate": [
+  {
+   "groups": 1,
+   "interval_min": 0.0,
+   "line_rate": 2.0,
+   "last_cross_s": {
+    "mean": 1499.5,
+    "q10": 1499.5,
+    "q50": 1499.5,
+    "q90": 1499.5
+   },
+   "wait_mean_s": {
+    "mean": 749.75,
+    "q10": 749.75,
+    "q50": 749.75,
+    "q90": 749.75
+   },
+   "wait_max_s": {
+    "mean": 1499.5,
+    "q10": 1499.5,
+    "q50": 1499.5,
+    "q90": 1499.5
+   },
+   "group_done_from_own_signal_s_mean": [
+    1499.5
+   ],
+   "name": "一斉・線1秒に2人",
+   "formula": {
+    "last_cross_s": 1499.5,
+    "wait_mean_s": 749.75,
+    "group_cross_s": 1499.5
+   }
+  },
+  {
+   "groups": 3,
+   "interval_min": 5.0,
+   "line_rate": 2.0,
+   "last_cross_s": {
+    "mean": 1499.5,
+    "q10": 1499.5,
+    "q50": 1499.5,
+    "q90": 1499.5
+   },
+   "wait_mean_s": {
+    "mean": 449.75,
+    "q10": 449.75,
+    "q50": 449.75,
+    "q90": 449.75
+   },
+   "wait_max_s": {
+    "mean": 899.5,
+    "q10": 899.5,
+    "q50": 899.5,
+    "q90": 899.5
+   },
+   "group_done_from_own_signal_s_mean": [
+    499.5,
+    699.5,
+    899.5
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 0.5,
+      "q10": 0.5,
+      "q50": 0.5,
+      "q90": 0.5
+     },
+     "km1_gap_s": {
+      "mean": -79.15575247704135,
+      "q10": -108.37139426660553,
+      "q50": -77.4962184155878,
+      "q90": -51.06130397101492
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 34.795,
+      "q10": 18.0,
+      "q50": 32.0,
+      "q90": 53.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 0.5,
+      "q10": 0.5,
+      "q50": 0.5,
+      "q90": 0.5
+     },
+     "km1_gap_s": {
+      "mean": -96.14475427817972,
+      "q10": -124.41738345289718,
+      "q50": -93.78292918960119,
+      "q90": -67.48160850938052
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 48.95,
+      "q10": 26.0,
+      "q50": 46.0,
+      "q90": 78.0
+     }
+    }
+   ],
+   "name": "3組・5分おき・線1秒に2人",
+   "formula": {
+    "last_cross_s": null,
+    "wait_mean_s": 249.75,
+    "group_cross_s": 499.5
+   }
+  },
+  {
+   "groups": 3,
+   "interval_min": 10.0,
+   "line_rate": 2.0,
+   "last_cross_s": {
+    "mean": 1699.5,
+    "q10": 1699.5,
+    "q50": 1699.5,
+    "q90": 1699.5
+   },
+   "wait_mean_s": {
+    "mean": 249.75,
+    "q10": 249.75,
+    "q50": 249.75,
+    "q90": 249.75
+   },
+   "wait_max_s": {
+    "mean": 499.5,
+    "q10": 499.5,
+    "q50": 499.5,
+    "q90": 499.5
+   },
+   "group_done_from_own_signal_s_mean": [
+    499.5,
+    499.5,
+    499.5
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 100.5,
+      "q10": 100.5,
+      "q50": 100.5,
+      "q90": 100.5
+     },
+     "km1_gap_s": {
+      "mean": 20.844247522958657,
+      "q10": -8.371394266605535,
+      "q50": 22.503781584412195,
+      "q90": 48.93869602898508
+     },
+     "km1_overlap_runs_pct": 15.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.17,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 1.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 100.5,
+      "q10": 100.5,
+      "q50": 100.5,
+      "q90": 100.5
+     },
+     "km1_gap_s": {
+      "mean": 3.8552457218202814,
+      "q10": -24.417383452897184,
+      "q50": 6.217070810398809,
+      "q90": 32.51839149061948
+     },
+     "km1_overlap_runs_pct": 40.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.7,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 2.0
+     }
+    }
+   ],
+   "name": "3組・10分おき・線1秒に2人",
+   "formula": {
+    "last_cross_s": 1699.5,
+    "wait_mean_s": 249.75,
+    "group_cross_s": 499.5
+   }
+  },
+  {
+   "groups": 6,
+   "interval_min": 5.0,
+   "line_rate": 2.0,
+   "last_cross_s": {
+    "mean": 1749.5,
+    "q10": 1749.5,
+    "q50": 1749.5,
+    "q90": 1749.5
+   },
+   "wait_mean_s": {
+    "mean": 124.75,
+    "q10": 124.75,
+    "q50": 124.75,
+    "q90": 124.75
+   },
+   "wait_max_s": {
+    "mean": 249.5,
+    "q10": 249.5,
+    "q50": 249.5,
+    "q90": 249.5
+   },
+   "group_done_from_own_signal_s_mean": [
+    249.5,
+    249.5,
+    249.5,
+    249.5,
+    249.5,
+    249.5
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 50.5,
+      "q10": 50.5,
+      "q50": 50.5,
+      "q90": 50.5
+     },
+     "km1_gap_s": {
+      "mean": -23.607498731633378,
+      "q10": -50.22741135721253,
+      "q50": -22.91504877164698,
+      "q90": -0.2869267693705524
+     },
+     "km1_overlap_runs_pct": 90.5,
+     "km1_earlier_still_behind": {
+      "mean": 3.915,
+      "q10": 1.0,
+      "q50": 3.0,
+      "q90": 9.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 50.5,
+      "q10": 50.5,
+      "q50": 50.5,
+      "q90": 50.5
+     },
+     "km1_gap_s": {
+      "mean": -43.1858594088865,
+      "q10": -70.35461004909007,
+      "q50": -42.20422577343413,
+      "q90": -17.17271737160786
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 10.205,
+      "q10": 3.0,
+      "q50": 8.0,
+      "q90": 20.0
+     }
+    },
+    {
+     "earlier_group": 2,
+     "later_group": 3,
+     "line_gap_s": {
+      "mean": 50.5,
+      "q10": 50.5,
+      "q50": 50.5,
+      "q90": 50.5
+     },
+     "km1_gap_s": {
+      "mean": -53.89230643311732,
+      "q10": -80.75958992346568,
+      "q50": -50.32834446660672,
+      "q90": -28.146740673372733
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 15.425,
+      "q10": 6.0,
+      "q50": 13.0,
+      "q90": 28.0
+     }
+    },
+    {
+     "earlier_group": 3,
+     "later_group": 4,
+     "line_gap_s": {
+      "mean": 50.5,
+      "q10": 50.5,
+      "q50": 50.5,
+      "q90": 50.5
+     },
+     "km1_gap_s": {
+      "mean": -62.978158666050255,
+      "q10": -87.6937087145302,
+      "q50": -61.22565752998025,
+      "q90": -36.40386629194359
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 17.64,
+      "q10": 6.0,
+      "q50": 15.0,
+      "q90": 31.0
+     }
+    },
+    {
+     "earlier_group": 4,
+     "later_group": 5,
+     "line_gap_s": {
+      "mean": 50.5,
+      "q10": 50.5,
+      "q50": 50.5,
+      "q90": 50.5
+     },
+     "km1_gap_s": {
+      "mean": -64.00625000869866,
+      "q10": -97.4572830716038,
+      "q50": -60.872653988809134,
+      "q90": -32.245879716838544
+     },
+     "km1_overlap_runs_pct": 100.0,
+     "km1_earlier_still_behind": {
+      "mean": 16.845,
+      "q10": 6.0,
+      "q50": 13.0,
+      "q90": 33.0
+     }
+    }
+   ],
+   "name": "6組・5分おき・線1秒に2人",
+   "formula": {
+    "last_cross_s": 1749.5,
+    "wait_mean_s": 124.75,
+    "group_cross_s": 249.5
+   }
+  },
+  {
+   "groups": 1,
+   "interval_min": 0.0,
+   "line_rate": 8.0,
+   "last_cross_s": {
+    "mean": 374.875,
+    "q10": 374.875,
+    "q50": 374.875,
+    "q90": 374.875
+   },
+   "wait_mean_s": {
+    "mean": 187.4375,
+    "q10": 187.4375,
+    "q50": 187.4375,
+    "q90": 187.4375
+   },
+   "wait_max_s": {
+    "mean": 374.875,
+    "q10": 374.875,
+    "q50": 374.875,
+    "q90": 374.875
+   },
+   "group_done_from_own_signal_s_mean": [
+    374.875
+   ],
+   "name": "一斉・線1秒に8人",
+   "formula": {
+    "last_cross_s": 374.875,
+    "wait_mean_s": 187.4375,
+    "group_cross_s": 374.875
+   }
+  },
+  {
+   "groups": 3,
+   "interval_min": 5.0,
+   "line_rate": 8.0,
+   "last_cross_s": {
+    "mean": 724.875,
+    "q10": 724.875,
+    "q50": 724.875,
+    "q90": 724.875
+   },
+   "wait_mean_s": {
+    "mean": 62.4375,
+    "q10": 62.4375,
+    "q50": 62.4375,
+    "q90": 62.4375
+   },
+   "wait_max_s": {
+    "mean": 124.875,
+    "q10": 124.875,
+    "q50": 124.875,
+    "q90": 124.875
+   },
+   "group_done_from_own_signal_s_mean": [
+    124.875,
+    124.875,
+    124.875
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 175.125,
+      "q10": 175.125,
+      "q50": 175.125,
+      "q90": 175.125
+     },
+     "km1_gap_s": {
+      "mean": 64.92792320768888,
+      "q10": 40.193028976964,
+      "q50": 65.16115878463097,
+      "q90": 91.28351861344186
+     },
+     "km1_overlap_runs_pct": 0.5,
+     "km1_earlier_still_behind": {
+      "mean": 0.005,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 175.125,
+      "q10": 175.125,
+      "q50": 175.125,
+      "q90": 175.125
+     },
+     "km1_gap_s": {
+      "mean": 43.39989545257266,
+      "q10": 15.907088820311742,
+      "q50": 44.4284496534633,
+      "q90": 68.42222774182733
+     },
+     "km1_overlap_runs_pct": 4.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.04,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    }
+   ],
+   "name": "3組・5分おき・線1秒に8人",
+   "formula": {
+    "last_cross_s": 724.875,
+    "wait_mean_s": 62.4375,
+    "group_cross_s": 124.875
+   }
+  },
+  {
+   "groups": 3,
+   "interval_min": 10.0,
+   "line_rate": 8.0,
+   "last_cross_s": {
+    "mean": 1324.875,
+    "q10": 1324.875,
+    "q50": 1324.875,
+    "q90": 1324.875
+   },
+   "wait_mean_s": {
+    "mean": 62.4375,
+    "q10": 62.4375,
+    "q50": 62.4375,
+    "q90": 62.4375
+   },
+   "wait_max_s": {
+    "mean": 124.875,
+    "q10": 124.875,
+    "q50": 124.875,
+    "q90": 124.875
+   },
+   "group_done_from_own_signal_s_mean": [
+    124.875,
+    124.875,
+    124.875
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 475.125,
+      "q10": 475.125,
+      "q50": 475.125,
+      "q90": 475.125
+     },
+     "km1_gap_s": {
+      "mean": 364.9279232076889,
+      "q10": 340.193028976964,
+      "q50": 365.16115878463097,
+      "q90": 391.28351861344186
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 475.125,
+      "q10": 475.125,
+      "q50": 475.125,
+      "q90": 475.125
+     },
+     "km1_gap_s": {
+      "mean": 343.39989545257265,
+      "q10": 315.9070888203116,
+      "q50": 344.4284496534633,
+      "q90": 368.4222277418273
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    }
+   ],
+   "name": "3組・10分おき・線1秒に8人",
+   "formula": {
+    "last_cross_s": 1324.875,
+    "wait_mean_s": 62.4375,
+    "group_cross_s": 124.875
+   }
+  },
+  {
+   "groups": 6,
+   "interval_min": 5.0,
+   "line_rate": 8.0,
+   "last_cross_s": {
+    "mean": 1562.375,
+    "q10": 1562.375,
+    "q50": 1562.375,
+    "q90": 1562.375
+   },
+   "wait_mean_s": {
+    "mean": 31.1875,
+    "q10": 31.1875,
+    "q50": 31.1875,
+    "q90": 31.1875
+   },
+   "wait_max_s": {
+    "mean": 62.375,
+    "q10": 62.375,
+    "q50": 62.375,
+    "q90": 62.375
+   },
+   "group_done_from_own_signal_s_mean": [
+    62.375,
+    62.375,
+    62.375,
+    62.375,
+    62.375,
+    62.375
+   ],
+   "pairs": [
+    {
+     "earlier_group": 0,
+     "later_group": 1,
+     "line_gap_s": {
+      "mean": 237.625,
+      "q10": 237.625,
+      "q50": 237.625,
+      "q90": 237.625
+     },
+     "km1_gap_s": {
+      "mean": 135.10140124885731,
+      "q10": 112.10634632105945,
+      "q50": 137.5570697246344,
+      "q90": 156.01398974554849
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 1,
+     "later_group": 2,
+     "line_gap_s": {
+      "mean": 237.625,
+      "q10": 237.625,
+      "q50": 237.625,
+      "q90": 237.625
+     },
+     "km1_gap_s": {
+      "mean": 114.18101506696141,
+      "q10": 88.28546179987848,
+      "q50": 117.25606390903431,
+      "q90": 134.60030260490612
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 2,
+     "later_group": 3,
+     "line_gap_s": {
+      "mean": 237.625,
+      "q10": 237.625,
+      "q50": 237.625,
+      "q90": 237.625
+     },
+     "km1_gap_s": {
+      "mean": 102.76535928968991,
+      "q10": 77.19305824755133,
+      "q50": 104.81754242529155,
+      "q90": 124.99860588128627
+     },
+     "km1_overlap_runs_pct": 0.5,
+     "km1_earlier_still_behind": {
+      "mean": 0.005,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 3,
+     "later_group": 4,
+     "line_gap_s": {
+      "mean": 237.625,
+      "q10": 237.625,
+      "q50": 237.625,
+      "q90": 237.625
+     },
+     "km1_gap_s": {
+      "mean": 91.32147196683974,
+      "q10": 63.71659650916172,
+      "q50": 92.62591056735778,
+      "q90": 115.65315714352118
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    },
+    {
+     "earlier_group": 4,
+     "later_group": 5,
+     "line_gap_s": {
+      "mean": 237.625,
+      "q10": 237.625,
+      "q50": 237.625,
+      "q90": 237.625
+     },
+     "km1_gap_s": {
+      "mean": 84.59916224038352,
+      "q10": 53.15044881733593,
+      "q50": 85.38105514899166,
+      "q90": 114.17250999606472
+     },
+     "km1_overlap_runs_pct": 0.0,
+     "km1_earlier_still_behind": {
+      "mean": 0.0,
+      "q10": 0.0,
+      "q50": 0.0,
+      "q90": 0.0
+     }
+    }
+   ],
+   "name": "6組・5分おき・線1秒に8人",
+   "formula": {
+    "last_cross_s": 1562.375,
+    "wait_mean_s": 31.1875,
+    "group_cross_s": 62.375
+   }
+  }
+ ]
+}

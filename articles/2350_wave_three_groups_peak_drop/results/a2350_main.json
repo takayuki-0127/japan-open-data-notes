@@ -1,0 +1,256 @@
+{
+ "field_check": {
+  "expected": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "got": {
+   "ev1_pace_first3": [
+    4.732386,
+    6.082127,
+    5.962143
+   ],
+   "ev1_decl_first3": [
+    4.646705,
+    5.899781,
+    5.870846
+   ],
+   "ev1_u_first3": [
+    0.785045,
+    0.725284,
+    0.451884
+   ],
+   "ev1_pace_mean": 6.006,
+   "ev1_one_overtakes": 1737833,
+   "ev1_one_peak": 1512,
+   "ev1_one_delay_min": 10210.018,
+   "ev1_one_last_finish_min": 107.858,
+   "ev1_base_overtakes": 831593,
+   "ev1_base_peak": 919,
+   "ev1_base_delay_min": 3916.546,
+   "ev1_base_last_finish_min": 111.095,
+   "mean_one_ot": 1722339.295,
+   "mean_one_peak": 1493.105,
+   "mean_one_delay": 10099.872,
+   "mean_one_last": 119.474,
+   "mean_one_line": 12.496,
+   "mean_base_ot": 839605.315,
+   "mean_base_peak": 869.015,
+   "mean_base_delay": 3497.601,
+   "mean_base_last": 124.345,
+   "mean_base_line": 14.162
+  },
+  "all_equal": true
+ },
+ "main": {
+  "light_equals_simulate_ev1_3": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "one_peak": {
+   "mean": 1493.105,
+   "q10": 1456.0,
+   "q50": 1493.0,
+   "q90": 1529.0,
+   "min": 1433.0,
+   "max": 1561.0
+  },
+  "base_peak": {
+   "mean": 869.015,
+   "q10": 842.0,
+   "q50": 867.0,
+   "q90": 897.0,
+   "min": 807.0,
+   "max": 942.0
+  },
+  "one_peak_t_min": {
+   "mean": 36.06583333333333,
+   "q10": 35.333333333333336,
+   "q50": 36.0,
+   "q90": 36.666666666666664,
+   "min": 34.666666666666664,
+   "max": 37.666666666666664
+  },
+  "base_peak_t_min": {
+   "mean": 34.34833333333333,
+   "q10": 33.5,
+   "q50": 34.166666666666664,
+   "q90": 35.166666666666664,
+   "min": 32.666666666666664,
+   "max": 43.666666666666664
+  },
+  "drop_ratio_of_means": 0.417981320804632,
+  "drop_mean_of_event": {
+   "mean": 0.4177798657241037,
+   "q10": 0.3921957671957672,
+   "q50": 0.4190981432360743,
+   "q90": 0.4412928759894459,
+   "min": 0.3685655456417296,
+   "max": 0.463984425697599
+  },
+  "drop_people_mean": 624.09,
+  "events_base_lower": 200,
+  "base_peak_group_count_mean": [
+   16.91,
+   821.36,
+   30.745
+  ],
+  "base_peak_group_share_mean": [
+   0.01944134653855638,
+   0.9449857185159086,
+   0.03557293494553498
+  ],
+  "events_peak_two_or_more_groups": 200,
+  "ev1": {
+   "one_peak": 1512,
+   "base_peak": 919,
+   "one_peak_t_min": 35.5,
+   "base_peak_t_min": 34.0,
+   "drop": 0.3921957671957672,
+   "base_peak_group_count": [
+    33.0,
+    876.0,
+    10.0
+   ]
+  },
+  "main_measure": "drop_ratio_of_means（200回の平均どうしの比）"
+ },
+ "robust": [
+  {
+   "variant": "共通の場（出口の間0.5秒・中で追い越せない）",
+   "one_peak": 1493.105,
+   "base_peak": 869.015,
+   "drop_ratio_of_means": 0.417981320804632,
+   "drop_mean_of_event": 0.4177798657241037,
+   "drop_q10": 0.3921957671957672,
+   "drop_q90": 0.4412928759894459,
+   "base_peak_t_min": 34.34833333333333
+  },
+  {
+   "variant": "出口の間0秒",
+   "one_peak": 1415.575,
+   "base_peak": 864.45,
+   "drop_ratio_of_means": 0.38932942443883223,
+   "drop_mean_of_event": 0.38896775703708797,
+   "drop_q10": 0.3619322278298486,
+   "drop_q90": 0.4153420870767104,
+   "base_peak_t_min": 34.34583333333333
+  },
+  {
+   "variant": "出口の間0.25秒",
+   "one_peak": 1422.175,
+   "base_peak": 866.58,
+   "drop_ratio_of_means": 0.39066570569725945,
+   "drop_mean_of_event": 0.3903298654141601,
+   "drop_q10": 0.3630527817403709,
+   "drop_q90": 0.4160278745644599,
+   "base_peak_t_min": 34.35833333333333
+  },
+  {
+   "variant": "出口の間1.0秒",
+   "one_peak": 1943.93,
+   "base_peak": 1535.03,
+   "drop_ratio_of_means": 0.21034708039898564,
+   "drop_mean_of_event": 0.21032108409183764,
+   "drop_q10": 0.19897698209718673,
+   "drop_q90": 0.22050489438433796,
+   "base_peak_t_min": 43.6675
+  },
+  {
+   "variant": "狭い区間でも追い越せる",
+   "one_peak": 1115.71,
+   "base_peak": 764.72,
+   "drop_ratio_of_means": 0.3145889164747112,
+   "drop_mean_of_event": 0.3142881053959453,
+   "drop_q10": 0.29181818181818187,
+   "drop_q90": 0.3382352941176471,
+   "base_peak_t_min": 33.5725
+  },
+  {
+   "variant": "場を作り直す（seed 235001）",
+   "one_peak": 1498.115,
+   "base_peak": 870.135,
+   "drop_ratio_of_means": 0.4191801029960984,
+   "drop_mean_of_event": 0.4189971749145194,
+   "drop_q10": 0.39682539682539686,
+   "drop_q90": 0.43947368421052635,
+   "base_peak_t_min": 34.23
+  },
+  {
+   "variant": "場を作り直す（seed 235002）",
+   "one_peak": 1497.125,
+   "base_peak": 871.18,
+   "drop_ratio_of_means": 0.4180980212073141,
+   "drop_mean_of_event": 0.4178893289269213,
+   "drop_q10": 0.3921832884097035,
+   "drop_q90": 0.4407431133888533,
+   "base_peak_t_min": 34.23499999999999
+  },
+  {
+   "variant": "場を作り直す（seed 235003）",
+   "one_peak": 1502.2,
+   "base_peak": 868.965,
+   "drop_ratio_of_means": 0.42153841033151374,
+   "drop_mean_of_event": 0.42131898106496196,
+   "drop_q10": 0.3986440677966102,
+   "drop_q90": 0.4432717678100264,
+   "base_peak_t_min": 34.28666666666667
+  },
+  {
+   "variant": "場を作り直す（seed 235004）",
+   "one_peak": 1502.45,
+   "base_peak": 868.965,
+   "drop_ratio_of_means": 0.4216346633831408,
+   "drop_mean_of_event": 0.42136784764120017,
+   "drop_q10": 0.3993127147766323,
+   "drop_q90": 0.44583883751651254,
+   "base_peak_t_min": 34.29666666666667
+  },
+  {
+   "variant": "場を作り直す（seed 235005）",
+   "one_peak": 1502.265,
+   "base_peak": 871.39,
+   "drop_ratio_of_means": 0.4199492100261938,
+   "drop_mean_of_event": 0.4197552237435698,
+   "drop_q10": 0.39892904953145913,
+   "drop_q90": 0.4407806191117093,
+   "base_peak_t_min": 34.23916666666667
+  }
+ ]
+}
