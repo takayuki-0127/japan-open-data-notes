@@ -1,0 +1,403 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "got": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "heavy_days_index0": [
+   3,
+   5,
+   30,
+   32,
+   38,
+   39,
+   43,
+   44,
+   54,
+   59,
+   64,
+   65,
+   67,
+   73,
+   74,
+   85,
+   86,
+   88
+  ],
+  "heavy_days_1based": [
+   4,
+   6,
+   31,
+   33,
+   39,
+   40,
+   44,
+   45,
+   55,
+   60,
+   65,
+   66,
+   68,
+   74,
+   75,
+   86,
+   87,
+   89
+  ],
+  "heavy_weekday_counts": {
+   "月": 0,
+   "火": 3,
+   "水": 4,
+   "木": 4,
+   "金": 5,
+   "土": 2,
+   "日": 0
+  },
+  "n_next_days": 13,
+  "miss_pct": {
+   "base": {
+    "heavy": 6.521739130434778,
+    "other": 3.62599307394581,
+    "next": 0.0
+   },
+   "heavy_mixed": {
+    "heavy": 18.702105348068077,
+    "other": 5.197450746442389,
+    "next": 10.231794353565338
+   }
+  },
+  "miss_diff_pt": {
+   "heavy": 12.1803662176333,
+   "other": 1.571457672496579,
+   "next": 10.231794353565338
+  },
+  "miss_ratio_heavy_vs_base": 2.86765615337044,
+  "miss_ratio_heavy_vs_other_mixed": 3.5983227663810973,
+  "n_heavy_days_zero_miss_mixed": 8,
+  "rate_pre_all90_pct": {
+   "base": 95.81257868520444,
+   "heavy_mixed": 92.18426217714631
+  },
+  "rate_pre_all90_diff_pt": -3.628316508058138,
+  "rate_all_all90_pct": {
+   "base": 45.314279797038424,
+   "heavy_mixed": 43.5982780810367
+  },
+  "days_pre_lt70": {
+   "base": 2,
+   "heavy_mixed": 6
+  },
+  "days_left": {
+   "base": 19,
+   "heavy_mixed": 26
+  },
+  "days_left_heavy": {
+   "base": 6,
+   "heavy_mixed": 10
+  },
+  "days_left_other": {
+   "base": 13,
+   "heavy_mixed": 16
+  },
+  "proc_mean_min": {
+   "heavy_days_mixed": 3.453599796980079,
+   "other_days_mixed": 3.0012291758470426,
+   "heavy_days_base": 3.000216977540921,
+   "items_heavy_days_mixed": 2.25713741910925,
+   "items_heavy_days_base": 1.801027788351732
+  },
+  "formula": {
+   "hand_person_min_per_day": 10560,
+   "hours_equiv_per_person": 8.8,
+   "people_needed_at_3min": 17.045454545454547,
+   "people_needed_at_heavy_mean": 19.622726119204994,
+   "heavy_mean_min_formula": 3.45
+  },
+  "orders_mean_heavy_days": 2918.8888888888887,
+  "orders_mean_other_days": 3025.777777777778,
+  "n_pre_mean_heavy_days": 1377.4444444444443,
+  "n_pre_mean_other_days": 1431.7916666666667
+ },
+ "robust": [
+  {
+   "variant": "足す品の数2・15%",
+   "add": 2,
+   "share": 0.15,
+   "miss_heavy_pct": 13.33387109784625,
+   "miss_other_pct": 4.298227744958238,
+   "miss_next_pct": 4.3769342512474,
+   "rate_pre_all90_pct": 93.94993861576597
+  },
+  {
+   "variant": "足す品の数3・15%（主な比べ）",
+   "add": 3,
+   "share": 0.15,
+   "miss_heavy_pct": 18.702105348068077,
+   "miss_other_pct": 5.197450746442389,
+   "miss_next_pct": 10.231794353565338,
+   "rate_pre_all90_pct": 92.18426217714631
+  },
+  {
+   "variant": "足す品の数4・15%",
+   "add": 4,
+   "share": 0.15,
+   "miss_heavy_pct": 23.904977010567073,
+   "miss_other_pct": 6.356643288808694,
+   "miss_next_pct": 17.412998168382487,
+   "rate_pre_all90_pct": 90.24107973694704
+  },
+  {
+   "variant": "足す品の数3・10%",
+   "add": 3,
+   "share": 0.1,
+   "miss_heavy_pct": 13.450834879406305,
+   "miss_other_pct": 4.298227744958238,
+   "miss_next_pct": 4.3769342512474,
+   "rate_pre_all90_pct": 93.9272616375906
+  },
+  {
+   "variant": "足す品の数3・20%",
+   "add": 3,
+   "share": 0.2,
+   "miss_heavy_pct": 24.03807372751472,
+   "miss_other_pct": 6.3547032176080815,
+   "miss_next_pct": 17.533000694751465,
+   "rate_pre_all90_pct": 90.21683882924235
+  }
+ ],
+ "seeds": {
+  "seeds": [
+   25729,
+   24540,
+   84330,
+   78572,
+   57679,
+   35839,
+   36558,
+   56693,
+   11804,
+   27090
+  ],
+  "rows": [
+   {
+    "seed": 25729,
+    "miss_heavy_base_pct": 11.078119772499162,
+    "miss_heavy_pct": 23.33974573435932,
+    "miss_other_base_pct": 7.023872171458645,
+    "miss_other_pct": 8.620772137970622,
+    "miss_next_base_pct": 0.0,
+    "miss_next_pct": 10.35102952121062,
+    "rate_pre_base_pct": 92.22126188418324,
+    "rate_pre_pct": 88.63868189710887
+   },
+   {
+    "seed": 24540,
+    "miss_heavy_base_pct": 3.1451353092783463,
+    "miss_heavy_pct": 13.385953608247425,
+    "miss_other_base_pct": 6.263478401307232,
+    "miss_other_pct": 7.770209289290431,
+    "miss_next_base_pct": 0.04919746633048616,
+    "miss_next_pct": 8.013037328577576,
+    "rate_pre_base_pct": 94.33174728847824,
+    "rate_pre_pct": 91.15786398960743
+   },
+   {
+    "seed": 84330,
+    "miss_heavy_base_pct": 5.535954301075274,
+    "miss_heavy_pct": 13.03763440860215,
+    "miss_other_base_pct": 3.44975442426132,
+    "miss_other_pct": 4.366765416699147,
+    "miss_next_base_pct": 0.0,
+    "miss_next_pct": 6.011243132745625,
+    "rate_pre_base_pct": 96.15737518192748,
+    "rate_pre_pct": 94.0003480351832
+   },
+   {
+    "seed": 78572,
+    "miss_heavy_base_pct": 17.365826058842547,
+    "miss_heavy_pct": 33.725347559004206,
+    "miss_other_base_pct": 10.024283911430643,
+    "miss_other_pct": 13.206049944548548,
+    "miss_next_base_pct": 5.981955258929672,
+    "miss_next_pct": 26.103077493511307,
+    "rate_pre_base_pct": 88.57120766970775,
+    "rate_pre_pct": 82.8684088449049
+   },
+   {
+    "seed": 57679,
+    "miss_heavy_base_pct": 14.51813762905234,
+    "miss_heavy_pct": 27.320933595789974,
+    "miss_other_base_pct": 6.133307721859394,
+    "miss_other_pct": 10.072032270457164,
+    "miss_next_base_pct": 3.2699619771863087,
+    "miss_next_pct": 24.828897338403046,
+    "rate_pre_base_pct": 92.24884313983863,
+    "rate_pre_pct": 86.59980002015301
+   },
+   {
+    "seed": 35839,
+    "miss_heavy_base_pct": 11.557726538891423,
+    "miss_heavy_pct": 24.87477749720578,
+    "miss_other_base_pct": 4.973283616514179,
+    "miss_other_pct": 7.6122472514799755,
+    "miss_next_base_pct": 2.160944728512293,
+    "miss_next_pct": 17.226686145605065,
+    "rate_pre_base_pct": 93.78612153213793,
+    "rate_pre_pct": 89.1352670946004
+   },
+   {
+    "seed": 36558,
+    "miss_heavy_base_pct": 6.94725161494868,
+    "miss_heavy_pct": 17.441445725835216,
+    "miss_other_base_pct": 3.09204404466501,
+    "miss_other_pct": 4.63709677419355,
+    "miss_next_base_pct": 2.4606889929180142,
+    "miss_next_pct": 12.02736766294562,
+    "rate_pre_base_pct": 96.15034150824371,
+    "rate_pre_pct": 92.84662892033552
+   },
+   {
+    "seed": 56693,
+    "miss_heavy_base_pct": 5.144218916920041,
+    "miss_heavy_pct": 14.442435697263534,
+    "miss_other_base_pct": 2.3012634004413113,
+    "miss_other_pct": 2.982757610669584,
+    "miss_next_base_pct": 0.0,
+    "miss_next_pct": 4.366047413523488,
+    "rate_pre_base_pct": 97.15288734616598,
+    "rate_pre_pct": 94.81697696434206
+   },
+   {
+    "seed": 11804,
+    "miss_heavy_base_pct": 12.918841555817473,
+    "miss_heavy_pct": 21.434584946960765,
+    "miss_other_base_pct": 8.7105449398443,
+    "miss_other_pct": 9.264449162538336,
+    "miss_next_base_pct": 4.27433456382359,
+    "miss_next_pct": 8.075901819830323,
+    "rate_pre_base_pct": 90.51884283633056,
+    "rate_pre_pct": 88.50698753574704
+   },
+   {
+    "seed": 27090,
+    "miss_heavy_base_pct": 2.6329135322457953,
+    "miss_heavy_pct": 10.71760628856394,
+    "miss_other_base_pct": 3.891208929626866,
+    "miss_other_pct": 4.06852248394004,
+    "miss_next_base_pct": 0.0,
+    "miss_next_pct": 1.184006211180122,
+    "rate_pre_base_pct": 96.34347240066525,
+    "rate_pre_pct": 94.69137456746724
+   }
+  ],
+  "range": {
+   "miss_heavy_base_pct": [
+    2.6329135322457953,
+    17.365826058842547
+   ],
+   "miss_heavy_pct": [
+    10.71760628856394,
+    33.725347559004206
+   ],
+   "miss_other_base_pct": [
+    2.3012634004413113,
+    10.024283911430643
+   ],
+   "miss_other_pct": [
+    2.982757610669584,
+    13.206049944548548
+   ],
+   "miss_next_base_pct": [
+    0.0,
+    5.981955258929672
+   ],
+   "miss_next_pct": [
+    1.184006211180122,
+    26.103077493511307
+   ],
+   "rate_pre_base_pct": [
+    88.57120766970775,
+    97.15288734616598
+   ],
+   "rate_pre_pct": [
+    82.8684088449049,
+    94.81697696434206
+   ]
+  }
+ }
+}

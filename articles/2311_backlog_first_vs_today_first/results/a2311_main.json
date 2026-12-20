@@ -1,0 +1,296 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "got": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "arrival": {
+   "rate_pre_pct": 95.81257868520444,
+   "rate_all_pct": 45.314279797038424,
+   "n_all": 270396,
+   "not_shipped": 0,
+   "lag0": 122528,
+   "lag1": 147868,
+   "lag2plus": 0,
+   "lag_max": 1,
+   "lag_mean_days": 0.5468572020296159,
+   "lag2plus_pre": 0,
+   "lag2plus_post": 0,
+   "lag1_pre": 5355,
+   "lag1_post": 142513,
+   "days_left": 19,
+   "left_total": 5355
+  },
+  "today_first": {
+   "rate_pre_pct": 100.0,
+   "rate_all_pct": 47.29470850160505,
+   "n_all": 270396,
+   "not_shipped": 0,
+   "lag0": 127883,
+   "lag1": 137182,
+   "lag2plus": 5331,
+   "lag_max": 2,
+   "lag_mean_days": 0.5467684433201675,
+   "lag2plus_pre": 0,
+   "lag2plus_post": 5331,
+   "lag1_pre": 0,
+   "lag1_post": 137182,
+   "days_left": 0,
+   "left_total": 0
+  },
+  "drop_rate_pre_pt": 4.187421314795557,
+  "drop_rate_all_pt": 1.9804287045666271,
+  "lag2plus_increase": 5331,
+  "lag_mean_diff_days": -8.875870944835551e-05,
+  "days_with_lag2plus_today_first": 19,
+  "max_lag2plus_one_day": 585,
+  "days_rate_pre_lower_arrival": 19,
+  "total_shipped_same": {
+   "arrival": 122528,
+   "today_first": 127883
+  }
+ },
+ "robust": [
+  {
+   "variant": "共通の場（20人・締め14:00）",
+   "rate_pre_arrival": 95.81257868520444,
+   "rate_pre_today_first": 100.0,
+   "drop_rate_pre_pt": 4.187421314795557,
+   "lag2plus_arrival": 0,
+   "lag2plus_today_first": 5331,
+   "lag_max_today_first": 2,
+   "lag_mean_arrival": 0.5468572020296159,
+   "lag_mean_today_first": 0.5467684433201675
+  },
+  {
+   "variant": "人数19人",
+   "rate_pre_arrival": 88.54578012714747,
+   "rate_pre_today_first": 100.0,
+   "drop_rate_pre_pt": 11.454219872852534,
+   "lag2plus_arrival": 0,
+   "lag2plus_today_first": 14377,
+   "lag_max_today_first": 2,
+   "lag_mean_arrival": 0.5812253139839346,
+   "lag_mean_today_first": 0.5802230802230802
+  },
+  {
+   "variant": "人数21人",
+   "rate_pre_arrival": 98.62765183800818,
+   "rate_pre_today_first": 100.0,
+   "drop_rate_pre_pt": 1.3723481619918232,
+   "lag2plus_arrival": 0,
+   "lag2plus_today_first": 1787,
+   "lag_max_today_first": 2,
+   "lag_mean_arrival": 0.5335433956123611,
+   "lag_mean_today_first": 0.5336617405582923
+  },
+  {
+   "variant": "締め13:00",
+   "rate_pre_arrival": 94.53802170587807,
+   "rate_pre_today_first": 100.0,
+   "drop_rate_pre_pt": 5.461978294121934,
+   "lag2plus_arrival": 0,
+   "lag2plus_today_first": 6009,
+   "lag_max_today_first": 2,
+   "lag_mean_arrival": 0.6159965384103315,
+   "lag_mean_today_first": 0.616033521205935
+  },
+  {
+   "variant": "締め15:00",
+   "rate_pre_arrival": 96.12589208832587,
+   "rate_pre_today_first": 100.0,
+   "drop_rate_pre_pt": 3.8741079116741304,
+   "lag2plus_arrival": 0,
+   "lag2plus_today_first": 5207,
+   "lag_max_today_first": 2,
+   "lag_mean_arrival": 0.512829331794849,
+   "lag_mean_today_first": 0.5124521072796935
+  }
+ ],
+ "seeds": {
+  "rows": [
+   {
+    "seed": 48954,
+    "rate_pre_arrival": 97.1767158004437,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 2.823284199556298,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 3665,
+    "lag_mean_arrival": 0.5418882756002517,
+    "lag_mean_today_first": 0.5422195259026571
+   },
+   {
+    "seed": 26797,
+    "rate_pre_arrival": 95.03167878104715,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 4.968321218952852,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 6479,
+    "lag_mean_arrival": 0.5496977577715484,
+    "lag_mean_today_first": 0.5500219176265605
+   },
+   {
+    "seed": 43150,
+    "rate_pre_arrival": 96.64136815200995,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 3.358631847990054,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 4253,
+    "lag_mean_arrival": 0.5416966291301866,
+    "lag_mean_today_first": 0.5415335344833977
+   },
+   {
+    "seed": 59520,
+    "rate_pre_arrival": 95.41102020450028,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 4.588979795499725,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 5772,
+    "lag_mean_arrival": 0.5502335358181594,
+    "lag_mean_today_first": 0.5501513969212848
+   },
+   {
+    "seed": 12848,
+    "rate_pre_arrival": 93.73612707208413,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 6.26387292791587,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 7991,
+    "lag_mean_arrival": 0.557880433773765,
+    "lag_mean_today_first": 0.5580029477607784
+   },
+   {
+    "seed": 20426,
+    "rate_pre_arrival": 96.39572933336518,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 3.604270666634818,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 4354,
+    "lag_mean_arrival": 0.5454821889112881,
+    "lag_mean_today_first": 0.5448327383164588
+   },
+   {
+    "seed": 94729,
+    "rate_pre_arrival": 89.1400549234994,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 10.859945076500594,
+    "lag2plus_arrival": 395,
+    "lag2plus_today_first": 13785,
+    "lag_mean_arrival": 0.5801243894569366,
+    "lag_mean_today_first": 0.5784517703430909
+   },
+   {
+    "seed": 63412,
+    "rate_pre_arrival": 93.84415866803343,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 6.15584133196657,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 7983,
+    "lag_mean_arrival": 0.5558883519229709,
+    "lag_mean_today_first": 0.556094154829937
+   },
+   {
+    "seed": 46435,
+    "rate_pre_arrival": 90.38710427403419,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 9.612895725965814,
+    "lag2plus_arrival": 12,
+    "lag2plus_today_first": 12113,
+    "lag_mean_arrival": 0.5720356554384085,
+    "lag_mean_today_first": 0.5709237165913753
+   },
+   {
+    "seed": 53104,
+    "rate_pre_arrival": 92.00798969668459,
+    "rate_pre_today_first": 100.0,
+    "drop_rate_pre_pt": 7.992010303315411,
+    "lag2plus_arrival": 0,
+    "lag2plus_today_first": 10292,
+    "lag_mean_arrival": 0.5647904278991719,
+    "lag_mean_today_first": 0.5645314266953635
+   }
+  ],
+  "drop_rate_pre_pt_min": 2.823284199556298,
+  "drop_rate_pre_pt_max": 10.859945076500594,
+  "lag2plus_today_first_min": 3665,
+  "lag2plus_today_first_max": 13785,
+  "lag2plus_arrival_max": 395,
+  "rate_pre_today_first_min": 100.0,
+  "lag_mean_absdiff_max": 0.0016726191138456414
+ }
+}

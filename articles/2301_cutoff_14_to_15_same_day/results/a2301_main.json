@@ -1,0 +1,347 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "got": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "cut14": {
+   "rate_all_pct": 45.314279797038424,
+   "rate_pre_pct": 95.81257868520444,
+   "pile9_mean": 1578.7222222222222,
+   "clear_mean_min": 785.1,
+   "days_left": 19,
+   "left_total": 5355
+  },
+  "cut15": {
+   "rate_all_pct": 48.7170668205151,
+   "rate_pre_pct": 96.12589208832587,
+   "pile9_mean": 1475.9444444444443,
+   "clear_mean_min": 768.3111111111111,
+   "days_left": 20,
+   "left_total": 5309
+  },
+  "gain_rate_all_pt": 3.4027870234766775,
+  "gain_rate_pre_pt": 0.3133134031214291,
+  "split": {
+   "n_all": 270396,
+   "n_hour": 9155,
+   "n_before": 127883,
+   "hour_share_pct": 3.3857749374990753,
+   "hour_same_rate_pct": 77.79355543418897,
+   "hour_same_under14": 0,
+   "part_hour_pt": 2.63391470288022,
+   "part_before_pt": 0.7688723205964585,
+   "before_same_14": 122528,
+   "before_same_15": 124607,
+   "before_rate_14_pct": 95.81257868520444,
+   "before_rate_15_pct": 97.4382834309486
+  },
+  "split_sum_pt": 3.4027870234766784,
+  "formula_gain_pt_hour_share": 3.3857749374990753
+ },
+ "by_cutoff": [
+  {
+   "cutoff": "12:00",
+   "cutoff_min": 720,
+   "rate_all_pct": 28.135771239219515,
+   "rate_pre_pct": 90.91647844740018,
+   "pre_share_pct": 30.94683353304043,
+   "days_left": 24,
+   "pile9_mean": 2095.988888888889,
+   "gain_from_prev_hour_pt": NaN,
+   "prev_hour_share_pct": NaN,
+   "gain_minus_hour_share_pt": NaN
+  },
+  {
+   "cutoff": "13:00",
+   "cutoff_min": 780,
+   "rate_all_pct": 38.40034615896685,
+   "rate_pre_pct": 94.53802170587807,
+   "pre_share_pct": 40.61894406721993,
+   "days_left": 20,
+   "pile9_mean": 1786.0333333333333,
+   "gain_from_prev_hour_pt": 10.264574919747332,
+   "prev_hour_share_pct": 9.672110534179499,
+   "gain_minus_hour_share_pt": 0.5924643855678333
+  },
+  {
+   "cutoff": "14:00",
+   "cutoff_min": 840,
+   "rate_all_pct": 45.314279797038424,
+   "rate_pre_pct": 95.81257868520444,
+   "pre_share_pct": 47.29470850160505,
+   "days_left": 19,
+   "pile9_mean": 1578.7222222222222,
+   "gain_from_prev_hour_pt": 6.913933638071576,
+   "prev_hour_share_pct": 6.675764434385123,
+   "gain_minus_hour_share_pt": 0.23816920368645356
+  },
+  {
+   "cutoff": "15:00",
+   "cutoff_min": 900,
+   "rate_all_pct": 48.7170668205151,
+   "rate_pre_pct": 96.12589208832587,
+   "pre_share_pct": 50.68048343910413,
+   "days_left": 20,
+   "pile9_mean": 1475.9444444444443,
+   "gain_from_prev_hour_pt": 3.4027870234766766,
+   "prev_hour_share_pct": 3.385774937499079,
+   "gain_minus_hour_share_pt": 0.017012085977597735
+  },
+  {
+   "cutoff": "16:00",
+   "cutoff_min": 960,
+   "rate_all_pct": 50.50666429976774,
+   "rate_pre_pct": 96.30418379651503,
+   "pre_share_pct": 52.44493261734641,
+   "days_left": 22,
+   "pile9_mean": 1423.0111111111112,
+   "gain_from_prev_hour_pt": 1.7895974792526417,
+   "prev_hour_share_pct": 1.7644491782422804,
+   "gain_minus_hour_share_pt": 0.02514830101036125
+  }
+ ],
+ "robust": [
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "rate_all_14_pct": 45.314279797038424,
+   "rate_all_15_pct": 48.7170668205151,
+   "gain_all_pt": 3.4027870234766775,
+   "gain_pre_pt": 0.3133134031214291,
+   "part_hour_pt": 2.63391470288022,
+   "part_before_pt": 0.7688723205964585,
+   "hour_share_pct": 3.3857749374990753
+  },
+  {
+   "variant": "人数22人",
+   "seed": 2301,
+   "people": 22,
+   "rate_all_14_pct": 47.1837601147946,
+   "rate_all_15_pct": 50.580999718930755,
+   "gain_all_pt": 3.3972396041361543,
+   "gain_pre_pt": 0.0382935114797367,
+   "part_hour_pt": 3.2922084646222576,
+   "part_before_pt": 0.10503113951389813,
+   "hour_share_pct": 3.3857749374990753
+  },
+  {
+   "variant": "場の種",
+   "seed": 42137,
+   "people": 20,
+   "rate_all_14_pct": 44.578255727686084,
+   "rate_all_15_pct": 48.08171180501994,
+   "gain_all_pt": 3.503456077333861,
+   "gain_pre_pt": 0.5898459008627399,
+   "part_hour_pt": 2.555513930819689,
+   "part_before_pt": 0.9479421465141732,
+   "hour_share_pct": 3.4013530487670507
+  },
+  {
+   "variant": "場の種",
+   "seed": 76423,
+   "people": 20,
+   "rate_all_14_pct": 45.6621227606108,
+   "rate_all_15_pct": 49.09597811710953,
+   "gain_all_pt": 3.4338553564987384,
+   "gain_pre_pt": 0.1970766905395216,
+   "part_hour_pt": 2.744003246362871,
+   "part_before_pt": 0.6898521101358663,
+   "hour_share_pct": 3.4492605506793317
+  },
+  {
+   "variant": "場の種",
+   "seed": 24003,
+   "people": 20,
+   "rate_all_14_pct": 45.78450018050743,
+   "rate_all_15_pct": 49.167618827855456,
+   "gain_all_pt": 3.383118647348027,
+   "gain_pre_pt": 0.18928848538992682,
+   "part_hour_pt": 2.6435964523776736,
+   "part_before_pt": 0.7395221949703559,
+   "hour_share_pct": 3.406938184579083
+  },
+  {
+   "variant": "場の種",
+   "seed": 85870,
+   "people": 20,
+   "rate_all_14_pct": 42.86332021430194,
+   "rate_all_15_pct": 46.22809524856534,
+   "gain_all_pt": 3.3647750342633955,
+   "gain_pre_pt": 0.3912360402786974,
+   "part_hour_pt": 2.462933239521265,
+   "part_before_pt": 0.9018417947421268,
+   "hour_share_pct": 3.483505932880397
+  },
+  {
+   "variant": "場の種",
+   "seed": 54039,
+   "people": 20,
+   "rate_all_14_pct": 45.11151556961375,
+   "rate_all_15_pct": 48.450377589737194,
+   "gain_all_pt": 3.3388620201234396,
+   "gain_pre_pt": 0.08389510214855678,
+   "part_hour_pt": 2.747708408251932,
+   "part_before_pt": 0.5911536118715094,
+   "hour_share_pct": 3.449680388084457
+  },
+  {
+   "variant": "場の種",
+   "seed": 48948,
+   "people": 20,
+   "rate_all_14_pct": 42.87424452473738,
+   "rate_all_15_pct": 46.37644772893493,
+   "gain_all_pt": 3.5022032041975457,
+   "gain_pre_pt": 0.7796981192738084,
+   "part_hour_pt": 2.470645169506635,
+   "part_before_pt": 1.0315580346909146,
+   "hour_share_pct": 3.4319772074796147
+  },
+  {
+   "variant": "場の種",
+   "seed": 91349,
+   "people": 20,
+   "rate_all_14_pct": 46.47533828022697,
+   "rate_all_15_pct": 49.88937220608378,
+   "gain_all_pt": 3.4140339258568018,
+   "gain_pre_pt": 0.13041389775625412,
+   "part_hour_pt": 2.9877030057646863,
+   "part_before_pt": 0.4263309200921146,
+   "hour_share_pct": 3.412528785803519
+  },
+  {
+   "variant": "場の種",
+   "seed": 93852,
+   "people": 20,
+   "rate_all_14_pct": 43.138173812585826,
+   "rate_all_15_pct": 46.49860859835357,
+   "gain_all_pt": 3.360434785767741,
+   "gain_pre_pt": 0.45319288097911414,
+   "part_hour_pt": 2.3443119646009984,
+   "part_before_pt": 1.016122821166743,
+   "hour_share_pct": 3.4345459961781866
+  },
+  {
+   "variant": "場の種",
+   "seed": 61760,
+   "people": 20,
+   "rate_all_14_pct": 44.415781543833674,
+   "rate_all_15_pct": 47.9274853538809,
+   "gain_all_pt": 3.5117038100472175,
+   "gain_pre_pt": 0.5282184227159203,
+   "part_hour_pt": 2.575548551838102,
+   "part_before_pt": 0.936155258209117,
+   "hour_share_pct": 3.4597367250268247
+  },
+  {
+   "variant": "場の種",
+   "seed": 40844,
+   "people": 20,
+   "rate_all_14_pct": 42.832293314583694,
+   "rate_all_15_pct": 46.376413546610415,
+   "gain_all_pt": 3.544120232026721,
+   "gain_pre_pt": 0.8267301642588598,
+   "part_hour_pt": 2.4114519247670945,
+   "part_before_pt": 1.1326683072596238,
+   "hour_share_pct": 3.444879006269409
+  }
+ ],
+ "seed_range": {
+  "gain_all_pt": [
+   3.3388620201234396,
+   3.544120232026721
+  ],
+  "gain_pre_pt": [
+   0.08389510214855678,
+   0.8267301642588598
+  ],
+  "part_hour_pt": [
+   2.3443119646009984,
+   2.9877030057646863
+  ],
+  "part_before_pt": [
+   0.4263309200921146,
+   1.1326683072596238
+  ],
+  "rate_all_14_pct": [
+   42.832293314583694,
+   46.47533828022697
+  ]
+ }
+}

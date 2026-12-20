@@ -1,0 +1,953 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "got": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "by_cutoff": [
+   {
+    "cutoff": "12:00",
+    "cutoff_min": 720,
+    "days_left": 24,
+    "days_left_ge50": 20,
+    "days_left_ge100": 19,
+    "days_left_ge300": 13,
+    "left_total": 7601,
+    "left_max": 693,
+    "n_pre_mean": 929.7666666666667,
+    "rate_pre_pct": 90.91647844740018,
+    "work24_mean_pm": 9022.496481481481,
+    "work24_max_pm": 12547.233333333334,
+    "days_work24_over_cap": 15,
+    "work_pre_mean_pm": 2794.9557407407406,
+    "cap_pm": 10560.0
+   },
+   {
+    "cutoff": "13:00",
+    "cutoff_min": 780,
+    "days_left": 20,
+    "days_left_ge50": 18,
+    "days_left_ge100": 16,
+    "days_left_ge300": 11,
+    "left_total": 5999,
+    "left_max": 615,
+    "n_pre_mean": 1220.3555555555556,
+    "rate_pre_pct": 94.53802170587807,
+    "work24_mean_pm": 9022.043518518518,
+    "work24_max_pm": 12227.966666666667,
+    "days_work24_over_cap": 14,
+    "work_pre_mean_pm": 3667.6792592592597,
+    "cap_pm": 10560.0
+   },
+   {
+    "cutoff": "14:00",
+    "cutoff_min": 840,
+    "days_left": 19,
+    "days_left_ge50": 19,
+    "days_left_ge100": 15,
+    "days_left_ge300": 10,
+    "left_total": 5355,
+    "left_max": 578,
+    "n_pre_mean": 1420.9222222222222,
+    "rate_pre_pct": 95.81257868520444,
+    "work24_mean_pm": 9021.077962962961,
+    "work24_max_pm": 12101.5,
+    "days_work24_over_cap": 15,
+    "work_pre_mean_pm": 4266.226851851852,
+    "cap_pm": 10560.0
+   },
+   {
+    "cutoff": "15:00",
+    "cutoff_min": 900,
+    "days_left": 20,
+    "days_left_ge50": 18,
+    "days_left_ge100": 15,
+    "days_left_ge300": 10,
+    "left_total": 5309,
+    "left_max": 540,
+    "n_pre_mean": 1522.6444444444444,
+    "rate_pre_pct": 96.12589208832587,
+    "work24_mean_pm": 9021.181666666667,
+    "work24_max_pm": 12003.433333333332,
+    "days_work24_over_cap": 16,
+    "work_pre_mean_pm": 4571.903703703704,
+    "cap_pm": 10560.0
+   },
+   {
+    "cutoff": "16:00",
+    "cutoff_min": 960,
+    "days_left": 22,
+    "days_left_ge50": 18,
+    "days_left_ge100": 16,
+    "days_left_ge300": 9,
+    "left_total": 5241,
+    "left_max": 540,
+    "n_pre_mean": 1575.6555555555556,
+    "rate_pre_pct": 96.30418379651503,
+    "work24_mean_pm": 9020.962222222222,
+    "work24_max_pm": 11892.433333333332,
+    "days_work24_over_cap": 18,
+    "work_pre_mean_pm": 4729.557037037037,
+    "cap_pm": 10560.0
+   }
+  ],
+  "left_days_14_and_15_both": 19,
+  "left_days_14_only": 0,
+  "left_days_15_only": 1,
+  "left_days_any_cutoff": 28,
+  "left_days_all_cutoffs": 18,
+  "left_days_14_weekday": {
+   "月": 1,
+   "火": 12,
+   "水": 5,
+   "木": 1,
+   "金": 0,
+   "土": 0,
+   "日": 0
+  },
+  "cap_person_min_per_day": 10560.0
+ },
+ "robust": [
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 24,
+   "days_left_ge50": 20,
+   "left_total": 7601,
+   "rate_pre_pct": 90.91647844740018
+  },
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 20,
+   "days_left_ge50": 18,
+   "left_total": 5999,
+   "rate_pre_pct": 94.53802170587807
+  },
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 19,
+   "days_left_ge50": 19,
+   "left_total": 5355,
+   "rate_pre_pct": 95.81257868520444
+  },
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 20,
+   "days_left_ge50": 18,
+   "left_total": 5309,
+   "rate_pre_pct": 96.12589208832587
+  },
+  {
+   "variant": "既定の場（20人）",
+   "seed": 2301,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 22,
+   "days_left_ge50": 18,
+   "left_total": 5241,
+   "rate_pre_pct": 96.30418379651503
+  },
+  {
+   "variant": "人数19人",
+   "seed": 2301,
+   "people": 19,
+   "cutoff": "12:00",
+   "days_left": 34,
+   "days_left_ge50": 33,
+   "left_total": 16814,
+   "rate_pre_pct": 79.90654764038767
+  },
+  {
+   "variant": "人数19人",
+   "seed": 2301,
+   "people": 19,
+   "cutoff": "13:00",
+   "days_left": 35,
+   "days_left_ge50": 34,
+   "left_total": 14689,
+   "rate_pre_pct": 86.62593779590647
+  },
+  {
+   "variant": "人数19人",
+   "seed": 2301,
+   "people": 19,
+   "cutoff": "14:00",
+   "days_left": 37,
+   "days_left_ge50": 36,
+   "left_total": 14648,
+   "rate_pre_pct": 88.54578012714747
+  },
+  {
+   "variant": "人数19人",
+   "seed": 2301,
+   "people": 19,
+   "cutoff": "15:00",
+   "days_left": 37,
+   "days_left_ge50": 36,
+   "left_total": 14884,
+   "rate_pre_pct": 89.13877902479605
+  },
+  {
+   "variant": "人数19人",
+   "seed": 2301,
+   "people": 19,
+   "cutoff": "16:00",
+   "days_left": 39,
+   "days_left_ge50": 36,
+   "left_total": 15075,
+   "rate_pre_pct": 89.36950405122383
+  },
+  {
+   "variant": "人数21人",
+   "seed": 2301,
+   "people": 21,
+   "cutoff": "12:00",
+   "days_left": 12,
+   "days_left_ge50": 12,
+   "left_total": 3222,
+   "rate_pre_pct": 96.14957157709819
+  },
+  {
+   "variant": "人数21人",
+   "seed": 2301,
+   "people": 21,
+   "cutoff": "13:00",
+   "days_left": 12,
+   "days_left_ge50": 12,
+   "left_total": 2411,
+   "rate_pre_pct": 97.8048291936776
+  },
+  {
+   "variant": "人数21人",
+   "seed": 2301,
+   "people": 21,
+   "cutoff": "14:00",
+   "days_left": 9,
+   "days_left_ge50": 9,
+   "left_total": 1755,
+   "rate_pre_pct": 98.62765183800818
+  },
+  {
+   "variant": "人数21人",
+   "seed": 2301,
+   "people": 21,
+   "cutoff": "15:00",
+   "days_left": 9,
+   "days_left_ge50": 8,
+   "left_total": 1513,
+   "rate_pre_pct": 98.895926677272
+  },
+  {
+   "variant": "人数21人",
+   "seed": 2301,
+   "people": 21,
+   "cutoff": "16:00",
+   "days_left": 10,
+   "days_left_ge50": 8,
+   "left_total": 1415,
+   "rate_pre_pct": 99.0021789872293
+  },
+  {
+   "variant": "場の種",
+   "seed": 20828,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 23,
+   "days_left_ge50": 22,
+   "left_total": 7751,
+   "rate_pre_pct": 90.69976722420868
+  },
+  {
+   "variant": "場の種",
+   "seed": 20828,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 21,
+   "days_left_ge50": 18,
+   "left_total": 6100,
+   "rate_pre_pct": 94.42239818590788
+  },
+  {
+   "variant": "場の種",
+   "seed": 20828,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 20,
+   "days_left_ge50": 16,
+   "left_total": 5504,
+   "rate_pre_pct": 95.67683051353347
+  },
+  {
+   "variant": "場の種",
+   "seed": 20828,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 22,
+   "days_left_ge50": 15,
+   "left_total": 5452,
+   "rate_pre_pct": 96.00942747141748
+  },
+  {
+   "variant": "場の種",
+   "seed": 20828,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 22,
+   "days_left_ge50": 19,
+   "left_total": 5523,
+   "rate_pre_pct": 96.09265010718151
+  },
+  {
+   "variant": "場の種",
+   "seed": 82464,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 23,
+   "days_left_ge50": 22,
+   "left_total": 9223,
+   "rate_pre_pct": 88.94389834572046
+  },
+  {
+   "variant": "場の種",
+   "seed": 82464,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 23,
+   "days_left_ge50": 21,
+   "left_total": 8247,
+   "rate_pre_pct": 92.47769852418045
+  },
+  {
+   "variant": "場の種",
+   "seed": 82464,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 21,
+   "days_left_ge50": 21,
+   "left_total": 8080,
+   "rate_pre_pct": 93.66656999302381
+  },
+  {
+   "variant": "場の種",
+   "seed": 82464,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 21,
+   "days_left_ge50": 21,
+   "left_total": 8050,
+   "rate_pre_pct": 94.11274280365083
+  },
+  {
+   "variant": "場の種",
+   "seed": 82464,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 22,
+   "days_left_ge50": 21,
+   "left_total": 7964,
+   "rate_pre_pct": 94.36607761852885
+  },
+  {
+   "variant": "場の種",
+   "seed": 35165,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 23,
+   "days_left_ge50": 23,
+   "left_total": 9781,
+   "rate_pre_pct": 88.25528338136407
+  },
+  {
+   "variant": "場の種",
+   "seed": 35165,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 25,
+   "days_left_ge50": 25,
+   "left_total": 9768,
+   "rate_pre_pct": 91.07757793874512
+  },
+  {
+   "variant": "場の種",
+   "seed": 35165,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 26,
+   "days_left_ge50": 24,
+   "left_total": 9398,
+   "rate_pre_pct": 92.63514254815604
+  },
+  {
+   "variant": "場の種",
+   "seed": 35165,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 25,
+   "days_left_ge50": 23,
+   "left_total": 9343,
+   "rate_pre_pct": 93.17710463282117
+  },
+  {
+   "variant": "場の種",
+   "seed": 35165,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 25,
+   "days_left_ge50": 23,
+   "left_total": 9243,
+   "rate_pre_pct": 93.46885996523508
+  },
+  {
+   "variant": "場の種",
+   "seed": 39736,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 25,
+   "days_left_ge50": 25,
+   "left_total": 9964,
+   "rate_pre_pct": 88.12989921612542
+  },
+  {
+   "variant": "場の種",
+   "seed": 39736,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 24,
+   "days_left_ge50": 22,
+   "left_total": 8147,
+   "rate_pre_pct": 92.62454621993282
+  },
+  {
+   "variant": "場の種",
+   "seed": 39736,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 25,
+   "days_left_ge50": 24,
+   "left_total": 7372,
+   "rate_pre_pct": 94.2699912946151
+  },
+  {
+   "variant": "場の種",
+   "seed": 39736,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 27,
+   "days_left_ge50": 25,
+   "left_total": 7397,
+   "rate_pre_pct": 94.63822322735905
+  },
+  {
+   "variant": "場の種",
+   "seed": 39736,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 27,
+   "days_left_ge50": 26,
+   "left_total": 7459,
+   "rate_pre_pct": 94.77100815299305
+  },
+  {
+   "variant": "場の種",
+   "seed": 22359,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 24,
+   "days_left_ge50": 22,
+   "left_total": 7882,
+   "rate_pre_pct": 90.63951071789086
+  },
+  {
+   "variant": "場の種",
+   "seed": 22359,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 23,
+   "days_left_ge50": 19,
+   "left_total": 5968,
+   "rate_pre_pct": 94.60397830018084
+  },
+  {
+   "variant": "場の種",
+   "seed": 22359,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 21,
+   "days_left_ge50": 19,
+   "left_total": 5651,
+   "rate_pre_pct": 95.6146885815834
+  },
+  {
+   "variant": "場の種",
+   "seed": 22359,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 21,
+   "days_left_ge50": 18,
+   "left_total": 5746,
+   "rate_pre_pct": 95.84072269795656
+  },
+  {
+   "variant": "場の種",
+   "seed": 22359,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 20,
+   "days_left_ge50": 19,
+   "left_total": 5867,
+   "rate_pre_pct": 95.89476262113844
+  },
+  {
+   "variant": "場の種",
+   "seed": 45504,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 21,
+   "days_left_ge50": 18,
+   "left_total": 9234,
+   "rate_pre_pct": 88.85334556560157
+  },
+  {
+   "variant": "場の種",
+   "seed": 45504,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 18,
+   "days_left_ge50": 17,
+   "left_total": 8921,
+   "rate_pre_pct": 91.8061245109025
+  },
+  {
+   "variant": "場の種",
+   "seed": 45504,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 18,
+   "days_left_ge50": 18,
+   "left_total": 9097,
+   "rate_pre_pct": 92.82989422576729
+  },
+  {
+   "variant": "場の種",
+   "seed": 45504,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 19,
+   "days_left_ge50": 19,
+   "left_total": 9507,
+   "rate_pre_pct": 93.01772192804
+  },
+  {
+   "variant": "場の種",
+   "seed": 45504,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 19,
+   "days_left_ge50": 19,
+   "left_total": 9820,
+   "rate_pre_pct": 93.02482508789998
+  },
+  {
+   "variant": "場の種",
+   "seed": 70708,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 23,
+   "days_left_ge50": 20,
+   "left_total": 8068,
+   "rate_pre_pct": 90.39432326888274
+  },
+  {
+   "variant": "場の種",
+   "seed": 70708,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 20,
+   "days_left_ge50": 17,
+   "left_total": 6186,
+   "rate_pre_pct": 94.39333653575993
+  },
+  {
+   "variant": "場の種",
+   "seed": 70708,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 19,
+   "days_left_ge50": 15,
+   "left_total": 5122,
+   "rate_pre_pct": 96.0124562086415
+  },
+  {
+   "variant": "場の種",
+   "seed": 70708,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 19,
+   "days_left_ge50": 14,
+   "left_total": 4639,
+   "rate_pre_pct": 96.63325809752592
+  },
+  {
+   "variant": "場の種",
+   "seed": 70708,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 22,
+   "days_left_ge50": 15,
+   "left_total": 4543,
+   "rate_pre_pct": 96.81201931173862
+  },
+  {
+   "variant": "場の種",
+   "seed": 31492,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 20,
+   "days_left_ge50": 19,
+   "left_total": 6566,
+   "rate_pre_pct": 92.00409172278579
+  },
+  {
+   "variant": "場の種",
+   "seed": 31492,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 18,
+   "days_left_ge50": 17,
+   "left_total": 5083,
+   "rate_pre_pct": 95.29974200826683
+  },
+  {
+   "variant": "場の種",
+   "seed": 31492,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 20,
+   "days_left_ge50": 15,
+   "left_total": 4429,
+   "rate_pre_pct": 96.48087084343094
+  },
+  {
+   "variant": "場の種",
+   "seed": 31492,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 19,
+   "days_left_ge50": 17,
+   "left_total": 4429,
+   "rate_pre_pct": 96.71526891927972
+  },
+  {
+   "variant": "場の種",
+   "seed": 31492,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 20,
+   "days_left_ge50": 17,
+   "left_total": 4606,
+   "rate_pre_pct": 96.69341986245315
+  },
+  {
+   "variant": "場の種",
+   "seed": 83558,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 20,
+   "days_left_ge50": 19,
+   "left_total": 10544,
+   "rate_pre_pct": 87.24444121845588
+  },
+  {
+   "variant": "場の種",
+   "seed": 83558,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 19,
+   "days_left_ge50": 14,
+   "left_total": 9080,
+   "rate_pre_pct": 91.63673206226399
+  },
+  {
+   "variant": "場の種",
+   "seed": 83558,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 17,
+   "days_left_ge50": 17,
+   "left_total": 8677,
+   "rate_pre_pct": 93.14076568564676
+  },
+  {
+   "variant": "場の種",
+   "seed": 83558,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 17,
+   "days_left_ge50": 15,
+   "left_total": 8325,
+   "rate_pre_pct": 93.86726778492343
+  },
+  {
+   "variant": "場の種",
+   "seed": 83558,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 17,
+   "days_left_ge50": 15,
+   "left_total": 8173,
+   "rate_pre_pct": 94.1817586422917
+  },
+  {
+   "variant": "場の種",
+   "seed": 63101,
+   "people": 20,
+   "cutoff": "12:00",
+   "days_left": 18,
+   "days_left_ge50": 18,
+   "left_total": 8831,
+   "rate_pre_pct": 89.23377019201463
+  },
+  {
+   "variant": "場の種",
+   "seed": 63101,
+   "people": 20,
+   "cutoff": "13:00",
+   "days_left": 18,
+   "days_left_ge50": 16,
+   "left_total": 7864,
+   "rate_pre_pct": 92.72639825374362
+  },
+  {
+   "variant": "場の種",
+   "seed": 63101,
+   "people": 20,
+   "cutoff": "14:00",
+   "days_left": 17,
+   "days_left_ge50": 15,
+   "left_total": 7393,
+   "rate_pre_pct": 94.13426216111141
+  },
+  {
+   "variant": "場の種",
+   "seed": 63101,
+   "people": 20,
+   "cutoff": "15:00",
+   "days_left": 16,
+   "days_left_ge50": 15,
+   "left_total": 7316,
+   "rate_pre_pct": 94.5833487580054
+  },
+  {
+   "variant": "場の種",
+   "seed": 63101,
+   "people": 20,
+   "cutoff": "16:00",
+   "days_left": 15,
+   "days_left_ge50": 15,
+   "left_total": 7347,
+   "rate_pre_pct": 94.7379729700694
+  }
+ ],
+ "seed_change": [
+  {
+   "seed": 20828,
+   "days_left_12": 23,
+   "days_left_13": 21,
+   "days_left_14": 20,
+   "days_left_15": 22,
+   "days_left_16": 22,
+   "change_14_to_15": 2,
+   "change_12_to_16": -1
+  },
+  {
+   "seed": 82464,
+   "days_left_12": 23,
+   "days_left_13": 23,
+   "days_left_14": 21,
+   "days_left_15": 21,
+   "days_left_16": 22,
+   "change_14_to_15": 0,
+   "change_12_to_16": -1
+  },
+  {
+   "seed": 35165,
+   "days_left_12": 23,
+   "days_left_13": 25,
+   "days_left_14": 26,
+   "days_left_15": 25,
+   "days_left_16": 25,
+   "change_14_to_15": -1,
+   "change_12_to_16": 2
+  },
+  {
+   "seed": 39736,
+   "days_left_12": 25,
+   "days_left_13": 24,
+   "days_left_14": 25,
+   "days_left_15": 27,
+   "days_left_16": 27,
+   "change_14_to_15": 2,
+   "change_12_to_16": 2
+  },
+  {
+   "seed": 22359,
+   "days_left_12": 24,
+   "days_left_13": 23,
+   "days_left_14": 21,
+   "days_left_15": 21,
+   "days_left_16": 20,
+   "change_14_to_15": 0,
+   "change_12_to_16": -4
+  },
+  {
+   "seed": 45504,
+   "days_left_12": 21,
+   "days_left_13": 18,
+   "days_left_14": 18,
+   "days_left_15": 19,
+   "days_left_16": 19,
+   "change_14_to_15": 1,
+   "change_12_to_16": -2
+  },
+  {
+   "seed": 70708,
+   "days_left_12": 23,
+   "days_left_13": 20,
+   "days_left_14": 19,
+   "days_left_15": 19,
+   "days_left_16": 22,
+   "change_14_to_15": 0,
+   "change_12_to_16": -1
+  },
+  {
+   "seed": 31492,
+   "days_left_12": 20,
+   "days_left_13": 18,
+   "days_left_14": 20,
+   "days_left_15": 19,
+   "days_left_16": 20,
+   "change_14_to_15": -1,
+   "change_12_to_16": 0
+  },
+  {
+   "seed": 83558,
+   "days_left_12": 20,
+   "days_left_13": 19,
+   "days_left_14": 17,
+   "days_left_15": 17,
+   "days_left_16": 17,
+   "change_14_to_15": 0,
+   "change_12_to_16": -3
+  },
+  {
+   "seed": 63101,
+   "days_left_12": 18,
+   "days_left_13": 18,
+   "days_left_14": 17,
+   "days_left_15": 16,
+   "days_left_16": 15,
+   "change_14_to_15": -1,
+   "change_12_to_16": -3
+  }
+ ],
+ "seed_range": {
+  "change_14_to_15": [
+   -1,
+   2
+  ],
+  "change_12_to_16": [
+   -4,
+   2
+  ],
+  "days_left_14": [
+   17,
+   26
+  ]
+ }
+}

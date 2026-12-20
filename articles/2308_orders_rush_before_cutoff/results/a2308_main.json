@@ -1,0 +1,483 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "got": {
+   "day1_first3_tod_s": [
+    105,
+    131,
+    181
+   ],
+   "day1_first3_items": [
+    2,
+    1,
+    2
+   ],
+   "day1_first3_proc_s": [
+    167,
+    124,
+    152
+   ],
+   "n_day1to7": [
+    4379,
+    3233,
+    2853,
+    2665,
+    3215,
+    2298,
+    2784
+   ],
+   "n_total90": 270396,
+   "items_mean": 1.802,
+   "proc_mean_min": 3.001,
+   "pre_share_pct": 47.295,
+   "rate_pre_pct": 95.813,
+   "rate_all_pct": 45.314,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.722,
+   "clear_mean_min": 785.1,
+   "days_not_cleared": 0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "rate_all_pct": 45.314279797038424,
+   "rate_pre_pct": 95.81257868520444,
+   "pre_share_pct": 47.29470850160505,
+   "n_pre_mean": 1420.9222222222222,
+   "days_pre_lt70": 2,
+   "days_left": 19,
+   "left_total": 5355,
+   "pile9_mean": 1578.7222222222222,
+   "clear_mean_min": 785.1,
+   "clear_mean_hhmm": "13:05",
+   "days_not_cleared": 0,
+   "min_daily_rate_pre_pct": 61.23407109322603
+  },
+  "rush": {
+   "rate_all_pct": 50.594313525348014,
+   "rate_pre_pct": 96.29746946820119,
+   "pre_share_pct": 52.53960857409133,
+   "n_pre_mean": 1578.5,
+   "days_pre_lt70": 1,
+   "days_left": 21,
+   "left_total": 5260,
+   "pile9_mean": 1387.4666666666667,
+   "clear_mean_min": 753.6111111111111,
+   "clear_mean_hhmm": "12:33",
+   "days_not_cleared": 0,
+   "min_daily_rate_pre_pct": 66.74727932285369
+  },
+  "d_all_pt": 5.28003372830959,
+  "d_pre_pt": 0.48489078299674304,
+  "d_pile9": -191.25555555555547,
+  "moved_from_after_cutoff_pct": 5.2449000724862795,
+  "replaced_pct": 9.994230683885856,
+  "formula_moved_pct": 5.270529149839495,
+  "share_13_14_base_pct": 6.675764434385124,
+  "share_13_14_rush_pct": 16.0176186038255,
+  "days_rate_pre_up": 16,
+  "days_rate_pre_down": 5
+ },
+ "checks": [
+  {
+   "setting": "締め14:00・1割（主な比べ）",
+   "cutoff": "14:00",
+   "share": 0.1,
+   "base": {
+    "rate_all_pct": 45.314279797038424,
+    "rate_pre_pct": 95.81257868520444,
+    "pre_share_pct": 47.29470850160505,
+    "n_pre_mean": 1420.9222222222222,
+    "days_pre_lt70": 2,
+    "days_left": 19,
+    "left_total": 5355,
+    "pile9_mean": 1578.7222222222222,
+    "clear_mean_min": 785.1,
+    "clear_mean_hhmm": "13:05",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 61.23407109322603
+   },
+   "rush": {
+    "rate_all_pct": 50.594313525348014,
+    "rate_pre_pct": 96.29746946820119,
+    "pre_share_pct": 52.53960857409133,
+    "n_pre_mean": 1578.5,
+    "days_pre_lt70": 1,
+    "days_left": 21,
+    "left_total": 5260,
+    "pile9_mean": 1387.4666666666667,
+    "clear_mean_min": 753.6111111111111,
+    "clear_mean_hhmm": "12:33",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 66.74727932285369
+   },
+   "moved_pct": 5.2449000724862795,
+   "d_all_pt": 5.28003372830959,
+   "d_pre_pt": 0.48489078299674304,
+   "d_pile9": -191.25555555555547
+  },
+  {
+   "setting": "締め13:00・1割",
+   "cutoff": "13:00",
+   "share": 0.1,
+   "base": {
+    "rate_all_pct": 38.40034615896685,
+    "rate_pre_pct": 94.53802170587807,
+    "pre_share_pct": 40.61894406721993,
+    "n_pre_mean": 1220.3555555555556,
+    "days_pre_lt70": 6,
+    "days_left": 20,
+    "left_total": 5999,
+    "pile9_mean": 1786.0333333333333,
+    "clear_mean_min": 818.5222222222222,
+    "clear_mean_hhmm": "13:38",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 51.99063231850117
+   },
+   "rush": {
+    "rate_all_pct": 44.474400508883264,
+    "rate_pre_pct": 95.61052012275597,
+    "pre_share_pct": 46.51622065415169,
+    "n_pre_mean": 1397.5333333333333,
+    "days_pre_lt70": 3,
+    "days_left": 20,
+    "left_total": 5521,
+    "pile9_mean": 1569.4333333333334,
+    "clear_mean_min": 783.4111111111112,
+    "clear_mean_hhmm": "13:03",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 58.22010869565217
+   },
+   "moved_pct": 5.897276586931759,
+   "d_all_pt": 6.074054349916416,
+   "d_pre_pt": 1.072498416877906,
+   "d_pile9": -216.5999999999999
+  },
+  {
+   "setting": "締め15:00・1割",
+   "cutoff": "15:00",
+   "share": 0.1,
+   "base": {
+    "rate_all_pct": 48.7170668205151,
+    "rate_pre_pct": 96.12589208832587,
+    "pre_share_pct": 50.68048343910413,
+    "n_pre_mean": 1522.6444444444444,
+    "days_pre_lt70": 2,
+    "days_left": 20,
+    "left_total": 5309,
+    "pile9_mean": 1475.9444444444443,
+    "clear_mean_min": 768.3111111111111,
+    "clear_mean_hhmm": "12:48",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 66.0377358490566
+   },
+   "rush": {
+    "rate_all_pct": 53.58585186171393,
+    "rate_pre_pct": 96.39100845535162,
+    "pre_share_pct": 55.59216852320301,
+    "n_pre_mean": 1670.2111111111112,
+    "days_pre_lt70": 1,
+    "days_left": 21,
+    "left_total": 5425,
+    "pile9_mean": 1297.4666666666667,
+    "clear_mean_min": 739.1444444444444,
+    "clear_mean_hhmm": "12:19",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 69.65811965811966
+   },
+   "moved_pct": 4.9116850840988775,
+   "d_all_pt": 4.8687850411988265,
+   "d_pre_pt": 0.2651163670257546,
+   "d_pile9": -178.47777777777765
+  },
+  {
+   "setting": "締め14:00・5%",
+   "cutoff": "14:00",
+   "share": 0.05,
+   "base": {
+    "rate_all_pct": 45.314279797038424,
+    "rate_pre_pct": 95.81257868520444,
+    "pre_share_pct": 47.29470850160505,
+    "n_pre_mean": 1420.9222222222222,
+    "days_pre_lt70": 2,
+    "days_left": 19,
+    "left_total": 5355,
+    "pile9_mean": 1578.7222222222222,
+    "clear_mean_min": 785.1,
+    "clear_mean_hhmm": "13:05",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 61.23407109322603
+   },
+   "rush": {
+    "rate_all_pct": 47.967425553632445,
+    "rate_pre_pct": 96.10616714953652,
+    "pre_share_pct": 49.9108714625956,
+    "n_pre_mean": 1499.5222222222221,
+    "days_pre_lt70": 1,
+    "days_left": 20,
+    "left_total": 5255,
+    "pile9_mean": 1482.5,
+    "clear_mean_min": 769.0444444444445,
+    "clear_mean_hhmm": "12:49",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 63.543658381134485
+   },
+   "moved_pct": 2.6161629609905472,
+   "d_all_pt": 2.6531457565940215,
+   "d_pre_pt": 0.29358846433207475,
+   "d_pile9": -96.22222222222217
+  },
+  {
+   "setting": "締め14:00・20%",
+   "cutoff": "14:00",
+   "share": 0.2,
+   "base": {
+    "rate_all_pct": 45.314279797038424,
+    "rate_pre_pct": 95.81257868520444,
+    "pre_share_pct": 47.29470850160505,
+    "n_pre_mean": 1420.9222222222222,
+    "days_pre_lt70": 2,
+    "days_left": 19,
+    "left_total": 5355,
+    "pile9_mean": 1578.7222222222222,
+    "clear_mean_min": 785.1,
+    "clear_mean_hhmm": "13:05",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 61.23407109322603
+   },
+   "rush": {
+    "rate_all_pct": 55.75896093137472,
+    "rate_pre_pct": 96.53172159014515,
+    "pre_share_pct": 57.76231896921552,
+    "n_pre_mean": 1735.411111111111,
+    "days_pre_lt70": 0,
+    "days_left": 21,
+    "left_total": 5417,
+    "pile9_mean": 1198.1555555555556,
+    "clear_mean_min": 723.6555555555556,
+    "clear_mean_hhmm": "12:03",
+    "days_not_cleared": 0,
+    "min_daily_rate_pre_pct": 70.62436028659161
+   },
+   "moved_pct": 10.467610467610468,
+   "d_all_pt": 10.4446811343363,
+   "d_pre_pt": 0.7191429049407105,
+   "d_pile9": -380.5666666666666
+  }
+ ],
+ "seeds": {
+  "seeds": [
+   41330,
+   86189,
+   85969,
+   72977,
+   85766,
+   46102,
+   79781,
+   19833,
+   11790,
+   15762
+  ],
+  "rows": [
+   {
+    "seed": 41330,
+    "rate_all_base": 44.09202081685945,
+    "rate_all_rush": 49.428271943213375,
+    "rate_pre_base": 93.10438557660198,
+    "rate_pre_rush": 93.92069437844184,
+    "d_all_pt": 5.3362511263539245,
+    "d_pre_pt": 0.8163088018398601,
+    "d_pile9": -196.3555555555556,
+    "lt70_base": 5,
+    "lt70_rush": 4
+   },
+   {
+    "seed": 86189,
+    "rate_all_base": 45.93225847902825,
+    "rate_all_rush": 50.982637550360174,
+    "rate_pre_base": 96.86222314319643,
+    "rate_pre_rush": 96.8468436129199,
+    "d_all_pt": 5.050379071331928,
+    "d_pre_pt": -0.015379530276538045,
+    "d_pile9": -181.2555555555557,
+    "lt70_base": 3,
+    "lt70_rush": 3
+   },
+   {
+    "seed": 85969,
+    "rate_all_base": 43.78627586686734,
+    "rate_all_rush": 49.056140851981645,
+    "rate_pre_base": 92.3207585046094,
+    "rate_pre_rush": 93.13075275993438,
+    "d_all_pt": 5.269864985114303,
+    "d_pre_pt": 0.809994255324975,
+    "d_pile9": -192.54444444444448,
+    "lt70_base": 8,
+    "lt70_rush": 7
+   },
+   {
+    "seed": 72977,
+    "rate_all_base": 45.267069170858896,
+    "rate_all_rush": 50.669692336014606,
+    "rate_pre_base": 95.67848294263389,
+    "rate_pre_rush": 96.31084323583181,
+    "d_all_pt": 5.402623165155706,
+    "d_pre_pt": 0.63236029319792,
+    "d_pile9": -191.07777777777778,
+    "lt70_base": 4,
+    "lt70_rush": 3
+   },
+   {
+    "seed": 85766,
+    "rate_all_base": 45.32578534225639,
+    "rate_all_rush": 50.60245433366474,
+    "rate_pre_base": 95.61005383748592,
+    "rate_pre_rush": 96.15672010038207,
+    "d_all_pt": 5.276668991408351,
+    "d_pre_pt": 0.546666262896156,
+    "d_pile9": -192.05555555555566,
+    "lt70_base": 2,
+    "lt70_rush": 2
+   },
+   {
+    "seed": 46102,
+    "rate_all_base": 42.356654898564884,
+    "rate_all_rush": 47.354397495392675,
+    "rate_pre_base": 89.42092845200706,
+    "rate_pre_rush": 90.0310277138696,
+    "d_all_pt": 4.997742596827792,
+    "d_pre_pt": 0.61009926186254,
+    "d_pile9": -185.9000000000001,
+    "lt70_base": 10,
+    "lt70_rush": 10
+   },
+   {
+    "seed": 79781,
+    "rate_all_base": 44.38946616086646,
+    "rate_all_rush": 49.615701797789875,
+    "rate_pre_base": 93.80445979753542,
+    "rate_pre_rush": 94.42065174934434,
+    "d_all_pt": 5.226235636923415,
+    "d_pre_pt": 0.6161919518089309,
+    "d_pile9": -192.27777777777783,
+    "lt70_base": 6,
+    "lt70_rush": 6
+   },
+   {
+    "seed": 19833,
+    "rate_all_base": 44.32466150515539,
+    "rate_all_rush": 49.546105015961544,
+    "rate_pre_base": 93.85649353171982,
+    "rate_pre_rush": 94.4469702798548,
+    "d_all_pt": 5.221443510806151,
+    "d_pre_pt": 0.5904767481349715,
+    "d_pile9": -190.41111111111104,
+    "lt70_base": 6,
+    "lt70_rush": 6
+   },
+   {
+    "seed": 11790,
+    "rate_all_base": 44.92657193099187,
+    "rate_all_rush": 50.09523530981637,
+    "rate_pre_base": 95.0925087633772,
+    "rate_pre_rush": 95.50583725387698,
+    "d_all_pt": 5.168663378824495,
+    "d_pre_pt": 0.4133284904997758,
+    "d_pile9": -190.47777777777787,
+    "lt70_base": 6,
+    "lt70_rush": 5
+   },
+   {
+    "seed": 15762,
+    "rate_all_base": 45.50540953681305,
+    "rate_all_rush": 50.88637746545762,
+    "rate_pre_base": 96.61583060247038,
+    "rate_pre_rush": 97.21918992868991,
+    "d_all_pt": 5.3809679286445755,
+    "d_pre_pt": 0.6033593262195325,
+    "d_pile9": -195.79999999999995,
+    "lt70_base": 1,
+    "lt70_rush": 1
+   }
+  ],
+  "range": {
+   "rate_all_base": [
+    42.356654898564884,
+    45.93225847902825
+   ],
+   "rate_all_rush": [
+    47.354397495392675,
+    50.982637550360174
+   ],
+   "rate_pre_base": [
+    89.42092845200706,
+    96.86222314319643
+   ],
+   "rate_pre_rush": [
+    90.0310277138696,
+    97.21918992868991
+   ],
+   "d_all_pt": [
+    4.997742596827792,
+    5.402623165155706
+   ],
+   "d_pre_pt": [
+    -0.015379530276538045,
+    0.8163088018398601
+   ],
+   "d_pile9": [
+    -196.3555555555556,
+    -181.2555555555557
+   ],
+   "lt70_base": [
+    1,
+    10
+   ],
+   "lt70_rush": [
+    1,
+    10
+   ]
+  },
+  "n_pre_down": 1
+ }
+}
