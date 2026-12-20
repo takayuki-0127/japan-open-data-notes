@@ -1,0 +1,218 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true
+ },
+ "main": {
+  "slot30": {
+   "variant": "30分150人（共通の場）",
+   "n_slot": 16,
+   "cap": 150,
+   "slot_min": 30,
+   "offset_sd_min": 5.0,
+   "offset_hi_s": 1799,
+   "mean_peak": 400.55,
+   "peak_min": 388,
+   "peak_max": 416,
+   "mean_max_queue": 101.61666666666666,
+   "mean_wait_min": 4.566445392641821,
+   "max_wait_min": 9.166666666666666,
+   "mean_daily_max_wait_min": 8.444166666666666,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 344.70678670360115
+  },
+  "slot60": {
+   "variant": "60分300人",
+   "n_slot": 8,
+   "cap": 300,
+   "slot_min": 60,
+   "offset_sd_min": 5.0,
+   "offset_hi_s": 1799,
+   "mean_peak": 433.3333333333333,
+   "peak_min": 420,
+   "peak_max": 449,
+   "mean_max_queue": 208.5,
+   "mean_wait_min": 10.308182859444424,
+   "max_wait_min": 18.183333333333334,
+   "mean_daily_max_wait_min": 17.339444444444446,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 345.2472760849492
+  },
+  "diff_peak": 32.7833333333333,
+  "diff_max_queue": 106.88333333333334,
+  "ratio_max_queue": 2.0518287682466787,
+  "diff_mean_wait_min": 5.741737466802602,
+  "diff_max_wait_min": 9.016666666666667,
+  "diff_plateau": 0.5404893813480385
+ },
+ "robust": [
+  {
+   "variant": "30分150人（共通の場）",
+   "n_slot": 16,
+   "cap": 150,
+   "slot_min": 30,
+   "offset_sd_min": 5.0,
+   "offset_hi_s": 1799,
+   "mean_peak": 400.55,
+   "peak_min": 388,
+   "peak_max": 416,
+   "mean_max_queue": 101.61666666666666,
+   "mean_wait_min": 4.566445392641821,
+   "max_wait_min": 9.166666666666666,
+   "mean_daily_max_wait_min": 8.444166666666666,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 344.70678670360115
+  },
+  {
+   "variant": "60分300人",
+   "n_slot": 8,
+   "cap": 300,
+   "slot_min": 60,
+   "offset_sd_min": 5.0,
+   "offset_hi_s": 1799,
+   "mean_peak": 433.3333333333333,
+   "peak_min": 420,
+   "peak_max": 449,
+   "mean_max_queue": 208.5,
+   "mean_wait_min": 10.308182859444424,
+   "max_wait_min": 18.183333333333334,
+   "mean_daily_max_wait_min": 17.339444444444446,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 345.2472760849492
+  },
+  {
+   "variant": "60分300人・ずれの振れ15分",
+   "n_slot": 8,
+   "cap": 300,
+   "slot_min": 60,
+   "offset_sd_min": 15.0,
+   "offset_hi_s": 3599,
+   "mean_peak": 426.93333333333334,
+   "peak_min": 417,
+   "peak_max": 443,
+   "mean_max_queue": 164.4,
+   "mean_wait_min": 6.773150826316253,
+   "max_wait_min": 14.666666666666666,
+   "mean_daily_max_wait_min": 13.682500000000001,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 345.18859649122817
+  },
+  {
+   "variant": "60分300人・ずれの振れ30分",
+   "n_slot": 8,
+   "cap": 300,
+   "slot_min": 60,
+   "offset_sd_min": 30.0,
+   "offset_hi_s": 3599,
+   "mean_peak": 414.3333333333333,
+   "peak_min": 398,
+   "peak_max": 428,
+   "mean_max_queue": 161.88333333333333,
+   "mean_wait_min": 4.789388538559328,
+   "max_wait_min": 14.65,
+   "mean_daily_max_wait_min": 13.468055555555557,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 344.83573407202215
+  },
+  {
+   "variant": "20分100人（24枠）",
+   "n_slot": 24,
+   "cap": 100,
+   "slot_min": 20,
+   "offset_sd_min": 5.0,
+   "offset_hi_s": 1199,
+   "mean_peak": 386.21666666666664,
+   "peak_min": 373,
+   "peak_max": 400,
+   "mean_max_queue": 69.4,
+   "mean_wait_min": 2.7023942403302748,
+   "max_wait_min": 6.166666666666667,
+   "mean_daily_max_wait_min": 5.762777777777779,
+   "mean_come": 2206.9166666666665,
+   "mean_inside_1030_1630": 344.7251154201293
+  }
+ ]
+}

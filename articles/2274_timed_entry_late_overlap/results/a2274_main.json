@@ -1,0 +1,274 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "max_arrive_bin": {
+    "mean": 19.066666666666666,
+    "min": 16.0,
+    "q10": 17.0,
+    "q90": 22.0,
+    "max": 24.0
+   },
+   "max_entry_per_min": {
+    "mean": 12.0,
+    "min": 12.0,
+    "q10": 12.0,
+    "q90": 12.0,
+    "max": 12.0
+   },
+   "max_queue": {
+    "mean": 101.61666666666666,
+    "min": 94.0,
+    "q10": 99.0,
+    "q90": 107.0,
+    "max": 110.0
+   },
+   "mean_wait_s": {
+    "mean": 273.979767403083,
+    "min": 263.55009107468123,
+    "q10": 269.5736434108527,
+    "q90": 277.70733903647005,
+    "max": 282.14356659142214
+   },
+   "peak_inside": {
+    "mean": 400.55,
+    "min": 388.0,
+    "q10": 392.0,
+    "q90": 409.0,
+    "max": 416.0
+   },
+   "come": {
+    "mean": 2206.9166666666665,
+    "min": 2174.0,
+    "q10": 2196.0,
+    "q90": 2220.0,
+    "max": 2233.0
+   },
+   "late_come": {
+    "mean": 0.0,
+    "min": 0.0,
+    "q10": 0.0,
+    "q90": 0.0,
+    "max": 0.0
+   }
+  },
+  "late20": {
+   "max_arrive_bin": {
+    "mean": 23.433333333333334,
+    "min": 20.0,
+    "q10": 21.0,
+    "q90": 26.0,
+    "max": 31.0
+   },
+   "max_entry_per_min": {
+    "mean": 12.0,
+    "min": 12.0,
+    "q10": 12.0,
+    "q90": 12.0,
+    "max": 12.0
+   },
+   "max_queue": {
+    "mean": 84.58333333333333,
+    "min": 78.0,
+    "q10": 80.0,
+    "q90": 90.0,
+    "max": 94.0
+   },
+   "mean_wait_s": {
+    "mean": 167.31569473169185,
+    "min": 156.0879021295877,
+    "q10": 162.0426690876078,
+    "q90": 174.0414788097385,
+    "max": 178.03233151183971
+   },
+   "peak_inside": {
+    "mean": 401.23333333333335,
+    "min": 384.0,
+    "q10": 394.0,
+    "q90": 408.0,
+    "max": 420.0
+   },
+   "come": {
+    "mean": 2206.9166666666665,
+    "min": 2174.0,
+    "q10": 2196.0,
+    "q90": 2220.0,
+    "max": 2233.0
+   },
+   "late_come": {
+    "mean": 440.1,
+    "min": 385.0,
+    "q10": 414.0,
+    "q90": 465.0,
+    "max": 490.0
+   }
+  },
+  "diff_max_arrive_per_min_mean": 4.366666666666667,
+  "late_share_of_come": 0.19941849488351018,
+  "days_late_higher": 58,
+  "days_late_equal": 0,
+  "peak_minute_in_slot_base": {
+   "0": 4,
+   "1": 1,
+   "24": 2,
+   "25": 4,
+   "26": 4,
+   "27": 19,
+   "28": 13,
+   "29": 13
+  },
+  "peak_minute_in_slot_late20": {
+   "25": 1,
+   "26": 12,
+   "27": 22,
+   "28": 13,
+   "29": 12
+  },
+  "fold_max_base": 10.882222222222222,
+  "fold_max_base_min": -3,
+  "fold_max_late20": 14.156666666666666,
+  "fold_max_late20_min": -3,
+  "fold_late20_minus5_to_minus1_mean": 13.883333333333335,
+  "fold_base_minus5_to_minus1_mean": 10.496666666666666,
+  "formula_late_people_per_slot": 27.6,
+  "fold_formula_minus5_to_minus1": 13.917333333333335
+ },
+ "robust": [
+  {
+   "variant": "遅れ2割・最後の5分（主な比べ）",
+   "bin_min": 1,
+   "max_arrive_bin_mean": 23.433333333333334,
+   "base_max_arrive_bin_mean": 19.066666666666666,
+   "diff": 4.366666666666667,
+   "ratio": 1.229020979020979,
+   "max_queue_mean": 84.58333333333333,
+   "mean_wait_s": 167.31569473169185
+  },
+  {
+   "variant": "遅れ1割・最後の5分",
+   "bin_min": 1,
+   "max_arrive_bin_mean": 21.15,
+   "base_max_arrive_bin_mean": 19.066666666666666,
+   "diff": 2.083333333333332,
+   "ratio": 1.1092657342657342,
+   "max_queue_mean": 93.2,
+   "mean_wait_s": 216.97748131816115
+  },
+  {
+   "variant": "遅れ3割・最後の5分",
+   "bin_min": 1,
+   "max_arrive_bin_mean": 25.833333333333332,
+   "base_max_arrive_bin_mean": 19.066666666666666,
+   "diff": 6.766666666666666,
+   "ratio": 1.3548951048951048,
+   "max_queue_mean": 75.65,
+   "mean_wait_s": 125.97120151628359
+  },
+  {
+   "variant": "遅れ2割・最後の10分",
+   "bin_min": 1,
+   "max_arrive_bin_mean": 19.783333333333335,
+   "base_max_arrive_bin_mean": 19.066666666666666,
+   "diff": 0.7166666666666686,
+   "ratio": 1.0375874125874127,
+   "max_queue_mean": 84.15,
+   "mean_wait_s": 166.17094979631023
+  },
+  {
+   "variant": "遅れ2割・5分ごとに数える",
+   "bin_min": 5,
+   "max_arrive_bin_mean": 81.13333333333334,
+   "base_max_arrive_bin_mean": 62.416666666666664,
+   "diff": 18.716666666666676,
+   "ratio": 1.2998664886515356,
+   "max_queue_mean": 84.58333333333333,
+   "mean_wait_s": 167.31569473169185
+  }
+ ]
+}

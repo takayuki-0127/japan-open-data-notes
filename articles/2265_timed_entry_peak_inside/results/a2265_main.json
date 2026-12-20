@@ -1,0 +1,190 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true,
+  "n_items": 17
+ },
+ "main": {
+  "peak_inside": {
+   "mean": 400.55,
+   "min": 388.0,
+   "q10": 392.0,
+   "q50": 400.0,
+   "q90": 409.0,
+   "max": 416.0
+  },
+  "peak_over_cap": 2.6703333333333332,
+  "cap": 150,
+  "formula_inside": 345.0,
+  "formula_text": "150×0.92÷30分×75分",
+  "peak_minus_formula": 55.55000000000001,
+  "plateau_1030_1630": {
+   "mean": 344.70678670360115,
+   "min": 338.1994459833795,
+   "q10": 340.30470914127426,
+   "q50": 343.78670360110806,
+   "q90": 349.63157894736844,
+   "max": 354.11357340720224
+  },
+  "plateau_over_cap": 2.2980452446906745,
+  "peak_over_plateau": 1.1620020708916767,
+  "peak_time_s": {
+   "mean": 16833.0,
+   "min": 7860.0,
+   "q10": 7920.0,
+   "q50": 16920.0,
+   "q90": 25860.0,
+   "max": 27720.0
+  },
+  "peak_time_earliest_hm": "11:11",
+  "peak_time_latest_hm": "16:42",
+  "peak_time_by_hour": {
+   "9時台": 0,
+   "10時台": 0,
+   "11時台": 14,
+   "12時台": 7,
+   "13時台": 13,
+   "14時台": 7,
+   "15時台": 11,
+   "16時台": 8,
+   "17時台": 0
+  },
+  "peak_seconds_after_slot_start": {
+   "mean": 693.0,
+   "min": 600.0,
+   "q10": 660.0,
+   "q50": 720.0,
+   "q90": 720.0,
+   "max": 720.0
+  },
+  "peak_within_10min_of_slot_start_days": 0,
+  "mean_curve_max": 386.05,
+  "mean_curve_max_time_hm": "11:12",
+  "days": 60
+ },
+ "robust": [
+  {
+   "variant": "共通の場（入口5秒に1人、ずれの振れ5分、1分ごとに数える）",
+   "peak_mean": 400.55,
+   "peak_q10": 392.0,
+   "peak_q90": 409.0,
+   "peak_over_cap": 2.6703333333333332,
+   "plateau_mean": 344.70678670360115
+  },
+  {
+   "variant": "入口を3秒に1人",
+   "peak_mean": 408.6333333333333,
+   "peak_q10": 400.0,
+   "peak_q90": 418.0,
+   "peak_over_cap": 2.724222222222222,
+   "plateau_mean": 344.64644506001844
+  },
+  {
+   "variant": "入口を10秒に1人",
+   "peak_mean": 375.75,
+   "peak_q10": 370.0,
+   "peak_q90": 384.0,
+   "peak_over_cap": 2.505,
+   "plateau_mean": 344.74930747922446
+  },
+  {
+   "variant": "来る時刻のずれの振れを10分",
+   "peak_mean": 394.8666666666667,
+   "peak_q10": 386.0,
+   "peak_q90": 404.0,
+   "peak_over_cap": 2.6324444444444444,
+   "plateau_mean": 344.67774699907665
+  },
+  {
+   "variant": "数える刻みを10秒",
+   "peak_mean": 401.75,
+   "peak_q10": 394.0,
+   "peak_q90": 409.0,
+   "peak_over_cap": 2.6783333333333332,
+   "plateau_mean": 344.8396190035477
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true
+ },
+ "main": {
+  "days_weekday": 44,
+  "days_holiday": 16,
+  "noshow_weighted_mean": 0.07999999999999999,
+  "weekday": {
+   "days": 44,
+   "noshow_true_mean": 0.060000000000000005,
+   "peak_true_mean": 407.8181818181818,
+   "peak_fc_mean": 400.77272727272725,
+   "peak_fc_minus_true": -7.045454545454561,
+   "peak_diff_min": -14.0,
+   "peak_diff_max": -2.0,
+   "abs_peak_diff_mean": 7.045454545454546,
+   "come_true_mean": 2254.25,
+   "come_fc_mean": 2207.159090909091,
+   "come_fc_minus_true": -47.09090909090901,
+   "mid_true_mean": 352.2933140266935,
+   "mid_fc_mean": 345.04998740871315,
+   "mid_fc_minus_true": -7.243326617980358
+  },
+  "holiday": {
+   "days": 16,
+   "noshow_true_mean": 0.135,
+   "peak_true_mean": 377.125,
+   "peak_fc_mean": 399.9375,
+   "peak_fc_minus_true": 22.8125,
+   "peak_diff_min": 14.0,
+   "peak_diff_max": 31.0,
+   "abs_peak_diff_mean": 22.8125,
+   "come_true_mean": 2072.0,
+   "come_fc_mean": 2206.25,
+   "come_fc_minus_true": 134.25,
+   "mid_true_mean": 322.82427285318556,
+   "mid_fc_mean": 343.7629847645429,
+   "mid_fc_minus_true": 20.93871191135736
+  },
+  "all": {
+   "days": 60,
+   "noshow_true_mean": 0.07999999999999999,
+   "peak_true_mean": 399.6333333333333,
+   "peak_fc_mean": 400.55,
+   "peak_fc_minus_true": 0.9166666666666856,
+   "peak_diff_min": -14.0,
+   "peak_diff_max": 31.0,
+   "abs_peak_diff_mean": 11.25,
+   "come_true_mean": 2205.65,
+   "come_fc_mean": 2206.9166666666665,
+   "come_fc_minus_true": 1.2666666666664241,
+   "mid_true_mean": 344.43490304709144,
+   "mid_fc_mean": 344.70678670360115,
+   "mid_fc_minus_true": 0.2718836565097149
+  },
+  "holiday_minus_weekday_true": -30.693181818181813,
+  "holiday_minus_weekday_fc": -0.8352272727272521,
+  "formula_mid_weekday": 352.5,
+  "formula_mid_holiday": 324.375,
+  "formula_mid_fc": 345.0,
+  "formula_note": "枠の上限×来る割合×（75分÷30分）",
+  "days_fc_below_true_weekday": 44,
+  "days_fc_above_true_holiday": 16
+ },
+ "robust": [
+  {
+   "variant": "平日6%・休み13.5%（主な比べ）",
+   "p_weekday": 0.06,
+   "p_holiday": 0.135,
+   "holiday_days": 16,
+   "noshow_weighted_mean": 0.08,
+   "weekday_true": 407.8181818181818,
+   "weekday_fc": 400.77272727272725,
+   "weekday_fc_minus_true": -7.045454545454561,
+   "holiday_true": 377.125,
+   "holiday_fc": 399.9375,
+   "holiday_fc_minus_true": 22.8125,
+   "all_fc_minus_true": 0.9166666666666856
+  },
+  {
+   "variant": "平日7%・休み10.75%",
+   "p_weekday": 0.07,
+   "p_holiday": 0.1075,
+   "holiday_days": 16,
+   "noshow_weighted_mean": 0.08,
+   "weekday_true": 404.20454545454544,
+   "weekday_fc": 400.77272727272725,
+   "weekday_fc_minus_true": -3.431818181818187,
+   "holiday_true": 388.75,
+   "holiday_fc": 399.9375,
+   "holiday_fc_minus_true": 11.1875,
+   "all_fc_minus_true": 0.466666666666697
+  },
+  {
+   "variant": "平日5%・休み16.25%",
+   "p_weekday": 0.05,
+   "p_holiday": 0.1625,
+   "holiday_days": 16,
+   "noshow_weighted_mean": 0.08000000000000002,
+   "weekday_true": 411.79545454545456,
+   "weekday_fc": 400.77272727272725,
+   "weekday_fc_minus_true": -11.022727272727309,
+   "holiday_true": 367.0625,
+   "holiday_fc": 399.9375,
+   "holiday_fc_minus_true": 32.875,
+   "all_fc_minus_true": 0.6833333333333371
+  },
+  {
+   "variant": "休みの日を週3日：平日6%・休み11%",
+   "p_weekday": 0.06,
+   "p_holiday": 0.11,
+   "holiday_days": 24,
+   "noshow_weighted_mean": 0.08000000000000002,
+   "weekday_true": 408.22222222222223,
+   "weekday_fc": 401.1111111111111,
+   "weekday_fc_minus_true": -7.111111111111143,
+   "holiday_true": 387.2916666666667,
+   "holiday_fc": 399.7083333333333,
+   "holiday_fc_minus_true": 12.416666666666629,
+   "all_fc_minus_true": 0.6999999999999886
+  },
+  {
+   "variant": "企画案の平日5%・休み12%（平均6.87%）",
+   "p_weekday": 0.05,
+   "p_holiday": 0.12,
+   "holiday_days": 16,
+   "noshow_weighted_mean": 0.06866666666666667,
+   "weekday_true": 411.79545454545456,
+   "weekday_fc": 400.77272727272725,
+   "weekday_fc_minus_true": -11.022727272727309,
+   "holiday_true": 383.5625,
+   "holiday_fc": 399.9375,
+   "holiday_fc_minus_true": 16.375,
+   "all_fc_minus_true": -3.71666666666664
+  }
+ ]
+}

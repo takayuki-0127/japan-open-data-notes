@@ -1,0 +1,208 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true,
+  "n_items": 17
+ },
+ "main": {
+  "burst_5min": {
+   "max_queue_day": {
+    "mean": 84.05,
+    "q10": 83.0,
+    "q50": 84.0,
+    "q90": 86.0,
+    "max": 87.0
+   },
+   "clear_min": {
+    "mean": 11.443454861111112,
+    "q10": 11.083333333333334,
+    "q50": 11.45,
+    "q90": 11.8,
+    "max": 12.133333333333333
+   },
+   "queue_at_slot_start": 0.10104166666666667,
+   "ready_at_slot_start": 0.4822916666666667,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "formula_queue_at_start_div_speed_min": 0.008420138888888888,
+   "clear_minus_formula_people_min": -0.0509027777777753,
+   "gate_per_min": 12.0
+  },
+  "base": {
+   "max_queue_day": {
+    "mean": 101.61666666666666,
+    "q10": 99.0,
+    "q50": 101.0,
+    "q90": 107.0,
+    "max": 110.0
+   },
+   "clear_min": {
+    "mean": 11.368854166666665,
+    "q10": 11.0,
+    "q50": 11.416666666666666,
+    "q90": 11.75,
+    "max": 12.333333333333334
+   },
+   "queue_at_slot_start": 89.51770833333333,
+   "ready_at_slot_start": 90.51770833333333,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "formula_queue_at_start_div_speed_min": 7.459809027777777,
+   "clear_minus_formula_people_min": -0.12550347222222058,
+   "gate_per_min": 12.0
+  },
+  "burst_first3_offset_day1_s": [
+   217,
+   193,
+   94
+  ],
+  "max_queue_diff_burst_minus_base": -17.566666666666663,
+  "clear_diff_burst_minus_base_min": 0.07460069444444706,
+  "base_clear_over_queue_start_formula": 1.524014103354783
+ },
+ "robust": [
+  {
+   "variant": "共通の場（ずれ −2＋5z 分）",
+   "width_s": "",
+   "gate_s": 5,
+   "max_queue_mean": 101.61666666666666,
+   "clear_min_mean": 11.368854166666665,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "queue_at_slot_start": 89.51770833333333
+  },
+  {
+   "variant": "5分に集まる（主な比べ）",
+   "width_s": "300",
+   "gate_s": 5,
+   "max_queue_mean": 84.05,
+   "clear_min_mean": 11.443454861111112,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "queue_at_slot_start": 0.10104166666666667
+  },
+  {
+   "variant": "3分に集まる",
+   "width_s": "180",
+   "gate_s": 5,
+   "max_queue_mean": 107.53333333333333,
+   "clear_min_mean": 11.425399305555556,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "queue_at_slot_start": 0.21354166666666666
+  },
+  {
+   "variant": "10分に集まる",
+   "width_s": "600",
+   "gate_s": 5,
+   "max_queue_mean": 30.15,
+   "clear_min_mean": 11.624496527777778,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 11.494357638888888,
+   "queue_at_slot_start": 0.030208333333333334
+  },
+  {
+   "variant": "5分に集まる・入口4秒に1人",
+   "width_s": "300",
+   "gate_s": 4,
+   "max_queue_mean": 69.45,
+   "clear_min_mean": 9.166649305555556,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 9.19548611111111,
+   "queue_at_slot_start": 0.10104166666666667
+  },
+  {
+   "variant": "5分に集まる・入口6秒に1人",
+   "width_s": "300",
+   "gate_s": 6,
+   "max_queue_mean": 93.75,
+   "clear_min_mean": 13.723298611111113,
+   "people_per_slot": 137.93229166666666,
+   "formula_people_div_speed_min": 13.793229166666666,
+   "queue_at_slot_start": 0.10104166666666667
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "got": {
+   "day1_come": 2207,
+   "day1_first3_j": [
+    0,
+    1,
+    2
+   ],
+   "day1_first3_offset_s": [
+    466,
+    -387,
+    -109
+   ],
+   "day1_first3_entry_s": [
+    655,
+    0,
+    5
+   ],
+   "day1_first3_dur_s": [
+    4422,
+    5247,
+    3921
+   ],
+   "day1_first_rooms_s": [
+    404,
+    358,
+    912,
+    1011,
+    1024,
+    413
+   ],
+   "day1_peak_inside": 407,
+   "day1_peak_time_s": 9660,
+   "day1_max_queue": 99,
+   "day1_mean_wait_s": 266.889,
+   "mean_come": 2206.917,
+   "mean_dur_min": 75.048,
+   "mean_peak_inside": 400.55,
+   "mean_inside_1030_1630": 344.707,
+   "mean_max_queue": 101.617,
+   "mean_wait_s": 273.987,
+   "share_not_done_1730": 0.07403
+  },
+  "all_equal": true
+ },
+ "main": {
+  "share_room_pct": [
+   10.679115053421691,
+   13.33953181133108,
+   24.035160960196208,
+   16.029615009960022,
+   19.99931961391036,
+   9.28598435460223
+  ],
+  "share_walk_pct": 6.631273196578413,
+  "share_room3_pct": 24.035160960196208,
+  "equal_share_pct": 16.666666666666668,
+  "excess_room3_mean": 25.399699907663898,
+  "mean_inside_1030_1630": 344.7067867036011,
+  "mean_room_1030_1630": [
+   36.81163434903047,
+   45.98227146814404,
+   82.85083102493074,
+   55.25517082179132,
+   68.93901200369345,
+   32.009418282548474
+  ],
+  "at_peak_room_mean": [
+   88.73333333333333,
+   48.483333333333334,
+   65.35,
+   60.2,
+   76.48333333333333,
+   35.03333333333333
+  ],
+  "at_peak_inside_mean": 400.55,
+  "at_peak_equal": 66.75833333333334,
+  "formula_share_room_pct": [
+   10.666666666666666,
+   13.333333333333334,
+   24.0,
+   16.0,
+   20.0,
+   9.333333333333334
+  ],
+  "formula_share_walk_pct": 6.666666666666667,
+  "formula_share_room3_pct": 24.0,
+  "equal_1030_1630": 57.45113111726685,
+  "max_abs_share_minus_formula_pt": 0.04734897873110455
+ },
+ "robust": [
+  {
+   "variant": "共通の場（主な値）",
+   "share_room3_pct": 24.035160960196208,
+   "excess_room3_mean": 25.399699907663898,
+   "formula_share_room3_pct": 24.0,
+   "at_peak_room1": 88.73333333333333,
+   "at_peak_room3": 65.35,
+   "at_peak_equal": 66.75833333333334
+  },
+  {
+   "variant": "部屋3の平均を12分",
+   "share_room3_pct": 17.405910214967818,
+   "excess_room3_mean": 2.346345029239766,
+   "formula_share_room3_pct": 17.391304347826086,
+   "at_peak_room1": 87.18333333333334,
+   "at_peak_room3": 37.81666666666667,
+   "at_peak_equal": 62.02222222222222
+  },
+  {
+   "variant": "人ごとの係数の振れ0",
+   "share_room3_pct": 24.03052247022722,
+   "excess_room3_mean": 25.399815327793167,
+   "formula_share_room3_pct": 24.0,
+   "at_peak_room1": 92.31666666666666,
+   "at_peak_room3": 67.4,
+   "at_peak_equal": 67.15555555555555
+  }
+ ]
+}
