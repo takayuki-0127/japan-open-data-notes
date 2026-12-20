@@ -1,0 +1,204 @@
+{
+ "field_check": {
+  "expected": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "got": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "all_equal": true
+ },
+ "main": {
+  "n_pairs": 200000,
+  "hz": 60,
+  "miss_pct_line_pair": 20.149,
+  "miss_pct_end_pair": 50.934999999999995,
+  "miss_pct_relative_line_pair": 0.0,
+  "miss_pct_line_static_wall": 0.0,
+  "miss_pct_end_static_wall": 10.31785,
+  "line_miss_but_end_found": 0,
+  "line_miss_n": 40298,
+  "end_miss_n": 101870
+ },
+ "by_min_move": [
+  {
+   "min_move_over_R_lo": 0.0,
+   "min_move_over_R_hi": 1.0,
+   "n": 72977,
+   "share_pct": 36.4885,
+   "miss_pct_line": 3.3503706647299833,
+   "miss_pct_end": 33.462597804787805
+  },
+  {
+   "min_move_over_R_lo": 1.0,
+   "min_move_over_R_hi": 2.0,
+   "n": 57750,
+   "share_pct": 28.875,
+   "miss_pct_line": 11.58095238095238,
+   "miss_pct_end": 49.986147186147186
+  },
+  {
+   "min_move_over_R_lo": 2.0,
+   "min_move_over_R_hi": 4.0,
+   "n": 52540,
+   "share_pct": 26.27,
+   "miss_pct_line": 37.856870955462504,
+   "miss_pct_end": 66.39893414541301
+  },
+  {
+   "min_move_over_R_lo": 4.0,
+   "min_move_over_R_hi": 8.0,
+   "n": 14953,
+   "share_pct": 7.4765,
+   "miss_pct_line": 65.71256604025947,
+   "miss_pct_end": 81.00715575469806
+  },
+  {
+   "min_move_over_R_lo": 8.0,
+   "min_move_over_R_hi": 16.0,
+   "n": 1752,
+   "share_pct": 0.876,
+   "miss_pct_line": 81.22146118721462,
+   "miss_pct_end": 88.9269406392694
+  },
+  {
+   "min_move_over_R_lo": 16.0,
+   "min_move_over_R_hi": "以上",
+   "n": 28,
+   "share_pct": 0.013999999999999999,
+   "miss_pct_line": 92.85714285714286,
+   "miss_pct_end": 92.85714285714286
+  }
+ ],
+ "variants": [
+  {
+   "variant": "共通の置き方（60回、的の速さは場のまま）",
+   "hz": 60,
+   "miss_pct_line": 20.149,
+   "miss_pct_end": 50.934999999999995,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "1秒に30回",
+   "hz": 30,
+   "miss_pct_line": 43.8515,
+   "miss_pct_end": 73.0325,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "1秒に120回",
+   "hz": 120,
+   "miss_pct_line": 4.431,
+   "miss_pct_end": 23.4375,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "的の速さ＝弾の0.1倍",
+   "hz": 60,
+   "miss_pct_line": 3.4975,
+   "miss_pct_end": 33.251999999999995,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "的の速さ＝弾の1倍",
+   "hz": 60,
+   "miss_pct_line": 24.2635,
+   "miss_pct_end": 44.579,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "的を止める",
+   "hz": 60,
+   "miss_pct_line": 0.0,
+   "miss_pct_end": 33.0395,
+   "miss_pct_relative_line": 0.0
+  },
+  {
+   "variant": "止まった壁（共通の場、200万個）",
+   "hz": 60,
+   "miss_pct_line": 0.0,
+   "miss_pct_end": 10.31785,
+   "miss_pct_relative_line": 0.0
+  }
+ ]
+}

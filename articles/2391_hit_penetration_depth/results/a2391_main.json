@@ -1,0 +1,640 @@
+{
+ "field_check": {
+  "expected": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "got": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "all_equal": true
+ },
+ "main": {
+  "v1000_hz60": {
+   "hz": 60,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1958737,
+   "miss_pct": 2.0631500000000003,
+   "depth_mean": 7.842769529015845,
+   "depth_q10": 1.5530690365798565,
+   "depth_q50": 7.776744719654254,
+   "depth_q90": 14.202257645208519,
+   "depth_max": 16.665636783879325,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 15.91679746664301,
+   "formula_depth_mean": 7.845400392100267,
+   "depth_over_wall_pct": 12.10575998717541
+  },
+  "by_wall": [
+   {
+    "wall": 5.0,
+    "n_found": 215034,
+    "depth_mean": 7.136684308508795,
+    "depth_over_wall_pct": 63.44299041081876
+   },
+   {
+    "wall": 10.0,
+    "n_found": 243501,
+    "depth_mean": 7.766196058851478,
+    "depth_over_wall_pct": 35.31073794358134
+   },
+   {
+    "wall": 15.0,
+    "n_found": 249578,
+    "depth_mean": 7.973573897208087,
+    "depth_over_wall_pct": 5.8955516912548385
+   },
+   {
+    "wall": 20.0,
+    "n_found": 251058,
+    "depth_mean": 7.959430535675589,
+    "depth_over_wall_pct": 0.0
+   },
+   {
+    "wall": 25.0,
+    "n_found": 249833,
+    "depth_mean": 7.957133871279168,
+    "depth_over_wall_pct": 0.0
+   },
+   {
+    "wall": 30.0,
+    "n_found": 249375,
+    "depth_mean": 7.9621663858898675,
+    "depth_over_wall_pct": 0.0
+   },
+   {
+    "wall": 35.0,
+    "n_found": 251024,
+    "depth_mean": 7.9294704210116205,
+    "depth_over_wall_pct": 0.0
+   },
+   {
+    "wall": 40.0,
+    "n_found": 249334,
+    "depth_mean": 7.9568048857436064,
+    "depth_over_wall_pct": 0.0
+   }
+  ]
+ },
+ "robust": [
+  {
+   "variant": "共通の場の置き方（速さ1,000・60回）",
+   "hz": 60,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1958737,
+   "miss_pct": 2.0631500000000003,
+   "depth_mean": 7.842769529015845,
+   "depth_q10": 1.5530690365798565,
+   "depth_q50": 7.776744719654254,
+   "depth_q90": 14.202257645208519,
+   "depth_max": 16.665636783879325,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 15.91679746664301,
+   "formula_depth_mean": 7.845400392100267,
+   "depth_over_wall_pct": 12.10575998717541
+  },
+  {
+   "variant": "30回",
+   "hz": 30,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1715651,
+   "miss_pct": 14.217450000000001,
+   "depth_mean": 14.409449066953815,
+   "depth_q10": 2.7171682392758516,
+   "depth_q50": 13.788372146728632,
+   "depth_q90": 27.18384569150511,
+   "depth_max": 33.331828488754034,
+   "move_per_tick_max": 33.333333333333336,
+   "move_per_tick_x_mean": 31.83359493328602,
+   "formula_depth_mean": 14.420553805794466,
+   "depth_over_wall_pct": 22.729506175789833
+  },
+  {
+   "variant": "120回",
+   "hz": 120,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1999070,
+   "miss_pct": 0.0465,
+   "depth_mean": 3.977606560519178,
+   "depth_q10": 0.7946179260458834,
+   "depth_q50": 3.969856942379289,
+   "depth_q90": 7.147892594970715,
+   "depth_max": 8.333224969730914,
+   "move_per_tick_max": 8.333333333333334,
+   "move_per_tick_x_mean": 7.958398733321505,
+   "formula_depth_mean": 3.9774957037040246,
+   "depth_over_wall_pct": 4.582580900118556
+  },
+  {
+   "variant": "速さ500",
+   "hz": 60,
+   "v": 500.0,
+   "theta": "場のまま",
+   "n_found": 1999070,
+   "miss_pct": 0.0465,
+   "depth_mean": 3.977606560519178,
+   "depth_q10": 0.7946179260458834,
+   "depth_q50": 3.969856942379289,
+   "depth_q90": 7.147892594970715,
+   "depth_max": 8.333224969730914,
+   "move_per_tick_max": 8.333333333333334,
+   "move_per_tick_x_mean": 7.958398733321505,
+   "formula_depth_mean": 3.9774957037040246,
+   "depth_over_wall_pct": 4.582580900118556
+  },
+  {
+   "variant": "速さ2,000",
+   "hz": 60,
+   "v": 2000.0,
+   "theta": "場のまま",
+   "n_found": 1715651,
+   "miss_pct": 14.217450000000001,
+   "depth_mean": 14.409449066953815,
+   "depth_q10": 2.7171682392758516,
+   "depth_q50": 13.788372146728632,
+   "depth_q90": 27.18384569150511,
+   "depth_max": 33.331828488754034,
+   "move_per_tick_max": 33.333333333333336,
+   "move_per_tick_x_mean": 31.83359493328602,
+   "formula_depth_mean": 14.420553805794466,
+   "depth_over_wall_pct": 22.729506175789833
+  },
+  {
+   "variant": "θ＝0（真っすぐ）",
+   "hz": 60,
+   "v": 1000.0,
+   "theta": 0.0,
+   "n_found": 1952295,
+   "miss_pct": 2.38525,
+   "depth_mean": 8.199551954391277,
+   "depth_q10": 1.6264786432049068,
+   "depth_q50": 8.138837518116102,
+   "depth_q90": 14.885989568630215,
+   "depth_max": 16.66666000440703,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 16.666666666666668,
+   "formula_depth_mean": 8.19969441688755,
+   "depth_over_wall_pct": 12.938413508204446
+  },
+  {
+   "variant": "場を作り直す（種239101）",
+   "hz": 60,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1958641,
+   "miss_pct": 2.06795,
+   "depth_mean": 7.840306033163959,
+   "depth_q10": 1.5543527440257416,
+   "depth_q50": 7.776139410786155,
+   "depth_q90": 14.19083705017551,
+   "depth_max": 16.665675680820122,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 15.91580966279083,
+   "formula_depth_mean": 7.845713960046613,
+   "depth_over_wall_pct": 12.055501748406165
+  },
+  {
+   "variant": "場を作り直す（種239102）",
+   "hz": 60,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1958548,
+   "miss_pct": 2.0726,
+   "depth_mean": 7.84278371847002,
+   "depth_q10": 1.5518282218391626,
+   "depth_q50": 7.781043862758848,
+   "depth_q90": 14.199689111984968,
+   "depth_max": 16.664781637545083,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 15.91527909630477,
+   "formula_depth_mean": 7.845155135012697,
+   "depth_over_wall_pct": 12.101311788120588
+  },
+  {
+   "variant": "場を作り直す（種239103）",
+   "hz": 60,
+   "v": 1000.0,
+   "theta": "場のまま",
+   "n_found": 1958493,
+   "miss_pct": 2.0753500000000003,
+   "depth_mean": 7.843677381921637,
+   "depth_q10": 1.5551679803503333,
+   "depth_q50": 7.77294543528424,
+   "depth_q90": 14.198593608831104,
+   "depth_max": 16.66617663145944,
+   "move_per_tick_max": 16.666666666666668,
+   "move_per_tick_x_mean": 15.915364885036551,
+   "formula_depth_mean": 7.844798095490829,
+   "depth_over_wall_pct": 12.06851390329197
+  }
+ ],
+ "speed_sweep": [
+  {
+   "hz": 30,
+   "v": 250,
+   "depth_mean": 3.977606560519178,
+   "depth_q90": 7.147892594970715,
+   "formula_depth_mean": 3.9774957037040246,
+   "half_move_per_tick": 4.166666666666667,
+   "miss_pct": 0.0465
+  },
+  {
+   "hz": 30,
+   "v": 500,
+   "depth_mean": 7.842769529015845,
+   "depth_q90": 14.202257645208519,
+   "formula_depth_mean": 7.845400392100267,
+   "half_move_per_tick": 8.333333333333334,
+   "miss_pct": 2.0631500000000003
+  },
+  {
+   "hz": 30,
+   "v": 750,
+   "depth_mean": 11.392400865580019,
+   "depth_q90": 20.97153833905457,
+   "formula_depth_mean": 11.394576877605568,
+   "half_move_per_tick": 12.5,
+   "miss_pct": 6.9571499999999995
+  },
+  {
+   "hz": 30,
+   "v": 1000,
+   "depth_mean": 14.409449066953815,
+   "depth_q90": 27.18384569150511,
+   "formula_depth_mean": 14.420553805794466,
+   "half_move_per_tick": 16.666666666666668,
+   "miss_pct": 14.217450000000001
+  },
+  {
+   "hz": 30,
+   "v": 1250,
+   "depth_mean": 16.81410105579675,
+   "depth_q90": 32.54968895700544,
+   "formula_depth_mean": 16.81282200470094,
+   "half_move_per_tick": 20.833333333333332,
+   "miss_pct": 22.49285
+  },
+  {
+   "hz": 30,
+   "v": 1500,
+   "depth_mean": 18.353722905366254,
+   "depth_q90": 36.20611818126146,
+   "formula_depth_mean": 18.3636214040423,
+   "half_move_per_tick": 25.0,
+   "miss_pct": 31.3388
+  },
+  {
+   "hz": 30,
+   "v": 1750,
+   "depth_mean": 19.023369991310346,
+   "depth_q90": 37.69990223041779,
+   "formula_depth_mean": 19.010099373429817,
+   "half_move_per_tick": 29.166666666666668,
+   "miss_pct": 39.8573
+  },
+  {
+   "hz": 30,
+   "v": 2000,
+   "depth_mean": 19.105100131130524,
+   "depth_q90": 37.877015163286025,
+   "formula_depth_mean": 19.11110238532776,
+   "half_move_per_tick": 33.333333333333336,
+   "miss_pct": 47.337849999999996
+  },
+  {
+   "hz": 30,
+   "v": 2250,
+   "depth_mean": 19.103381317800736,
+   "depth_q90": 37.91871695156528,
+   "formula_depth_mean": 19.11212772206627,
+   "half_move_per_tick": 37.5,
+   "miss_pct": 53.16745
+  },
+  {
+   "hz": 30,
+   "v": 2500,
+   "depth_mean": 19.121815158573856,
+   "depth_q90": 37.912822210790765,
+   "formula_depth_mean": 19.11212772206627,
+   "half_move_per_tick": 41.666666666666664,
+   "miss_pct": 57.83765
+  },
+  {
+   "hz": 30,
+   "v": 2750,
+   "depth_mean": 19.124905060422908,
+   "depth_q90": 37.91588016071516,
+   "formula_depth_mean": 19.112127722066273,
+   "half_move_per_tick": 45.833333333333336,
+   "miss_pct": 61.62765
+  },
+  {
+   "hz": 30,
+   "v": 3000,
+   "depth_mean": 19.109482084341803,
+   "depth_q90": 37.90612798827366,
+   "formula_depth_mean": 19.112127722066273,
+   "half_move_per_tick": 50.0,
+   "miss_pct": 64.83605
+  },
+  {
+   "hz": 60,
+   "v": 250,
+   "depth_mean": 1.9890530710836476,
+   "depth_q90": 3.5754613146616223,
+   "formula_depth_mean": 1.9895996833303762,
+   "half_move_per_tick": 2.0833333333333335,
+   "miss_pct": 0.0
+  },
+  {
+   "hz": 60,
+   "v": 500,
+   "depth_mean": 3.977606560519178,
+   "depth_q90": 7.147892594970715,
+   "formula_depth_mean": 3.9774957037040246,
+   "half_move_per_tick": 4.166666666666667,
+   "miss_pct": 0.0465
+  },
+  {
+   "hz": 60,
+   "v": 750,
+   "depth_mean": 5.93721595885658,
+   "depth_q90": 10.697837063642718,
+   "formula_depth_mean": 5.937115030922264,
+   "half_move_per_tick": 6.25,
+   "miss_pct": 0.72025
+  },
+  {
+   "hz": 60,
+   "v": 1000,
+   "depth_mean": 7.842769529015845,
+   "depth_q90": 14.202257645208519,
+   "formula_depth_mean": 7.845400392100267,
+   "half_move_per_tick": 8.333333333333334,
+   "miss_pct": 2.0631500000000003
+  },
+  {
+   "hz": 60,
+   "v": 1250,
+   "depth_mean": 9.673790586712252,
+   "depth_q90": 17.6364951507675,
+   "formula_depth_mean": 9.675595379768792,
+   "half_move_per_tick": 10.416666666666666,
+   "miss_pct": 4.17455
+  },
+  {
+   "hz": 60,
+   "v": 1500,
+   "depth_mean": 11.392400865580019,
+   "depth_q90": 20.97153833905457,
+   "formula_depth_mean": 11.394576877605568,
+   "half_move_per_tick": 12.5,
+   "miss_pct": 6.9571499999999995
+  },
+  {
+   "hz": 60,
+   "v": 1750,
+   "depth_mean": 12.983599967155817,
+   "depth_q90": 24.157361874191253,
+   "formula_depth_mean": 12.978466528700993,
+   "half_move_per_tick": 14.583333333333334,
+   "miss_pct": 10.365499999999999
+  },
+  {
+   "hz": 60,
+   "v": 2000,
+   "depth_mean": 14.409449066953815,
+   "depth_q90": 27.18384569150511,
+   "formula_depth_mean": 14.420553805794466,
+   "half_move_per_tick": 16.666666666666668,
+   "miss_pct": 14.217450000000001
+  },
+  {
+   "hz": 60,
+   "v": 2250,
+   "depth_mean": 15.711335165772136,
+   "depth_q90": 30.0173254174817,
+   "formula_depth_mean": 15.706417566429051,
+   "half_move_per_tick": 18.75,
+   "miss_pct": 18.23125
+  },
+  {
+   "hz": 60,
+   "v": 2500,
+   "depth_mean": 16.81410105579675,
+   "depth_q90": 32.54968895700544,
+   "formula_depth_mean": 16.81282200470094,
+   "half_move_per_tick": 20.833333333333332,
+   "miss_pct": 22.49285
+  },
+  {
+   "hz": 60,
+   "v": 2750,
+   "depth_mean": 17.6913066117753,
+   "depth_q90": 34.633234571997285,
+   "formula_depth_mean": 17.708890267615416,
+   "half_move_per_tick": 22.916666666666668,
+   "miss_pct": 26.9708
+  },
+  {
+   "hz": 60,
+   "v": 3000,
+   "depth_mean": 18.353722905366254,
+   "depth_q90": 36.20611818126146,
+   "formula_depth_mean": 18.3636214040423,
+   "half_move_per_tick": 25.0,
+   "miss_pct": 31.3388
+  },
+  {
+   "hz": 120,
+   "v": 250,
+   "depth_mean": 0.9956221918753279,
+   "depth_q90": 1.7879420801337975,
+   "formula_depth_mean": 0.9947998416651881,
+   "half_move_per_tick": 1.0416666666666667,
+   "miss_pct": 0.0
+  },
+  {
+   "hz": 120,
+   "v": 500,
+   "depth_mean": 1.9890530710836476,
+   "depth_q90": 3.5754613146616223,
+   "formula_depth_mean": 1.9895996833303762,
+   "half_move_per_tick": 2.0833333333333335,
+   "miss_pct": 0.0
+  },
+  {
+   "hz": 120,
+   "v": 750,
+   "depth_mean": 2.9849933123908032,
+   "depth_q90": 5.363668481216604,
+   "formula_depth_mean": 2.984399524995564,
+   "half_move_per_tick": 3.125,
+   "miss_pct": 0.0
+  },
+  {
+   "hz": 120,
+   "v": 1000,
+   "depth_mean": 3.977606560519178,
+   "depth_q90": 7.147892594970715,
+   "formula_depth_mean": 3.9774957037040246,
+   "half_move_per_tick": 4.166666666666667,
+   "miss_pct": 0.0465
+  },
+  {
+   "hz": 120,
+   "v": 1250,
+   "depth_mean": 4.96171570763256,
+   "depth_q90": 8.919639553491951,
+   "formula_depth_mean": 4.961411841110826,
+   "half_move_per_tick": 5.208333333333333,
+   "miss_pct": 0.3065
+  },
+  {
+   "hz": 120,
+   "v": 1500,
+   "depth_mean": 5.93721595885658,
+   "depth_q90": 10.697837063642718,
+   "formula_depth_mean": 5.937115030922264,
+   "half_move_per_tick": 6.25,
+   "miss_pct": 0.72025
+  },
+  {
+   "hz": 120,
+   "v": 1750,
+   "depth_mean": 6.895278491766771,
+   "depth_q90": 12.449374469039249,
+   "formula_depth_mean": 6.89978357089356,
+   "half_move_per_tick": 7.291666666666667,
+   "miss_pct": 1.30225
+  },
+  {
+   "hz": 120,
+   "v": 2000,
+   "depth_mean": 7.842769529015845,
+   "depth_q90": 14.202257645208519,
+   "formula_depth_mean": 7.845400392100267,
+   "half_move_per_tick": 8.333333333333334,
+   "miss_pct": 2.0631500000000003
+  },
+  {
+   "hz": 120,
+   "v": 2250,
+   "depth_mean": 8.774974002892096,
+   "depth_q90": 15.93179929675188,
+   "formula_depth_mean": 8.773041701293478,
+   "half_move_per_tick": 9.375,
+   "miss_pct": 3.01335
+  },
+  {
+   "hz": 120,
+   "v": 2500,
+   "depth_mean": 9.673790586712252,
+   "depth_q90": 17.6364951507675,
+   "formula_depth_mean": 9.675595379768792,
+   "half_move_per_tick": 10.416666666666666,
+   "miss_pct": 4.17455
+  },
+  {
+   "hz": 120,
+   "v": 2750,
+   "depth_mean": 10.554039811217091,
+   "depth_q90": 19.32034575131884,
+   "formula_depth_mean": 10.551698115907916,
+   "half_move_per_tick": 11.458333333333334,
+   "miss_pct": 5.46265
+  },
+  {
+   "hz": 120,
+   "v": 3000,
+   "depth_mean": 11.392400865580019,
+   "depth_q90": 20.97153833905457,
+   "formula_depth_mean": 11.394576877605568,
+   "half_move_per_tick": 12.5,
+   "miss_pct": 6.9571499999999995
+  }
+ ]
+}

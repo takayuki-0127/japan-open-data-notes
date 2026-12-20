@@ -1,0 +1,249 @@
+{
+ "field_check": {
+  "expected": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "got": {
+   "r1_s_first3": [
+    8.227,
+    15.136,
+    14.402
+   ],
+   "r1_v_first3": [
+    1301.837,
+    2287.812,
+    1062.898
+   ],
+   "r1_w_first3": [
+    35.0,
+    15.0,
+    40.0
+   ],
+   "r1_theta_first3": [
+    -29.719,
+    27.195,
+    11.606
+   ],
+   "r1_ph_first3": [
+    0.8897,
+    0.9392,
+    0.7447
+   ],
+   "mean_s": 10.9982,
+   "mean_v": 1525.396,
+   "mean_w": 22.5009,
+   "miss_pct_30": 31.3097,
+   "r1_miss_n_60": 199,
+   "r1_first3_miss_60": [
+    false,
+    false,
+    false
+   ],
+   "mean_miss_per_round_60": 206.357,
+   "mean_delay_ms_60": 7.8186,
+   "mean_depth_60": 10.2797,
+   "miss_pct_line_60": 0.0,
+   "miss_pct_60": 10.3179,
+   "miss_pct_120": 1.7354
+  },
+  "all_equal": true
+ },
+ "main": {
+  "variant": "共通の場（速さ50〜3,000、厚さ5〜40）",
+  "miss_per_round_30": 626.194,
+  "formula_per_round_30": 626.1790372423972,
+  "miss_per_round_60": 206.357,
+  "formula_per_round_60": 206.1760193620576,
+  "miss_per_round_120": 34.707,
+  "formula_per_round_120": 34.759118002039884,
+  "miss_per_round_240": 2.277,
+  "formula_per_round_240": 2.2905397168680723,
+  "ratio_60_over_120": 5.9456881897023655,
+  "ratio_30_over_60": 3.0345178501335064,
+  "ratio_120_over_240": 15.242424242424242,
+  "formula_ratio_60_over_120": 5.931566484223158,
+  "share_can60_become_zero_120_pct": 77.77582775749408,
+  "formula_60_from_zero_at_120_pct": 57.175640855704415,
+  "per_round_ratio_60_over_120_mean": 6.104596154834195,
+  "per_round_ratio_60_over_120_q10": 4.8125,
+  "per_round_ratio_60_over_120_q50": 5.9714285714285715,
+  "per_round_ratio_60_over_120_q90": 7.612903225806452,
+  "per_round_ratio_min": 3.702127659574468,
+  "rounds_ratio_le_2": 0,
+  "miss_pct_30": 31.3097,
+  "miss_pct_60": 10.31785,
+  "miss_pct_120": 1.73535,
+  "miss_pct_240": 0.11385
+ },
+ "variants": [
+  {
+   "variant": "共通の場（速さ50〜3,000、厚さ5〜40）",
+   "miss_per_round_30": 626.194,
+   "formula_per_round_30": 626.1790372423972,
+   "miss_per_round_60": 206.357,
+   "formula_per_round_60": 206.1760193620576,
+   "miss_per_round_120": 34.707,
+   "formula_per_round_120": 34.759118002039884,
+   "miss_per_round_240": 2.277,
+   "formula_per_round_240": 2.2905397168680723,
+   "ratio_60_over_120": 5.9456881897023655,
+   "ratio_30_over_60": 3.0345178501335064,
+   "ratio_120_over_240": 15.242424242424242,
+   "formula_ratio_60_over_120": 5.931566484223158,
+   "share_can60_become_zero_120_pct": 77.77582775749408,
+   "formula_60_from_zero_at_120_pct": 57.175640855704415,
+   "per_round_ratio_60_over_120_mean": 6.104596154834195,
+   "per_round_ratio_60_over_120_q10": 4.8125,
+   "per_round_ratio_60_over_120_q50": 5.9714285714285715,
+   "per_round_ratio_60_over_120_q90": 7.612903225806452,
+   "per_round_ratio_min": 3.702127659574468,
+   "rounds_ratio_le_2": 0,
+   "miss_pct_30": 31.3097,
+   "miss_pct_60": 10.31785,
+   "miss_pct_120": 1.73535,
+   "miss_pct_240": 0.11385
+  },
+  {
+   "variant": "厚さを全部10",
+   "miss_per_round_30": 922.686,
+   "formula_per_round_30": 922.807680934508,
+   "miss_per_round_60": 432.751,
+   "formula_per_round_60": 432.30317070788146,
+   "miss_per_round_120": 64.686,
+   "formula_per_round_120": 64.59683788974473,
+   "miss_per_round_240": 0.004,
+   "formula_per_round_240": 0.004425271045512793,
+   "ratio_60_over_120": 6.690025662430819,
+   "ratio_30_over_60": 2.1321406536322276,
+   "ratio_120_over_240": 16171.500000000002,
+   "formula_ratio_60_over_120": 6.692327129785297,
+   "share_can60_become_zero_120_pct": 70.57703733129902,
+   "formula_60_from_zero_at_120_pct": 53.80847690339835
+  },
+  {
+   "variant": "速さ50〜1,500（seed 238701）",
+   "miss_per_round_30": 209.332,
+   "formula_per_round_30": 209.361455738999,
+   "miss_per_round_60": 35.402,
+   "formula_per_round_60": 35.2430678290352,
+   "miss_per_round_120": 2.308,
+   "formula_per_round_120": 2.301147489150349,
+   "miss_per_round_240": 0.0,
+   "formula_per_round_240": 0.0,
+   "ratio_60_over_120": 15.33882149046794,
+   "ratio_30_over_60": 5.9129992655782155,
+   "ratio_120_over_240": "なし（240回で見逃し0）",
+   "formula_ratio_60_over_120": 15.31543197261466,
+   "share_can60_become_zero_120_pct": 89.71790579262151,
+   "formula_60_from_zero_at_120_pct": 75.73544452469626
+  },
+  {
+   "variant": "速さ50〜6,000（seed 238702）",
+   "miss_per_round_30": 1073.072,
+   "formula_per_round_30": 1073.104696532336,
+   "miss_per_round_60": 620.294,
+   "formula_per_round_60": 620.5381733377898,
+   "miss_per_round_120": 204.168,
+   "formula_per_round_120": 204.211812140905,
+   "miss_per_round_240": 34.304,
+   "formula_per_round_240": 34.26017184129089,
+   "ratio_60_over_120": 3.038154852866267,
+   "ratio_30_over_60": 1.7299409634786085,
+   "ratio_120_over_240": 5.951725746268656,
+   "formula_ratio_60_over_120": 3.0386987257603977,
+   "share_can60_become_zero_120_pct": 51.639206378820454,
+   "formula_60_from_zero_at_120_pct": 32.583695243076164
+  },
+  {
+   "variant": "場の種 238703",
+   "miss_per_round_30": 626.169,
+   "formula_per_round_30": 625.7819633094429,
+   "miss_per_round_60": 205.955,
+   "formula_per_round_60": 205.99543598067436,
+   "miss_per_round_120": 34.513,
+   "formula_per_round_120": 34.76745431858876,
+   "miss_per_round_240": 2.27,
+   "formula_per_round_240": 2.264319315396679,
+   "ratio_60_over_120": 5.967461536232725,
+   "ratio_30_over_60": 3.0403194872666357,
+   "ratio_120_over_240": 15.203964757709251,
+   "formula_ratio_60_over_120": 5.92495021617205,
+   "share_can60_become_zero_120_pct": 77.81836653423932,
+   "formula_60_from_zero_at_120_pct": 57.22005842519643
+  },
+  {
+   "variant": "場の種 238704",
+   "miss_per_round_30": 626.399,
+   "formula_per_round_30": 626.0543850211172,
+   "miss_per_round_60": 206.059,
+   "formula_per_round_60": 206.21002583334905,
+   "miss_per_round_120": 34.653,
+   "formula_per_round_120": 34.665754493626615,
+   "miss_per_round_240": 2.293,
+   "formula_per_round_240": 2.266215644940467,
+   "ratio_60_over_120": 5.946353851037428,
+   "ratio_30_over_60": 3.0399011933475366,
+   "ratio_120_over_240": 15.112516354121237,
+   "formula_ratio_60_over_120": 5.948522651404033,
+   "share_can60_become_zero_120_pct": 77.74516950813248,
+   "formula_60_from_zero_at_120_pct": 57.173819803415604
+  },
+  {
+   "variant": "場の種 238705",
+   "miss_per_round_30": 626.786,
+   "formula_per_round_30": 625.8359195684553,
+   "miss_per_round_60": 205.833,
+   "formula_per_round_60": 205.71721587897616,
+   "miss_per_round_120": 34.694,
+   "formula_per_round_120": 34.570939498158616,
+   "miss_per_round_240": 2.228,
+   "formula_per_round_240": 2.262162521828548,
+   "ratio_60_over_120": 5.932812590073211,
+   "ratio_30_over_60": 3.0451191014074515,
+   "ratio_120_over_240": 15.571813285457809,
+   "formula_ratio_60_over_120": 5.9505821613535685,
+   "share_can60_become_zero_120_pct": 77.83524817006074,
+   "formula_60_from_zero_at_120_pct": 57.278748220672895
+  }
+ ]
+}
