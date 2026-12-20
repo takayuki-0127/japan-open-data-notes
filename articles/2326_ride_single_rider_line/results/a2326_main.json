@@ -1,0 +1,266 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "got": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "all_equal": true
+ },
+ "main": {
+  "q": 0.05,
+  "base_normal": {
+   "mean": 29.05748493088224,
+   "max_mean": 60.96916666666666,
+   "max_max": 103.05,
+   "people": 1998.2,
+   "balk": 0.0
+  },
+  "base_seats": {
+   "waste_per_car": 0.8246654801924724,
+   "waste_per_day": 208.51666666666668,
+   "cars": 302.9166666666667,
+   "riders": 1998.2,
+   "empty_all_per_day": 425.1333333333333,
+   "over": 1.2127581490007673
+  },
+  "single_normal": {
+   "mean": 20.675551699395218,
+   "max_mean": 46.7263888888889,
+   "max_max": 90.4,
+   "people": 1896.9166666666667,
+   "balk": 0.0
+  },
+  "single_seats": {
+   "waste_per_car": 0.49168747770246163,
+   "waste_per_day": 114.85,
+   "cars": 300.3666666666667,
+   "riders": 1998.2,
+   "empty_all_per_day": 404.73333333333335,
+   "over": 1.202548960731325
+  },
+  "single_line": {
+   "mean": 7.963808896933794,
+   "max_mean": 28.73944444444444,
+   "max_max": 56.38333333333333,
+   "people": 101.28333333333333,
+   "balk": 0.0
+  },
+  "gone_normal": {
+   "mean": 20.675551699395218,
+   "max_mean": 46.7263888888889,
+   "max_max": 90.4,
+   "people": 1896.9166666666667,
+   "balk": 0.0
+  },
+  "gone_seats": {
+   "waste_per_car": 0.8498700173310225,
+   "waste_per_day": 196.15,
+   "cars": 300.31666666666666,
+   "riders": 1896.9166666666667,
+   "empty_all_per_day": 505.6166666666667,
+   "over": 1.2665465887624654
+  },
+  "normal_groups_compared": 40726,
+  "normal_groups_same_board": 40726,
+  "drop_normal_wait_min": 8.381933231487022,
+  "drop_waste_per_car": 0.3329780024900108,
+  "gone_minus_single_waste_per_car": 0.3581825396285609,
+  "single_riders_per_car": 0.33719897902563534
+ },
+ "main_days": {
+  "drop_normal_wait_min_min": 3.0380482139747347,
+  "drop_normal_wait_min_max": 14.296975170177639,
+  "days_single_equals_gone": 60
+ },
+ "robust_q": [
+  {
+   "q_pct": 3.0,
+   "normal_wait_base": 29.05748493088224,
+   "normal_wait_single": 23.859353627425687,
+   "normal_wait_gone": 23.859353627425687,
+   "single_line_wait": 5.84723764575236,
+   "single_people_per_day": 60.03333333333333,
+   "waste_per_car_base": 0.8246654801924724,
+   "waste_per_car_single": 0.6274063340923204,
+   "waste_per_car_gone": 0.838685068312643,
+   "waste_per_day_single": 151.55,
+   "waste_per_day_gone": 201.55,
+   "same_board_pct": 100.0
+  },
+  {
+   "q_pct": 5.0,
+   "normal_wait_base": 29.05748493088224,
+   "normal_wait_single": 20.675551699395218,
+   "normal_wait_gone": 20.675551699395218,
+   "single_line_wait": 7.963808896933794,
+   "single_people_per_day": 101.28333333333333,
+   "waste_per_car_base": 0.8246654801924724,
+   "waste_per_car_single": 0.49168747770246163,
+   "waste_per_car_gone": 0.8498700173310225,
+   "waste_per_day_single": 114.85,
+   "waste_per_day_gone": 196.15,
+   "same_board_pct": 100.0
+  },
+  {
+   "q_pct": 8.0,
+   "normal_wait_base": 29.05748493088224,
+   "normal_wait_single": 16.5076556852933,
+   "normal_wait_gone": 16.5076556852933,
+   "single_line_wait": 17.119104757929886,
+   "single_people_per_day": 159.73333333333332,
+   "waste_per_car_base": 0.8246654801924724,
+   "waste_per_car_single": 0.3036743246277034,
+   "waste_per_car_gone": 0.8675115207373272,
+   "waste_per_day_single": 67.63333333333334,
+   "waste_per_day_gone": 188.25,
+   "same_board_pct": 100.0
+  }
+ ],
+ "repeat": [
+  {
+   "k": 1,
+   "normal_wait_base": 30.252859010936756,
+   "normal_wait_single": 21.25612800209983,
+   "normal_wait_gone": 21.25612800209983,
+   "single_line_wait": 8.314571716849875,
+   "waste_per_car_base": 0.8272377599582763,
+   "waste_per_car_single": 0.4770648706132577,
+   "waste_per_car_gone": 0.8476408677597194,
+   "same_board_pct": 100.0
+  },
+  {
+   "k": 2,
+   "normal_wait_base": 29.86977835499277,
+   "normal_wait_single": 21.312537347904133,
+   "normal_wait_gone": 21.312537347904133,
+   "single_line_wait": 8.051366344209434,
+   "waste_per_car_base": 0.8324624428478119,
+   "waste_per_car_single": 0.49392569571973444,
+   "waste_per_car_gone": 0.8558358945036094,
+   "same_board_pct": 100.0
+  },
+  {
+   "k": 3,
+   "normal_wait_base": 29.144898436846947,
+   "normal_wait_single": 20.5702766181073,
+   "normal_wait_gone": 20.5702766181073,
+   "single_line_wait": 8.361807835412563,
+   "waste_per_car_base": 0.8310454065469906,
+   "waste_per_car_single": 0.49241122565864837,
+   "waste_per_car_gone": 0.8521172638436482,
+   "same_board_pct": 100.0
+  },
+  {
+   "k": 4,
+   "normal_wait_base": 29.849902701180834,
+   "normal_wait_single": 21.445371208560367,
+   "normal_wait_gone": 21.445371208560367,
+   "single_line_wait": 7.8276094849103695,
+   "waste_per_car_base": 0.8310656858277455,
+   "waste_per_car_single": 0.5029973905070879,
+   "waste_per_car_gone": 0.8517354663619483,
+   "same_board_pct": 100.0
+  },
+  {
+   "k": 5,
+   "normal_wait_base": 28.695982081113527,
+   "normal_wait_single": 20.06579848672829,
+   "normal_wait_gone": 20.06579848672829,
+   "single_line_wait": 8.607256554307117,
+   "waste_per_car_base": 0.8250948084216032,
+   "waste_per_car_single": 0.49091294816491055,
+   "waste_per_car_gone": 0.8475230538280077,
+   "same_board_pct": 100.0
+  }
+ ],
+ "repeat_range": {
+  "normal_wait_base": [
+   28.695982081113527,
+   30.252859010936756
+  ],
+  "normal_wait_single": [
+   20.06579848672829,
+   21.445371208560367
+  ],
+  "normal_wait_gone": [
+   20.06579848672829,
+   21.445371208560367
+  ],
+  "single_line_wait": [
+   7.8276094849103695,
+   8.607256554307117
+  ],
+  "waste_per_car_base": [
+   0.8250948084216032,
+   0.8324624428478119
+  ],
+  "waste_per_car_single": [
+   0.4770648706132577,
+   0.5029973905070879
+  ],
+  "waste_per_car_gone": [
+   0.8475230538280077,
+   0.8558358945036094
+  ],
+  "same_board_pct": [
+   100.0,
+   100.0
+  ],
+  "drop_normal_wait": [
+   8.404531492620468,
+   8.996731008836925
+  ],
+  "drop_waste_per_car": [
+   0.3280682953206576,
+   0.3501728893450186
+  ]
+ },
+ "kbrief_estimate_equal": {
+  "single_waste": true,
+  "single_normal": true,
+  "single_line": true,
+  "gone_normal": true,
+  "gone_waste": true,
+  "waste_day": true
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "got": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "all_equal": true
+ },
+ "main": {
+  "no_balk": {
+   "mean_wait_min": 29.05748493088224,
+   "daymax_mean_min": 60.96916666666666,
+   "daymax_max_min": 103.05,
+   "rode_per_day": 1998.2,
+   "balk_people_per_day": 0.0,
+   "balk_groups_per_day": 0.0,
+   "came_per_day": 1998.2,
+   "balk_share": 0.0,
+   "days_with_balk": 0,
+   "cars_per_day": 302.9166666666667,
+   "waste_per_car": 0.8246654801924724
+  },
+  "balk216": {
+   "mean_wait_min": 26.055552691770327,
+   "daymax_mean_min": 54.606944444444444,
+   "daymax_max_min": 63.68333333333333,
+   "rode_per_day": 1972.2666666666667,
+   "balk_people_per_day": 25.933333333333334,
+   "balk_groups_per_day": 9.25,
+   "came_per_day": 1998.2,
+   "balk_share": 0.012978347179127882,
+   "days_with_balk": 29,
+   "cars_per_day": 300.6,
+   "waste_per_car": 0.8276186002818224
+  },
+  "diff_mean_wait_min": 3.0019322391119125,
+  "diff_daymax_mean_min": 6.362222222222215,
+  "rode_plus_balk_equals_came": true,
+  "rode_diff_per_day": 25.933333333333394,
+  "stayers_wait_if_no_balk_min": 28.50576226451235,
+  "balkers_wait_if_no_balk_min": 71.0167737789203,
+  "part_balkers_removed_min": 0.5517226663698906,
+  "part_stayers_shorter_min": 2.450209572742022
+ },
+ "by_hour": [
+  {
+   "hour": "9時台",
+   "came_per_day": 121.0,
+   "balk_per_day": 0.0,
+   "balk_share": 0.0,
+   "mean_wait_no_balk_min": 1.4855303030303029,
+   "mean_wait_balk216_min": 1.4855303030303029
+  },
+  {
+   "hour": "10時台",
+   "came_per_day": 177.83333333333334,
+   "balk_per_day": 0.0,
+   "balk_share": 0.0,
+   "mean_wait_no_balk_min": 2.709097157138394,
+   "mean_wait_balk216_min": 2.709097157138394
+  },
+  {
+   "hour": "11時台",
+   "came_per_day": 240.75,
+   "balk_per_day": 0.0,
+   "balk_share": 0.0,
+   "mean_wait_no_balk_min": 7.7431544940579204,
+   "mean_wait_balk216_min": 7.7431544940579204
+  },
+  {
+   "hour": "12時台",
+   "came_per_day": 281.9166666666667,
+   "balk_per_day": 0.1,
+   "balk_share": 0.00035471475022169673,
+   "mean_wait_no_balk_min": 21.0685614346241,
+   "mean_wait_balk216_min": 21.054116151162102
+  },
+  {
+   "hour": "13時台",
+   "came_per_day": 276.56666666666666,
+   "balk_per_day": 3.7666666666666666,
+   "balk_share": 0.013619380498975533,
+   "mean_wait_no_balk_min": 38.159947370535534,
+   "mean_wait_balk216_min": 37.51618910883023
+  },
+  {
+   "hour": "14時台",
+   "came_per_day": 248.06666666666666,
+   "balk_per_day": 15.133333333333333,
+   "balk_share": 0.06100510615425961,
+   "mean_wait_no_balk_min": 50.97795395503001,
+   "mean_wait_balk216_min": 47.02067353558481
+  },
+  {
+   "hour": "15時台",
+   "came_per_day": 211.91666666666666,
+   "balk_per_day": 5.283333333333333,
+   "balk_share": 0.024931183641368464,
+   "mean_wait_no_balk_min": 53.95425219556954,
+   "mean_wait_balk216_min": 47.79320723772651
+  },
+  {
+   "hour": "16時台",
+   "came_per_day": 178.15,
+   "balk_per_day": 1.5833333333333333,
+   "balk_share": 0.008887641500608102,
+   "mean_wait_no_balk_min": 48.80105872080332,
+   "mean_wait_balk216_min": 41.6023535334466
+  },
+  {
+   "hour": "17時台",
+   "came_per_day": 139.61666666666667,
+   "balk_per_day": 0.06666666666666667,
+   "balk_share": 0.0004774979109466396,
+   "mean_wait_no_balk_min": 32.75656161712626,
+   "mean_wait_balk216_min": 25.93595087384052
+  },
+  {
+   "hour": "18時台",
+   "came_per_day": 122.38333333333334,
+   "balk_per_day": 0.0,
+   "balk_share": 0.0,
+   "mean_wait_no_balk_min": 13.863243905760587,
+   "mean_wait_balk216_min": 7.367806073811794
+  }
+ ],
+ "thresholds": [
+  {
+   "minutes": 40,
+   "balk_people": 144,
+   "mean_wait_min": 19.759216135394798,
+   "diff_mean_wait_min": 9.298268795487441,
+   "daymax_mean_min": 41.286944444444444,
+   "daymax_max_min": 43.983333333333334,
+   "balk_people_per_day": 77.23333333333333,
+   "balk_share": 0.038651452974343574,
+   "days_with_balk": 53
+  },
+  {
+   "minutes": 50,
+   "balk_people": 180,
+   "mean_wait_min": 23.420765709174095,
+   "diff_mean_wait_min": 5.6367192217081445,
+   "daymax_mean_min": 48.9425,
+   "daymax_max_min": 53.983333333333334,
+   "balk_people_per_day": 48.083333333333336,
+   "balk_share": 0.02406332365795883,
+   "days_with_balk": 44
+  },
+  {
+   "minutes": 60,
+   "balk_people": 216,
+   "mean_wait_min": 26.055552691770327,
+   "diff_mean_wait_min": 3.0019322391119125,
+   "daymax_mean_min": 54.606944444444444,
+   "daymax_max_min": 63.68333333333333,
+   "balk_people_per_day": 25.933333333333334,
+   "balk_share": 0.012978347179127882,
+   "days_with_balk": 29
+  },
+  {
+   "minutes": 70,
+   "balk_people": 252,
+   "mean_wait_min": 27.706804707251045,
+   "diff_mean_wait_min": 1.350680223631194,
+   "daymax_mean_min": 58.08638888888889,
+   "daymax_max_min": 73.76666666666667,
+   "balk_people_per_day": 11.666666666666666,
+   "balk_share": 0.005838588062589664,
+   "days_with_balk": 15
+  },
+  {
+   "minutes": 80,
+   "balk_people": 288,
+   "mean_wait_min": 28.583235819381873,
+   "diff_mean_wait_min": 0.47424911150036664,
+   "daymax_mean_min": 59.98749999999999,
+   "daymax_max_min": 83.56666666666666,
+   "balk_people_per_day": 4.183333333333334,
+   "balk_share": 0.0020935508624428654,
+   "days_with_balk": 10
+  }
+ ],
+ "repeat": [
+  {
+   "k": 1,
+   "no_balk_mean_wait_min": 28.15002299024597,
+   "balk_mean_wait_min": 25.059849536938426,
+   "diff_mean_wait_min": 3.0901734533075427,
+   "balk_people_per_day": 25.333333333333332,
+   "no_balk_daymax_mean_min": 60.05972222222223,
+   "balk_daymax_mean_min": 53.683055555555555,
+   "days_with_balk": 27
+  },
+  {
+   "k": 2,
+   "no_balk_mean_wait_min": 29.41253169282892,
+   "balk_mean_wait_min": 26.475508303059556,
+   "diff_mean_wait_min": 2.937023389769365,
+   "balk_people_per_day": 25.816666666666666,
+   "no_balk_daymax_mean_min": 61.99916666666666,
+   "balk_daymax_mean_min": 55.64055555555555,
+   "days_with_balk": 32
+  },
+  {
+   "k": 3,
+   "no_balk_mean_wait_min": 29.039299185105474,
+   "balk_mean_wait_min": 26.027911287483963,
+   "diff_mean_wait_min": 3.0113878976215105,
+   "balk_people_per_day": 25.4,
+   "no_balk_daymax_mean_min": 61.841388888888886,
+   "balk_daymax_mean_min": 55.631388888888885,
+   "days_with_balk": 30
+  },
+  {
+   "k": 4,
+   "no_balk_mean_wait_min": 30.219052663814008,
+   "balk_mean_wait_min": 26.915933134067703,
+   "diff_mean_wait_min": 3.3031195297463043,
+   "balk_people_per_day": 28.65,
+   "no_balk_daymax_mean_min": 64.0475,
+   "balk_daymax_mean_min": 56.851111111111116,
+   "days_with_balk": 34
+  },
+  {
+   "k": 5,
+   "no_balk_mean_wait_min": 28.69992307949567,
+   "balk_mean_wait_min": 25.880930327070757,
+   "diff_mean_wait_min": 2.8189927524249114,
+   "balk_people_per_day": 24.916666666666668,
+   "no_balk_daymax_mean_min": 61.015833333333326,
+   "balk_daymax_mean_min": 54.761388888888874,
+   "days_with_balk": 32
+  },
+  {
+   "k": 6,
+   "no_balk_mean_wait_min": 28.19686830924662,
+   "balk_mean_wait_min": 25.929406474060684,
+   "diff_mean_wait_min": 2.2674618351859372,
+   "balk_people_per_day": 19.283333333333335,
+   "no_balk_daymax_mean_min": 59.88722222222223,
+   "balk_daymax_mean_min": 55.31750000000001,
+   "days_with_balk": 27
+  },
+  {
+   "k": 7,
+   "no_balk_mean_wait_min": 27.636221447573618,
+   "balk_mean_wait_min": 25.568894435978816,
+   "diff_mean_wait_min": 2.067327011594802,
+   "balk_people_per_day": 18.833333333333332,
+   "no_balk_daymax_mean_min": 59.43972222222222,
+   "balk_daymax_mean_min": 54.88166666666667,
+   "days_with_balk": 29
+  },
+  {
+   "k": 8,
+   "no_balk_mean_wait_min": 30.48586361394622,
+   "balk_mean_wait_min": 27.281504247579672,
+   "diff_mean_wait_min": 3.204359366366546,
+   "balk_people_per_day": 26.716666666666665,
+   "no_balk_daymax_mean_min": 63.71777777777778,
+   "balk_daymax_mean_min": 57.16388888888889,
+   "days_with_balk": 31
+  },
+  {
+   "k": 9,
+   "no_balk_mean_wait_min": 29.588892166230455,
+   "balk_mean_wait_min": 25.617084938279948,
+   "diff_mean_wait_min": 3.9718072279505066,
+   "balk_people_per_day": 32.85,
+   "no_balk_daymax_mean_min": 62.682222222222215,
+   "balk_daymax_mean_min": 54.57611111111111,
+   "days_with_balk": 33
+  },
+  {
+   "k": 10,
+   "no_balk_mean_wait_min": 30.2669219327367,
+   "balk_mean_wait_min": 26.855297144600947,
+   "diff_mean_wait_min": 3.4116247881357538,
+   "balk_people_per_day": 28.8,
+   "no_balk_daymax_mean_min": 63.77777777777778,
+   "balk_daymax_mean_min": 56.63861111111111,
+   "days_with_balk": 35
+  }
+ ],
+ "repeat_range": {
+  "diff_mean_wait_min": [
+   2.067327011594802,
+   3.9718072279505066
+  ],
+  "balk_people_per_day": [
+   18.833333333333332,
+   32.85
+  ]
+ },
+ "estimate_kbrief": {
+  "mean_wait_min": 26.056,
+  "diff_from_rounded_values": 3.001,
+  "balk_people_per_day": 25.933,
+  "daymax_mean_min": 54.607,
+  "balk180_mean_wait_min": 23.421,
+  "balk180_people_per_day": 48.083
+ },
+ "estimate_match": true
+}

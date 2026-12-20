@@ -1,0 +1,390 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "got": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "all_equal": true
+ },
+ "main": {
+  "factor": {
+   "min": 0.7569483939086563,
+   "max": 1.2485093065448052,
+   "mean": 1.009132224961946,
+   "rate_min_per_h": 151.38967878173128,
+   "rate_max_per_h": 249.70186130896104,
+   "days_ge1": 30,
+   "days_lt1": 30
+  },
+  "fixed": {
+   "mean_wait_min": 29.05748493088224,
+   "daymax_mean_min": 60.96916666666666,
+   "daymax_max_min": 103.05,
+   "daymax_min_min": 33.4,
+   "daymax_q10": 38.11666666666667,
+   "daymax_q50": 58.833333333333336,
+   "daymax_q90": 83.45,
+   "people_per_day": 1998.2,
+   "cars_per_day": 302.9166666666667
+  },
+  "varied": {
+   "mean_wait_min": 38.84610272854574,
+   "daymax_mean_min": 71.58972222222224,
+   "daymax_max_min": 159.58333333333334,
+   "daymax_min_min": 7.883333333333334,
+   "daymax_q10": 18.133333333333333,
+   "daymax_q50": 62.733333333333334,
+   "daymax_q90": 125.06666666666666,
+   "people_per_day": 2011.45,
+   "cars_per_day": 314.31666666666666
+  },
+  "mean_factor_const": {
+   "mean_wait_min": 31.588382669227865,
+   "daymax_mean_min": 64.75333333333334,
+   "daymax_max_min": 106.61666666666666,
+   "daymax_min_min": 26.016666666666666,
+   "daymax_q10": 42.916666666666664,
+   "daymax_q50": 63.18333333333333,
+   "daymax_q90": 84.38333333333334,
+   "people_per_day": 2030.3,
+   "cars_per_day": 304.51666666666665
+  },
+  "diff_daymax_mean_min": 10.620555555555576,
+  "ratio_daymax_mean": 1.1741955177708225,
+  "diff_mean_wait_min": 9.788617797663498,
+  "diff_daymax_vs_meanconst_min": 6.836388888888891,
+  "varied_daymax_mean_f_ge1": 106.91611111111112,
+  "varied_daymax_mean_f_lt1": 36.263333333333335,
+  "varied_f_mean_f_ge1": 1.1298874513180583,
+  "varied_f_mean_f_lt1": 0.8883769986058343,
+  "days_varied_over_fixed_mean": 31,
+  "corr_f_daymax": 0.9246820558767634
+ },
+ "by_factor_bin": [
+  {
+   "f_lo": 0.75,
+   "f_hi": 0.85,
+   "days": 11,
+   "daymax_mean_min": 19.792424242424243,
+   "daymax_min_min": 7.883333333333334,
+   "daymax_max_min": 38.233333333333334
+  },
+  {
+   "f_lo": 0.85,
+   "f_hi": 0.95,
+   "days": 9,
+   "daymax_mean_min": 39.224074074074075,
+   "daymax_min_min": 15.983333333333333,
+   "daymax_max_min": 55.78333333333333
+  },
+  {
+   "f_lo": 0.95,
+   "f_hi": 1.05,
+   "days": 11,
+   "daymax_mean_min": 52.71818181818182,
+   "daymax_min_min": 22.65,
+   "daymax_max_min": 88.3
+  },
+  {
+   "f_lo": 1.05,
+   "f_hi": 1.15,
+   "days": 20,
+   "daymax_mean_min": 99.1625,
+   "daymax_min_min": 60.21666666666667,
+   "daymax_max_min": 143.26666666666668
+  },
+  {
+   "f_lo": 1.15,
+   "f_hi": 1.25,
+   "days": 9,
+   "daymax_mean_min": 129.05555555555554,
+   "daymax_min_min": 107.91666666666667,
+   "daymax_max_min": 159.58333333333334
+  }
+ ],
+ "amplitude": [
+  {
+   "amp": 0.1,
+   "rate_min_per_h": 180.55587151269253,
+   "rate_max_per_h": 219.8807445235844,
+   "daymax_mean_min": 60.11166666666667,
+   "fixed_daymax_mean_min": 60.96916666666666,
+   "diff_min": -0.8574999999999875,
+   "mean_wait_min": 29.44759802818232,
+   "daymax_max_min": 106.16666666666667,
+   "people_per_day": 1999.2833333333333
+  },
+  {
+   "amp": 0.25,
+   "rate_min_per_h": 151.38967878173128,
+   "rate_max_per_h": 249.70186130896104,
+   "daymax_mean_min": 71.58972222222224,
+   "fixed_daymax_mean_min": 60.96916666666666,
+   "diff_min": 10.620555555555576,
+   "mean_wait_min": 38.84610272854574,
+   "daymax_max_min": 159.58333333333334,
+   "people_per_day": 2011.45
+  },
+  {
+   "amp": 0.4,
+   "rate_min_per_h": 122.22348605077002,
+   "rate_max_per_h": 279.52297809433765,
+   "daymax_mean_min": 81.35083333333333,
+   "fixed_daymax_mean_min": 60.96916666666666,
+   "diff_min": 20.381666666666668,
+   "mean_wait_min": 48.18768469801601,
+   "daymax_max_min": 231.91666666666666,
+   "people_per_day": 2027.3333333333333
+  }
+ ],
+ "repeat": [
+  {
+   "k": 1,
+   "fixed_daymax_mean_min": 61.296944444444435,
+   "fixed_mean_wait_min": 28.944895889141886,
+   "fixed_people_per_day": 1990.9333333333334,
+   "f_mean_a10": 1.002297935933658,
+   "varied_daymax_mean_min_a10": 62.4125,
+   "diff_min_a10": 1.1155555555555665,
+   "varied_people_per_day_a10": 2000.2333333333333,
+   "f_mean_a25": 1.0057448398341442,
+   "varied_daymax_mean_min_a25": 71.59500000000001,
+   "diff_min_a25": 10.298055555555578,
+   "varied_people_per_day_a25": 2031.4333333333334,
+   "f_mean_a40": 1.0091917437346305,
+   "varied_daymax_mean_min_a40": 83.62944444444443,
+   "diff_min_a40": 22.332499999999996,
+   "varied_people_per_day_a40": 2032.15
+  },
+  {
+   "k": 2,
+   "fixed_daymax_mean_min": 58.49388888888889,
+   "fixed_mean_wait_min": 27.724216820760045,
+   "fixed_people_per_day": 1977.5166666666667,
+   "f_mean_a10": 1.0093342654834816,
+   "varied_daymax_mean_min_a10": 62.468333333333334,
+   "diff_min_a10": 3.974444444444444,
+   "varied_people_per_day_a10": 2013.3166666666666,
+   "f_mean_a25": 1.0233356637087032,
+   "varied_daymax_mean_min_a25": 74.00194444444445,
+   "diff_min_a25": 15.508055555555558,
+   "varied_people_per_day_a25": 2044.8,
+   "f_mean_a40": 1.037337061933925,
+   "varied_daymax_mean_min_a40": 88.87083333333334,
+   "diff_min_a40": 30.376944444444447,
+   "varied_people_per_day_a40": 2090.5666666666666
+  },
+  {
+   "k": 3,
+   "fixed_daymax_mean_min": 58.74444444444445,
+   "fixed_mean_wait_min": 27.373060428849904,
+   "fixed_people_per_day": 1980.75,
+   "f_mean_a10": 0.9952096121717479,
+   "varied_daymax_mean_min_a10": 59.95194444444443,
+   "diff_min_a10": 1.2074999999999818,
+   "varied_people_per_day_a10": 1997.6166666666666,
+   "f_mean_a25": 0.98802403042937,
+   "varied_daymax_mean_min_a25": 66.29638888888888,
+   "diff_min_a25": 7.5519444444444375,
+   "varied_people_per_day_a25": 1978.75,
+   "f_mean_a40": 0.980838448686992,
+   "varied_daymax_mean_min_a40": 72.12944444444445,
+   "diff_min_a40": 13.384999999999998,
+   "varied_people_per_day_a40": 1958.8
+  },
+  {
+   "k": 4,
+   "fixed_daymax_mean_min": 62.27611111111111,
+   "fixed_mean_wait_min": 30.126437978738412,
+   "fixed_people_per_day": 2008.3166666666666,
+   "f_mean_a10": 1.0075106480157066,
+   "varied_daymax_mean_min_a10": 71.35722222222222,
+   "diff_min_a10": 9.081111111111106,
+   "varied_people_per_day_a10": 2039.6333333333334,
+   "f_mean_a25": 1.018776620039266,
+   "varied_daymax_mean_min_a25": 74.16861111111108,
+   "diff_min_a25": 11.892499999999963,
+   "varied_people_per_day_a25": 2031.1166666666666,
+   "f_mean_a40": 1.0300425920628262,
+   "varied_daymax_mean_min_a40": 90.29749999999997,
+   "diff_min_a40": 28.021388888888858,
+   "varied_people_per_day_a40": 2066.0
+  },
+  {
+   "k": 5,
+   "fixed_daymax_mean_min": 65.925,
+   "fixed_mean_wait_min": 31.52275235960032,
+   "fixed_people_per_day": 2007.1666666666667,
+   "f_mean_a10": 0.9988939272613923,
+   "varied_daymax_mean_min_a10": 66.13722222222222,
+   "diff_min_a10": 0.21222222222222342,
+   "varied_people_per_day_a10": 2005.8,
+   "f_mean_a25": 0.9972348181534806,
+   "varied_daymax_mean_min_a25": 67.56888888888889,
+   "diff_min_a25": 1.6438888888888954,
+   "varied_people_per_day_a25": 1990.2833333333333,
+   "f_mean_a40": 0.995575709045569,
+   "varied_daymax_mean_min_a40": 82.52638888888889,
+   "diff_min_a40": 16.60138888888889,
+   "varied_people_per_day_a40": 1997.6833333333334
+  },
+  {
+   "k": 6,
+   "fixed_daymax_mean_min": 63.06472222222223,
+   "fixed_mean_wait_min": 29.79955342876119,
+   "fixed_people_per_day": 1999.1833333333334,
+   "f_mean_a10": 1.0090503000780833,
+   "varied_daymax_mean_min_a10": 68.2825,
+   "diff_min_a10": 5.217777777777769,
+   "varied_people_per_day_a10": 2014.95,
+   "f_mean_a25": 1.0226257501952078,
+   "varied_daymax_mean_min_a25": 76.54555555555557,
+   "diff_min_a25": 13.480833333333337,
+   "varied_people_per_day_a25": 2050.633333333333,
+   "f_mean_a40": 1.0362012003123326,
+   "varied_daymax_mean_min_a40": 85.85722222222222,
+   "diff_min_a40": 22.79249999999999,
+   "varied_people_per_day_a40": 2063.5666666666666
+  },
+  {
+   "k": 7,
+   "fixed_daymax_mean_min": 62.968055555555566,
+   "fixed_mean_wait_min": 29.97447482185404,
+   "fixed_people_per_day": 2009.9,
+   "f_mean_a10": 0.9912728382027711,
+   "varied_daymax_mean_min_a10": 58.552777777777784,
+   "diff_min_a10": -4.415277777777781,
+   "varied_people_per_day_a10": 1972.3333333333333,
+   "f_mean_a25": 0.978182095506927,
+   "varied_daymax_mean_min_a25": 60.91694444444445,
+   "diff_min_a25": -2.051111111111119,
+   "varied_people_per_day_a25": 1948.2,
+   "f_mean_a40": 0.9650913528110835,
+   "varied_daymax_mean_min_a40": 66.47638888888889,
+   "diff_min_a40": 3.5083333333333258,
+   "varied_people_per_day_a40": 1919.9
+  },
+  {
+   "k": 8,
+   "fixed_daymax_mean_min": 62.029444444444444,
+   "fixed_mean_wait_min": 29.797078630423652,
+   "fixed_people_per_day": 1996.4,
+   "f_mean_a10": 1.0161584433230777,
+   "varied_daymax_mean_min_a10": 63.92833333333333,
+   "diff_min_a10": 1.8988888888888837,
+   "varied_people_per_day_a10": 2019.8,
+   "f_mean_a25": 1.0403961083076938,
+   "varied_daymax_mean_min_a25": 83.93222222222224,
+   "diff_min_a25": 21.902777777777793,
+   "varied_people_per_day_a25": 2100.3,
+   "f_mean_a40": 1.06463377329231,
+   "varied_daymax_mean_min_a40": 95.78500000000001,
+   "diff_min_a40": 33.75555555555557,
+   "varied_people_per_day_a40": 2122.95
+  },
+  {
+   "k": 9,
+   "fixed_daymax_mean_min": 61.544999999999995,
+   "fixed_mean_wait_min": 29.506224554495095,
+   "fixed_people_per_day": 1997.7333333333333,
+   "f_mean_a10": 1.0000076920755812,
+   "varied_daymax_mean_min_a10": 61.61,
+   "diff_min_a10": 0.06500000000000483,
+   "varied_people_per_day_a10": 1996.1833333333334,
+   "f_mean_a25": 1.0000192301889528,
+   "varied_daymax_mean_min_a25": 69.09,
+   "diff_min_a25": 7.545000000000009,
+   "varied_people_per_day_a25": 1999.4833333333333,
+   "f_mean_a40": 1.0000307683023244,
+   "varied_daymax_mean_min_a40": 78.99583333333334,
+   "diff_min_a40": 17.450833333333343,
+   "varied_people_per_day_a40": 1996.7833333333333
+  },
+  {
+   "k": 10,
+   "fixed_daymax_mean_min": 62.09083333333333,
+   "fixed_mean_wait_min": 30.129566987836487,
+   "fixed_people_per_day": 2008.2833333333333,
+   "f_mean_a10": 0.9960938507715732,
+   "varied_daymax_mean_min_a10": 58.55083333333334,
+   "diff_min_a10": -3.539999999999992,
+   "varied_people_per_day_a10": 1974.9833333333333,
+   "f_mean_a25": 0.9902346269289329,
+   "varied_daymax_mean_min_a25": 65.24499999999999,
+   "diff_min_a25": 3.1541666666666615,
+   "varied_people_per_day_a25": 1975.9,
+   "f_mean_a40": 0.9843754030862927,
+   "varied_daymax_mean_min_a40": 71.28583333333334,
+   "diff_min_a40": 9.195000000000014,
+   "varied_people_per_day_a40": 1960.0333333333333
+  }
+ ],
+ "repeat_summary": {
+  "a10": {
+   "diff_min_mean": 1.4817222222222206,
+   "diff_min_min": -4.415277777777781,
+   "diff_min_max": 9.081111111111106,
+   "n_positive": 8
+  },
+  "a25": {
+   "diff_min_mean": 9.092611111111111,
+   "diff_min_min": -2.051111111111119,
+   "diff_min_max": 21.902777777777793,
+   "n_positive": 9
+  },
+  "a40": {
+   "diff_min_mean": 19.741944444444442,
+   "diff_min_min": 3.5083333333333258,
+   "diff_min_max": 33.75555555555557,
+   "n_positive": 10
+  }
+ },
+ "estimate_kbrief": {
+  "varied_daymax_mean_min": 71.59,
+  "fixed_daymax_mean_min": 60.969,
+  "diff_min": 10.621,
+  "varied_mean_wait_min": 38.846,
+  "varied_people_per_day": 2011.45
+ },
+ "estimate_match": true
+}

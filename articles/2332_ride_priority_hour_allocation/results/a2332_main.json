@@ -1,0 +1,455 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "got": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "all_equal": true
+ },
+ "main": {
+  "uniform": {
+   "key": "uniform",
+   "name": "均等（1時間40人分）",
+   "p_by_hour": "0.3333 0.2222 0.1667 0.1429 0.1429 0.1600 0.1905 0.2222 0.2857 0.3333",
+   "normal_mean_min": 36.10006282675132,
+   "normal_daymax_mean_min": 74.21805555555557,
+   "normal_daymax_max_min": 125.05,
+   "normal_people_per_day": 1596.1,
+   "pri_people_per_day": 402.1,
+   "pri_mean_min": 1.0673699190361712,
+   "pri_daymax_mean_min": 3.134722222222222,
+   "daymax_arrival_hour_mean": 14.883333333333333,
+   "daymax_arrival_hour_mode": 15
+  },
+  "peak_11_15": {
+   "key": "peak_11_15",
+   "name": "11〜15時に寄せる",
+   "p_by_hour": "0.0000 0.0000 0.3810 0.3810 0.3810 0.3810 0.0000 0.0000 0.0000 0.0000",
+   "normal_mean_min": 36.15463459039518,
+   "normal_daymax_mean_min": 79.02083333333331,
+   "normal_daymax_max_min": 121.08333333333333,
+   "normal_people_per_day": 1598.9666666666667,
+   "pri_people_per_day": 399.23333333333335,
+   "pri_mean_min": 1.3455226684478585,
+   "pri_daymax_mean_min": 4.256944444444445,
+   "daymax_arrival_hour_mean": 13.133333333333333,
+   "daymax_arrival_hour_mode": 13
+  },
+  "diff_daymax_mean_min": 4.802777777777749,
+  "diff_mean_min": 0.054571763643863846,
+  "slots_per_day": 400,
+  "expected_people_per_day": 2000.0,
+  "p_uniform": [
+   0.3333333333333333,
+   0.2222222222222222,
+   0.16666666666666666,
+   0.14285714285714285,
+   0.14285714285714285,
+   0.16,
+   0.19047619047619047,
+   0.2222222222222222,
+   0.2857142857142857,
+   0.3333333333333333
+  ],
+  "p_peak": 0.38095238095238093
+ },
+ "allocations": [
+  {
+   "key": "uniform",
+   "name": "均等（1時間40人分）",
+   "p_by_hour": "0.3333 0.2222 0.1667 0.1429 0.1429 0.1600 0.1905 0.2222 0.2857 0.3333",
+   "normal_mean_min": 36.10006282675132,
+   "normal_daymax_mean_min": 74.21805555555557,
+   "normal_daymax_max_min": 125.05,
+   "normal_people_per_day": 1596.1,
+   "pri_people_per_day": 402.1,
+   "pri_mean_min": 1.0673699190361712,
+   "pri_daymax_mean_min": 3.134722222222222,
+   "daymax_arrival_hour_mean": 14.883333333333333,
+   "daymax_arrival_hour_mode": 15
+  },
+  {
+   "key": "peak_11_15",
+   "name": "11〜15時に寄せる",
+   "p_by_hour": "0.0000 0.0000 0.3810 0.3810 0.3810 0.3810 0.0000 0.0000 0.0000 0.0000",
+   "normal_mean_min": 36.15463459039518,
+   "normal_daymax_mean_min": 79.02083333333331,
+   "normal_daymax_max_min": 121.08333333333333,
+   "normal_people_per_day": 1598.9666666666667,
+   "pri_people_per_day": 399.23333333333335,
+   "pri_mean_min": 1.3455226684478585,
+   "pri_daymax_mean_min": 4.256944444444445,
+   "daymax_arrival_hour_mean": 13.133333333333333,
+   "daymax_arrival_hour_mode": 13
+  },
+  {
+   "key": "proportional",
+   "name": "来る人に比例（20%）",
+   "p_by_hour": "0.2000 0.2000 0.2000 0.2000 0.2000 0.2000 0.2000 0.2000 0.2000 0.2000",
+   "normal_mean_min": 36.02206371527778,
+   "normal_daymax_mean_min": 74.15416666666668,
+   "normal_daymax_max_min": 125.05,
+   "normal_people_per_day": 1600.0,
+   "pri_people_per_day": 398.2,
+   "pri_mean_min": 1.0804397566828505,
+   "pri_daymax_mean_min": 3.1316666666666664,
+   "daymax_arrival_hour_mean": 14.416666666666668,
+   "daymax_arrival_hour_mode": 14
+  },
+  {
+   "key": "morning_9_13",
+   "name": "9〜13時だけ",
+   "p_by_hour": "0.4878 0.4878 0.4878 0.4878 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000",
+   "normal_mean_min": 36.258377250195664,
+   "normal_daymax_mean_min": 62.75805555555556,
+   "normal_daymax_max_min": 104.4,
+   "normal_people_per_day": 1597.0833333333333,
+   "pri_people_per_day": 401.1166666666667,
+   "pri_mean_min": 1.4717656265148684,
+   "pri_daymax_mean_min": 4.755833333333333,
+   "daymax_arrival_hour_mean": 14.233333333333334,
+   "daymax_arrival_hour_mode": 15
+  },
+  {
+   "key": "evening_15_19",
+   "name": "15〜19時だけ",
+   "p_by_hour": "0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.6154 0.6154 0.6154 0.6154",
+   "normal_mean_min": 36.04928367508544,
+   "normal_daymax_mean_min": 124.00888888888889,
+   "normal_daymax_max_min": 185.13333333333333,
+   "normal_people_per_day": 1599.6,
+   "pri_people_per_day": 398.6,
+   "pri_mean_min": 1.3973880805039862,
+   "pri_daymax_mean_min": 4.560555555555555,
+   "daymax_arrival_hour_mean": 14.516666666666666,
+   "daymax_arrival_hour_mode": 14
+  },
+  {
+   "key": "none",
+   "name": "優先なし（0%）",
+   "p_by_hour": "0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000",
+   "normal_mean_min": 29.05748493088224,
+   "normal_daymax_mean_min": 60.96916666666666,
+   "normal_daymax_max_min": 103.05,
+   "normal_people_per_day": 1998.2,
+   "pri_people_per_day": 0.0,
+   "pri_mean_min": NaN,
+   "pri_daymax_mean_min": NaN,
+   "daymax_arrival_hour_mean": 14.85,
+   "daymax_arrival_hour_mode": 15
+  }
+ ],
+ "wait_by_hour_normal": {
+  "uniform": [
+   1.6730463021160695,
+   3.173941830692911,
+   9.387640794022527,
+   25.745232346922354,
+   46.63778559699742,
+   62.67580020305653,
+   65.38292718446603,
+   59.43743136786823,
+   39.945023749650744,
+   16.993519846963174
+  ],
+  "peak_11_15": [
+   1.4855303030303029,
+   2.7647672602311775,
+   13.5864807585053,
+   41.688131313131315,
+   67.19668187406975,
+   63.811618944714574,
+   54.15322978109844,
+   48.997709483269404,
+   32.959736978234055,
+   14.068881928367151
+  ],
+  "proportional": [
+   1.5654719235364396,
+   3.133302078449758,
+   9.939287063678902,
+   28.21684530849596,
+   50.44377915626497,
+   64.5197292610617,
+   64.74643922262642,
+   56.838991162054725,
+   37.31846692491061,
+   15.248214385670305
+  ],
+  "morning_9_13": [
+   1.8592694566813508,
+   4.396276178405456,
+   18.024643380882548,
+   36.734944165596666,
+   38.433540235426456,
+   51.22788676878975,
+   54.20293485384716,
+   49.05402906414694,
+   33.02610918785563,
+   14.038376685278497
+  ],
+  "evening_15_19": [
+   1.4855303030303029,
+   2.709097157138394,
+   7.7431544940579204,
+   21.0685614346241,
+   38.22659796713672,
+   81.41775508375885,
+   107.41023367697593,
+   83.97002622849648,
+   51.88924070573409,
+   20.02300034928397
+  ],
+  "none": [
+   1.4855303030303029,
+   2.709097157138394,
+   7.7431544940579204,
+   21.0685614346241,
+   38.159947370535534,
+   50.97795395503001,
+   53.95425219556954,
+   48.80105872080332,
+   32.75656161712626,
+   13.863243905760587
+  ]
+ },
+ "pri_people_by_hour": {
+  "uniform": [
+   41.45,
+   38.96666666666667,
+   41.483333333333334,
+   40.3,
+   39.733333333333334,
+   40.13333333333333,
+   40.25,
+   38.516666666666666,
+   40.2,
+   41.06666666666667
+  ],
+  "peak_11_15": [
+   0.0,
+   0.0,
+   91.33333333333333,
+   109.21666666666667,
+   104.86666666666666,
+   93.81666666666666,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "proportional": [
+   23.35,
+   35.63333333333333,
+   49.6,
+   56.45,
+   56.25,
+   49.43333333333333,
+   42.4,
+   34.2,
+   27.75,
+   23.133333333333333
+  ],
+  "morning_9_13": [
+   60.46666666666667,
+   85.78333333333333,
+   115.73333333333333,
+   139.13333333333333,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "evening_15_19": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   131.08333333333334,
+   106.13333333333334,
+   86.71666666666667,
+   74.66666666666667
+  ],
+  "none": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "repeat": [
+  {
+   "k": 1,
+   "uniform_daymax_mean_min": 75.02194444444443,
+   "peak_11_15_daymax_mean_min": 79.83111111111111,
+   "proportional_daymax_mean_min": 75.01722222222222,
+   "morning_9_13_daymax_mean_min": 62.201666666666675,
+   "evening_15_19_daymax_mean_min": 123.66722222222225,
+   "none_daymax_mean_min": 61.542500000000004,
+   "diff_peak_minus_uniform_min": 4.809166666666684
+  },
+  {
+   "k": 2,
+   "uniform_daymax_mean_min": 74.58694444444444,
+   "peak_11_15_daymax_mean_min": 79.69944444444444,
+   "proportional_daymax_mean_min": 74.41333333333334,
+   "morning_9_13_daymax_mean_min": 61.583333333333336,
+   "evening_15_19_daymax_mean_min": 123.69722222222224,
+   "none_daymax_mean_min": 60.54555555555555,
+   "diff_peak_minus_uniform_min": 5.112499999999997
+  },
+  {
+   "k": 3,
+   "uniform_daymax_mean_min": 79.0611111111111,
+   "peak_11_15_daymax_mean_min": 79.46833333333333,
+   "proportional_daymax_mean_min": 78.98305555555557,
+   "morning_9_13_daymax_mean_min": 65.9786111111111,
+   "evening_15_19_daymax_mean_min": 128.265,
+   "none_daymax_mean_min": 65.30333333333334,
+   "diff_peak_minus_uniform_min": 0.4072222222222308
+  },
+  {
+   "k": 4,
+   "uniform_daymax_mean_min": 73.0175,
+   "peak_11_15_daymax_mean_min": 77.22111111111111,
+   "proportional_daymax_mean_min": 73.16499999999999,
+   "morning_9_13_daymax_mean_min": 61.85944444444444,
+   "evening_15_19_daymax_mean_min": 120.40388888888891,
+   "none_daymax_mean_min": 60.134722222222216,
+   "diff_peak_minus_uniform_min": 4.203611111111115
+  },
+  {
+   "k": 5,
+   "uniform_daymax_mean_min": 71.84888888888891,
+   "peak_11_15_daymax_mean_min": 75.425,
+   "proportional_daymax_mean_min": 71.12527777777778,
+   "morning_9_13_daymax_mean_min": 59.97611111111111,
+   "evening_15_19_daymax_mean_min": 119.03999999999999,
+   "none_daymax_mean_min": 58.189444444444455,
+   "diff_peak_minus_uniform_min": 3.5761111111110893
+  },
+  {
+   "k": 6,
+   "uniform_daymax_mean_min": 74.33777777777777,
+   "peak_11_15_daymax_mean_min": 79.41194444444444,
+   "proportional_daymax_mean_min": 74.61527777777776,
+   "morning_9_13_daymax_mean_min": 62.49611111111111,
+   "evening_15_19_daymax_mean_min": 123.99666666666667,
+   "none_daymax_mean_min": 60.555,
+   "diff_peak_minus_uniform_min": 5.07416666666667
+  },
+  {
+   "k": 7,
+   "uniform_daymax_mean_min": 80.69138888888888,
+   "peak_11_15_daymax_mean_min": 82.96638888888887,
+   "proportional_daymax_mean_min": 80.27000000000001,
+   "morning_9_13_daymax_mean_min": 66.9575,
+   "evening_15_19_daymax_mean_min": 130.88944444444442,
+   "none_daymax_mean_min": 64.81555555555556,
+   "diff_peak_minus_uniform_min": 2.2749999999999915
+  },
+  {
+   "k": 8,
+   "uniform_daymax_mean_min": 78.4211111111111,
+   "peak_11_15_daymax_mean_min": 80.39805555555556,
+   "proportional_daymax_mean_min": 77.65666666666668,
+   "morning_9_13_daymax_mean_min": 64.77222222222221,
+   "evening_15_19_daymax_mean_min": 131.495,
+   "none_daymax_mean_min": 63.940277777777766,
+   "diff_peak_minus_uniform_min": 1.976944444444456
+  },
+  {
+   "k": 9,
+   "uniform_daymax_mean_min": 77.60527777777777,
+   "peak_11_15_daymax_mean_min": 79.4413888888889,
+   "proportional_daymax_mean_min": 77.06277777777775,
+   "morning_9_13_daymax_mean_min": 64.055,
+   "evening_15_19_daymax_mean_min": 126.62555555555555,
+   "none_daymax_mean_min": 63.11027777777778,
+   "diff_peak_minus_uniform_min": 1.8361111111111228
+  },
+  {
+   "k": 10,
+   "uniform_daymax_mean_min": 79.39833333333333,
+   "peak_11_15_daymax_mean_min": 82.18111111111112,
+   "proportional_daymax_mean_min": 78.94805555555557,
+   "morning_9_13_daymax_mean_min": 64.82944444444445,
+   "evening_15_19_daymax_mean_min": 130.70222222222225,
+   "none_daymax_mean_min": 64.17777777777776,
+   "diff_peak_minus_uniform_min": 2.7827777777777953
+  }
+ ],
+ "repeat_summary": {
+  "diff_mean_min": 3.2053611111111153,
+  "diff_min_min": 0.4072222222222308,
+  "diff_max_min": 5.112499999999997,
+  "n_positive": 10,
+  "uniform_daymax_mean_min_mean": 76.39902777777777,
+  "peak_11_15_daymax_mean_min_mean": 79.6043888888889,
+  "proportional_daymax_mean_min_mean": 76.12566666666667,
+  "morning_9_13_daymax_mean_min_mean": 63.47094444444444,
+  "evening_15_19_daymax_mean_min_mean": 125.8782222222222,
+  "none_daymax_mean_min_mean": 62.23144444444445
+ },
+ "estimate_kbrief": {
+  "uniform": 74.218,
+  "peak_11_15": 79.021,
+  "diff": 4.803,
+  "uniform_mean": 36.1,
+  "peak_mean": 36.155,
+  "proportional": 74.154,
+  "morning_9_13": 62.758,
+  "evening_15_19": 124.009
+ },
+ "estimate_match": true
+}

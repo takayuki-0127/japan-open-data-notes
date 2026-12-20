@@ -1,0 +1,303 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "got": {
+   "day1_groups": 720,
+   "day1_people": 1998,
+   "day1_first3_t": [
+    16,
+    109,
+    143
+   ],
+   "day1_first3_size": [
+    5,
+    2,
+    4
+   ],
+   "total_groups": 42907,
+   "total_people": 119892,
+   "mean_wait_min": 29.057,
+   "mean_daymax_min": 60.969,
+   "max_daymax_min": 103.05,
+   "waste_per_car": 0.825,
+   "cars_per_day": 302.917,
+   "over_8x_cars": 1.213
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "mean_size": 2.8,
+  "mean_rows_per_group": 1.5499999999999998,
+  "odd_share": 0.3,
+  "groups_per_full_car": 2.580645161290323,
+  "people_per_full_car": 7.225806451612904,
+  "empty_per_full_car": 0.7741935483870961,
+  "empty_odd_per_full_car": 0.7741935483870969,
+  "people_per_hour": 216.77419354838713,
+  "seats_per_hour": 240.0
+ },
+ "field_240": {
+  "groups_per_day": 851.7
+ },
+ "main": {
+  "skip0": {
+   "cars_per_day": 270.0,
+   "empty_per_car": 1.478888888888889,
+   "riders_per_car": 6.521111111111111,
+   "riders_per_hour": 195.63333333333333,
+   "share_cars_queue_left_pct": 99.96296296296296,
+   "left_at_19_mean_people": 435.21666666666664,
+   "empty_hist": [
+    4080,
+    4975,
+    3627,
+    2581,
+    707,
+    224,
+    5,
+    0,
+    1
+   ],
+   "empty_hist_pct": [
+    25.185185185185187,
+    30.709876543209877,
+    22.38888888888889,
+    15.932098765432098,
+    4.364197530864198,
+    1.382716049382716,
+    0.030864197530864196,
+    0.0,
+    0.006172839506172839
+   ],
+   "empty_odd_per_car": 0.7007407407407408,
+   "empty_row_seats_per_car": 0.7781481481481481,
+   "share_cars_row_unused_pct": 34.88888888888889,
+   "name": "飛ばさない"
+  },
+  "skip2": {
+   "cars_per_day": 270.0,
+   "empty_per_car": 0.9275308641975308,
+   "riders_per_car": 7.072469135802469,
+   "riders_per_hour": 212.17407407407407,
+   "share_cars_queue_left_pct": 99.79629629629629,
+   "left_at_19_mean_people": 272.5833333333333,
+   "empty_hist": [
+    5660,
+    7079,
+    2539,
+    845,
+    65,
+    4,
+    4,
+    2,
+    2
+   ],
+   "empty_hist_pct": [
+    34.93827160493827,
+    43.69753086419753,
+    15.67283950617284,
+    5.216049382716049,
+    0.4012345679012346,
+    0.024691358024691357,
+    0.024691358024691357,
+    0.012345679012345678,
+    0.012345679012345678
+   ],
+   "empty_odd_per_car": 0.7574074074074074,
+   "empty_row_seats_per_car": 0.17012345679012345,
+   "share_cars_row_unused_pct": 8.32716049382716,
+   "name": "飛ばすのは2組まで"
+  },
+  "skip10": {
+   "cars_per_day": 270.0,
+   "empty_per_car": 0.7848148148148149,
+   "riders_per_car": 7.215185185185185,
+   "riders_per_hour": 216.45555555555555,
+   "share_cars_queue_left_pct": 99.6604938271605,
+   "left_at_19_mean_people": 231.9,
+   "empty_hist": [
+    6096,
+    7719,
+    2219,
+    144,
+    6,
+    5,
+    5,
+    2,
+    4
+   ],
+   "empty_hist_pct": [
+    37.629629629629626,
+    47.648148148148145,
+    13.697530864197532,
+    0.8888888888888888,
+    0.037037037037037035,
+    0.030864197530864196,
+    0.030864197530864196,
+    0.012345679012345678,
+    0.024691358024691357
+   ],
+   "empty_odd_per_car": 0.7727160493827161,
+   "empty_row_seats_per_car": 0.012098765432098766,
+   "share_cars_row_unused_pct": 0.39506172839506176,
+   "name": "飛ばすのは10組まで（基準）"
+  },
+  "seat_only": {
+   "cars_per_day": 270.0,
+   "empty_per_car": 0.2887037037037037,
+   "riders_per_car": 7.711296296296296,
+   "riders_per_hour": 231.3388888888889,
+   "share_cars_queue_left_pct": 97.28395061728395,
+   "left_at_19_mean_people": 87.36666666666666,
+   "empty_hist": [
+    12643,
+    3083,
+    219,
+    93,
+    64,
+    29,
+    31,
+    14,
+    24
+   ],
+   "empty_hist_pct": [
+    78.04320987654322,
+    19.030864197530864,
+    1.3518518518518519,
+    0.5740740740740741,
+    0.3950617283950617,
+    0.17901234567901234,
+    0.19135802469135801,
+    0.08641975308641975,
+    0.14814814814814814
+   ],
+   "name": "列を使わず席の数だけで乗せる（確かめ）"
+  }
+ },
+ "main_days": {
+  "empty_per_car_min": 0.674074074074074,
+  "empty_per_car_max": 0.9037037037037037,
+  "riders_per_hour_min": 212.88888888888889,
+  "riders_per_hour_max": 219.77777777777777,
+  "riders_per_hour_q10": 214.77777777777777,
+  "riders_per_hour_q90": 218.22222222222223
+ },
+ "repeat": [
+  {
+   "k": 1,
+   "skip0_empty_per_car": 1.4478395061728395,
+   "skip0_riders_per_hour": 196.5648148148148,
+   "skip2_empty_per_car": 0.9328395061728395,
+   "skip2_riders_per_hour": 212.01481481481483,
+   "skip10_empty_per_car": 0.787962962962963,
+   "skip10_riders_per_hour": 216.36111111111111,
+   "seat_only_empty_per_car": 0.28925925925925927,
+   "seat_only_riders_per_hour": 231.32222222222222
+  },
+  {
+   "k": 2,
+   "skip0_empty_per_car": 1.4455555555555555,
+   "skip0_riders_per_hour": 196.63333333333333,
+   "skip2_empty_per_car": 0.9287037037037037,
+   "skip2_riders_per_hour": 212.13888888888889,
+   "skip10_empty_per_car": 0.788641975308642,
+   "skip10_riders_per_hour": 216.34074074074073,
+   "seat_only_empty_per_car": 0.32092592592592595,
+   "seat_only_riders_per_hour": 230.3722222222222
+  },
+  {
+   "k": 3,
+   "skip0_empty_per_car": 1.4708024691358024,
+   "skip0_riders_per_hour": 195.87592592592594,
+   "skip2_empty_per_car": 0.948395061728395,
+   "skip2_riders_per_hour": 211.54814814814816,
+   "skip10_empty_per_car": 0.8037037037037037,
+   "skip10_riders_per_hour": 215.88888888888889,
+   "seat_only_empty_per_car": 0.30722222222222223,
+   "seat_only_riders_per_hour": 230.78333333333336
+  },
+  {
+   "k": 4,
+   "skip0_empty_per_car": 1.4682716049382716,
+   "skip0_riders_per_hour": 195.95185185185184,
+   "skip2_empty_per_car": 0.9261111111111111,
+   "skip2_riders_per_hour": 212.21666666666667,
+   "skip10_empty_per_car": 0.7967283950617284,
+   "skip10_riders_per_hour": 216.09814814814817,
+   "seat_only_empty_per_car": 0.29259259259259257,
+   "seat_only_riders_per_hour": 231.22222222222223
+  },
+  {
+   "k": 5,
+   "skip0_empty_per_car": 1.4644444444444444,
+   "skip0_riders_per_hour": 196.06666666666666,
+   "skip2_empty_per_car": 0.9331481481481482,
+   "skip2_riders_per_hour": 212.00555555555556,
+   "skip10_empty_per_car": 0.787283950617284,
+   "skip10_riders_per_hour": 216.3814814814815,
+   "seat_only_empty_per_car": 0.2803703703703704,
+   "seat_only_riders_per_hour": 231.5888888888889
+  }
+ ],
+ "repeat_range": {
+  "skip0_empty_per_car": [
+   1.4455555555555555,
+   1.4708024691358024
+  ],
+  "skip0_riders_per_hour": [
+   195.87592592592594,
+   196.63333333333333
+  ],
+  "skip2_empty_per_car": [
+   0.9261111111111111,
+   0.948395061728395
+  ],
+  "skip2_riders_per_hour": [
+   211.54814814814816,
+   212.21666666666667
+  ],
+  "skip10_empty_per_car": [
+   0.787283950617284,
+   0.8037037037037037
+  ],
+  "skip10_riders_per_hour": [
+   215.88888888888889,
+   216.3814814814815
+  ],
+  "seat_only_empty_per_car": [
+   0.2803703703703704,
+   0.32092592592592595
+  ],
+  "seat_only_riders_per_hour": [
+   230.3722222222222,
+   231.5888888888889
+  ]
+ },
+ "kbrief_estimate_equal": {
+  "skip10": true,
+  "skip0": true,
+  "skip2": true,
+  "seat_only": true
+ }
+}
