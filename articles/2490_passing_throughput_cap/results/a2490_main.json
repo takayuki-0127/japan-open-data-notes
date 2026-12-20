@@ -1,0 +1,460 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "got": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "max_throughput": 47.2,
+  "max_at_trips": 80,
+  "cap_lines": {
+   "0.90": {
+    "first_below": 52,
+    "throughput": 46.55833333333333,
+    "share": 0.895352564102564,
+    "mean_wait": 1747.732515678336,
+    "prev_trips": 51,
+    "prev_share": 0.9102941176470588,
+    "prev_mean_wait": 1501.6312849162011
+   },
+   "0.95": {
+    "first_below": 48,
+    "throughput": 45.57083333333333,
+    "share": 0.9493923611111111,
+    "mean_wait": 901.834923500086,
+    "prev_trips": 47,
+    "prev_share": 0.96072695035461,
+    "prev_mean_wait": 723.8357593826728
+   },
+   "0.98": {
+    "first_below": 20,
+    "throughput": 19.5875,
+    "share": 0.9793749999999999,
+    "mean_wait": 24.474882506527415,
+    "prev_trips": null,
+    "prev_share": null,
+    "prev_mean_wait": null
+   }
+  },
+  "cap_lines_of_arrived": {
+   "0.90": {
+    "first_below": 52,
+    "throughput": 46.55833333333333,
+    "share": 0.8907134316460741,
+    "mean_wait": 1747.732515678336,
+    "prev_trips": 51,
+    "prev_share": 0.9057800178847247,
+    "prev_mean_wait": 1501.6312849162011
+   },
+   "0.95": {
+    "first_below": 48,
+    "throughput": 45.57083333333333,
+    "share": 0.9437397532142549,
+    "mean_wait": 901.834923500086,
+    "prev_trips": 47,
+    "prev_share": 0.9545494582929622,
+    "prev_mean_wait": 723.8357593826728
+   },
+   "0.98": {
+    "first_below": 44,
+    "throughput": 43.170833333333334,
+    "share": 0.9748776815957848,
+    "mean_wait": 382.6952488051729,
+    "prev_trips": 43,
+    "prev_share": 0.9808118792787581,
+    "prev_mean_wait": 296.12646493756006
+   }
+  },
+  "first_reach_95pct_of_max": 47,
+  "pick": {
+   "20": {
+    "trips": 20,
+    "throughput": 19.5875,
+    "share_of_demand": 0.9793749999999999,
+    "arrived_go_per_h": 19.6875,
+    "share_of_arrived": 0.9949206349206349,
+    "mean_wait": 24.474882506527415,
+    "mean_wait_go": 22.163809523809523,
+    "mean_wait_back": 26.72639175257732,
+    "p90_wait": 79,
+    "n_cars": 9575
+   },
+   "40": {
+    "trips": 40,
+    "throughput": 39.67916666666667,
+    "share_of_demand": 0.9919791666666666,
+    "arrived_go_per_h": 40.05833333333333,
+    "share_of_arrived": 0.9905346369877264,
+    "mean_wait": 171.3033957966663,
+    "mean_wait_go": 168.11400041605992,
+    "mean_wait_back": 174.46321104699092,
+    "p90_wait": 421,
+    "n_cars": 19318
+   },
+   "44": {
+    "trips": 44,
+    "throughput": 43.170833333333334,
+    "share_of_demand": 0.9811553030303031,
+    "arrived_go_per_h": 44.28333333333333,
+    "share_of_arrived": 0.9748776815957848,
+    "mean_wait": 382.6952488051729,
+    "mean_wait_go": 382.5163718479488,
+    "mean_wait_back": 382.87268993839837,
+    "p90_wait": 916,
+    "n_cars": 21342
+   },
+   "46": {
+    "trips": 46,
+    "throughput": 44.604166666666664,
+    "share_of_demand": 0.9696557971014492,
+    "arrived_go_per_h": 46.233333333333334,
+    "share_of_arrived": 0.9647620764239365,
+    "mean_wait": 583.1886470720216,
+    "mean_wait_go": 581.4019466474405,
+    "mean_wait_back": 584.9604969166145,
+    "p90_wait": 1293,
+    "n_cars": 22285
+   },
+   "47": {
+    "trips": 47,
+    "throughput": 45.15416666666667,
+    "share_of_demand": 0.96072695035461,
+    "arrived_go_per_h": 47.30416666666667,
+    "share_of_arrived": 0.9545494582929622,
+    "mean_wait": 723.8357593826728,
+    "mean_wait_go": 723.5865410023782,
+    "mean_wait_back": 724.0827586206897,
+    "p90_wait": 1530,
+    "n_cars": 22808
+   },
+   "48": {
+    "trips": 48,
+    "throughput": 45.57083333333333,
+    "share_of_demand": 0.9493923611111111,
+    "arrived_go_per_h": 48.2875,
+    "share_of_arrived": 0.9437397532142549,
+    "mean_wait": 901.834923500086,
+    "mean_wait_go": 901.4345500043145,
+    "mean_wait_back": 902.2322116619573,
+    "p90_wait": 1939,
+    "n_cars": 23268
+   },
+   "49": {
+    "trips": 49,
+    "throughput": 45.983333333333334,
+    "share_of_demand": 0.9384353741496598,
+    "arrived_go_per_h": 49.28333333333333,
+    "share_of_arrived": 0.9330402434900237,
+    "mean_wait": 1054.7052733470814,
+    "mean_wait_go": 1055.9682955698343,
+    "mean_wait_back": 1053.4533646191235,
+    "p90_wait": 2185,
+    "n_cars": 23761
+   },
+   "50": {
+    "trips": 50,
+    "throughput": 46.25416666666667,
+    "share_of_demand": 0.9250833333333334,
+    "arrived_go_per_h": 50.18333333333333,
+    "share_of_arrived": 0.9217037529060114,
+    "mean_wait": 1269.0460515446887,
+    "mean_wait_go": 1270.2734971770176,
+    "mean_wait_back": 1267.8311143984222,
+    "p90_wait": 2648,
+    "n_cars": 24212
+   },
+   "60": {
+    "trips": 60,
+    "throughput": 46.94583333333333,
+    "share_of_demand": 0.7824305555555555,
+    "arrived_go_per_h": 60.4875,
+    "share_of_arrived": 0.7761245436384928,
+    "mean_wait": 3982.6069372133916,
+    "mean_wait_go": 4001.8104980367843,
+    "mean_wait_back": 3963.3622808228633,
+    "p90_wait": 7323,
+    "n_cars": 29003
+   },
+   "70": {
+    "trips": 70,
+    "throughput": 47.108333333333334,
+    "share_of_demand": 0.6729761904761905,
+    "arrived_go_per_h": 70.54166666666667,
+    "share_of_arrived": 0.6678086237448316,
+    "mean_wait": 6948.5449957203155,
+    "mean_wait_go": 6969.051624335499,
+    "mean_wait_back": 6928.063772048847,
+    "p90_wait": 12500,
+    "n_cars": 33881
+   },
+   "80": {
+    "trips": 80,
+    "throughput": 47.2,
+    "share_of_demand": 0.5900000000000001,
+    "arrived_go_per_h": 80.75,
+    "share_of_arrived": 0.5845201238390093,
+    "mean_wait": 9946.782176428054,
+    "mean_wait_go": 9986.736635706915,
+    "mean_wait_back": 9906.753360215054,
+    "p90_wait": 17898,
+    "n_cars": 38724
+   }
+  }
+ },
+ "robust": [
+  {
+   "variant": "共通の場（すれ違える場所なし・間5秒・8時間）",
+   "hours": 8,
+   "first_below95": 48,
+   "throughput": 45.57083333333333,
+   "share": 0.9493923611111111,
+   "mean_wait": 901.834923500086,
+   "prev_share": 0.96072695035461,
+   "prev_mean_wait": 723.8357593826728,
+   "n_trips_counted": 9
+  },
+  {
+   "variant": "すれ違える場所1か所（60m）",
+   "hours": 8,
+   "first_below95": 98,
+   "throughput": 92.65416666666667,
+   "share": 0.9454506802721089,
+   "mean_wait": 1020.8325666779203,
+   "prev_share": 0.9592783505154638,
+   "prev_mean_wait": 879.3400396410989,
+   "n_trips_counted": 15
+  },
+  {
+   "variant": "すれ違える場所2か所（40・80m）",
+   "hours": 8,
+   "first_below95": 124,
+   "throughput": 117.23333333333333,
+   "share": 0.9454301075268817,
+   "mean_wait": 1080.9570669961927,
+   "prev_share": 0.9547425474254743,
+   "prev_mean_wait": 885.7176318049404,
+   "n_trips_counted": 20
+  },
+  {
+   "variant": "同じ向きの間3秒",
+   "hours": 8,
+   "first_below95": 50,
+   "throughput": 47.1125,
+   "share": 0.9422499999999999,
+   "mean_wait": 1020.6895341153147,
+   "prev_share": 0.9528061224489796,
+   "prev_mean_wait": 838.0522284415639,
+   "n_trips_counted": 7
+  },
+  {
+   "variant": "同じ向きの間8秒",
+   "hours": 8,
+   "first_below95": 47,
+   "throughput": 44.25,
+   "share": 0.9414893617021277,
+   "mean_wait": 1015.931953700456,
+   "prev_share": 0.9522644927536232,
+   "prev_mean_wait": 824.8078976890286,
+   "n_trips_counted": 9
+  },
+  {
+   "variant": "1日4時間",
+   "hours": 4,
+   "first_below95": 45,
+   "throughput": 42.608333333333334,
+   "share": 0.9468518518518518,
+   "mean_wait": 357.2233342600315,
+   "prev_share": 0.9524621212121211,
+   "prev_mean_wait": 306.78402731670303,
+   "n_trips_counted": 7
+  },
+  {
+   "variant": "1日12時間",
+   "hours": 12,
+   "first_below95": 50,
+   "throughput": 47.041666666666664,
+   "share": 0.9408333333333333,
+   "mean_wait": 1696.7909848464014,
+   "prev_share": 0.9558390022675737,
+   "prev_mean_wait": 1357.976712213462,
+   "n_trips_counted": 7
+  },
+  {
+   "variant": "場の種 249001",
+   "hours": 8,
+   "first_below95": 49,
+   "throughput": 46.391666666666666,
+   "share": 0.9467687074829931,
+   "mean_wait": 993.8160909856782,
+   "prev_share": 0.9562499999999999,
+   "prev_mean_wait": 836.0447677672076,
+   "n_trips_counted": 6
+  },
+  {
+   "variant": "場の種 249002",
+   "hours": 8,
+   "first_below95": 49,
+   "throughput": 46.145833333333336,
+   "share": 0.9417517006802721,
+   "mean_wait": 939.89044170584,
+   "prev_share": 0.9527777777777778,
+   "prev_mean_wait": 776.1686903167264,
+   "n_trips_counted": 6
+  },
+  {
+   "variant": "場の種 249003",
+   "hours": 8,
+   "first_below95": 49,
+   "throughput": 46.19583333333333,
+   "share": 0.9427721088435375,
+   "mean_wait": 889.9691733836391,
+   "prev_share": 0.9526909722222222,
+   "prev_mean_wait": 714.2751586780477,
+   "n_trips_counted": 6
+  },
+  {
+   "variant": "場の種 249004",
+   "hours": 8,
+   "first_below95": 50,
+   "throughput": 47.37916666666667,
+   "share": 0.9475833333333334,
+   "mean_wait": 1080.6838560390067,
+   "prev_share": 0.9614795918367346,
+   "prev_mean_wait": 874.7032693524573,
+   "n_trips_counted": 7
+  },
+  {
+   "variant": "場の種 249005",
+   "hours": 8,
+   "first_below95": 49,
+   "throughput": 46.30416666666667,
+   "share": 0.944982993197279,
+   "mean_wait": 871.4124194992963,
+   "prev_share": 0.9555555555555556,
+   "prev_mean_wait": 707.5758563728048,
+   "n_trips_counted": 6
+  }
+ ],
+ "day_length": [
+  {
+   "trips": 40,
+   "wait_4h": 156.42966057441254,
+   "throughput_4h": 38.525,
+   "wait_8h": 171.3033957966663,
+   "throughput_8h": 39.67916666666667,
+   "wait_12h": 176.3602730751991,
+   "throughput_12h": 40.15277777777778
+  },
+  {
+   "trips": 44,
+   "wait_4h": 306.78402731670303,
+   "throughput_4h": 41.90833333333333,
+   "wait_8h": 382.6952488051729,
+   "throughput_8h": 43.170833333333334,
+   "wait_12h": 403.8006661220386,
+   "throughput_12h": 43.72777777777778
+  },
+  {
+   "trips": 48,
+   "wait_4h": 580.0614088421784,
+   "throughput_4h": 44.18333333333333,
+   "wait_8h": 901.834923500086,
+   "throughput_8h": 45.57083333333333,
+   "wait_12h": 1104.7728977581814,
+   "throughput_12h": 46.47222222222222
+  },
+  {
+   "trips": 60,
+   "wait_4h": 1989.1873303167422,
+   "throughput_4h": 46.25833333333333,
+   "wait_8h": 3982.6069372133916,
+   "throughput_8h": 46.94583333333333,
+   "wait_12h": 5858.195116348517,
+   "throughput_12h": 47.48888888888889
+  }
+ ]
+}

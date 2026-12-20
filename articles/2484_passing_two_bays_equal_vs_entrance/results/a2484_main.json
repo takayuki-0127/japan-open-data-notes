@@ -1,0 +1,321 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "got": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "trips_per_h": 20,
+  "equal_mean": 5.441044386422977,
+  "entrance_mean": 9.969086161879895,
+  "diff_entrance_minus_equal_sec": 4.528041775456918,
+  "ratio_entrance_over_equal": 1.832200852240009,
+  "diff_go": 4.433439153439153,
+  "diff_back": 4.62020618556701,
+  "diff_day_min": 24.08666666666667
+ },
+ "trips40": {
+  "trips_per_h": 40,
+  "equal_mean": 12.837612589294958,
+  "entrance_mean": 33.226317424163994,
+  "diff_entrance_minus_equal_sec": 20.38870483486904,
+  "ratio_entrance_over_equal": 2.5882006637177066,
+  "diff_go": 20.30112336176409,
+  "diff_back": 20.475474031327288,
+  "diff_day_min": 218.8161111111111
+ },
+ "none_mean": {
+  "trips20": 24.474882506527415,
+  "trips40": 171.3033957966663
+ },
+ "layouts": [
+  {
+   "variant": "等間隔40・80m",
+   "trips_per_h": 20,
+   "bay1_m": 40,
+   "bay2_m": 80,
+   "mean_wait": 5.441044386422977,
+   "mean_wait_go": 4.255449735449735,
+   "mean_wait_back": 6.5960824742268045,
+   "share_waited": 0.35352480417754567,
+   "q90": 20.0,
+   "max_wait": 84,
+   "wait_day_min": 28.94333333333333
+  },
+  {
+   "variant": "入口に寄せる20・40m",
+   "trips_per_h": 20,
+   "bay1_m": 20,
+   "bay2_m": 40,
+   "mean_wait": 9.969086161879895,
+   "mean_wait_go": 8.688888888888888,
+   "mean_wait_back": 11.216288659793815,
+   "share_waited": 0.37253263707571804,
+   "q90": 38.0,
+   "max_wait": 169,
+   "wait_day_min": 53.03
+  },
+  {
+   "variant": "30・60m",
+   "trips_per_h": 20,
+   "bay1_m": 30,
+   "bay2_m": 60,
+   "mean_wait": 6.4350913838120105,
+   "mean_wait_go": 5.388148148148148,
+   "mean_wait_back": 7.455051546391752,
+   "share_waited": 0.35885117493472585,
+   "q90": 23.0,
+   "max_wait": 88,
+   "wait_day_min": 34.23111111111111
+  },
+  {
+   "variant": "60・90m",
+   "trips_per_h": 20,
+   "bay1_m": 60,
+   "bay2_m": 90,
+   "mean_wait": 6.523028720626632,
+   "mean_wait_go": 5.275978835978836,
+   "mean_wait_back": 7.737938144329897,
+   "share_waited": 0.3556135770234987,
+   "q90": 25.0,
+   "max_wait": 95,
+   "wait_day_min": 34.69888888888889
+  },
+  {
+   "variant": "奥に寄せる80・100m",
+   "trips_per_h": 20,
+   "bay1_m": 80,
+   "bay2_m": 100,
+   "mean_wait": 9.515195822454308,
+   "mean_wait_go": 7.848465608465609,
+   "mean_wait_back": 11.138969072164949,
+   "share_waited": 0.3671018276762402,
+   "q90": 37.0,
+   "max_wait": 168,
+   "wait_day_min": 50.61555555555556
+  },
+  {
+   "variant": "等間隔40・80m",
+   "trips_per_h": 40,
+   "bay1_m": 40,
+   "bay2_m": 80,
+   "mean_wait": 12.837612589294958,
+   "mean_wait_go": 10.311732889536094,
+   "mean_wait_back": 15.340065952184666,
+   "share_waited": 0.61010456569003,
+   "q90": 35.0,
+   "max_wait": 122,
+   "wait_day_min": 137.77611111111113
+  },
+  {
+   "variant": "入口に寄せる20・40m",
+   "trips_per_h": 40,
+   "bay1_m": 20,
+   "bay2_m": 40,
+   "mean_wait": 33.226317424163994,
+   "mean_wait_go": 30.612856251300187,
+   "mean_wait_back": 35.815539983511954,
+   "share_waited": 0.6874935293508645,
+   "q90": 92.0,
+   "max_wait": 397,
+   "wait_day_min": 356.59222222222223
+  },
+  {
+   "variant": "30・60m",
+   "trips_per_h": 40,
+   "bay1_m": 30,
+   "bay2_m": 60,
+   "mean_wait": 18.534682679366394,
+   "mean_wait_go": 15.973580195548159,
+   "mean_wait_back": 21.072032151690024,
+   "share_waited": 0.6437001760016565,
+   "q90": 52.0,
+   "max_wait": 294,
+   "wait_day_min": 198.91833333333335
+  },
+  {
+   "variant": "60・90m",
+   "trips_per_h": 40,
+   "bay1_m": 60,
+   "bay2_m": 90,
+   "mean_wait": 17.652241432860546,
+   "mean_wait_go": 15.271895152902017,
+   "mean_wait_back": 20.010511129431162,
+   "share_waited": 0.6404907340304379,
+   "q90": 49.0,
+   "max_wait": 193,
+   "wait_day_min": 189.4477777777778
+  },
+  {
+   "variant": "奥に寄せる80・100m",
+   "trips_per_h": 40,
+   "bay1_m": 80,
+   "bay2_m": 100,
+   "mean_wait": 32.111553991096386,
+   "mean_wait_go": 29.2890576242979,
+   "mean_wait_back": 34.90787304204452,
+   "share_waited": 0.681281706180764,
+   "q90": 88.0,
+   "max_wait": 431,
+   "wait_day_min": 344.62833333333333
+  }
+ ],
+ "grid": {
+  "n_pairs": 55,
+  "best": {
+   "bay1_m": 40,
+   "bay2_m": 80,
+   "mean_wait": 5.441044386422977
+  },
+  "worst": {
+   "bay1_m": 10,
+   "bay2_m": 20,
+   "mean_wait": 15.574516971279373
+  },
+  "equal_rank": 1,
+  "entrance_rank": 42,
+  "best5": [
+   {
+    "bay1_m": 40,
+    "bay2_m": 80,
+    "mean_wait": 5.441044386422977
+   },
+   {
+    "bay1_m": 40,
+    "bay2_m": 70,
+    "mean_wait": 5.739947780678851
+   },
+   {
+    "bay1_m": 30,
+    "bay2_m": 80,
+    "mean_wait": 5.743707571801567
+   },
+   {
+    "bay1_m": 30,
+    "bay2_m": 70,
+    "mean_wait": 5.758015665796345
+   },
+   {
+    "bay1_m": 50,
+    "bay2_m": 80,
+    "mean_wait": 5.897023498694517
+   }
+  ]
+ },
+ "by_seed": [
+  {
+   "seed": 248401,
+   "equal_mean": 5.44432936302434,
+   "entrance_mean": 9.634800621439668,
+   "diff_entrance_minus_equal_sec": 4.190471258415328
+  },
+  {
+   "seed": 248402,
+   "equal_mean": 5.381267738883633,
+   "entrance_mean": 9.812362030905078,
+   "diff_entrance_minus_equal_sec": 4.431094292021445
+  },
+  {
+   "seed": 248403,
+   "equal_mean": 5.531556211147403,
+   "entrance_mean": 9.32810030555263,
+   "diff_entrance_minus_equal_sec": 3.7965440944052267
+  },
+  {
+   "seed": 248404,
+   "equal_mean": 5.230978260869565,
+   "entrance_mean": 9.555288461538462,
+   "diff_entrance_minus_equal_sec": 4.324310200668896
+  },
+  {
+   "seed": 248405,
+   "equal_mean": 5.451072736787022,
+   "entrance_mean": 9.709052851909995,
+   "diff_entrance_minus_equal_sec": 4.257980115122972
+  }
+ ]
+}

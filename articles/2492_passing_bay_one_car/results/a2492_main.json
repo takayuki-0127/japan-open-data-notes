@@ -1,0 +1,221 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "got": {
+   "day1_go_E_first3": [
+    1.0646,
+    3.1537,
+    0.2014
+   ],
+   "day1_back_E_first3": [
+    0.474,
+    1.3515,
+    0.2616
+   ],
+   "day1_go_arr_first5": [
+    192,
+    759,
+    796,
+    930,
+    994
+   ],
+   "day1_back_arr_first5": [
+    85,
+    329,
+    376,
+    484,
+    486
+   ],
+   "n_go": 4725,
+   "n_back": 4850,
+   "day1_n_go": 143,
+   "day1_n_back": 172,
+   "mean_wait": 24.4749,
+   "mean_wait_go": 22.1638,
+   "mean_wait_back": 26.7264,
+   "share_wait0": 0.5862,
+   "max_wait": 391,
+   "wait_day_min": 130.1928,
+   "day1_wait_first5": [
+    0,
+    0,
+    0,
+    11,
+    0
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "bays": [
+   60
+  ],
+  "bay_second_30days": 261,
+  "check_run_equal": true,
+  "per_day_mean": 8.7,
+  "per_day_min": 1,
+  "per_day_max": 22,
+  "days_zero": 0,
+  "max_day": 5,
+  "cars_30days": 9575,
+  "per_100_cars": 2.7258485639686683,
+  "mean_wait": 8.70308093994778,
+  "max_wait": 148
+ },
+ "by_k": [
+  {
+   "k": 1,
+   "bays_m": "60",
+   "bay_second_30days": 261,
+   "per_bay": 261.0,
+   "mean_wait": 8.70308093994778
+  },
+  {
+   "k": 2,
+   "bays_m": "40・80",
+   "bay_second_30days": 209,
+   "per_bay": 104.5,
+   "mean_wait": 5.441044386422977
+  },
+  {
+   "k": 3,
+   "bays_m": "30・60・90",
+   "bay_second_30days": 150,
+   "per_bay": 50.0,
+   "mean_wait": 3.9533159268929503
+  },
+  {
+   "k": 4,
+   "bays_m": "24・48・72・96",
+   "bay_second_30days": 105,
+   "per_bay": 26.25,
+   "mean_wait": 3.0831331592689297
+  },
+  {
+   "k": 5,
+   "bays_m": "20・40・60・80・100",
+   "bay_second_30days": 95,
+   "per_bay": 19.0,
+   "mean_wait": 2.614308093994778
+  },
+  {
+   "k": 6,
+   "bays_m": "17.1・34.3・51.4・68.6・85.7・102.9",
+   "bay_second_30days": 77,
+   "per_bay": 12.833333333333334,
+   "mean_wait": 2.2431331592689294
+  }
+ ],
+ "robust": [
+  {
+   "variant": "共通の場の20往復・間5秒（主な比べ）",
+   "bay_second_30days": 261,
+   "mean_wait": 8.70308093994778,
+   "cars_30days": 9575,
+   "per_100_cars": 2.7258485639686683
+  },
+  {
+   "variant": "30往復",
+   "bay_second_30days": 1140,
+   "mean_wait": 14.543264879916464,
+   "cars_30days": 14365,
+   "per_100_cars": 7.9359554472676646
+  },
+  {
+   "variant": "同じ向きの間3秒",
+   "bay_second_30days": 254,
+   "mean_wait": 8.48626631853786,
+   "cars_30days": 9575,
+   "per_100_cars": 2.6527415143603132
+  },
+  {
+   "variant": "同じ向きの間8秒",
+   "bay_second_30days": 270,
+   "mean_wait": 9.106318537859007,
+   "cars_30days": 9575,
+   "per_100_cars": 2.8198433420365534
+  },
+  {
+   "variant": "場の種 249201",
+   "bay_second_30days": 318,
+   "mean_wait": 9.17521149729895,
+   "cars_30days": 9811,
+   "per_100_cars": 3.241259810416879
+  },
+  {
+   "variant": "場の種 249202",
+   "bay_second_30days": 262,
+   "mean_wait": 8.07727661393758,
+   "cars_30days": 9356,
+   "per_100_cars": 2.8003420265070544
+  },
+  {
+   "variant": "場の種 249203",
+   "bay_second_30days": 282,
+   "mean_wait": 8.658723580605056,
+   "cars_30days": 9652,
+   "per_100_cars": 2.9216742644011604
+  },
+  {
+   "variant": "場の種 249204",
+   "bay_second_30days": 252,
+   "mean_wait": 8.619311520835554,
+   "cars_30days": 9383,
+   "per_100_cars": 2.6857081956730258
+  },
+  {
+   "variant": "場の種 249205",
+   "bay_second_30days": 283,
+   "mean_wait": 8.403483606557376,
+   "cars_30days": 9760,
+   "per_100_cars": 2.8995901639344264
+  }
+ ],
+ "ratio_30_over_20": 4.367816091954023,
+ "seed_range": {
+  "min": 252,
+  "max": 318
+ }
+}
