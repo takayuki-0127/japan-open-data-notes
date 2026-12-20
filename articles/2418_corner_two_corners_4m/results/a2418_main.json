@@ -1,0 +1,311 @@
+{
+ "field_check": {
+  "expected": {
+   "first3_L": [
+    1.32,
+    3.0,
+    2.41
+   ],
+   "first3_w": [
+    0.32,
+    0.91,
+    0.36
+   ],
+   "first3_t": [
+    0.07,
+    0.62,
+    0.7
+   ],
+   "mean_L": 2.491,
+   "mean_w": 0.65,
+   "mean_t": 0.418,
+   "stick_base_grid": 3.378297,
+   "stick_base_formula": 3.378297,
+   "lmax_first3": [
+    2.73287,
+    1.51296,
+    2.65192
+   ],
+   "pass_flat_n": 1760,
+   "pass_tilt_n": 2993,
+   "pass_flat_door_n": 1494
+  },
+  "got": {
+   "first3_L": [
+    1.32,
+    3.0,
+    2.41
+   ],
+   "first3_w": [
+    0.32,
+    0.91,
+    0.36
+   ],
+   "first3_t": [
+    0.07,
+    0.62,
+    0.7
+   ],
+   "mean_L": 2.491,
+   "mean_w": 0.65,
+   "mean_t": 0.418,
+   "stick_base_grid": 3.378297,
+   "stick_base_formula": 3.378297,
+   "lmax_first3": [
+    2.73287,
+    1.51296,
+    2.65192
+   ],
+   "pass_flat_n": 1760,
+   "pass_tilt_n": 2993,
+   "pass_flat_door_n": 1494
+  },
+  "all_equal": true
+ },
+ "main": {
+  "c_out": 0.9,
+  "tilt": false,
+  "pass1": 1760,
+  "pass_both": 1397,
+  "fail2_given1": 363,
+  "fail2_given1_pct": 20.625,
+  "fail2_by_width": 116,
+  "fail2_by_length": 247,
+  "pass2_not1": 0,
+  "pass2": 1397,
+  "pass1_fit": 1644,
+  "fail2_by_length_pct_of_pass1_fit": 15.024330900243308,
+  "L_max": 4.0,
+  "gap_m": 4.0,
+  "lmax2_minus_lmax1_max_w0_09": -0.15151203324616347,
+  "stick1": 3.3782966722127314,
+  "stick2": 3.226784638966568,
+  "w04_1": 2.5708689268441,
+  "w04_2": 2.413577283353013,
+  "pass_both_w09plus_n": 12,
+  "pass_both_w09plus_widths": [
+   0.9
+  ]
+ },
+ "by_width_bin": [
+  {
+   "w_from": 0.3,
+   "w_to": 0.4,
+   "n": 664,
+   "pass1": 382,
+   "pass_both": 347,
+   "fail2_given1": 35,
+   "fail2_given1_pct": 9.162303664921465
+  },
+  {
+   "w_from": 0.4,
+   "w_to": 0.5,
+   "n": 757,
+   "pass1": 371,
+   "pass_both": 327,
+   "fail2_given1": 44,
+   "fail2_given1_pct": 11.859838274932615
+  },
+  {
+   "w_from": 0.5,
+   "w_to": 0.6,
+   "n": 706,
+   "pass1": 289,
+   "pass_both": 259,
+   "fail2_given1": 30,
+   "fail2_given1_pct": 10.380622837370241
+  },
+  {
+   "w_from": 0.6,
+   "w_to": 0.7,
+   "n": 672,
+   "pass1": 231,
+   "pass_both": 197,
+   "fail2_given1": 34,
+   "fail2_given1_pct": 14.718614718614718
+  },
+  {
+   "w_from": 0.7,
+   "w_to": 0.8,
+   "n": 706,
+   "pass1": 209,
+   "pass_both": 155,
+   "fail2_given1": 54,
+   "fail2_given1_pct": 25.83732057416268
+  },
+  {
+   "w_from": 0.8,
+   "w_to": 0.9,
+   "n": 731,
+   "pass1": 142,
+   "pass_both": 100,
+   "fail2_given1": 42,
+   "fail2_given1_pct": 29.577464788732396
+  },
+  {
+   "w_from": 0.9,
+   "w_to": 1.0,
+   "n": 764,
+   "pass1": 136,
+   "pass_both": 12,
+   "fail2_given1": 124,
+   "fail2_given1_pct": 91.17647058823529
+  }
+ ],
+ "robust": [
+  {
+   "variant": "2つめの先の幅0.8m",
+   "c_out": 0.8,
+   "tilt": false,
+   "pass1": 1760,
+   "pass_both": 1095,
+   "fail2_given1": 665,
+   "fail2_given1_pct": 37.78409090909091,
+   "fail2_by_width": 266,
+   "fail2_by_length": 399,
+   "pass2_not1": 0,
+   "pass2": 1095,
+   "pass1_fit": 1494,
+   "fail2_by_length_pct_of_pass1_fit": 26.70682730923695
+  },
+  {
+   "variant": "2つめの先の幅0.9m",
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1760,
+   "pass_both": 1397,
+   "fail2_given1": 363,
+   "fail2_given1_pct": 20.625,
+   "fail2_by_width": 116,
+   "fail2_by_length": 247,
+   "pass2_not1": 0,
+   "pass2": 1397,
+   "pass1_fit": 1644,
+   "fail2_by_length_pct_of_pass1_fit": 15.024330900243308
+  },
+  {
+   "variant": "2つめの先の幅1.0m",
+   "c_out": 1.0,
+   "tilt": false,
+   "pass1": 1760,
+   "pass_both": 1760,
+   "fail2_given1": 0,
+   "fail2_given1_pct": 0.0,
+   "fail2_by_width": 0,
+   "fail2_by_length": 0,
+   "pass2_not1": 0,
+   "pass2": 1760,
+   "pass1_fit": 1760,
+   "fail2_by_length_pct_of_pass1_fit": 0.0
+  },
+  {
+   "variant": "2つめの先の幅1.2m",
+   "c_out": 1.2,
+   "tilt": false,
+   "pass1": 1760,
+   "pass_both": 1760,
+   "fail2_given1": 0,
+   "fail2_given1_pct": 0.0,
+   "fail2_by_width": 0,
+   "fail2_by_length": 0,
+   "pass2_not1": 554,
+   "pass2": 2314,
+   "pass1_fit": 1760,
+   "fail2_by_length_pct_of_pass1_fit": 0.0
+  },
+  {
+   "variant": "傾けてよい（天井2.4m、2つめの先0.9m）",
+   "c_out": 0.9,
+   "tilt": true,
+   "pass1": 2993,
+   "pass_both": 2514,
+   "fail2_given1": 479,
+   "fail2_given1_pct": 16.004009355162044,
+   "fail2_by_width": 343,
+   "fail2_by_length": 136,
+   "pass2_not1": 0,
+   "pass2": 2514,
+   "pass1_fit": 2650,
+   "fail2_by_length_pct_of_pass1_fit": 5.132075471698113
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 241801,
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1764,
+   "pass_both": 1455,
+   "fail2_given1": 309,
+   "fail2_given1_pct": 17.517006802721088,
+   "fail2_by_width": 94,
+   "fail2_by_length": 215,
+   "pass2_not1": 0,
+   "pass2": 1455,
+   "pass1_fit": 1670,
+   "fail2_by_length_pct_of_pass1_fit": 12.874251497005988
+  },
+  {
+   "seed": 241802,
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1723,
+   "pass_both": 1410,
+   "fail2_given1": 313,
+   "fail2_given1_pct": 18.16598955310505,
+   "fail2_by_width": 80,
+   "fail2_by_length": 233,
+   "pass2_not1": 0,
+   "pass2": 1410,
+   "pass1_fit": 1643,
+   "fail2_by_length_pct_of_pass1_fit": 14.181375532562386
+  },
+  {
+   "seed": 241803,
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1760,
+   "pass_both": 1439,
+   "fail2_given1": 321,
+   "fail2_given1_pct": 18.238636363636363,
+   "fail2_by_width": 82,
+   "fail2_by_length": 239,
+   "pass2_not1": 0,
+   "pass2": 1439,
+   "pass1_fit": 1678,
+   "fail2_by_length_pct_of_pass1_fit": 14.243146603098927
+  },
+  {
+   "seed": 241804,
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1720,
+   "pass_both": 1394,
+   "fail2_given1": 326,
+   "fail2_given1_pct": 18.953488372093023,
+   "fail2_by_width": 93,
+   "fail2_by_length": 233,
+   "pass2_not1": 0,
+   "pass2": 1394,
+   "pass1_fit": 1627,
+   "fail2_by_length_pct_of_pass1_fit": 14.320835894283958
+  },
+  {
+   "seed": 241805,
+   "c_out": 0.9,
+   "tilt": false,
+   "pass1": 1757,
+   "pass_both": 1414,
+   "fail2_given1": 343,
+   "fail2_given1_pct": 19.52191235059761,
+   "fail2_by_width": 86,
+   "fail2_by_length": 257,
+   "pass2_not1": 0,
+   "pass2": 1414,
+   "pass1_fit": 1671,
+   "fail2_by_length_pct_of_pass1_fit": 15.38001196888091
+  }
+ ],
+ "seeds_fail2_pct_min": 17.517006802721088,
+ "seeds_fail2_pct_max": 19.52191235059761
+}

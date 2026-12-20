@@ -1,0 +1,155 @@
+{
+ "field_check": {
+  "expected": {
+   "first3_L": [
+    1.32,
+    3.0,
+    2.41
+   ],
+   "first3_w": [
+    0.32,
+    0.91,
+    0.36
+   ],
+   "first3_t": [
+    0.07,
+    0.62,
+    0.7
+   ],
+   "mean_L": 2.491,
+   "mean_w": 0.65,
+   "mean_t": 0.418,
+   "stick_base_grid": 3.378297,
+   "stick_base_formula": 3.378297,
+   "lmax_first3": [
+    2.73287,
+    1.51296,
+    2.65192
+   ],
+   "pass_flat_n": 1760,
+   "pass_tilt_n": 2993,
+   "pass_flat_door_n": 1494
+  },
+  "got": {
+   "first3_L": [
+    1.32,
+    3.0,
+    2.41
+   ],
+   "first3_w": [
+    0.32,
+    0.91,
+    0.36
+   ],
+   "first3_t": [
+    0.07,
+    0.62,
+    0.7
+   ],
+   "mean_L": 2.491,
+   "mean_w": 0.65,
+   "mean_t": 0.418,
+   "stick_base_grid": 3.378297,
+   "stick_base_formula": 3.378297,
+   "lmax_first3": [
+    2.73287,
+    1.51296,
+    2.65192
+   ],
+   "pass_flat_n": 1760,
+   "pass_tilt_n": 2993,
+   "pass_flat_door_n": 1494
+  },
+  "all_equal": true
+ },
+ "main": {
+  "variant": "長さ・幅・厚さの合計（本当＝平らに回す）",
+  "true_pass": 1760,
+  "S_match_m": 3.11,
+  "rule_pass": 1763,
+  "false_pass": 220,
+  "false_stop": 217,
+  "swap_n": 437,
+  "swap_pct": 8.74,
+  "false_pass_pct_of_rule_pass": 12.478729438457176,
+  "false_stop_pct_of_true_pass": 12.329545454545455,
+  "S_min_swap_m": 3.16,
+  "min_swap_rule_pass": 1857,
+  "min_swap_false_pass": 265,
+  "min_swap_false_stop": 168,
+  "min_swap_n": 433,
+  "min_swap_pct": 8.66,
+  "mean_t_false_pass": 0.24331818181818182,
+  "mean_t_false_stop": 0.5883410138248848,
+  "mean_t_all": 0.4182960000000001,
+  "mean_w_false_pass": 0.8461363636363636,
+  "mean_w_false_stop": 0.4717050691244239,
+  "mean_L_false_pass": 1.8274090909090908,
+  "mean_L_false_stop": 2.2249308755760366,
+  "corr_t_with_pass": -0.02621892041676595
+ },
+ "robust": [
+  {
+   "variant": "長さ・幅・厚さの合計（本当＝平らに回す）",
+   "true_pass": 1760,
+   "S_match_m": 3.11,
+   "rule_pass": 1763,
+   "false_pass": 220,
+   "false_stop": 217,
+   "swap_n": 437,
+   "swap_pct": 8.74,
+   "false_pass_pct_of_rule_pass": 12.478729438457176,
+   "false_stop_pct_of_true_pass": 12.329545454545455,
+   "S_min_swap_m": 3.16,
+   "min_swap_rule_pass": 1857,
+   "min_swap_false_pass": 265,
+   "min_swap_false_stop": 168,
+   "min_swap_n": 433,
+   "min_swap_pct": 8.66,
+   "mean_t_false_pass": 0.24331818181818182,
+   "mean_t_false_stop": 0.5883410138248848,
+   "mean_t_all": 0.4182960000000001,
+   "mean_w_false_pass": 0.8461363636363636,
+   "mean_w_false_stop": 0.4717050691244239,
+   "mean_L_false_pass": 1.8274090909090908,
+   "mean_L_false_stop": 2.2249308755760366,
+   "corr_t_with_pass": -0.02621892041676595
+  },
+  {
+   "variant": "長さ・幅・厚さの合計（本当＝傾けてよい）",
+   "true_pass": 2993,
+   "S_match_m": 3.85,
+   "rule_pass": 2998,
+   "false_pass": 46,
+   "false_stop": 41,
+   "swap_n": 87,
+   "swap_pct": 1.74,
+   "false_pass_pct_of_rule_pass": 1.534356237491661,
+   "false_stop_pct_of_true_pass": 1.36986301369863,
+   "S_min_swap_m": 3.82,
+   "min_swap_rule_pass": 2946,
+   "min_swap_false_pass": 19,
+   "min_swap_false_stop": 66,
+   "min_swap_n": 85,
+   "min_swap_pct": 1.7
+  },
+  {
+   "variant": "長さと幅だけの合計（本当＝平らに回す）",
+   "true_pass": 1760,
+   "S_match_m": 2.69,
+   "rule_pass": 1758,
+   "false_pass": 173,
+   "false_stop": 175,
+   "swap_n": 348,
+   "swap_pct": 6.96,
+   "false_pass_pct_of_rule_pass": 9.840728100113767,
+   "false_stop_pct_of_true_pass": 9.943181818181818,
+   "S_min_swap_m": 2.71,
+   "min_swap_rule_pass": 1788,
+   "min_swap_false_pass": 185,
+   "min_swap_false_stop": 157,
+   "min_swap_n": 342,
+   "min_swap_pct": 6.84
+  }
+ ]
+}
