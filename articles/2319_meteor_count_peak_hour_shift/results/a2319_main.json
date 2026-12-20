@@ -1,0 +1,240 @@
+{
+ "field_check": {
+  "expected": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "got": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "all_equal": true
+ },
+ "main": {
+  "union10": {
+   "share_by_hour": [
+    0.0,
+    0.0,
+    0.0005,
+    0.0153,
+    0.1615,
+    0.4137,
+    0.3324,
+    0.0766
+   ],
+   "mean_shift_h": 0.792,
+   "q10_shift_h": -0.5,
+   "q50_shift_h": 0.5,
+   "q90_shift_h": 1.5,
+   "share_after_peak_hour": 0.8227
+  },
+  "one": {
+   "share_by_hour": [
+    0.0,
+    0.0016,
+    0.0095,
+    0.0597,
+    0.2016,
+    0.3417,
+    0.2725,
+    0.1134
+   ],
+   "mean_shift_h": 0.6434,
+   "q10_shift_h": -0.5,
+   "q50_shift_h": 0.5,
+   "q90_shift_h": 2.5,
+   "share_after_peak_hour": 0.7276
+  },
+  "union10_tie_share": 0.1113,
+  "one_tie_share": 0.1948,
+  "union10_mean_hourly": [
+   1.0461,
+   3.055,
+   6.9818,
+   12.8166,
+   18.8879,
+   22.6005,
+   22.1531,
+   17.9124
+  ],
+  "one_mean_hourly": [
+   0.3344,
+   0.9924,
+   2.248,
+   4.1042,
+   6.0343,
+   7.2219,
+   7.0813,
+   5.7605
+  ],
+  "union10_argmax_of_mean_hourly": 5,
+  "formula_count_peak_t": 1.9000000000000004,
+  "formula_shift_h": 0.9000000000000004,
+  "formula_hourly_expected_peak60": [
+   1.7728047240112446,
+   5.145908637453692,
+   11.799465650998584,
+   21.565966975425066,
+   31.77055235238403,
+   38.06468374337408,
+   37.334233675228184,
+   30.11480491542316
+  ],
+  "formula_argmax_hour": 5,
+  "activity_hourly_peak60": [
+   12.05025111561277,
+   22.66127656007415,
+   36.390877377958304,
+   49.90308976013166,
+   58.43778237078534,
+   58.43778237078534,
+   49.903089760131664,
+   36.39087737795831
+  ]
+ },
+ "variants": [
+  {
+   "variant": "base",
+   "label": "基本（山1:00・広がり2.5時間）",
+   "center_t": 1.0,
+   "width_h": 2.5,
+   "formula_count_peak_t": 1.9000000000000004,
+   "formula_shift_h": 0.9000000000000004,
+   "formula_argmax_hour": 5,
+   "sim_mean_shift_h": 0.792,
+   "sim_share_by_hour": [
+    0.0,
+    0.0,
+    0.0005,
+    0.0153,
+    0.1615,
+    0.4137,
+    0.3324,
+    0.0766
+   ],
+   "seed": "2313（共通の場）"
+  },
+  {
+   "variant": "peak23",
+   "label": "山を23:00",
+   "center_t": -1.0,
+   "width_h": 2.5,
+   "formula_count_peak_t": 0.3456999999999999,
+   "formula_shift_h": 1.3457,
+   "formula_argmax_hour": 4,
+   "sim_mean_shift_h": 1.2551,
+   "sim_share_by_hour": [
+    0.0001,
+    0.0067,
+    0.0784,
+    0.3011,
+    0.4072,
+    0.1805,
+    0.025,
+    0.001
+   ],
+   "seed": "2319"
+  },
+  {
+   "variant": "peak03",
+   "label": "山を3:00",
+   "center_t": 3.0,
+   "width_h": 2.5,
+   "formula_count_peak_t": 3.5167,
+   "formula_shift_h": 0.5167000000000002,
+   "formula_argmax_hour": 7,
+   "sim_mean_shift_h": -0.0043,
+   "sim_share_by_hour": [
+    0.0,
+    0.0,
+    0.0,
+    0.0001,
+    0.0036,
+    0.0642,
+    0.3647,
+    0.5674
+   ],
+   "seed": "2319"
+  },
+  {
+   "variant": "w15",
+   "label": "広がり1.5時間",
+   "center_t": 1.0,
+   "width_h": 1.5,
+   "formula_count_peak_t": 1.3744000000000005,
+   "formula_shift_h": 0.3744000000000005,
+   "formula_argmax_hour": 5,
+   "sim_mean_shift_h": 0.3101,
+   "sim_share_by_hour": [
+    0.0,
+    0.0,
+    0.0,
+    0.0093,
+    0.2792,
+    0.6055,
+    0.1041,
+    0.0019
+   ],
+   "seed": "2319"
+  },
+  {
+   "variant": "w40",
+   "label": "広がり4時間",
+   "center_t": 1.0,
+   "width_h": 4.0,
+   "formula_count_peak_t": 2.7621,
+   "formula_shift_h": 1.7621000000000002,
+   "formula_argmax_hour": 6,
+   "sim_mean_shift_h": 1.3492,
+   "sim_share_by_hour": [
+    0.0,
+    0.0001,
+    0.0007,
+    0.0116,
+    0.0791,
+    0.2472,
+    0.3686,
+    0.2927
+   ],
+   "seed": "2319"
+  }
+ ]
+}

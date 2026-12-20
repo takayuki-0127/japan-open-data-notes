@@ -1,0 +1,209 @@
+{
+ "field_check": {
+  "expected": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "got": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "all_equal": true,
+  "raw": {
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  }
+ },
+ "main": {
+  "runs": 1000,
+  "nights": 10000,
+  "lm": 6.5,
+  "cloud": 0.0,
+  "sky_mean_night": 177.3079,
+  "one_mean_night": 54.6671,
+  "share_pct": 30.831733949812726,
+  "coverage_one_formula_pct": 30.792427971978555,
+  "coverage_check_same_grid": true,
+  "times_to_sky": 3.2434114851528615,
+  "times_to_sky_formula": 3.2475516412996432,
+  "per_night_share_pct": {
+   "mean": 30.836067926896607,
+   "min": 13.392857142857142,
+   "q10": 26.339285714285715,
+   "q50": 30.837004405286343,
+   "q90": 35.40372670807454,
+   "max": 46.09375
+  },
+  "per_hour_share_pct_sky_ge20": {
+   "n_hours": 44384,
+   "mean": 30.834952465957127,
+   "min": 0.0,
+   "q10": 20.588235294117645,
+   "q50": 30.434782608695656,
+   "q90": 41.37931034482759,
+   "max": 70.0
+  }
+ },
+ "variants": [
+  {
+   "variant": "base",
+   "obs_alt_deg": 50.0,
+   "p_center": 0.9,
+   "d_flat_deg": 30.0,
+   "share_sim_pct": 30.831733949812726,
+   "share_formula_pct": 30.792427971978555,
+   "one_mean_night": 54.6671
+  },
+  {
+   "variant": "alt30",
+   "obs_alt_deg": 30.0,
+   "p_center": 0.9,
+   "d_flat_deg": 30.0,
+   "share_sim_pct": 24.20670483379477,
+   "share_formula_pct": 24.19759827867843,
+   "one_mean_night": 42.9204
+  },
+  {
+   "variant": "alt70",
+   "obs_alt_deg": 70.0,
+   "p_center": 0.9,
+   "d_flat_deg": 30.0,
+   "share_sim_pct": 32.7806036843254,
+   "share_formula_pct": 32.77643560766642,
+   "one_mean_night": 58.1226
+  },
+  {
+   "variant": "alt90",
+   "obs_alt_deg": 90.0,
+   "p_center": 0.9,
+   "d_flat_deg": 30.0,
+   "share_sim_pct": 32.78720237507748,
+   "share_formula_pct": 32.776436539907635,
+   "one_mean_night": 58.1343
+  },
+  {
+   "variant": "p08",
+   "obs_alt_deg": 50.0,
+   "p_center": 0.8,
+   "d_flat_deg": 30.0,
+   "share_sim_pct": 27.403911500841193,
+   "share_formula_pct": 27.371047086203156,
+   "one_mean_night": 48.5893
+  },
+  {
+   "variant": "flat20",
+   "obs_alt_deg": 50.0,
+   "p_center": 0.9,
+   "d_flat_deg": 20.0,
+   "share_sim_pct": 25.69586577924616,
+   "share_formula_pct": 25.676692434951914,
+   "one_mean_night": 45.5608
+  },
+  {
+   "variant": "flat40",
+   "obs_alt_deg": 50.0,
+   "p_center": 0.9,
+   "d_flat_deg": 40.0,
+   "share_sim_pct": 36.290204779369674,
+   "share_formula_pct": 36.28367737996492,
+   "one_mean_night": 64.3454
+  }
+ ],
+ "by_observer": [
+  {
+   "observer": 0,
+   "az_deg": 0.0,
+   "share_sim_pct": 30.831733949812726
+  },
+  {
+   "observer": 1,
+   "az_deg": 36.0,
+   "share_sim_pct": 30.792029007167756
+  },
+  {
+   "observer": 2,
+   "az_deg": 72.0,
+   "share_sim_pct": 30.772909723706615
+  },
+  {
+   "observer": 3,
+   "az_deg": 108.0,
+   "share_sim_pct": 30.786107105210768
+  },
+  {
+   "observer": 4,
+   "az_deg": 144.0,
+   "share_sim_pct": 30.77911362099489
+  },
+  {
+   "observer": 5,
+   "az_deg": 180.0,
+   "share_sim_pct": 30.77933921725992
+  },
+  {
+   "observer": 6,
+   "az_deg": 216.0,
+   "share_sim_pct": 30.789152654788648
+  },
+  {
+   "observer": 7,
+   "az_deg": 252.0,
+   "share_sim_pct": 30.796089739938264
+  },
+  {
+   "observer": 8,
+   "az_deg": 288.0,
+   "share_sim_pct": 30.81515262433315
+  },
+  {
+   "observer": 9,
+   "az_deg": 324.0,
+   "share_sim_pct": 30.807764346653478
+  }
+ ],
+ "by_observer_range_pct": [
+  30.772909723706615,
+  30.831733949812726
+ ]
+}

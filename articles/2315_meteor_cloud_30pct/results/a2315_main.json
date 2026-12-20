@@ -1,0 +1,257 @@
+{
+ "field_check": {
+  "expected": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "got": {
+   "r1n1_n_shower": 280,
+   "r1n1_n_sporadic": 94,
+   "r1n1_first3_min": [
+    32.81,
+    59.929,
+    63.44
+   ],
+   "r1n1_first3_mag": [
+    6.205,
+    6.128,
+    1.805
+   ],
+   "r1n1_visible": 173,
+   "r1n1_obs0": 49,
+   "r1n1_union10": 171,
+   "r1n1_sum10": 553,
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  },
+  "all_equal": true,
+  "raw": {
+   "mean_visible_night": 107.588,
+   "mean_obs0_night": 33.777,
+   "mean_union10_night": 105.4534,
+   "mean_sum10_night": 337.4507,
+   "mean_sporadic_obs0_night": 9.0993
+  }
+ },
+ "main": {
+  "runs": 1000,
+  "nights": 10000,
+  "lm": 6.5,
+  "cloud": 0.3,
+  "cloud_cells": 12,
+  "formula_sky_loss_pct": 30.0,
+  "sky_mean_night_clear": 177.3079,
+  "one_mean_night_clear": 54.667100000000005,
+  "union_mean_night_clear": 173.4999,
+  "sky_mean_night_cloud": 124.1433,
+  "one_mean_night_cloud": 40.3163,
+  "union_mean_night_cloud": 122.0934,
+  "sky_loss_pct": 29.984337979300413,
+  "one_loss_pct": 26.2512553254151,
+  "union_loss_pct": 29.6291237055468,
+  "one_loss_band_formula_pct": 26.26680455045607,
+  "union_loss_band_formula_pct": 29.643767708258785,
+  "hour_union_ge20": {
+   "n_hours": 43718,
+   "loss_pct": {
+    "mean": 29.61443928144419,
+    "min": 0.0,
+    "q10": 19.354838709677423,
+    "q50": 29.411764705882348,
+    "q90": 40.0,
+    "max": 69.23076923076923
+   },
+   "clear_count": {
+    "mean": 33.271810238345765,
+    "min": 20.0,
+    "q10": 22.0,
+    "q50": 32.0,
+    "q90": 46.0,
+    "max": 74.0
+   }
+  },
+  "hour_one_ge20": {
+   "n_hours": 920,
+   "loss_pct": {
+    "mean": 26.437141797898917,
+    "min": 0.0,
+    "q10": 14.28571428571429,
+    "q50": 25.0,
+    "q90": 40.0,
+    "max": 63.63636363636363
+   }
+  },
+  "night_union_loss_pct": {
+   "mean": 29.61849129508932,
+   "min": 15.642458100558654,
+   "q10": 25.142857142857146,
+   "q50": 29.591836734693878,
+   "q90": 34.12322274881517,
+   "max": 45.76271186440678
+  },
+  "night_one_loss_pct": {
+   "mean": 26.250657843986282,
+   "min": 3.9215686274509776,
+   "q10": 18.36734693877551,
+   "q50": 26.15384615384615,
+   "q90": 34.285714285714285,
+   "max": 66.66666666666667
+  },
+  "share_hours_union_loss_within_25_35_pct": 48.76938560775882
+ },
+ "by_weight": {
+  "low_3211": {
+   "sky_loss_pct": 29.984337979300413,
+   "one_loss_pct": 26.2512553254151,
+   "union_loss_pct": 29.6291237055468,
+   "one_loss_band_formula_pct": 26.26680455045607,
+   "union_loss_band_formula_pct": 29.643767708258785,
+   "weight": [
+    3.0,
+    2.0,
+    1.0,
+    1.0
+   ]
+  },
+  "uniform_1111": {
+   "sky_loss_pct": 29.96488030144173,
+   "one_loss_pct": 30.009274316727975,
+   "union_loss_pct": 29.963302572508688,
+   "one_loss_band_formula_pct": 29.998509682274253,
+   "union_loss_band_formula_pct": 30.000013776933304,
+   "weight": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "high_1123": {
+   "sky_loss_pct": 29.94965255355232,
+   "one_loss_pct": 33.85034143022037,
+   "union_loss_pct": 30.184743622330622,
+   "one_loss_band_formula_pct": 33.85701291742831,
+   "union_loss_band_formula_pct": 30.23519342423795,
+   "weight": [
+    1.0,
+    1.0,
+    2.0,
+    3.0
+   ]
+  }
+ },
+ "by_band": [
+  {
+   "band": 0,
+   "one_share_sim": 0.1372342780209669,
+   "one_share_formula": 0.13737502868771892,
+   "union_share_sim": 0.23560186490021032,
+   "union_share_formula": 0.2350084752386153,
+   "cloud_rate_low_3211": 0.4728671875,
+   "cloud_rate_uniform_1111": 0.299986875,
+   "cloud_rate_high_1123": 0.1902903125
+  },
+  {
+   "band": 1,
+   "one_share_sim": 0.21495012539534747,
+   "one_share_formula": 0.21465659378874444,
+   "union_share_sim": 0.2539966881825292,
+   "union_share_formula": 0.25431166235748165,
+   "cloud_rate_low_3211": 0.346364375,
+   "cloud_rate_uniform_1111": 0.3001196875,
+   "cloud_rate_high_1123": 0.1903246875
+  },
+  {
+   "band": 2,
+   "one_share_sim": 0.2748033094859614,
+   "one_share_formula": 0.2757323051146301,
+   "union_share_sim": 0.2548946714090325,
+   "union_share_formula": 0.2552719724837891,
+   "cloud_rate_low_3211": 0.1904303125,
+   "cloud_rate_uniform_1111": 0.2999909375,
+   "cloud_rate_high_1123": 0.3464125
+  },
+  {
+   "band": 3,
+   "one_share_sim": 0.3730122870977242,
+   "one_share_formula": 0.3722360724089065,
+   "union_share_sim": 0.255506775508228,
+   "union_share_formula": 0.255407889920114,
+   "cloud_rate_low_3211": 0.190338125,
+   "cloud_rate_uniform_1111": 0.2999025,
+   "cloud_rate_high_1123": 0.4729725
+  }
+ ],
+ "hour_union_by_hour": [
+  {
+   "hour_index": 2,
+   "label": "22時台",
+   "n_hours": 353,
+   "loss_mean_pct": 29.813866405009538,
+   "loss_q10_pct": 19.047619047619047,
+   "loss_q90_pct": 42.85714285714286
+  },
+  {
+   "hour_index": 3,
+   "label": "23時台",
+   "n_hours": 5731,
+   "loss_mean_pct": 29.747977420491353,
+   "loss_q10_pct": 18.518518518518523,
+   "loss_q90_pct": 41.02564102564102
+  },
+  {
+   "hour_index": 4,
+   "label": "0時台",
+   "n_hours": 9178,
+   "loss_mean_pct": 29.536724756525164,
+   "loss_q10_pct": 19.354838709677423,
+   "loss_q90_pct": 40.0
+  },
+  {
+   "hour_index": 5,
+   "label": "1時台",
+   "n_hours": 9801,
+   "loss_mean_pct": 29.644260521458694,
+   "loss_q10_pct": 19.999999999999996,
+   "loss_q90_pct": 39.53488372093024
+  },
+  {
+   "hour_index": 6,
+   "label": "2時台",
+   "n_hours": 9745,
+   "loss_mean_pct": 29.58140905278777,
+   "loss_q10_pct": 19.999999999999996,
+   "loss_q90_pct": 39.39393939393939
+  },
+  {
+   "hour_index": 7,
+   "label": "3時台",
+   "n_hours": 8910,
+   "loss_mean_pct": 29.6040196030024,
+   "loss_q10_pct": 19.047619047619047,
+   "loss_q90_pct": 40.625
+  }
+ ]
+}
