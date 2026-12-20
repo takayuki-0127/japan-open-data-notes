@@ -1,0 +1,985 @@
+{
+ "field_check": {
+  "expected": {
+   "rand_n_first5": [
+    3,
+    8,
+    2,
+    5,
+    2
+   ],
+   "rand_first3_x": [
+    168.065,
+    1230.31,
+    1690.763
+   ],
+   "rand_first3_y": [
+    67.306,
+    335.232,
+    180.388
+   ],
+   "rand_first3_d": [
+    25.084,
+    12.339,
+    10.987
+   ],
+   "rand_total": 39424,
+   "rand_mean_per_plate": 3.9424,
+   "rand_clean_plate_pct": 2.06,
+   "rand_mean_d": 10.017,
+   "rand_missed_total": 2019,
+   "clus_c_first5": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "clus_n_first5": [
+    0,
+    0,
+    0,
+    3,
+    7
+   ],
+   "clus_first3_x": [
+    267.623,
+    256.295,
+    164.212
+   ],
+   "clus_first3_y": [
+    22.096,
+    13.129,
+    29.611
+   ],
+   "clus_total": 39750,
+   "clus_clusters": 9987,
+   "clus_mean_per_plate": 3.975,
+   "clus_clean_plate_pct": 36.92,
+   "clus_missed_total": 1956,
+   "rand_good_10cm_pct": 98.048,
+   "clus_good_10cm_pct": 98.845,
+   "rand_good_20cm_pct": 92.419,
+   "clus_good_20cm_pct": 96.789,
+   "rand_good_30cm_pct": 83.801,
+   "clus_good_30cm_pct": 93.55,
+   "rand_good_40cm_pct": 72.912,
+   "clus_good_40cm_pct": 89.828,
+   "rand_good_50cm_pct": 61.26,
+   "clus_good_50cm_pct": 86.154
+  },
+  "got": {
+   "rand_n_first5": [
+    3,
+    8,
+    2,
+    5,
+    2
+   ],
+   "rand_first3_x": [
+    168.065,
+    1230.31,
+    1690.763
+   ],
+   "rand_first3_y": [
+    67.306,
+    335.232,
+    180.388
+   ],
+   "rand_first3_d": [
+    25.084,
+    12.339,
+    10.987
+   ],
+   "rand_total": 39424,
+   "rand_mean_per_plate": 3.9424,
+   "rand_clean_plate_pct": 2.06,
+   "rand_mean_d": 10.017,
+   "rand_missed_total": 2019,
+   "clus_c_first5": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "clus_n_first5": [
+    0,
+    0,
+    0,
+    3,
+    7
+   ],
+   "clus_first3_x": [
+    267.623,
+    256.295,
+    164.212
+   ],
+   "clus_first3_y": [
+    22.096,
+    13.129,
+    29.611
+   ],
+   "clus_total": 39750,
+   "clus_clusters": 9987,
+   "clus_mean_per_plate": 3.975,
+   "clus_clean_plate_pct": 36.92,
+   "clus_missed_total": 1956,
+   "rand_good_10cm_pct": 98.048,
+   "clus_good_10cm_pct": 98.845,
+   "rand_good_20cm_pct": 92.419,
+   "clus_good_20cm_pct": 96.789,
+   "rand_good_30cm_pct": 83.801,
+   "clus_good_30cm_pct": 93.55,
+   "rand_good_40cm_pct": 72.912,
+   "clus_good_40cm_pct": 89.828,
+   "rand_good_50cm_pct": 61.26,
+   "clus_good_50cm_pct": 86.154
+  },
+  "all_equal": true
+ },
+ "main": {
+  "rand_40cm_miss5": {
+   "part_cm": 40,
+   "miss_pct": 5.0,
+   "parts": 100000,
+   "bad_parts": 27088,
+   "bad_part_pct": 27.088,
+   "judged_good_parts": 74103,
+   "judged_good_pct": 74.103,
+   "bad_in_good_parts": 1191,
+   "bad_per1000_good": 16.072223796607425,
+   "formula_per1000_rand": 15.872679944714863,
+   "naive_per1000": 18.277262728904365,
+   "sim_minus_formula_per1000": 0.19954385189256207,
+   "naive_minus_sim_per1000": 2.20503893229694,
+   "share_of_bad_parts_passed_pct": 4.3967808623744835,
+   "share_bad_parts_with_1_defect_pct": 84.7386296515062,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 22954,
+     "share_of_bad_parts_pct": 84.7386296515062,
+     "passed_as_good": 1184,
+     "passed_pct": 5.158142371699922,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3745,
+     "share_of_bad_parts_pct": 13.825310100413468,
+     "passed_as_good": 7,
+     "passed_pct": 0.1869158878504673,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 352,
+     "share_of_bad_parts_pct": 1.299468399291199,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 35,
+     "share_of_bad_parts_pct": 0.1292085056113408,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2,
+     "share_of_bad_parts_pct": 0.007383343177790904,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  "clus_40cm_miss5": {
+   "part_cm": 40,
+   "miss_pct": 5.0,
+   "parts": 100000,
+   "bad_parts": 10172,
+   "bad_part_pct": 10.172,
+   "judged_good_parts": 89957,
+   "judged_good_pct": 89.957,
+   "bad_in_good_parts": 129,
+   "bad_per1000_good": 1.434018475493847,
+   "formula_per1000_rand": 15.872679944714863,
+   "naive_per1000": 5.653812377024579,
+   "sim_minus_formula_per1000": -14.438661469221016,
+   "naive_minus_sim_per1000": 4.219793901530732,
+   "share_of_bad_parts_passed_pct": 1.2681871804954779,
+   "share_bad_parts_with_1_defect_pct": 23.486040110106174,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 2389,
+     "share_of_bad_parts_pct": 23.486040110106174,
+     "passed_as_good": 125,
+     "passed_pct": 5.232314776056928,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 2034,
+     "share_of_bad_parts_pct": 19.996067636649624,
+     "passed_as_good": 4,
+     "passed_pct": 0.19665683382497542,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 1987,
+     "share_of_bad_parts_pct": 19.534014942980733,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1543,
+     "share_of_bad_parts_pct": 15.169091624066064,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2219,
+     "share_of_bad_parts_pct": 21.814785686197403,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  }
+ },
+ "all": [
+  {
+   "part_cm": 20,
+   "miss_pct": 1.0,
+   "parts": 500000,
+   "bad_parts": 37903,
+   "bad_part_pct": 7.5806,
+   "judged_good_parts": 462484,
+   "judged_good_pct": 92.49680000000001,
+   "bad_in_good_parts": 387,
+   "bad_per1000_good": 0.8367857050189844,
+   "formula_per1000_rand": 0.7996800853162789,
+   "naive_per1000": 0.8195526764169139,
+   "sim_minus_formula_per1000": 0.03710561970270554,
+   "naive_minus_sim_per1000": -0.017233028602070544,
+   "share_of_bad_parts_passed_pct": 1.021027359311928,
+   "share_bad_parts_with_1_defect_pct": 96.07418937814948,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 36415,
+     "share_of_bad_parts_pct": 96.07418937814948,
+     "passed_as_good": 387,
+     "passed_pct": 1.0627488672250445,
+     "formula_passed_pct": 1.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 1455,
+     "share_of_bad_parts_pct": 3.8387462733820543,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.01
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 33,
+     "share_of_bad_parts_pct": 0.08706434846845897,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.00010000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 1e-06
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 20,
+   "miss_pct": 5.0,
+   "parts": 500000,
+   "bad_parts": 37903,
+   "bad_part_pct": 7.5806,
+   "judged_good_parts": 463974,
+   "judged_good_pct": 92.7948,
+   "bad_in_good_parts": 1877,
+   "bad_per1000_good": 4.045485307366361,
+   "formula_per1000_rand": 3.9920106560085156,
+   "naive_per1000": 4.084603878665615,
+   "sim_minus_formula_per1000": 0.05347465135784546,
+   "naive_minus_sim_per1000": 0.039118571299254334,
+   "share_of_bad_parts_passed_pct": 4.952114608342348,
+   "share_bad_parts_with_1_defect_pct": 96.07418937814948,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 36415,
+     "share_of_bad_parts_pct": 96.07418937814948,
+     "passed_as_good": 1874,
+     "passed_pct": 5.146230948784841,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 1455,
+     "share_of_bad_parts_pct": 3.8387462733820543,
+     "passed_as_good": 3,
+     "passed_pct": 0.2061855670103093,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 33,
+     "share_of_bad_parts_pct": 0.08706434846845897,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 20,
+   "miss_pct": 10.0,
+   "parts": 500000,
+   "bad_parts": 37903,
+   "bad_part_pct": 7.5806,
+   "judged_good_parts": 465783,
+   "judged_good_pct": 93.1566,
+   "bad_in_good_parts": 3686,
+   "bad_per1000_good": 7.913556312703555,
+   "formula_per1000_rand": 7.968085162939342,
+   "naive_per1000": 8.13748032882265,
+   "sim_minus_formula_per1000": -0.05452885023578702,
+   "naive_minus_sim_per1000": 0.22392401611909385,
+   "share_of_bad_parts_passed_pct": 9.724823892567871,
+   "share_bad_parts_with_1_defect_pct": 96.07418937814948,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 36415,
+     "share_of_bad_parts_pct": 96.07418937814948,
+     "passed_as_good": 3672,
+     "passed_pct": 10.08375669367019,
+     "formula_passed_pct": 10.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 1455,
+     "share_of_bad_parts_pct": 3.8387462733820543,
+     "passed_as_good": 14,
+     "passed_pct": 0.9621993127147767,
+     "formula_passed_pct": 1.0000000000000002
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 33,
+     "share_of_bad_parts_pct": 0.08706434846845897,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.10000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.010000000000000002
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 0,
+     "share_of_bad_parts_pct": 0.0,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 1.0,
+   "parts": 100000,
+   "bad_parts": 27088,
+   "bad_part_pct": 27.088,
+   "judged_good_parts": 73147,
+   "judged_good_pct": 73.14699999999999,
+   "bad_in_good_parts": 235,
+   "bad_per1000_good": 3.212708655173828,
+   "formula_per1000_rand": 3.1948854569671115,
+   "naive_per1000": 3.7032277468659007,
+   "sim_minus_formula_per1000": 0.01782319820671674,
+   "naive_minus_sim_per1000": 0.49051909169207253,
+   "share_of_bad_parts_passed_pct": 0.8675428233904312,
+   "share_bad_parts_with_1_defect_pct": 84.7386296515062,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 22954,
+     "share_of_bad_parts_pct": 84.7386296515062,
+     "passed_as_good": 235,
+     "passed_pct": 1.0237867038424675,
+     "formula_passed_pct": 1.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3745,
+     "share_of_bad_parts_pct": 13.825310100413468,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.01
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 352,
+     "share_of_bad_parts_pct": 1.299468399291199,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.00010000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 35,
+     "share_of_bad_parts_pct": 0.1292085056113408,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 1e-06
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2,
+     "share_of_bad_parts_pct": 0.007383343177790904,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 5.0,
+   "parts": 100000,
+   "bad_parts": 27088,
+   "bad_part_pct": 27.088,
+   "judged_good_parts": 74103,
+   "judged_good_pct": 74.103,
+   "bad_in_good_parts": 1191,
+   "bad_per1000_good": 16.072223796607425,
+   "formula_per1000_rand": 15.872679944714863,
+   "naive_per1000": 18.277262728904365,
+   "sim_minus_formula_per1000": 0.19954385189256207,
+   "naive_minus_sim_per1000": 2.20503893229694,
+   "share_of_bad_parts_passed_pct": 4.3967808623744835,
+   "share_bad_parts_with_1_defect_pct": 84.7386296515062,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 22954,
+     "share_of_bad_parts_pct": 84.7386296515062,
+     "passed_as_good": 1184,
+     "passed_pct": 5.158142371699922,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3745,
+     "share_of_bad_parts_pct": 13.825310100413468,
+     "passed_as_good": 7,
+     "passed_pct": 0.1869158878504673,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 352,
+     "share_of_bad_parts_pct": 1.299468399291199,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 35,
+     "share_of_bad_parts_pct": 0.1292085056113408,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2,
+     "share_of_bad_parts_pct": 0.007383343177790904,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 10.0,
+   "parts": 100000,
+   "bad_parts": 27088,
+   "bad_part_pct": 27.088,
+   "judged_good_parts": 75271,
+   "judged_good_pct": 75.271,
+   "bad_in_good_parts": 2359,
+   "bad_per1000_good": 31.340091137357017,
+   "formula_per1000_rand": 31.4934179208024,
+   "naive_per1000": 35.98729922546532,
+   "sim_minus_formula_per1000": -0.15332678344538309,
+   "naive_minus_sim_per1000": 4.647208088108304,
+   "share_of_bad_parts_passed_pct": 8.708653278204372,
+   "share_bad_parts_with_1_defect_pct": 84.7386296515062,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 22954,
+     "share_of_bad_parts_pct": 84.7386296515062,
+     "passed_as_good": 2318,
+     "passed_pct": 10.098457785135489,
+     "formula_passed_pct": 10.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3745,
+     "share_of_bad_parts_pct": 13.825310100413468,
+     "passed_as_good": 41,
+     "passed_pct": 1.0947930574098799,
+     "formula_passed_pct": 1.0000000000000002
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 352,
+     "share_of_bad_parts_pct": 1.299468399291199,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.10000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 35,
+     "share_of_bad_parts_pct": 0.1292085056113408,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.010000000000000002
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2,
+     "share_of_bad_parts_pct": 0.007383343177790904,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "rand"
+  },
+  {
+   "part_cm": 20,
+   "miss_pct": 1.0,
+   "parts": 500000,
+   "bad_parts": 16056,
+   "bad_part_pct": 3.2112000000000003,
+   "judged_good_parts": 484012,
+   "judged_good_pct": 96.8024,
+   "bad_in_good_parts": 68,
+   "bad_per1000_good": 0.14049238448633505,
+   "formula_per1000_rand": 0.7996800853162789,
+   "naive_per1000": 0.33172731254596993,
+   "sim_minus_formula_per1000": -0.6591877008299438,
+   "naive_minus_sim_per1000": 0.19123492805963488,
+   "share_of_bad_parts_passed_pct": 0.4235176880916791,
+   "share_bad_parts_with_1_defect_pct": 35.992775286497256,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 5779,
+     "share_of_bad_parts_pct": 35.992775286497256,
+     "passed_as_good": 68,
+     "passed_pct": 1.1766741650804637,
+     "formula_passed_pct": 1.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3829,
+     "share_of_bad_parts_pct": 23.847782760338816,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.01
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 2786,
+     "share_of_bad_parts_pct": 17.35176880916791,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.00010000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1755,
+     "share_of_bad_parts_pct": 10.9304932735426,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 1e-06
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 1907,
+     "share_of_bad_parts_pct": 11.877179870453414,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  },
+  {
+   "part_cm": 20,
+   "miss_pct": 5.0,
+   "parts": 500000,
+   "bad_parts": 16056,
+   "bad_part_pct": 3.2112000000000003,
+   "judged_good_parts": 484215,
+   "judged_good_pct": 96.843,
+   "bad_in_good_parts": 271,
+   "bad_per1000_good": 0.5596687421909688,
+   "formula_per1000_rand": 3.9920106560085156,
+   "naive_per1000": 1.6579412038040955,
+   "sim_minus_formula_per1000": -3.4323419138175466,
+   "naive_minus_sim_per1000": 1.0982724616131265,
+   "share_of_bad_parts_passed_pct": 1.6878425510712507,
+   "share_bad_parts_with_1_defect_pct": 35.992775286497256,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 5779,
+     "share_of_bad_parts_pct": 35.992775286497256,
+     "passed_as_good": 267,
+     "passed_pct": 4.620176501124762,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3829,
+     "share_of_bad_parts_pct": 23.847782760338816,
+     "passed_as_good": 4,
+     "passed_pct": 0.10446591799425438,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 2786,
+     "share_of_bad_parts_pct": 17.35176880916791,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1755,
+     "share_of_bad_parts_pct": 10.9304932735426,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 1907,
+     "share_of_bad_parts_pct": 11.877179870453414,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  },
+  {
+   "part_cm": 20,
+   "miss_pct": 10.0,
+   "parts": 500000,
+   "bad_parts": 16056,
+   "bad_part_pct": 3.2112000000000003,
+   "judged_good_parts": 484552,
+   "judged_good_pct": 96.9104,
+   "bad_in_good_parts": 608,
+   "bad_per1000_good": 1.254767290197956,
+   "formula_per1000_rand": 7.968085162939342,
+   "naive_per1000": 3.3135762518780236,
+   "sim_minus_formula_per1000": -6.713317872741387,
+   "naive_minus_sim_per1000": 2.0588089616800676,
+   "share_of_bad_parts_passed_pct": 3.7867463876432486,
+   "share_bad_parts_with_1_defect_pct": 35.992775286497256,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 5779,
+     "share_of_bad_parts_pct": 35.992775286497256,
+     "passed_as_good": 568,
+     "passed_pct": 9.828690084789756,
+     "formula_passed_pct": 10.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 3829,
+     "share_of_bad_parts_pct": 23.847782760338816,
+     "passed_as_good": 39,
+     "passed_pct": 1.0185427004439802,
+     "formula_passed_pct": 1.0000000000000002
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 2786,
+     "share_of_bad_parts_pct": 17.35176880916791,
+     "passed_as_good": 1,
+     "passed_pct": 0.03589375448671931,
+     "formula_passed_pct": 0.10000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1755,
+     "share_of_bad_parts_pct": 10.9304932735426,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.010000000000000002
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 1907,
+     "share_of_bad_parts_pct": 11.877179870453414,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 1.0,
+   "parts": 100000,
+   "bad_parts": 10172,
+   "bad_part_pct": 10.172,
+   "judged_good_parts": 89860,
+   "judged_good_pct": 89.86,
+   "bad_in_good_parts": 32,
+   "bad_per1000_good": 0.35610950367237926,
+   "formula_per1000_rand": 3.1948854569671115,
+   "naive_per1000": 1.1319830847985757,
+   "sim_minus_formula_per1000": -2.838775953294732,
+   "naive_minus_sim_per1000": 0.7758735811261964,
+   "share_of_bad_parts_passed_pct": 0.31458906802988595,
+   "share_bad_parts_with_1_defect_pct": 23.486040110106174,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 2389,
+     "share_of_bad_parts_pct": 23.486040110106174,
+     "passed_as_good": 32,
+     "passed_pct": 1.3394725826705736,
+     "formula_passed_pct": 1.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 2034,
+     "share_of_bad_parts_pct": 19.996067636649624,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.01
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 1987,
+     "share_of_bad_parts_pct": 19.534014942980733,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.00010000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1543,
+     "share_of_bad_parts_pct": 15.169091624066064,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 1e-06
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2219,
+     "share_of_bad_parts_pct": 21.814785686197403,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 5.0,
+   "parts": 100000,
+   "bad_parts": 10172,
+   "bad_part_pct": 10.172,
+   "judged_good_parts": 89957,
+   "judged_good_pct": 89.957,
+   "bad_in_good_parts": 129,
+   "bad_per1000_good": 1.434018475493847,
+   "formula_per1000_rand": 15.872679944714863,
+   "naive_per1000": 5.653812377024579,
+   "sim_minus_formula_per1000": -14.438661469221016,
+   "naive_minus_sim_per1000": 4.219793901530732,
+   "share_of_bad_parts_passed_pct": 1.2681871804954779,
+   "share_bad_parts_with_1_defect_pct": 23.486040110106174,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 2389,
+     "share_of_bad_parts_pct": 23.486040110106174,
+     "passed_as_good": 125,
+     "passed_pct": 5.232314776056928,
+     "formula_passed_pct": 5.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 2034,
+     "share_of_bad_parts_pct": 19.996067636649624,
+     "passed_as_good": 4,
+     "passed_pct": 0.19665683382497542,
+     "formula_passed_pct": 0.25000000000000006
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 1987,
+     "share_of_bad_parts_pct": 19.534014942980733,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.012500000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1543,
+     "share_of_bad_parts_pct": 15.169091624066064,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.0006250000000000001
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2219,
+     "share_of_bad_parts_pct": 21.814785686197403,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  },
+  {
+   "part_cm": 40,
+   "miss_pct": 10.0,
+   "parts": 100000,
+   "bad_parts": 10172,
+   "bad_part_pct": 10.172,
+   "judged_good_parts": 90088,
+   "judged_good_pct": 90.08800000000001,
+   "bad_in_good_parts": 260,
+   "bad_per1000_good": 2.8860669567533965,
+   "formula_per1000_rand": 31.4934179208024,
+   "naive_per1000": 11.291181955421367,
+   "sim_minus_formula_per1000": -28.607350964049004,
+   "naive_minus_sim_per1000": 8.40511499866797,
+   "share_of_bad_parts_passed_pct": 2.5560361777428233,
+   "share_bad_parts_with_1_defect_pct": 23.486040110106174,
+   "by_defects_in_part": [
+    {
+     "defects_in_part": "1",
+     "bad_parts": 2389,
+     "share_of_bad_parts_pct": 23.486040110106174,
+     "passed_as_good": 239,
+     "passed_pct": 10.004185851820846,
+     "formula_passed_pct": 10.0
+    },
+    {
+     "defects_in_part": "2",
+     "bad_parts": 2034,
+     "share_of_bad_parts_pct": 19.996067636649624,
+     "passed_as_good": 21,
+     "passed_pct": 1.0324483775811208,
+     "formula_passed_pct": 1.0000000000000002
+    },
+    {
+     "defects_in_part": "3",
+     "bad_parts": 1987,
+     "share_of_bad_parts_pct": 19.534014942980733,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.10000000000000002
+    },
+    {
+     "defects_in_part": "4",
+     "bad_parts": 1543,
+     "share_of_bad_parts_pct": 15.169091624066064,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": 0.010000000000000002
+    },
+    {
+     "defects_in_part": "5+",
+     "bad_parts": 2219,
+     "share_of_bad_parts_pct": 21.814785686197403,
+     "passed_as_good": 0,
+     "passed_pct": 0.0,
+     "formula_passed_pct": null
+    }
+   ],
+   "field": "clus"
+  }
+ ]
+}

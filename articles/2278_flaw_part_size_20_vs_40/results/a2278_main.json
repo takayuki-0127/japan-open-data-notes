@@ -1,0 +1,389 @@
+{
+ "field_check": {
+  "expected": {
+   "rand_n_first5": [
+    3,
+    8,
+    2,
+    5,
+    2
+   ],
+   "rand_first3_x": [
+    168.065,
+    1230.31,
+    1690.763
+   ],
+   "rand_first3_y": [
+    67.306,
+    335.232,
+    180.388
+   ],
+   "rand_first3_d": [
+    25.084,
+    12.339,
+    10.987
+   ],
+   "rand_total": 39424,
+   "rand_mean_per_plate": 3.9424,
+   "rand_clean_plate_pct": 2.06,
+   "rand_mean_d": 10.017,
+   "rand_missed_total": 2019,
+   "clus_c_first5": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "clus_n_first5": [
+    0,
+    0,
+    0,
+    3,
+    7
+   ],
+   "clus_first3_x": [
+    267.623,
+    256.295,
+    164.212
+   ],
+   "clus_first3_y": [
+    22.096,
+    13.129,
+    29.611
+   ],
+   "clus_total": 39750,
+   "clus_clusters": 9987,
+   "clus_mean_per_plate": 3.975,
+   "clus_clean_plate_pct": 36.92,
+   "clus_missed_total": 1956,
+   "rand_good_10cm_pct": 98.048,
+   "clus_good_10cm_pct": 98.845,
+   "rand_good_20cm_pct": 92.419,
+   "clus_good_20cm_pct": 96.789,
+   "rand_good_30cm_pct": 83.801,
+   "clus_good_30cm_pct": 93.55,
+   "rand_good_40cm_pct": 72.912,
+   "clus_good_40cm_pct": 89.828,
+   "rand_good_50cm_pct": 61.26,
+   "clus_good_50cm_pct": 86.154
+  },
+  "got": {
+   "rand_n_first5": [
+    3,
+    8,
+    2,
+    5,
+    2
+   ],
+   "rand_first3_x": [
+    168.065,
+    1230.31,
+    1690.763
+   ],
+   "rand_first3_y": [
+    67.306,
+    335.232,
+    180.388
+   ],
+   "rand_first3_d": [
+    25.084,
+    12.339,
+    10.987
+   ],
+   "rand_total": 39424,
+   "rand_mean_per_plate": 3.9424,
+   "rand_clean_plate_pct": 2.06,
+   "rand_mean_d": 10.017,
+   "rand_missed_total": 2019,
+   "clus_c_first5": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ],
+   "clus_n_first5": [
+    0,
+    0,
+    0,
+    3,
+    7
+   ],
+   "clus_first3_x": [
+    267.623,
+    256.295,
+    164.212
+   ],
+   "clus_first3_y": [
+    22.096,
+    13.129,
+    29.611
+   ],
+   "clus_total": 39750,
+   "clus_clusters": 9987,
+   "clus_mean_per_plate": 3.975,
+   "clus_clean_plate_pct": 36.92,
+   "clus_missed_total": 1956,
+   "rand_good_10cm_pct": 98.048,
+   "clus_good_10cm_pct": 98.845,
+   "rand_good_20cm_pct": 92.419,
+   "clus_good_20cm_pct": 96.789,
+   "rand_good_30cm_pct": 83.801,
+   "clus_good_30cm_pct": 93.55,
+   "rand_good_40cm_pct": 72.912,
+   "clus_good_40cm_pct": 89.828,
+   "rand_good_50cm_pct": 61.26,
+   "clus_good_50cm_pct": 86.154
+  },
+  "all_equal": true
+ },
+ "main": {
+  "rand_good20_pct": 92.4194,
+  "rand_good40_pct": 72.912,
+  "rand_diff_pt": -19.50739999999999,
+  "rand_bad20_pct": 7.580600000000004,
+  "rand_bad40_pct": 27.088,
+  "rand_bad_ratio_40_over_20": 3.57333192623275,
+  "rand_good20_pow4_pct": 72.95458288818925,
+  "formula_good20_pct": 92.31163463866358,
+  "formula_good40_pct": 72.6149037073691,
+  "formula_diff_pt": -19.696730931294482,
+  "formula_good20_pow4_pct": 72.61490370736908,
+  "formula_bad_ratio_40_over_20": 3.561887996419399,
+  "area_ratio": 4.0,
+  "rand_good_parts_per_plate_20": 46.2097,
+  "rand_good_parts_per_plate_40": 7.2912,
+  "clus_good20_pct": 96.7888,
+  "clus_good40_pct": 89.828,
+  "clus_diff_pt": -6.960799999999992,
+  "clus_bad_ratio_40_over_20": 3.1676631788739398,
+  "clus_good20_pow4_pct": 87.76076935187986,
+  "rand_good40_minus_good20_pow4_pt": -0.04258288818924427,
+  "clus_good40_minus_good20_pow4_pt": 2.0672306481201446
+ },
+ "by_size_rand": [
+  {
+   "field": "rand",
+   "part_cm": 10,
+   "parts_per_plate": 200,
+   "area_ratio_to_20cm": 0.25,
+   "good_pct": 98.0482,
+   "bad_pct": 1.9518000000000035,
+   "formula_good_pct": 98.01986733067552,
+   "formula_bad_pct": 1.9801326693244747,
+   "bad_ratio_to_20cm": 0.25747302324354304,
+   "good20_pow_area_ratio_pct": 98.04846211532794,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 196.0964,
+   "defects_per_bad_part": 1.0099395429859617,
+   "parts_with_2plus_pct": 0.01925
+  },
+  {
+   "field": "rand",
+   "part_cm": 20,
+   "parts_per_plate": 50,
+   "area_ratio_to_20cm": 1.0,
+   "good_pct": 92.4194,
+   "bad_pct": 7.580600000000004,
+   "formula_good_pct": 92.31163463866358,
+   "formula_bad_pct": 7.688365361336425,
+   "bad_ratio_to_20cm": 1.0,
+   "good20_pow_area_ratio_pct": 92.4194,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 46.2097,
+   "defects_per_bad_part": 1.0401287497031897,
+   "parts_with_2plus_pct": 0.2976
+  },
+  {
+   "field": "rand",
+   "part_cm": 30,
+   "parts_per_plate": 18,
+   "area_ratio_to_20cm": 2.25,
+   "good_pct": 83.80111111111111,
+   "bad_pct": 16.198888888888884,
+   "formula_good_pct": 83.5270211411272,
+   "formula_bad_pct": 16.4729788588728,
+   "bad_ratio_to_20cm": 2.136887434884953,
+   "good20_pow_area_ratio_pct": 83.74657903137803,
+   "used_area_pct": 81.0,
+   "good_parts_per_plate": 15.0842,
+   "defects_per_bad_part": 1.0912614033884354,
+   "parts_with_2plus_pct": 1.3894444444444443
+  },
+  {
+   "field": "rand",
+   "part_cm": 40,
+   "parts_per_plate": 10,
+   "area_ratio_to_20cm": 4.0,
+   "good_pct": 72.912,
+   "bad_pct": 27.088,
+   "formula_good_pct": 72.6149037073691,
+   "formula_bad_pct": 27.385096292630905,
+   "bad_ratio_to_20cm": 3.57333192623275,
+   "good20_pow_area_ratio_pct": 72.95458288818925,
+   "used_area_pct": 80.0,
+   "good_parts_per_plate": 7.2912,
+   "defects_per_bad_part": 1.1684140578854105,
+   "parts_with_2plus_pct": 4.134
+  },
+  {
+   "field": "rand",
+   "part_cm": 50,
+   "parts_per_plate": 8,
+   "area_ratio_to_20cm": 6.25,
+   "good_pct": 61.260000000000005,
+   "bad_pct": 38.739999999999995,
+   "formula_good_pct": 60.653065971263345,
+   "formula_bad_pct": 39.346934028736655,
+   "bad_ratio_to_20cm": 5.110413423739542,
+   "good20_pow_area_ratio_pct": 61.09696741546959,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 4.9008,
+   "defects_per_bad_part": 1.272070211667527,
+   "parts_with_2plus_pct": 8.9975
+  }
+ ],
+ "by_size_clus": [
+  {
+   "field": "clus",
+   "part_cm": 10,
+   "parts_per_plate": 200,
+   "area_ratio_to_20cm": 0.25,
+   "good_pct": 98.84485,
+   "bad_pct": 1.1551500000000048,
+   "formula_good_pct": 98.01986733067552,
+   "formula_bad_pct": 1.9801326693244747,
+   "bad_ratio_to_20cm": 0.3597253363228711,
+   "good20_pow_area_ratio_pct": 99.18734749752352,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 197.6897,
+   "defects_per_bad_part": 1.7205557719776652,
+   "parts_with_2plus_pct": 0.5035999999999999
+  },
+  {
+   "field": "clus",
+   "part_cm": 20,
+   "parts_per_plate": 50,
+   "area_ratio_to_20cm": 1.0,
+   "good_pct": 96.7888,
+   "bad_pct": 3.211200000000003,
+   "formula_good_pct": 92.31163463866358,
+   "formula_bad_pct": 7.688365361336425,
+   "bad_ratio_to_20cm": 1.0,
+   "good20_pow_area_ratio_pct": 96.7888,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 48.3944,
+   "defects_per_bad_part": 2.475710014947683,
+   "parts_with_2plus_pct": 2.0554
+  },
+  {
+   "field": "clus",
+   "part_cm": 30,
+   "parts_per_plate": 18,
+   "area_ratio_to_20cm": 2.25,
+   "good_pct": 93.55,
+   "bad_pct": 6.45,
+   "formula_good_pct": 83.5270211411272,
+   "formula_bad_pct": 16.4729788588728,
+   "bad_ratio_to_20cm": 2.008594917787741,
+   "good20_pow_area_ratio_pct": 92.91941935479296,
+   "used_area_pct": 81.0,
+   "good_parts_per_plate": 16.839,
+   "defects_per_bad_part": 2.771490094745909,
+   "parts_with_2plus_pct": 4.535
+  },
+  {
+   "field": "clus",
+   "part_cm": 40,
+   "parts_per_plate": 10,
+   "area_ratio_to_20cm": 4.0,
+   "good_pct": 89.828,
+   "bad_pct": 10.172000000000004,
+   "formula_good_pct": 72.6149037073691,
+   "formula_bad_pct": 27.385096292630905,
+   "bad_ratio_to_20cm": 3.1676631788739393,
+   "good20_pow_area_ratio_pct": 87.76076935187986,
+   "used_area_pct": 80.0,
+   "good_parts_per_plate": 8.9828,
+   "defects_per_bad_part": 3.1386158081006683,
+   "parts_with_2plus_pct": 7.7829999999999995
+  },
+  {
+   "field": "clus",
+   "part_cm": 50,
+   "parts_per_plate": 8,
+   "area_ratio_to_20cm": 6.25,
+   "good_pct": 86.15375,
+   "bad_pct": 13.846250000000005,
+   "formula_good_pct": 60.653065971263345,
+   "formula_bad_pct": 39.346934028736655,
+   "bad_ratio_to_20cm": 4.311861609367212,
+   "good20_pow_area_ratio_pct": 81.54679730306586,
+   "used_area_pct": 100.0,
+   "good_parts_per_plate": 6.8923,
+   "defects_per_bad_part": 3.588516746411483,
+   "parts_with_2plus_pct": 11.61375
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 2277,
+   "mean_defects_per_plate": 3.9424,
+   "good20_pct": 92.4194,
+   "good40_pct": 72.912,
+   "diff_pt": -19.507399999999997,
+   "bad_ratio_40_over_20": 3.57333192623275,
+   "good20_pow4_pct": 72.95458288818925,
+   "good40_minus_good20_pow4_pt": -0.04258288818924649
+  },
+  {
+   "seed": 22781,
+   "mean_defects_per_plate": 3.984,
+   "good20_pct": 92.3352,
+   "good40_pct": 72.70100000000001,
+   "diff_pt": -19.63419999999999,
+   "bad_ratio_40_over_20": 3.5616063041436146,
+   "good20_pow4_pct": 72.68908078440397,
+   "good40_minus_good20_pow4_pt": 0.011919215596034594
+  },
+  {
+   "seed": 22782,
+   "mean_defects_per_plate": 3.9914,
+   "good20_pct": 92.337,
+   "good40_pct": 72.687,
+   "diff_pt": -19.650000000000002,
+   "bad_ratio_40_over_20": 3.564269868197835,
+   "good20_pow4_pct": 72.69474900936703,
+   "good40_minus_good20_pow4_pt": -0.0077490093670307125
+  },
+  {
+   "seed": 22783,
+   "mean_defects_per_plate": 3.9677,
+   "good20_pct": 92.368,
+   "good40_pct": 72.77900000000001,
+   "diff_pt": -19.58899999999999,
+   "bad_ratio_40_over_20": 3.566692872117397,
+   "good20_pow4_pct": 72.79242046641542,
+   "good40_minus_good20_pow4_pt": -0.013420466415414722
+  },
+  {
+   "seed": 22784,
+   "mean_defects_per_plate": 3.9974,
+   "good20_pct": 92.31099999999999,
+   "good40_pct": 72.698,
+   "diff_pt": -19.613000000000003,
+   "bad_ratio_40_over_20": 3.5507868383404864,
+   "good20_pow4_pct": 72.61290683014396,
+   "good40_minus_good20_pow4_pt": 0.0850931698560431
+  }
+ ],
+ "seeds_summary": {
+  "diff_pt_min": -19.650000000000002,
+  "diff_pt_max": -19.58899999999999,
+  "bad_ratio_min": 3.5507868383404864,
+  "bad_ratio_max": 3.566692872117397,
+  "good40_min": 72.687,
+  "good40_max": 72.77900000000001
+ }
+}
