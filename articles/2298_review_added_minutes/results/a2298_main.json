@@ -1,0 +1,381 @@
+{
+ "field_check": {
+  "expected": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "got": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "all_equal": true
+ },
+ "main": {
+  "min_per_review": 2.0,
+  "default": {
+   "mean_min": 7.105377777777778,
+   "mean_chal": 3.552688888888889,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 67.01777777777778,
+   "q50_min": 8.0,
+   "q90_min": 8.0,
+   "q99_min": 8.0,
+   "max_min": 8.0,
+   "hist_chal": [
+    144,
+    941,
+    8260,
+    20339,
+    60316
+   ],
+   "mean_chal_per_team": 1.7763444444444445
+  },
+  "keep_on_success": {
+   "mean_min": 10.834177777777779,
+   "mean_chal": 5.417088888888889,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 84.03666666666668,
+   "q50_min": 10.0,
+   "q90_min": 16.0,
+   "q99_min": 20.0,
+   "max_min": 32.0,
+   "hist_chal": [
+    144,
+    941,
+    3897,
+    9385,
+    15817,
+    18694,
+    16522,
+    11813,
+    6801,
+    3514,
+    1581,
+    595,
+    199,
+    60,
+    27,
+    8,
+    2
+   ],
+   "mean_chal_per_team": 2.7085444444444446
+  },
+  "diff_mean_min": 3.7288000000000006,
+  "ratio_mean_min": 1.52478560839677,
+  "review_cap_none_equals_common_review": true
+ },
+ "robust": [
+  {
+   "variant": "既定（2回まで、主な比べ）",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 3.552688888888889,
+   "mean_min": 7.105377777777778,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 67.01777777777778,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば回数が残る（主な比べ）",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 5.417088888888889,
+   "mean_min": 10.834177777777779,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 84.03666666666668,
+   "q90_min": 16.0,
+   "max_min": 32.0
+  },
+  {
+   "variant": "既定・1回1分",
+   "min_per_review": 1.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 3.552688888888889,
+   "mean_min": 3.552688888888889,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 0.0,
+   "q90_min": 4.0,
+   "max_min": 4.0
+  },
+  {
+   "variant": "既定・1回3分",
+   "min_per_review": 3.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 3.552688888888889,
+   "mean_min": 10.658066666666667,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 89.61666666666666,
+   "q90_min": 12.0,
+   "max_min": 12.0
+  },
+  {
+   "variant": "当たれば残る・1回1分",
+   "min_per_review": 1.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 5.417088888888889,
+   "mean_min": 5.417088888888889,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 14.207777777777778,
+   "q90_min": 8.0,
+   "max_min": 16.0
+  },
+  {
+   "variant": "当たれば残る・1回3分",
+   "min_per_review": 3.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 5.417088888888889,
+   "mean_min": 16.251266666666666,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 94.46444444444444,
+   "q90_min": 24.0,
+   "max_min": 48.0
+  },
+  {
+   "variant": "既定・q の線0.7",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 2.6765222222222222,
+   "mean_min": 5.3530444444444445,
+   "zero_min_pct": 3.01,
+   "ge8_min_pct": 26.358888888888888,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・q の線0.7",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 3.551277777777778,
+   "mean_min": 7.102555555555556,
+   "zero_min_pct": 3.01,
+   "ge8_min_pct": 47.68333333333333,
+   "q90_min": 12.0,
+   "max_min": 28.0
+  },
+  {
+   "variant": "当たれば残る・1チーム合計3回まで",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 4.5793333333333335,
+   "mean_min": 9.158666666666667,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 81.51333333333334,
+   "q90_min": 12.0,
+   "max_min": 12.0
+  },
+  {
+   "variant": "当たれば残る・1チーム合計4回まで",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 5.093366666666666,
+   "mean_min": 10.186733333333333,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 84.03666666666668,
+   "q90_min": 14.0,
+   "max_min": 16.0
+  },
+  {
+   "variant": "当たれば残る・1チーム合計5回まで",
+   "min_per_review": 2.0,
+   "seed": 2289,
+   "seasons": 1000,
+   "mean_chal": 5.307077777777778,
+   "mean_min": 10.614155555555556,
+   "zero_min_pct": 0.16,
+   "ge8_min_pct": 84.03666666666668,
+   "q90_min": 16.0,
+   "max_min": 20.0
+  },
+  {
+   "variant": "既定・場の種229801（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229801,
+   "seasons": 200,
+   "mean_chal": 3.551277777777778,
+   "mean_min": 7.102555555555556,
+   "zero_min_pct": 0.1388888888888889,
+   "ge8_min_pct": 66.87777777777778,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・場の種229801（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229801,
+   "seasons": 200,
+   "mean_chal": 5.4319444444444445,
+   "mean_min": 10.863888888888889,
+   "zero_min_pct": 0.1388888888888889,
+   "ge8_min_pct": 84.14444444444445,
+   "q90_min": 16.0,
+   "max_min": 30.0
+  },
+  {
+   "variant": "既定・場の種229802（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229802,
+   "seasons": 200,
+   "mean_chal": 3.551222222222222,
+   "mean_min": 7.102444444444444,
+   "zero_min_pct": 0.12222222222222222,
+   "ge8_min_pct": 67.02222222222223,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・場の種229802（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229802,
+   "seasons": 200,
+   "mean_chal": 5.391222222222222,
+   "mean_min": 10.782444444444444,
+   "zero_min_pct": 0.12222222222222222,
+   "ge8_min_pct": 83.97777777777777,
+   "q90_min": 16.0,
+   "max_min": 28.0
+  },
+  {
+   "variant": "既定・場の種229803（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229803,
+   "seasons": 200,
+   "mean_chal": 3.5597777777777777,
+   "mean_min": 7.119555555555555,
+   "zero_min_pct": 0.1277777777777778,
+   "ge8_min_pct": 67.21666666666667,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・場の種229803（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229803,
+   "seasons": 200,
+   "mean_chal": 5.428388888888889,
+   "mean_min": 10.856777777777777,
+   "zero_min_pct": 0.1277777777777778,
+   "ge8_min_pct": 84.37222222222222,
+   "q90_min": 16.0,
+   "max_min": 30.0
+  },
+  {
+   "variant": "既定・場の種229804（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229804,
+   "seasons": 200,
+   "mean_chal": 3.547722222222222,
+   "mean_min": 7.095444444444444,
+   "zero_min_pct": 0.19444444444444445,
+   "ge8_min_pct": 66.96111111111111,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・場の種229804（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229804,
+   "seasons": 200,
+   "mean_chal": 5.404444444444445,
+   "mean_min": 10.80888888888889,
+   "zero_min_pct": 0.19444444444444445,
+   "ge8_min_pct": 83.88333333333333,
+   "q90_min": 16.0,
+   "max_min": 32.0
+  },
+  {
+   "variant": "既定・場の種229805（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229805,
+   "seasons": 200,
+   "mean_chal": 3.546111111111111,
+   "mean_min": 7.092222222222222,
+   "zero_min_pct": 0.14444444444444443,
+   "ge8_min_pct": 66.68888888888888,
+   "q90_min": 8.0,
+   "max_min": 8.0
+  },
+  {
+   "variant": "当たれば残る・場の種229805（200シーズン）",
+   "min_per_review": 2.0,
+   "seed": 229805,
+   "seasons": 200,
+   "mean_chal": 5.381777777777778,
+   "mean_min": 10.763555555555556,
+   "zero_min_pct": 0.14444444444444443,
+   "ge8_min_pct": 83.50555555555556,
+   "q90_min": 16.0,
+   "max_min": 30.0
+  }
+ ],
+ "robust_seed_range": {
+  "default_min": 7.092222222222222,
+  "default_max": 7.119555555555555,
+  "keep_min": 10.763555555555556,
+  "keep_max": 10.863888888888889
+ }
+}

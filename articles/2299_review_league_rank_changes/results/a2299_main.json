@@ -1,0 +1,272 @@
+{
+ "field_check": {
+  "expected": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "got": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "all_equal": true
+ },
+ "main": {
+  "seasons": 1000,
+  "changed_teams_per_season": 3.616,
+  "first_changed_pct": 15.6,
+  "abs_rank_shift_per_season": 4.51,
+  "seasons_no_change_pct": 10.8,
+  "true_vs_none_teams": 4.963,
+  "true_vs_with_teams": 4.275,
+  "first_none_eq_true_pct": 74.4,
+  "first_with_eq_true_pct": 77.3,
+  "hist_changed": [
+   108,
+   0,
+   265,
+   74,
+   227,
+   124,
+   120,
+   48,
+   27,
+   6,
+   1
+  ],
+  "by_team": [
+   {
+    "team": 0,
+    "d_pts_mean": -0.235,
+    "rank_changed_pct": 24.099999999999998,
+    "d_rank_mean": 0.048,
+    "pts_none_mean": 12.856,
+    "pts_with_mean": 12.621
+   },
+   {
+    "team": 1,
+    "d_pts_mean": -0.084,
+    "rank_changed_pct": 36.6,
+    "d_rank_mean": -0.019,
+    "pts_none_mean": 15.556,
+    "pts_with_mean": 15.472
+   },
+   {
+    "team": 2,
+    "d_pts_mean": -0.082,
+    "rank_changed_pct": 39.300000000000004,
+    "d_rank_mean": 0.011,
+    "pts_none_mean": 18.697,
+    "pts_with_mean": 18.615
+   },
+   {
+    "team": 3,
+    "d_pts_mean": 0.041,
+    "rank_changed_pct": 42.3,
+    "d_rank_mean": -0.022,
+    "pts_none_mean": 21.661,
+    "pts_with_mean": 21.702
+   },
+   {
+    "team": 4,
+    "d_pts_mean": -0.179,
+    "rank_changed_pct": 44.6,
+    "d_rank_mean": 0.031,
+    "pts_none_mean": 25.28,
+    "pts_with_mean": 25.101
+   },
+   {
+    "team": 5,
+    "d_pts_mean": 0.02,
+    "rank_changed_pct": 43.1,
+    "d_rank_mean": -0.016,
+    "pts_none_mean": 28.009,
+    "pts_with_mean": 28.029
+   },
+   {
+    "team": 6,
+    "d_pts_mean": 0.143,
+    "rank_changed_pct": 39.900000000000006,
+    "d_rank_mean": -0.016,
+    "pts_none_mean": 31.537,
+    "pts_with_mean": 31.68
+   },
+   {
+    "team": 7,
+    "d_pts_mean": -0.014,
+    "rank_changed_pct": 38.3,
+    "d_rank_mean": 0.052,
+    "pts_none_mean": 34.321,
+    "pts_with_mean": 34.307
+   },
+   {
+    "team": 8,
+    "d_pts_mean": 0.166,
+    "rank_changed_pct": 29.9,
+    "d_rank_mean": -0.04,
+    "pts_none_mean": 37.689,
+    "pts_with_mean": 37.855
+   },
+   {
+    "team": 9,
+    "d_pts_mean": 0.257,
+    "rank_changed_pct": 23.5,
+    "d_rank_mean": -0.029,
+    "pts_none_mean": 40.251,
+    "pts_with_mean": 40.508
+   }
+  ],
+  "table_matches_common_season_points_and_ranks": true
+ },
+ "robust": [
+  {
+   "variant": "既定（勝ち3・得失点差・2回まで、主な比べ）",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_teams_per_season": 3.616,
+   "first_changed_pct": 15.6,
+   "true_vs_none_teams": 4.963,
+   "true_vs_with_teams": 4.275
+  },
+  {
+   "variant": "勝ち点を勝ち2・引き分け1",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_teams_per_season": 3.532,
+   "first_changed_pct": 15.7,
+   "true_vs_none_teams": 4.905,
+   "true_vs_with_teams": 4.221
+  },
+  {
+   "variant": "並んだら得失点差を使わずチーム番号",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_teams_per_season": 3.778,
+   "first_changed_pct": 16.900000000000002,
+   "true_vs_none_teams": 5.237,
+   "true_vs_with_teams": 4.643
+  },
+  {
+   "variant": "並んだら得失点差の代わりに総得点",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_teams_per_season": 3.608,
+   "first_changed_pct": 16.6,
+   "true_vs_none_teams": 4.986,
+   "true_vs_with_teams": 4.318
+  },
+  {
+   "variant": "回数3回",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_teams_per_season": 4.197,
+   "first_changed_pct": 18.3,
+   "true_vs_none_teams": 4.963,
+   "true_vs_with_teams": 3.856
+  },
+  {
+   "variant": "場の種229901（200シーズン）",
+   "seed": 229901,
+   "seasons": 200,
+   "changed_teams_per_season": 3.73,
+   "first_changed_pct": 19.0,
+   "true_vs_none_teams": 4.99,
+   "true_vs_with_teams": 4.335
+  },
+  {
+   "variant": "場の種229902（200シーズン）",
+   "seed": 229902,
+   "seasons": 200,
+   "changed_teams_per_season": 3.55,
+   "first_changed_pct": 15.0,
+   "true_vs_none_teams": 4.985,
+   "true_vs_with_teams": 4.18
+  },
+  {
+   "variant": "場の種229903（200シーズン）",
+   "seed": 229903,
+   "seasons": 200,
+   "changed_teams_per_season": 3.365,
+   "first_changed_pct": 19.5,
+   "true_vs_none_teams": 4.825,
+   "true_vs_with_teams": 4.36
+  },
+  {
+   "variant": "場の種229904（200シーズン）",
+   "seed": 229904,
+   "seasons": 200,
+   "changed_teams_per_season": 3.65,
+   "first_changed_pct": 22.0,
+   "true_vs_none_teams": 5.005,
+   "true_vs_with_teams": 4.41
+  },
+  {
+   "variant": "場の種229905（200シーズン）",
+   "seed": 229905,
+   "seasons": 200,
+   "changed_teams_per_season": 3.685,
+   "first_changed_pct": 8.0,
+   "true_vs_none_teams": 4.985,
+   "true_vs_with_teams": 4.49
+  }
+ ],
+ "robust_seed_range": {
+  "changed_min": 3.365,
+  "changed_max": 3.73,
+  "first_min": 8.0,
+  "first_max": 22.0
+ }
+}

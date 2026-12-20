@@ -1,0 +1,202 @@
+{
+ "field_check": {
+  "expected": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "got": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "all_equal": true
+ },
+ "main": {
+  "seasons": 1000,
+  "games": 90000,
+  "mean_chal_per_game": 3.552688888888889,
+  "mean_over_per_game": 2.1354888888888888,
+  "changed_per_season": 4.467,
+  "flipped_per_season": 2.192,
+  "diff_none_per_season": 9.489,
+  "diff_with_per_season": 6.736,
+  "fixed_res_per_season": 3.438,
+  "broken_res_per_season": 0.685,
+  "changed_per_season_q10": 2.0,
+  "changed_per_season_q90": 7.0,
+  "flipped_per_season_q10": 0.0,
+  "flipped_per_season_q90": 4.0,
+  "changed_share_of_games": 0.049633333333333335,
+  "flipped_share_of_games": 0.024355555555555554,
+  "seasons_no_change_pct": 1.0,
+  "seasons_no_flip_pct": 10.2,
+  "home_win_none": 0.5093555555555556,
+  "draw_none": 0.046033333333333336,
+  "home_win_with": 0.5096,
+  "draw_with": 0.04566666666666667,
+  "home_win_true": 0.5103,
+  "draw_true": 0.045233333333333334,
+  "transition_none_to_with": {
+   "負け→負け": 38362,
+   "負け→引き分け": 561,
+   "負け→勝ち": 1092,
+   "引き分け→負け": 564,
+   "引き分け→引き分け": 2989,
+   "引き分け→勝ち": 590,
+   "勝ち→負け": 1100,
+   "勝ち→引き分け": 560,
+   "勝ち→勝ち": 44182
+  }
+ },
+ "robust": [
+  {
+   "variant": "既定（2回まで・q≥0.5、主な比べ）",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_per_season": 4.467,
+   "flipped_per_season": 2.192,
+   "diff_none_per_season": 9.489,
+   "diff_with_per_season": 6.736,
+   "mean_chal_per_game": 3.552688888888889
+  },
+  {
+   "variant": "回数3回",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_per_season": 6.013,
+   "flipped_per_season": 3.073,
+   "diff_none_per_season": 9.489,
+   "diff_with_per_season": 5.365,
+   "mean_chal_per_game": 4.773344444444445
+  },
+  {
+   "variant": "当たれば回数が残る",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_per_season": 6.833,
+   "flipped_per_season": 3.652,
+   "diff_none_per_season": 9.489,
+   "diff_with_per_season": 4.5,
+   "mean_chal_per_game": 5.417088888888889
+  },
+  {
+   "variant": "q の線0.7",
+   "seed": 2289,
+   "seasons": 1000,
+   "changed_per_season": 4.784,
+   "flipped_per_season": 2.358,
+   "diff_none_per_season": 9.489,
+   "diff_with_per_season": 6.271,
+   "mean_chal_per_game": 2.6765222222222222
+  },
+  {
+   "variant": "場の種229701（200シーズン）",
+   "seed": 229701,
+   "seasons": 200,
+   "changed_per_season": 4.835,
+   "flipped_per_season": 2.385,
+   "diff_none_per_season": 10.1,
+   "diff_with_per_season": 6.885,
+   "mean_chal_per_game": 3.5540555555555557
+  },
+  {
+   "variant": "場の種229702（200シーズン）",
+   "seed": 229702,
+   "seasons": 200,
+   "changed_per_season": 4.265,
+   "flipped_per_season": 1.965,
+   "diff_none_per_season": 9.385,
+   "diff_with_per_season": 6.795,
+   "mean_chal_per_game": 3.5595
+  },
+  {
+   "variant": "場の種229703（200シーズン）",
+   "seed": 229703,
+   "seasons": 200,
+   "changed_per_season": 4.49,
+   "flipped_per_season": 2.16,
+   "diff_none_per_season": 9.37,
+   "diff_with_per_season": 6.695,
+   "mean_chal_per_game": 3.558222222222222
+  },
+  {
+   "variant": "場の種229704（200シーズン）",
+   "seed": 229704,
+   "seasons": 200,
+   "changed_per_season": 4.52,
+   "flipped_per_season": 2.145,
+   "diff_none_per_season": 9.79,
+   "diff_with_per_season": 6.975,
+   "mean_chal_per_game": 3.558611111111111
+  },
+  {
+   "variant": "場の種229705（200シーズン）",
+   "seed": 229705,
+   "seasons": 200,
+   "changed_per_season": 4.625,
+   "flipped_per_season": 2.205,
+   "diff_none_per_season": 9.635,
+   "diff_with_per_season": 6.9,
+   "mean_chal_per_game": 3.5620555555555558
+  }
+ ],
+ "robust_seed_range": {
+  "changed_min": 4.265,
+  "changed_max": 4.835,
+  "flipped_min": 1.965,
+  "flipped_max": 2.385
+ }
+}

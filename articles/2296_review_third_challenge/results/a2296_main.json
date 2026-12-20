@@ -1,0 +1,594 @@
+{
+ "field_check": {
+  "expected": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "got": {
+   "s1g1_first3_t": [
+    0.00903,
+    0.025446,
+    0.026899
+   ],
+   "s1g1_first3_c": [
+    0.468984,
+    0.790232,
+    0.695561
+   ],
+   "s1g1_first3_q": [
+    0.097585,
+    0.051897,
+    0.650184
+   ],
+   "s1_err": 452,
+   "s1_chal": 327,
+   "s1_over": 186,
+   "s1_w": 2656,
+   "mean_err": 4.7987,
+   "mean_chal": 3.5527,
+   "mean_over": 2.1355,
+   "mean_fixed": 2.0467,
+   "mean_bad": 0.0888,
+   "mean_chal_wrong": 2.3267,
+   "over_rate": 0.601091,
+   "mean_w": 28.4996,
+   "home_win": 0.5096,
+   "draw": 0.045667
+  },
+  "all_equal": true
+ },
+ "main": {
+  "unit": "1試合あたり（両チーム合わせて）。k回目＝そのチームがその試合で k 回目に求めた見直し",
+  "first_two_identical_lim2_lim3": true,
+  "lim2": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 3.552688888888889,
+   "mean_over": 2.1354888888888888,
+   "mean_fixed": 2.0466555555555557,
+   "mean_bad": 0.08883333333333333,
+   "over_rate": 0.6010908795216143,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.6410444444444445,
+     "fixed_per_game": 0.9464333333333333,
+     "bad_per_game": 0.04031111111111111,
+     "fixed_per_chal": 0.5767262041789104,
+     "wrong_per_chal": 0.6555378011293621,
+     "mean_t": 0.4690623824974889
+    },
+    {
+     "order": 3,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    }
+   ]
+  },
+  "lim3": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 4.773344444444445,
+   "mean_over": 2.874233333333333,
+   "mean_fixed": 2.755211111111111,
+   "mean_bad": 0.11902222222222222,
+   "over_rate": 0.6021424531134704,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.6410444444444445,
+     "fixed_per_game": 0.9464333333333333,
+     "bad_per_game": 0.04031111111111111,
+     "fixed_per_chal": 0.5767262041789104,
+     "wrong_per_chal": 0.6555378011293621,
+     "mean_t": 0.4690623824974889
+    },
+    {
+     "order": 3,
+     "chal_per_game": 1.2206555555555556,
+     "fixed_per_game": 0.7085555555555556,
+     "bad_per_game": 0.03018888888888889,
+     "fixed_per_chal": 0.5804713314339289,
+     "wrong_per_chal": 0.6607924703483556,
+     "mean_t": 0.602240505112294
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    }
+   ]
+  },
+  "gain_fixed_lim3_minus_lim2": 0.7085555555555554,
+  "gain_chal_lim3_minus_lim2": 1.2206555555555556,
+  "gain_bad_lim3_minus_lim2": 0.03018888888888889,
+  "ratio_third_over_first_fixed": 0.6440113108462937,
+  "ratio_second_over_first_fixed": 0.8602201575439306,
+  "lim1_mean_fixed": 1.1002222222222222
+ },
+ "robust": {
+  "default": {
+   "from_rule": "lim2",
+   "to_rule": "lim3",
+   "fixed_from": 2.0466555555555557,
+   "fixed_to": 2.755211111111111,
+   "gain_fixed": 0.7085555555555554,
+   "chal_from": 3.552688888888889,
+   "chal_to": 4.773344444444445,
+   "bad_from": 0.08883333333333333,
+   "bad_to": 0.11902222222222222,
+   "first_fixed_to": 1.1002222222222222,
+   "last_fixed_to": 0.7085555555555556
+  },
+  "threshold0.7": {
+   "from_rule": "th0.7_lim2",
+   "to_rule": "th0.7_lim3",
+   "fixed_from": 2.1481777777777777,
+   "fixed_to": 2.5964111111111112,
+   "gain_fixed": 0.4482333333333335,
+   "chal_from": 2.6765222222222222,
+   "chal_to": 3.2285333333333335,
+   "bad_from": 0.01668888888888889,
+   "bad_to": 0.019911111111111112,
+   "first_fixed_to": 1.3019333333333334,
+   "last_fixed_to": 0.4482333333333333
+  },
+  "keep_on_success": {
+   "from_rule": "keep_lim2",
+   "to_rule": "keep_lim3",
+   "fixed_from": 3.1547222222222224,
+   "fixed_to": 3.530611111111111,
+   "gain_fixed": 0.3758888888888885,
+   "chal_from": 5.417088888888889,
+   "chal_to": 6.070522222222222,
+   "bad_from": 0.13256666666666667,
+   "bad_to": 0.14908888888888888,
+   "first_fixed_to": 1.1002222222222222,
+   "last_fixed_to": 0.7085555555555556
+  },
+  "lim3_to_lim4": {
+   "from_rule": "lim3",
+   "to_rule": "lim4",
+   "fixed_from": 2.755211111111111,
+   "fixed_to": 3.2137,
+   "gain_fixed": 0.4584888888888887,
+   "chal_from": 4.773344444444445,
+   "chal_to": 5.551433333333334,
+   "bad_from": 0.11902222222222222,
+   "bad_to": 0.13775555555555555,
+   "first_fixed_to": 1.1002222222222222,
+   "last_fixed_to": 0.4584888888888889
+  },
+  "lim4_by_order": [
+   {
+    "order": 1,
+    "chal_per_game": 1.9116444444444445,
+    "fixed_per_game": 1.1002222222222222,
+    "bad_per_game": 0.048522222222222224,
+    "fixed_per_chal": 0.5755370594252767,
+    "wrong_per_chal": 0.6543871477727146,
+    "mean_t": 0.27237249856272605
+   },
+   {
+    "order": 2,
+    "chal_per_game": 1.6410444444444445,
+    "fixed_per_game": 0.9464333333333333,
+    "bad_per_game": 0.04031111111111111,
+    "fixed_per_chal": 0.5767262041789104,
+    "wrong_per_chal": 0.6555378011293621,
+    "mean_t": 0.4690623824974889
+   },
+   {
+    "order": 3,
+    "chal_per_game": 1.2206555555555556,
+    "fixed_per_game": 0.7085555555555556,
+    "bad_per_game": 0.03018888888888889,
+    "fixed_per_chal": 0.5804713314339289,
+    "wrong_per_chal": 0.6607924703483556,
+    "mean_t": 0.602240505112294
+   },
+   {
+    "order": 4,
+    "chal_per_game": 0.7780888888888889,
+    "fixed_per_game": 0.4584888888888889,
+    "bad_per_game": 0.018733333333333334,
+    "fixed_per_chal": 0.5892500142800022,
+    "wrong_per_chal": 0.6690752270520364,
+    "mean_t": 0.6912497299371693
+   }
+  ]
+ },
+ "rules": {
+  "lim1": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 1.9116444444444445,
+   "mean_over": 1.1487444444444443,
+   "mean_fixed": 1.1002222222222222,
+   "mean_bad": 0.048522222222222224,
+   "over_rate": 0.6009195108341858,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    },
+    {
+     "order": 3,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    }
+   ]
+  },
+  "lim4": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 5.551433333333334,
+   "mean_over": 3.3514555555555554,
+   "mean_fixed": 3.2137,
+   "mean_bad": 0.13775555555555555,
+   "over_rate": 0.6037099527849664,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.6410444444444445,
+     "fixed_per_game": 0.9464333333333333,
+     "bad_per_game": 0.04031111111111111,
+     "fixed_per_chal": 0.5767262041789104,
+     "wrong_per_chal": 0.6555378011293621,
+     "mean_t": 0.4690623824974889
+    },
+    {
+     "order": 3,
+     "chal_per_game": 1.2206555555555556,
+     "fixed_per_game": 0.7085555555555556,
+     "bad_per_game": 0.03018888888888889,
+     "fixed_per_chal": 0.5804713314339289,
+     "wrong_per_chal": 0.6607924703483556,
+     "mean_t": 0.602240505112294
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.7780888888888889,
+     "fixed_per_game": 0.4584888888888889,
+     "bad_per_game": 0.018733333333333334,
+     "fixed_per_chal": 0.5892500142800022,
+     "wrong_per_chal": 0.6690752270520364,
+     "mean_t": 0.6912497299371693
+    }
+   ]
+  },
+  "th0.7_lim2": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 2.6765222222222222,
+   "mean_over": 2.1648666666666667,
+   "mean_fixed": 2.1481777777777777,
+   "mean_bad": 0.01668888888888889,
+   "over_rate": 0.8088356781395426,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.6274222222222223,
+     "fixed_per_game": 1.3019333333333334,
+     "bad_per_game": 0.010288888888888889,
+     "fixed_per_chal": 0.7999972690280471,
+     "wrong_per_chal": 0.9093249037332387,
+     "mean_t": 0.35315823934075635
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.0491,
+     "fixed_per_game": 0.8462444444444445,
+     "bad_per_game": 0.0064,
+     "fixed_per_chal": 0.8066384943708363,
+     "wrong_per_chal": 0.916097395651299,
+     "mean_t": 0.5476607328293301
+    },
+    {
+     "order": 3,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    }
+   ]
+  },
+  "th0.7_lim3": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 3.2285333333333335,
+   "mean_over": 2.616322222222222,
+   "mean_fixed": 2.5964111111111112,
+   "mean_bad": 0.019911111111111112,
+   "over_rate": 0.8103748520139864,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.6274222222222223,
+     "fixed_per_game": 1.3019333333333334,
+     "bad_per_game": 0.010288888888888889,
+     "fixed_per_chal": 0.7999972690280471,
+     "wrong_per_chal": 0.9093249037332387,
+     "mean_t": 0.35315823934075635
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.0491,
+     "fixed_per_game": 0.8462444444444445,
+     "bad_per_game": 0.0064,
+     "fixed_per_chal": 0.8066384943708363,
+     "wrong_per_chal": 0.916097395651299,
+     "mean_t": 0.5476607328293301
+    },
+    {
+     "order": 3,
+     "chal_per_game": 0.5520111111111111,
+     "fixed_per_game": 0.4482333333333333,
+     "bad_per_game": 0.0032222222222222222,
+     "fixed_per_chal": 0.8120005635957408,
+     "wrong_per_chal": 0.9259676737585797,
+     "mean_t": 0.6607120310366359
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.0,
+     "fixed_per_game": 0.0,
+     "bad_per_game": 0.0,
+     "fixed_per_chal": null,
+     "wrong_per_chal": null,
+     "mean_t": null
+    }
+   ]
+  },
+  "keep_lim2": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 5.417088888888889,
+   "mean_over": 3.287288888888889,
+   "mean_fixed": 3.1547222222222224,
+   "mean_bad": 0.13256666666666667,
+   "over_rate": 0.6068368004135062,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.6410444444444445,
+     "fixed_per_game": 0.9464333333333333,
+     "bad_per_game": 0.04031111111111111,
+     "fixed_per_chal": 0.5767262041789104,
+     "wrong_per_chal": 0.6555378011293621,
+     "mean_t": 0.4690623824974889
+    },
+    {
+     "order": 3,
+     "chal_per_game": 1.0266444444444445,
+     "fixed_per_game": 0.6010333333333333,
+     "bad_per_game": 0.025066666666666668,
+     "fixed_per_chal": 0.5854347496699063,
+     "wrong_per_chal": 0.6660209095434966,
+     "mean_t": 0.6013345106523782
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.5140333333333333,
+     "fixed_per_game": 0.30783333333333335,
+     "bad_per_game": 0.011622222222222223,
+     "fixed_per_chal": 0.5988586991764477,
+     "wrong_per_chal": 0.680457384951257,
+     "mean_t": 0.6900947893079535
+    }
+   ]
+  },
+  "keep_lim3": {
+   "games": 90000,
+   "mean_err": 4.798666666666667,
+   "mean_chal": 6.070522222222222,
+   "mean_over": 3.6797,
+   "mean_fixed": 3.530611111111111,
+   "mean_bad": 0.14908888888888888,
+   "over_rate": 0.6061587233022236,
+   "by_order": [
+    {
+     "order": 1,
+     "chal_per_game": 1.9116444444444445,
+     "fixed_per_game": 1.1002222222222222,
+     "bad_per_game": 0.048522222222222224,
+     "fixed_per_chal": 0.5755370594252767,
+     "wrong_per_chal": 0.6543871477727146,
+     "mean_t": 0.27237249856272605
+    },
+    {
+     "order": 2,
+     "chal_per_game": 1.6410444444444445,
+     "fixed_per_game": 0.9464333333333333,
+     "bad_per_game": 0.04031111111111111,
+     "fixed_per_chal": 0.5767262041789104,
+     "wrong_per_chal": 0.6555378011293621,
+     "mean_t": 0.4690623824974889
+    },
+    {
+     "order": 3,
+     "chal_per_game": 1.2206555555555556,
+     "fixed_per_game": 0.7085555555555556,
+     "bad_per_game": 0.03018888888888889,
+     "fixed_per_chal": 0.5804713314339289,
+     "wrong_per_chal": 0.6607924703483556,
+     "mean_t": 0.602240505112294
+    },
+    {
+     "order": 4,
+     "chal_per_game": 0.7282,
+     "fixed_per_game": 0.4308111111111111,
+     "bad_per_game": 0.01741111111111111,
+     "fixed_per_chal": 0.5916109737862004,
+     "wrong_per_chal": 0.6717934633342488,
+     "mean_t": 0.6908146888898085
+    }
+   ]
+  }
+ },
+ "robust_seeds": [
+  {
+   "seed": 229601,
+   "seasons": 200,
+   "fixed_lim2": 2.057888888888889,
+   "fixed_lim3": 2.7690555555555556,
+   "gain_fixed": 0.7111666666666667,
+   "ratio_third_over_first": 0.6430078360458106,
+   "first_two_identical": true
+  },
+  {
+   "seed": 229602,
+   "seasons": 200,
+   "fixed_lim2": 2.051111111111111,
+   "fixed_lim3": 2.7568888888888887,
+   "gain_fixed": 0.7057777777777776,
+   "ratio_third_over_first": 0.6395489327426499,
+   "first_two_identical": true
+  },
+  {
+   "seed": 229603,
+   "seasons": 200,
+   "fixed_lim2": 2.0470555555555556,
+   "fixed_lim3": 2.7453333333333334,
+   "gain_fixed": 0.6982777777777778,
+   "ratio_third_over_first": 0.6345736355833796,
+   "first_two_identical": true
+  },
+  {
+   "seed": 229604,
+   "seasons": 200,
+   "fixed_lim2": 2.049,
+   "fixed_lim3": 2.750722222222222,
+   "gain_fixed": 0.7017222222222221,
+   "ratio_third_over_first": 0.6355859709153122,
+   "first_two_identical": true
+  },
+  {
+   "seed": 229605,
+   "seasons": 200,
+   "fixed_lim2": 2.0485555555555557,
+   "fixed_lim3": 2.7602777777777776,
+   "gain_fixed": 0.7117222222222219,
+   "ratio_third_over_first": 0.6489868287740629,
+   "first_two_identical": true
+  }
+ ]
+}
