@@ -1,0 +1,204 @@
+{
+ "field_check": {
+  "expected": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "got": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "all_equal": true,
+  "raw": {
+   "sum_true_m3": 2442.6666218740015,
+   "mean_true_m3": 0.4885333243748003,
+   "mean_L_m": 3.985052296957728,
+   "mean_D0_cm": 40.00670280375327,
+   "mean_d_small_cm": 36.024176054335825,
+   "sum_small_end_m3": 2193.5407991240613,
+   "small_end_total_pct": -10.198928520127403,
+   "max_abs_slice_vs_formula_m3": 7.128903800612818e-09,
+   "log1_v_true_m3": 0.16877175956906423,
+   "log2_v_true_m3": 0.3478656776418347,
+   "log3_v_true_m3": 0.3006857274549509
+  }
+ },
+ "main": {
+  "n_logs": 5000,
+  "sum_true_m3": 2442.6666218740015,
+  "sum_small_end_m3": 2193.5407991240613,
+  "uncorrected_total_pct": -10.198928520127403,
+  "full_ratio_of_totals": 1.1135724591260954,
+  "full_mean_of_ratios": 1.138565464212931,
+  "full_mean_of_ratios_total_pct": 2.2443986362997492,
+  "seed": 2372,
+  "n_rep": 1000,
+  "sizes_drawn_in_order": [
+   10,
+   20,
+   50,
+   100,
+   200
+  ],
+  "sample50_ratio_of_totals": {
+   "mean": -0.03216481884886454,
+   "sd": 0.8084995961686611,
+   "q05": -1.3093228508677002,
+   "q10": -1.050419544021608,
+   "q50": -0.04046298696168682,
+   "q90": 1.0544616015604413,
+   "q95": 1.3175376520493831,
+   "min": -2.316172240724701,
+   "max": 2.392257188894198,
+   "over_1pct_share": 21.8,
+   "mean_abs": 0.6520009296167287
+  },
+  "sample50_mean_of_ratios": {
+   "mean": 2.170879279295501,
+   "sd": 1.2741330644421542,
+   "q05": 0.19037543546145397,
+   "q10": 0.6220916385899944,
+   "q50": 2.1410283653080286,
+   "q90": 3.7731282866603655,
+   "q95": 4.3633903782601235,
+   "min": -1.574484810678578,
+   "max": 7.033684624944847,
+   "over_1pct_share": 81.2,
+   "mean_abs": 2.198681299533188
+  },
+  "sd_10_over_sd_200": 4.920689505903217
+ },
+ "by_sample_size": [
+  {
+   "sample_n": 10,
+   "ratio_of_totals_mean_pct": 0.24281184500046016,
+   "ratio_of_totals_sd_pct": 1.9660685222630252,
+   "ratio_of_totals_q05_pct": -2.652626318116247,
+   "ratio_of_totals_q95_pct": 3.778476330058367,
+   "ratio_of_totals_over_1pct_share": 58.3,
+   "mean_of_ratios_mean_pct": 2.318981934421351,
+   "mean_of_ratios_sd_pct": 2.976265535003332,
+   "mean_of_ratios_q05_pct": -1.8642063952931998,
+   "mean_of_ratios_q95_pct": 7.862358546392589,
+   "mean_of_ratios_over_1pct_share": 74.0
+  },
+  {
+   "sample_n": 20,
+   "ratio_of_totals_mean_pct": 0.04701939052252541,
+   "ratio_of_totals_sd_pct": 1.3261031306965798,
+   "ratio_of_totals_q05_pct": -1.9353613857486462,
+   "ratio_of_totals_q95_pct": 2.4006709644882163,
+   "ratio_of_totals_over_1pct_share": 44.800000000000004,
+   "mean_of_ratios_mean_pct": 2.1737223982426306,
+   "mean_of_ratios_sd_pct": 2.100354856766386,
+   "mean_of_ratios_q05_pct": -0.946004238760112,
+   "mean_of_ratios_q95_pct": 5.914426711991694,
+   "mean_of_ratios_over_1pct_share": 73.5
+  },
+  {
+   "sample_n": 50,
+   "ratio_of_totals_mean_pct": -0.03216481884886454,
+   "ratio_of_totals_sd_pct": 0.8084995961686611,
+   "ratio_of_totals_q05_pct": -1.3093228508677002,
+   "ratio_of_totals_q95_pct": 1.3175376520493831,
+   "ratio_of_totals_over_1pct_share": 21.8,
+   "mean_of_ratios_mean_pct": 2.170879279295501,
+   "mean_of_ratios_sd_pct": 1.2741330644421542,
+   "mean_of_ratios_q05_pct": 0.19037543546145397,
+   "mean_of_ratios_q95_pct": 4.3633903782601235,
+   "mean_of_ratios_over_1pct_share": 81.2
+  },
+  {
+   "sample_n": 100,
+   "ratio_of_totals_mean_pct": -0.010245836500879506,
+   "ratio_of_totals_sd_pct": 0.5803400791512517,
+   "ratio_of_totals_q05_pct": -0.9403379732006778,
+   "ratio_of_totals_q95_pct": 1.017048856379521,
+   "ratio_of_totals_over_1pct_share": 9.2,
+   "mean_of_ratios_mean_pct": 2.2040422894843745,
+   "mean_of_ratios_sd_pct": 0.9174379678209669,
+   "mean_of_ratios_q05_pct": 0.679633202215002,
+   "mean_of_ratios_q95_pct": 3.7563660921467346,
+   "mean_of_ratios_over_1pct_share": 92.0
+  },
+  {
+   "sample_n": 200,
+   "ratio_of_totals_mean_pct": 0.0173330447956722,
+   "ratio_of_totals_sd_pct": 0.39955142869802823,
+   "ratio_of_totals_q05_pct": -0.6494723932309432,
+   "ratio_of_totals_q95_pct": 0.6876524426946418,
+   "ratio_of_totals_over_1pct_share": 1.2,
+   "mean_of_ratios_mean_pct": 2.26000907260608,
+   "mean_of_ratios_sd_pct": 0.6588068175580585,
+   "mean_of_ratios_q05_pct": 1.1882275079972526,
+   "mean_of_ratios_q95_pct": 3.3632672167317024,
+   "mean_of_ratios_over_1pct_share": 97.0
+  }
+ ]
+}

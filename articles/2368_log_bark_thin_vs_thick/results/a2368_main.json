@@ -1,0 +1,410 @@
+{
+ "field_check": {
+  "expected": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "got": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "all_equal": true,
+  "raw": {
+   "sum_true_m3": 2442.6666218740015,
+   "mean_true_m3": 0.4885333243748003,
+   "mean_L_m": 3.985052296957728,
+   "mean_D0_cm": 40.00670280375327,
+   "mean_d_small_cm": 36.024176054335825,
+   "sum_small_end_m3": 2193.5407991240613,
+   "small_end_total_pct": -10.198928520127403,
+   "max_abs_slice_vs_formula_m3": 7.128903800612818e-09,
+   "log1_v_true_m3": 0.16877175956906423,
+   "log2_v_true_m3": 0.3478656776418347,
+   "log3_v_true_m3": 0.3006857274549509
+  }
+ },
+ "main": {
+  "thin": {
+   "n": 236,
+   "gap_pct_vs_inside": {
+    "mean": 20.0050894357561,
+    "q10": 12.240884191561396,
+    "q50": 19.7921409731499,
+    "q90": 28.5887938516699,
+    "min": 9.867868205874753,
+    "max": 30.974725671573268
+   },
+   "gap_pct_vs_true": {
+    "mean": -0.14241208438801226,
+    "q10": -11.757493698918397,
+    "q50": -0.31782853841956227,
+    "q90": 11.76663813970691,
+    "min": -25.047912382531845,
+    "max": 19.45281374415455
+   },
+   "gap_pct_vs_true_inside_measure": {
+    "mean": -16.769255329155765,
+    "q10": -25.40284704121073,
+    "q50": -16.027769532455316,
+    "q90": -8.25697305480565,
+    "min": -33.38411617576733,
+    "max": -4.954023079963877
+   },
+   "bark_mean_cm": 0.997678591983572,
+   "d_small_mean_cm": 20.982039932457944,
+   "total_pct_vs_true": -2.252362194412194,
+   "from_cm": 20.0,
+   "to_cm": 22.0
+  },
+  "thick": {
+   "n": 263,
+   "gap_pct_vs_inside": {
+    "mean": 8.160933022597606,
+    "q10": 4.734280703581928,
+    "q50": 8.14185443594313,
+    "q90": 11.412292860535711,
+    "min": 3.98595538087112,
+    "max": 12.155388671439837
+   },
+   "gap_pct_vs_true": {
+    "mean": 0.7316478233619471,
+    "q10": -4.425688867793376,
+    "q50": 0.6949111033603295,
+    "q90": 5.692652680377286,
+    "min": -9.995034049838692,
+    "max": 8.194291404713594
+   },
+   "gap_pct_vs_true_inside_measure": {
+    "mean": -6.864549249426364,
+    "q10": -11.385986251076819,
+    "q50": -6.329857424790408,
+    "q90": -3.6641074084999947,
+    "min": -15.738841539846371,
+    "max": -2.3583797291448327
+   },
+   "bark_mean_cm": 1.0194948827313528,
+   "d_small_mean_cm": 51.03695378789955,
+   "total_pct_vs_true": -0.0027488669548159095,
+   "from_cm": 50.0,
+   "to_cm": 52.0
+  },
+  "ratio_thin_over_thick": 2.451323810691995,
+  "all_gap_pct_vs_inside": {
+   "mean": 13.125053812390503,
+   "q10": 6.1856136895054314,
+   "q50": 11.458411058255225,
+   "q90": 22.2709521880625,
+   "min": 3.63249544664066,
+   "max": 50.35574719939826
+  },
+  "all_gap_pct_vs_true": {
+   "mean": -0.21723788816868586,
+   "q10": -8.369697230439332,
+   "q50": 0.2900646489288894,
+   "q90": 7.181150935452907,
+   "min": -37.67789569408715,
+   "max": 23.436239085552902
+  },
+  "total_pct_vs_inside": 10.533050359173068,
+  "total_pct_vs_true": -0.7401364380754227,
+  "total_pct_vs_true_inside_measure": -10.198928520127403,
+  "n_vs_true_above_zero": 2611,
+  "bark_mean_cm": 1.0053188563693598,
+  "formula_bark1cm_at_21cm_pct": 19.954648526077108,
+  "formula_bark1cm_at_51cm_pct": 7.996924259900055
+ },
+ "by_band_2cm": [
+  {
+   "from_cm": 12.0,
+   "to_cm": 14.0,
+   "n": 30,
+   "gap_pct_vs_inside": 33.3365626635082,
+   "gap_pct_vs_true": -21.615945780705992,
+   "gap_pct_vs_true_inside_measure": -41.15112358716021
+  },
+  {
+   "from_cm": 14.0,
+   "to_cm": 16.0,
+   "n": 65,
+   "gap_pct_vs_inside": 29.46817309935612,
+   "gap_pct_vs_true": -13.294561806470886,
+   "gap_pct_vs_true_inside_measure": -32.953660656350586
+  },
+  {
+   "from_cm": 16.0,
+   "to_cm": 18.0,
+   "n": 161,
+   "gap_pct_vs_inside": 24.72286670018967,
+   "gap_pct_vs_true": -4.26959047088652,
+   "gap_pct_vs_true_inside_measure": -23.200540818925308
+  },
+  {
+   "from_cm": 18.0,
+   "to_cm": 20.0,
+   "n": 244,
+   "gap_pct_vs_inside": 22.719401760866656,
+   "gap_pct_vs_true": 0.8010298832812218,
+   "gap_pct_vs_true_inside_measure": -17.84117338264528
+  },
+  {
+   "from_cm": 20.0,
+   "to_cm": 22.0,
+   "n": 236,
+   "gap_pct_vs_inside": 20.0050894357561,
+   "gap_pct_vs_true": -0.14241208438801226,
+   "gap_pct_vs_true_inside_measure": -16.769255329155765
+  },
+  {
+   "from_cm": 22.0,
+   "to_cm": 24.0,
+   "n": 238,
+   "gap_pct_vs_inside": 17.928180719197975,
+   "gap_pct_vs_true": 0.3264963835975926,
+   "gap_pct_vs_true_inside_measure": -14.935255571909195
+  },
+  {
+   "from_cm": 24.0,
+   "to_cm": 26.0,
+   "n": 235,
+   "gap_pct_vs_inside": 16.327200309880244,
+   "gap_pct_vs_true": -0.24922940146264963,
+   "gap_pct_vs_true_inside_measure": -14.2477997910838
+  },
+  {
+   "from_cm": 26.0,
+   "to_cm": 28.0,
+   "n": 256,
+   "gap_pct_vs_inside": 15.431140614872207,
+   "gap_pct_vs_true": -0.4340884111020474,
+   "gap_pct_vs_true_inside_measure": -13.754574758822748
+  },
+  {
+   "from_cm": 28.0,
+   "to_cm": 30.0,
+   "n": 252,
+   "gap_pct_vs_inside": 15.084820517907374,
+   "gap_pct_vs_true": 0.03568340420967724,
+   "gap_pct_vs_true_inside_measure": -13.071646071250063
+  },
+  {
+   "from_cm": 30.0,
+   "to_cm": 32.0,
+   "n": 258,
+   "gap_pct_vs_inside": 13.598082370442324,
+   "gap_pct_vs_true": 0.7549627433526156,
+   "gap_pct_vs_true_inside_measure": -11.30723816113635
+  },
+  {
+   "from_cm": 32.0,
+   "to_cm": 34.0,
+   "n": 266,
+   "gap_pct_vs_inside": 12.791263199874777,
+   "gap_pct_vs_true": 0.09122332835592552,
+   "gap_pct_vs_true_inside_measure": -11.270568997344784
+  },
+  {
+   "from_cm": 34.0,
+   "to_cm": 36.0,
+   "n": 239,
+   "gap_pct_vs_inside": 11.617297597688472,
+   "gap_pct_vs_true": -0.654612453289222,
+   "gap_pct_vs_true_inside_measure": -10.982554045218535
+  },
+  {
+   "from_cm": 36.0,
+   "to_cm": 38.0,
+   "n": 246,
+   "gap_pct_vs_inside": 10.723807531504269,
+   "gap_pct_vs_true": 0.11182186806630239,
+   "gap_pct_vs_true_inside_measure": -9.59164794088871
+  },
+  {
+   "from_cm": 38.0,
+   "to_cm": 40.0,
+   "n": 286,
+   "gap_pct_vs_inside": 10.58996332824256,
+   "gap_pct_vs_true": 0.32932391052547205,
+   "gap_pct_vs_true_inside_measure": -9.27383536638367
+  },
+  {
+   "from_cm": 40.0,
+   "to_cm": 42.0,
+   "n": 238,
+   "gap_pct_vs_inside": 10.061083260839245,
+   "gap_pct_vs_true": -0.07182918833553767,
+   "gap_pct_vs_true_inside_measure": -9.193653491713535
+  },
+  {
+   "from_cm": 42.0,
+   "to_cm": 44.0,
+   "n": 235,
+   "gap_pct_vs_inside": 9.501694955842877,
+   "gap_pct_vs_true": 0.07620660211141603,
+   "gap_pct_vs_true_inside_measure": -8.620936703884555
+  },
+  {
+   "from_cm": 44.0,
+   "to_cm": 46.0,
+   "n": 264,
+   "gap_pct_vs_inside": 9.087106812783771,
+   "gap_pct_vs_true": -0.20081506611667166,
+   "gap_pct_vs_true_inside_measure": -8.511570570186901
+  },
+  {
+   "from_cm": 46.0,
+   "to_cm": 48.0,
+   "n": 266,
+   "gap_pct_vs_inside": 8.925037490255715,
+   "gap_pct_vs_true": 0.06803872280891117,
+   "gap_pct_vs_true_inside_measure": -8.131394536955654
+  },
+  {
+   "from_cm": 48.0,
+   "to_cm": 50.0,
+   "n": 254,
+   "gap_pct_vs_inside": 8.511578814113149,
+   "gap_pct_vs_true": 0.5499066290187425,
+   "gap_pct_vs_true_inside_measure": -7.3400982488609054
+  },
+  {
+   "from_cm": 50.0,
+   "to_cm": 52.0,
+   "n": 263,
+   "gap_pct_vs_inside": 8.160933022597606,
+   "gap_pct_vs_true": 0.7316478233619471,
+   "gap_pct_vs_true_inside_measure": -6.864549249426364
+  },
+  {
+   "from_cm": 52.0,
+   "to_cm": 54.0,
+   "n": 225,
+   "gap_pct_vs_inside": 7.5613083582298755,
+   "gap_pct_vs_true": 0.1969757629449378,
+   "gap_pct_vs_true_inside_measure": -6.847400075117425
+  },
+  {
+   "from_cm": 54.0,
+   "to_cm": 56.0,
+   "n": 161,
+   "gap_pct_vs_inside": 7.611987142340221,
+   "gap_pct_vs_true": 1.7711477428107503,
+   "gap_pct_vs_true_inside_measure": -5.425880441770818
+  },
+  {
+   "from_cm": 56.0,
+   "to_cm": 58.0,
+   "n": 78,
+   "gap_pct_vs_inside": 7.438370077754853,
+   "gap_pct_vs_true": 3.1817738862878295,
+   "gap_pct_vs_true_inside_measure": -3.9660422802178252
+  }
+ ],
+ "robust": [
+  {
+   "variant": "場のまま（片側 0.5〜1.5cm）",
+   "thin_pct_vs_inside": 20.0050894357561,
+   "thick_pct_vs_inside": 8.160933022597606,
+   "thin_pct_vs_true": -0.14241208438801226,
+   "thick_pct_vs_true": 0.7316478233619471,
+   "total_pct_vs_true": -0.7401364380754227
+  },
+  {
+   "variant": "片側 0.5cm に置きかえ",
+   "thin_pct_vs_inside": 9.767168154962414,
+   "thick_pct_vs_inside": 3.9576174706417944,
+   "thin_pct_vs_true": -8.641287087062734,
+   "thick_pct_vs_true": -3.178547635097206,
+   "total_pct_vs_true": -5.57242022937362
+  },
+  {
+   "variant": "片側 1.0cm に置きかえ",
+   "thin_pct_vs_inside": 19.989703652173105,
+   "thick_pct_vs_inside": 7.992045543789905,
+   "thin_pct_vs_true": -0.1344323516675904,
+   "thick_pct_vs_true": 0.5789940617450158,
+   "total_pct_vs_true": -0.8177793180221049
+  },
+  {
+   "variant": "片側 1.5cm に置きかえ",
+   "thin_pct_vs_inside": 30.667606491632068,
+   "thick_pct_vs_inside": 12.103284219444335,
+   "thin_pct_vs_true": 8.751308877029668,
+   "thick_pct_vs_true": 4.408075841100307,
+   "total_pct_vs_true": 4.064994213927187
+  },
+  {
+   "variant": "太さに比例（片側 2.5%）",
+   "thin_pct_vs_inside": 10.250000000000002,
+   "thick_pct_vs_inside": 10.250000000000004,
+   "thin_pct_vs_true": -8.238104000394229,
+   "thick_pct_vs_true": 2.6818344525074362,
+   "total_pct_vs_true": -0.9943186934404546
+  }
+ ]
+}

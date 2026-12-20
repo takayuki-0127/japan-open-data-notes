@@ -1,0 +1,199 @@
+{
+ "field_check": {
+  "expected": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "got": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "all_equal": true,
+  "raw": {
+   "sum_true_m3": 2442.6666218740015,
+   "mean_true_m3": 0.4885333243748003,
+   "mean_L_m": 3.985052296957728,
+   "mean_D0_cm": 40.00670280375327,
+   "mean_d_small_cm": 36.024176054335825,
+   "sum_small_end_m3": 2193.5407991240613,
+   "small_end_total_pct": -10.198928520127403,
+   "max_abs_slice_vs_formula_m3": 7.128903800612818e-09,
+   "log1_v_true_m3": 0.16877175956906423,
+   "log2_v_true_m3": 0.3478656776418347,
+   "log3_v_true_m3": 0.3006857274549509
+  }
+ },
+ "main": {
+  "n_logs": 5000,
+  "length_m": 6.0,
+  "sum_true_m3": 3551.125685067142,
+  "max_abs_pieces_sum_minus_whole_m3": 4.440892098500626e-16,
+  "max_abs_slice_vs_formula_m3": 7.756855158191911e-09,
+  "total_before_pct": -14.320666870550758,
+  "total_after_pct": -7.229895677065102,
+  "shrink_pct": 49.51425277594599,
+  "ratio_after_over_before": 0.5048574722405401,
+  "per_log_before_pct": {
+   "mean": -17.629707631890774,
+   "q10": -29.693368555975685,
+   "q50": -15.74026020811672,
+   "q90": -8.580711970200117,
+   "min": -50.83612127125431,
+   "max": -5.180315694684168
+  },
+  "per_log_after_pct": {
+   "mean": -8.925343397069351,
+   "q10": -15.104892580095086,
+   "q50": -7.939970650270234,
+   "q90": -4.311208564946167,
+   "min": -25.97856186715154,
+   "max": -2.5952993948264447
+  },
+  "per_log_ratio_after_over_before": {
+   "mean": 0.5050421938807809,
+   "q10": 0.5021136089128521,
+   "q50": 0.5043213278427008,
+   "q90": 0.5088873471925265,
+   "min": 0.5008071321670698,
+   "max": 0.5214349487892311
+  },
+  "per_log_mean_ratio_of_means": 0.5062672384268073,
+  "butt_piece_total_pct": -6.934676838010557,
+  "top_piece_total_pct": -7.57162385671556,
+  "logs_after_smaller_abs": 5000,
+  "sum_before_m3": 3042.5808055541133,
+  "sum_after_m3": 3294.3830026753244
+ },
+ "robust": [
+  {
+   "variant": "6mを1本（6m×1）",
+   "length_m": 6.0,
+   "pieces": 1,
+   "piece_m": 6.0,
+   "total_dev_pct": -14.320666870550758,
+   "per_log_mean_pct": -17.629707631890774,
+   "ratio_to_uncut": 1.0
+  },
+  {
+   "variant": "6mを2本（3m×2）",
+   "length_m": 6.0,
+   "pieces": 2,
+   "piece_m": 3.0,
+   "total_dev_pct": -7.229895677065102,
+   "per_log_mean_pct": -8.925343397069351,
+   "ratio_to_uncut": 0.5048574722405401
+  },
+  {
+   "variant": "6mを3本（2m×3）",
+   "length_m": 6.0,
+   "pieces": 3,
+   "piece_m": 2.0,
+   "total_dev_pct": -4.8354117917778545,
+   "per_log_mean_pct": -5.974842242386953,
+   "ratio_to_uncut": 0.33765269700683215
+  },
+  {
+   "variant": "6mを6本（1m×6）",
+   "length_m": 6.0,
+   "pieces": 6,
+   "piece_m": 1.0,
+   "total_dev_pct": -2.4254497522779084,
+   "per_log_mean_pct": -2.9997363504588233,
+   "ratio_to_uncut": 0.16936709541548242
+  },
+  {
+   "variant": "4mを1本（4m×1）",
+   "length_m": 4.0,
+   "pieces": 1,
+   "piece_m": 4.0,
+   "total_dev_pct": -9.447922234148432,
+   "per_log_mean_pct": -11.491773656194118,
+   "ratio_to_uncut": 1.0
+  },
+  {
+   "variant": "4mを2本（2m×2）",
+   "length_m": 4.0,
+   "pieces": 2,
+   "piece_m": 2.0,
+   "total_dev_pct": -4.753508545839013,
+   "per_log_mean_pct": -5.791193250675383,
+   "ratio_to_uncut": 0.5031273996580964
+  },
+  {
+   "variant": "4mを4本（1m×4）",
+   "length_m": 4.0,
+   "pieces": 4,
+   "piece_m": 1.0,
+   "total_dev_pct": -2.384145810836058,
+   "per_log_mean_pct": -2.9069346609742195,
+   "ratio_to_uncut": 0.2523460451673529
+  }
+ ],
+ "sum_true_4m_m3": 2479.508613340101
+}

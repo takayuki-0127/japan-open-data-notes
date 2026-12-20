@@ -1,0 +1,417 @@
+{
+ "field_check": {
+  "expected": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "got": {
+   "log1": {
+    "L_m": 5.17311,
+    "D0_cm": 22.03078,
+    "taper_cm_per_m": 0.65415,
+    "r": 1.42462,
+    "d_small_cm": 18.6468,
+    "d_mid_cm": 20.36722,
+    "v_true_m3": 0.168772
+   },
+   "log2": {
+    "L_m": 5.79391,
+    "D0_cm": 31.27576,
+    "taper_cm_per_m": 1.30423,
+    "r": 1.4538,
+    "d_small_cm": 23.71919,
+    "d_mid_cm": 27.59509,
+    "v_true_m3": 0.347866
+   },
+   "log3": {
+    "L_m": 2.32622,
+    "D0_cm": 42.11729,
+    "taper_cm_per_m": 1.34424,
+    "r": 1.64279,
+    "d_small_cm": 38.99028,
+    "d_mid_cm": 40.56034,
+    "v_true_m3": 0.300686
+   },
+   "sum_true_m3": 2442.667,
+   "mean_true_m3": 0.488533,
+   "mean_L_m": 3.98505,
+   "mean_D0_cm": 40.0067,
+   "mean_d_small_cm": 36.02418,
+   "sum_small_end_m3": 2193.541,
+   "small_end_total_pct": -10.1989,
+   "max_abs_slice_vs_formula_m3": 0.0
+  },
+  "all_equal": true,
+  "raw": {
+   "sum_true_m3": 2442.6666218740015,
+   "mean_true_m3": 0.4885333243748003,
+   "mean_L_m": 3.985052296957728,
+   "mean_D0_cm": 40.00670280375327,
+   "mean_d_small_cm": 36.024176054335825,
+   "sum_small_end_m3": 2193.5407991240613,
+   "small_end_total_pct": -10.198928520127403,
+   "max_abs_slice_vs_formula_m3": 7.128903800612818e-09,
+   "log1_v_true_m3": 0.16877175956906423,
+   "log2_v_true_m3": 0.3478656776418347,
+   "log3_v_true_m3": 0.3006857274549509
+  }
+ },
+ "main": {
+  "thin": {
+   "from_cm": 20.0,
+   "to_cm": 22.0,
+   "n": 236,
+   "gap_pct": {
+    "mean": -8.926531550345576,
+    "q10": -15.906878882758201,
+    "q50": -8.882374250987802,
+    "q90": -1.4793845963273933,
+    "min": -17.26028235011592,
+    "max": -0.004959113876179533
+   },
+   "formula_uniform_pct": -9.090909090909092,
+   "vs_true_gap_pct_mean": -24.222701339577146,
+   "vs_true_gap_pct_mean_no_floor": -16.769255329155765
+  },
+  "thick": {
+   "from_cm": 50.0,
+   "to_cm": 52.0,
+   "n": 263,
+   "gap_pct": {
+    "mean": -3.9867468671016897,
+    "q10": -6.811023511275904,
+    "q50": -4.064798197394048,
+    "q90": -0.7488444002309746,
+    "min": -7.487089032295513,
+    "max": -0.029285594547379112
+   },
+   "formula_uniform_pct": -3.8461538461538463,
+   "vs_true_gap_pct_mean": -10.57489685866701,
+   "vs_true_gap_pct_mean_no_floor": -6.864549249426364
+  },
+  "ratio_thin_over_thick": 2.2390514993581827,
+  "all_gap_pct": {
+   "mean": -6.058830499845246,
+   "q10": -11.825313785378844,
+   "q50": -5.452989606232894,
+   "q90": -1.0974993882251205,
+   "min": -27.21829830790553,
+   "max": -0.004959113876179533
+  },
+  "total_gap_pct_vs_no_floor": -4.9312872193223996,
+  "total_gap_pct_vs_true": -14.627277280828931,
+  "total_gap_pct_vs_true_no_floor": -10.198928520127403,
+  "n_logs_d_small_ge_58": 3,
+  "d_small_min_cm": 11.721653987152806,
+  "d_small_max_cm": 58.54712887874163
+ },
+ "by_band_2cm": [
+  {
+   "from_cm": 10.0,
+   "to_cm": 12.0,
+   "n": 1,
+   "gap_pct_mean": -27.21829830790553,
+   "formula_uniform_pct": -16.666666666666664,
+   "vs_true_gap_pct_mean": -62.07879148826174
+  },
+  {
+   "from_cm": 12.0,
+   "to_cm": 14.0,
+   "n": 30,
+   "gap_pct_mean": -18.928110708760652,
+   "formula_uniform_pct": -14.285714285714285,
+   "vs_true_gap_pct_mean": -52.438312564116835
+  },
+  {
+   "from_cm": 14.0,
+   "to_cm": 16.0,
+   "n": 65,
+   "gap_pct_mean": -12.356591708770537,
+   "formula_uniform_pct": -12.5,
+   "vs_true_gap_pct_mean": -41.37968125920476
+  },
+  {
+   "from_cm": 16.0,
+   "to_cm": 18.0,
+   "n": 161,
+   "gap_pct_mean": -12.653092303857063,
+   "formula_uniform_pct": -11.11111111111111,
+   "vs_true_gap_pct_mean": -33.075361211318196
+  },
+  {
+   "from_cm": 18.0,
+   "to_cm": 20.0,
+   "n": 244,
+   "gap_pct_mean": -10.13535372479082,
+   "formula_uniform_pct": -10.0,
+   "vs_true_gap_pct_mean": -26.186238799896294
+  },
+  {
+   "from_cm": 20.0,
+   "to_cm": 22.0,
+   "n": 236,
+   "gap_pct_mean": -8.926531550345576,
+   "formula_uniform_pct": -9.090909090909092,
+   "vs_true_gap_pct_mean": -24.222701339577146
+  },
+  {
+   "from_cm": 22.0,
+   "to_cm": 24.0,
+   "n": 238,
+   "gap_pct_mean": -8.168110919344443,
+   "formula_uniform_pct": -8.333333333333332,
+   "vs_true_gap_pct_mean": -21.898999888305795
+  },
+  {
+   "from_cm": 24.0,
+   "to_cm": 26.0,
+   "n": 235,
+   "gap_pct_mean": -7.442918444762804,
+   "formula_uniform_pct": -7.6923076923076925,
+   "vs_true_gap_pct_mean": -20.655652140242285
+  },
+  {
+   "from_cm": 26.0,
+   "to_cm": 28.0,
+   "n": 256,
+   "gap_pct_mean": -7.160276826852166,
+   "formula_uniform_pct": -7.142857142857142,
+   "vs_true_gap_pct_mean": -19.945516439210152
+  },
+  {
+   "from_cm": 28.0,
+   "to_cm": 30.0,
+   "n": 252,
+   "gap_pct_mean": -6.359465647245288,
+   "formula_uniform_pct": -6.666666666666667,
+   "vs_true_gap_pct_mean": -18.610165537309037
+  },
+  {
+   "from_cm": 30.0,
+   "to_cm": 32.0,
+   "n": 258,
+   "gap_pct_mean": -6.191084006823448,
+   "formula_uniform_pct": -6.25,
+   "vs_true_gap_pct_mean": -16.79279853707715
+  },
+  {
+   "from_cm": 32.0,
+   "to_cm": 34.0,
+   "n": 266,
+   "gap_pct_mean": -5.859769941085031,
+   "formula_uniform_pct": -5.88235294117647,
+   "vs_true_gap_pct_mean": -16.486360937844683
+  },
+  {
+   "from_cm": 34.0,
+   "to_cm": 36.0,
+   "n": 239,
+   "gap_pct_mean": -5.662533622211862,
+   "formula_uniform_pct": -5.555555555555555,
+   "vs_true_gap_pct_mean": -16.02056689440093
+  },
+  {
+   "from_cm": 36.0,
+   "to_cm": 38.0,
+   "n": 246,
+   "gap_pct_mean": -5.32535084644826,
+   "formula_uniform_pct": -5.263157894736842,
+   "vs_true_gap_pct_mean": -14.409377869580807
+  },
+  {
+   "from_cm": 38.0,
+   "to_cm": 40.0,
+   "n": 286,
+   "gap_pct_mean": -4.713652806899239,
+   "formula_uniform_pct": -5.0,
+   "vs_true_gap_pct_mean": -13.557774159789377
+  },
+  {
+   "from_cm": 40.0,
+   "to_cm": 42.0,
+   "n": 238,
+   "gap_pct_mean": -4.753920089849982,
+   "formula_uniform_pct": -4.761904761904762,
+   "vs_true_gap_pct_mean": -13.524691932153614
+  },
+  {
+   "from_cm": 42.0,
+   "to_cm": 44.0,
+   "n": 235,
+   "gap_pct_mean": -4.322777408407415,
+   "formula_uniform_pct": -4.545454545454546,
+   "vs_true_gap_pct_mean": -12.581643307710728
+  },
+  {
+   "from_cm": 44.0,
+   "to_cm": 46.0,
+   "n": 264,
+   "gap_pct_mean": -4.464835646148445,
+   "formula_uniform_pct": -4.3478260869565215,
+   "vs_true_gap_pct_mean": -12.600846919824164
+  },
+  {
+   "from_cm": 46.0,
+   "to_cm": 48.0,
+   "n": 266,
+   "gap_pct_mean": -4.104225713755797,
+   "formula_uniform_pct": -4.166666666666666,
+   "vs_true_gap_pct_mean": -11.893379652988614
+  },
+  {
+   "from_cm": 48.0,
+   "to_cm": 50.0,
+   "n": 254,
+   "gap_pct_mean": -3.974024013839803,
+   "formula_uniform_pct": -4.0,
+   "vs_true_gap_pct_mean": -11.019993547284606
+  },
+  {
+   "from_cm": 50.0,
+   "to_cm": 52.0,
+   "n": 263,
+   "gap_pct_mean": -3.9867468671016897,
+   "formula_uniform_pct": -3.8461538461538463,
+   "vs_true_gap_pct_mean": -10.57489685866701
+  },
+  {
+   "from_cm": 52.0,
+   "to_cm": 54.0,
+   "n": 225,
+   "gap_pct_mean": -3.303941275878814,
+   "formula_uniform_pct": -3.7037037037037033,
+   "vs_true_gap_pct_mean": -9.933923020218455
+  },
+  {
+   "from_cm": 54.0,
+   "to_cm": 56.0,
+   "n": 161,
+   "gap_pct_mean": -3.4445788762481646,
+   "formula_uniform_pct": -3.571428571428571,
+   "vs_true_gap_pct_mean": -8.690002295541017
+  },
+  {
+   "from_cm": 56.0,
+   "to_cm": 58.0,
+   "n": 78,
+   "gap_pct_mean": -2.63514560747558,
+   "formula_uniform_pct": -3.4482758620689653,
+   "vs_true_gap_pct_mean": -6.504722955760923
+  },
+  {
+   "from_cm": 58.0,
+   "to_cm": 60.0,
+   "n": 3,
+   "gap_pct_mean": -1.2437140454816327,
+   "formula_uniform_pct": -3.3333333333333335,
+   "vs_true_gap_pct_mean": -3.3517265268997014
+  }
+ ],
+ "robust": [
+  {
+   "variant": "太さを1cm刻みで切り捨て",
+   "thin_pct": -4.838937091782359,
+   "thick_pct": -1.9735076767338495,
+   "ratio": 2.451947437970339,
+   "total_pct": -2.5017932435138057,
+   "n_thin": 236,
+   "n_thick": 263
+  },
+  {
+   "variant": "太さを2cm刻みで切り捨て",
+   "thin_pct": -8.926531550345576,
+   "thick_pct": -3.9867468671016897,
+   "ratio": 2.2390514993581827,
+   "total_pct": -4.9312872193223996,
+   "n_thin": 236,
+   "n_thick": 263
+  },
+  {
+   "variant": "太さを4cm刻みで切り捨て",
+   "thin_pct": -8.926531550345576,
+   "thick_pct": -11.514185912720922,
+   "ratio": 0.7752638022357712,
+   "total_pct": -9.747230275921337,
+   "n_thin": 236,
+   "n_thick": 263
+  },
+  {
+   "variant": "太さを4cm刻みで切り捨て（帯を4cmの刻みに合わせ 20〜24cm と 48〜52cm）",
+   "thin_pct": -16.54822810670687,
+   "thick_pct": -7.809734999150701,
+   "ratio": 2.118923127161993,
+   "total_pct": -9.747230275921337,
+   "n_thin": 474,
+   "n_thick": 517
+  },
+  {
+   "variant": "長さだけを0.1m刻みで切り捨て",
+   "thin_pct": -1.2799112717161327,
+   "thick_pct": -1.3355595663196516,
+   "ratio": 0.9583333488023551,
+   "total_pct": -1.2751452042214284,
+   "n_thin": 236,
+   "n_thick": 263
+  },
+  {
+   "variant": "太さ2cm・長さ0.1mの両方を切り捨て",
+   "thin_pct": -10.086707615470683,
+   "thick_pct": -5.269779034870115,
+   "ratio": 1.9140665194360076,
+   "total_pct": -6.143792866743459,
+   "n_thin": 236,
+   "n_thick": 263
+  },
+  {
+   "variant": "帯をずらす（18〜20cm と 48〜50cm、2cm刻み）",
+   "thin_pct": -10.13535372479082,
+   "thick_pct": -3.974024013839803,
+   "ratio": 2.5504007246795126,
+   "total_pct": -4.9312872193223996,
+   "n_thin": 244,
+   "n_thick": 254
+  },
+  {
+   "variant": "帯をずらす（22〜24cm と 52〜54cm、2cm刻み）",
+   "thin_pct": -8.168110919344443,
+   "thick_pct": -3.303941275878814,
+   "ratio": 2.4722324754915053,
+   "total_pct": -4.9312872193223996,
+   "n_thin": 238,
+   "n_thick": 225
+  }
+ ]
+}
