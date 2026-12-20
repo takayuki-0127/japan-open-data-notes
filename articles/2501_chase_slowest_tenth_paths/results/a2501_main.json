@@ -1,0 +1,289 @@
+{
+ "field_check": {
+  "expected": {
+   "D_first3": [
+    45.752,
+    11.877,
+    9.087
+   ],
+   "kind_first10": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   "kind_counts": [
+    327,
+    339,
+    334
+   ],
+   "D_mean": 27.117,
+   "T_first5": [
+    56.76,
+    6.8,
+    14.52,
+    15.21,
+    56.38
+   ],
+   "not_caught": 0,
+   "T_mean": 25.97,
+   "T_mean_by_kind": [
+    30.216,
+    23.151,
+    24.674
+   ],
+   "T_median": 21.6,
+   "T_max": 96.74,
+   "basic_T": 10.01
+  },
+  "got": {
+   "D_first3": [
+    45.752,
+    11.877,
+    9.087
+   ],
+   "kind_first10": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   "kind_counts": [
+    327,
+    339,
+    334
+   ],
+   "D_mean": 27.117,
+   "T_first5": [
+    56.76,
+    6.8,
+    14.52,
+    15.21,
+    56.38
+   ],
+   "not_caught": 0,
+   "T_mean": 25.97,
+   "T_mean_by_kind": [
+    30.216,
+    23.151,
+    24.674
+   ],
+   "T_median": 21.6,
+   "T_max": 96.74,
+   "basic_T": 10.01
+  },
+  "all_equal": true
+ },
+ "main": {
+  "n_paths": 1000,
+  "n_caught": 1000,
+  "not_caught": 0,
+  "n_top": 100,
+  "mean": 25.9698,
+  "top_mean": 65.1499,
+  "ratio_top_over_mean": 2.508679312124083,
+  "rest_mean": 21.616455555555557,
+  "q90": 52.45,
+  "median": 21.6,
+  "q90_over_mean": 2.0196535976403363,
+  "max": 96.74000000000001,
+  "top_min": 52.51,
+  "top_share_of_total_time_pct": 25.086793121240824,
+  "top_kinds": [
+   61,
+   14,
+   25
+  ],
+  "all_kinds": [
+   327,
+   339,
+   334
+  ],
+  "top_D_mean": 41.28278268560428,
+  "all_D_mean": 27.11703009876806,
+  "top_D_min": 27.859655018679415,
+  "top_rate_by_kind_pct": [
+   18.654434250764528,
+   4.129793510324483,
+   7.485029940119761
+  ],
+  "mean_by_kind": [
+   30.21556574923548,
+   23.1505604719764,
+   24.674461077844313
+  ],
+  "T_per_D_all_mean": 0.9500047096548815,
+  "T_per_D_top_mean": 1.5978364937641494
+ },
+ "robust": [
+  {
+   "variant": "共通の場（速さ1.5・曲がり放題）",
+   "seed": 2493,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 25.9698,
+   "top_mean": 65.1499,
+   "ratio_top_over_mean": 2.508679312124083,
+   "q90": 52.45,
+   "median": 21.6,
+   "q90_over_mean": 2.0196535976403363,
+   "top_straight": 61,
+   "top_circle": 14,
+   "top_zigzag": 25
+  },
+  {
+   "variant": "速さの比1.2",
+   "seed": 2493,
+   "v": 1.2,
+   "turn": "なし",
+   "n_caught": 989,
+   "not_caught": 11,
+   "mean": 45.36191102123357,
+   "top_mean": 135.31575757575757,
+   "ratio_top_over_mean": 2.983025946865803,
+   "q90": 98.38,
+   "median": 34.230000000000004,
+   "q90_over_mean": 2.168779881296206,
+   "top_straight": 75,
+   "top_circle": 1,
+   "top_zigzag": 23
+  },
+  {
+   "variant": "速さの比2",
+   "seed": 2493,
+   "v": 2.0,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 16.0671,
+   "top_mean": 35.8807,
+   "ratio_top_over_mean": 2.2331783582600466,
+   "q90": 30.52,
+   "median": 14.42,
+   "q90_over_mean": 1.8995338300004356,
+   "top_straight": 43,
+   "top_circle": 27,
+   "top_zigzag": 30
+  },
+  {
+   "variant": "曲がれる速さ15度/秒",
+   "seed": 2493,
+   "v": 1.5,
+   "turn": 15.0,
+   "n_caught": 999,
+   "not_caught": 1,
+   "mean": 28.280370370370367,
+   "top_mean": 72.1129,
+   "ratio_top_over_mean": 2.549927708003196,
+   "q90": 56.480000000000004,
+   "median": 23.51,
+   "q90_over_mean": 1.9971449899812725,
+   "top_straight": 49,
+   "top_circle": 18,
+   "top_zigzag": 33
+  },
+  {
+   "variant": "場を作り直す（seed 250101）",
+   "seed": 250101,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 26.797549999999998,
+   "top_mean": 67.25640000000001,
+   "ratio_top_over_mean": 2.509796604540341,
+   "q90": 54.69,
+   "median": 21.89,
+   "q90_over_mean": 2.0408582127843777,
+   "top_straight": 67,
+   "top_circle": 9,
+   "top_zigzag": 24
+  },
+  {
+   "variant": "場を作り直す（seed 250102）",
+   "seed": 250102,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 26.579559999999997,
+   "top_mean": 66.87559999999999,
+   "ratio_top_over_mean": 2.516053689376348,
+   "q90": 53.51,
+   "median": 22.25,
+   "q90_over_mean": 2.01320112146326,
+   "top_straight": 67,
+   "top_circle": 11,
+   "top_zigzag": 22
+  },
+  {
+   "variant": "場を作り直す（seed 250103）",
+   "seed": 250103,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 25.379459999999998,
+   "top_mean": 65.618,
+   "ratio_top_over_mean": 2.5854766019450373,
+   "q90": 51.7,
+   "median": 20.89,
+   "q90_over_mean": 2.0370803791727643,
+   "top_straight": 61,
+   "top_circle": 12,
+   "top_zigzag": 27
+  },
+  {
+   "variant": "場を作り直す（seed 250104）",
+   "seed": 250104,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 25.919120000000003,
+   "top_mean": 66.9766,
+   "ratio_top_over_mean": 2.584061495914985,
+   "q90": 53.160000000000004,
+   "median": 20.54,
+   "q90_over_mean": 2.0509955584911834,
+   "top_straight": 66,
+   "top_circle": 12,
+   "top_zigzag": 22
+  },
+  {
+   "variant": "場を作り直す（seed 250105）",
+   "seed": 250105,
+   "v": 1.5,
+   "turn": "なし",
+   "n_caught": 1000,
+   "not_caught": 0,
+   "mean": 26.17827,
+   "top_mean": 67.8955,
+   "ratio_top_over_mean": 2.5935823872242127,
+   "q90": 52.480000000000004,
+   "median": 21.6,
+   "q90_over_mean": 2.004716125244334,
+   "top_straight": 68,
+   "top_circle": 8,
+   "top_zigzag": 24
+  }
+ ],
+ "robust_reseed_ratio_min_max": [
+  2.509796604540341,
+  2.5935823872242127
+ ]
+}
