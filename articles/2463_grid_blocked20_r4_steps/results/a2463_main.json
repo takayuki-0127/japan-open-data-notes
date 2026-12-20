@@ -1,0 +1,348 @@
+{
+ "field_check": {
+  "expected": {
+   "board1_u_first3": [
+    0.238269,
+    0.314088,
+    0.159511
+   ],
+   "board1_perm_first5": [
+    2583,
+    218,
+    1539,
+    2274,
+    2237
+   ],
+   "board1_blocked_n": 703,
+   "blocked_share_all": 0.200244,
+   "board1_starts": [
+    2583,
+    218,
+    1539,
+    2274,
+    3290
+   ],
+   "set1_enemy_first3": [
+    [
+     -12,
+     5
+    ],
+    [
+     -13,
+     -2
+    ],
+    [
+     -10,
+     -7
+    ]
+   ],
+   "n_enemy_candidates": 708,
+   "reach10_r4_r8_r8h_circle": [
+    221,
+    441,
+    281,
+    317
+   ],
+   "r4_mean_blocked": 41.9269,
+   "r4_mean_open": 40.0628,
+   "r4_ratio_pct": 4.653,
+   "r4_n_pairs": 2862136,
+   "r8_mean_blocked": 32.1509,
+   "r8h_mean_blocked": 37.2018,
+   "r4_reach_share": 0.994448,
+   "enemy_r8_disc_mean": 11.706
+  },
+  "got": {
+   "board1_u_first3": [
+    0.238269,
+    0.314088,
+    0.159511
+   ],
+   "board1_perm_first5": [
+    2583,
+    218,
+    1539,
+    2274,
+    2237
+   ],
+   "board1_blocked_n": 703,
+   "blocked_share_all": 0.200244,
+   "board1_starts": [
+    2583,
+    218,
+    1539,
+    2274,
+    3290
+   ],
+   "set1_enemy_first3": [
+    [
+     -12,
+     5
+    ],
+    [
+     -13,
+     -2
+    ],
+    [
+     -10,
+     -7
+    ]
+   ],
+   "n_enemy_candidates": 708,
+   "reach10_r4_r8_r8h_circle": [
+    221,
+    441,
+    281,
+    317
+   ],
+   "r4_mean_blocked": 41.9269,
+   "r4_mean_open": 40.0628,
+   "r4_ratio_pct": 4.653,
+   "r4_n_pairs": 2862136,
+   "r8_mean_blocked": 32.1509,
+   "r8h_mean_blocked": 37.2018,
+   "r4_reach_share": 0.994448,
+   "enemy_r8_disc_mean": 11.706
+  },
+  "all_equal": true
+ },
+ "main": {
+  "mean_blocked": 41.92694127742357,
+  "mean_open": 40.06275522896187,
+  "ratio_pct": 4.653164860498804,
+  "ratio_pair_pct": 6.400426033743864,
+  "n_pairs": 2862136,
+  "n_possible": 2878120,
+  "excluded_share_pct": 0.5553625283170938,
+  "reach_share": 0.994448303648337,
+  "extra_steps_mean": 1.8641860484617083,
+  "pairs_extra0_pct": 55.79416911006325,
+  "extra_q50": 0.0,
+  "extra_q90": 6.0,
+  "extra_max": 44.0
+ },
+ "by_band": [
+  {
+   "band": "1〜5",
+   "lo": 1,
+   "hi": 5,
+   "n_pairs": 44758,
+   "mean_open": 3.634277671030877,
+   "mean_blocked": 4.374480539791769,
+   "ratio_pct": 20.367262376815876,
+   "ratio_pair_pct": 19.761830287322937,
+   "extra_steps_mean": 0.7402028687608919,
+   "pairs_extra0_pct": 79.49193440278833
+  },
+  {
+   "band": "6〜10",
+   "lo": 6,
+   "hi": 10,
+   "n_pairs": 109785,
+   "mean_open": 8.217188140456347,
+   "mean_blocked": 9.442109577811177,
+   "ratio_pct": 14.906819905024138,
+   "ratio_pair_pct": 15.147102814953614,
+   "extra_steps_mean": 1.2249214373548298,
+   "pairs_extra0_pct": 64.44140820694994
+  },
+  {
+   "band": "11〜20",
+   "lo": 11,
+   "hi": 20,
+   "n_pairs": 366257,
+   "mean_open": 15.871480954630218,
+   "mean_blocked": 17.51958051313695,
+   "ratio_pct": 10.384031352952782,
+   "ratio_pair_pct": 10.58241127435348,
+   "extra_steps_mean": 1.6480995585067315,
+   "pairs_extra0_pct": 54.996081986146336
+  },
+  {
+   "band": "21〜40",
+   "lo": 21,
+   "hi": 40,
+   "n_pairs": 1008228,
+   "mean_open": 30.748454714608204,
+   "mean_blocked": 32.9105569375181,
+   "ratio_pct": 7.031580100455281,
+   "ratio_pair_pct": 7.1874556358405,
+   "extra_steps_mean": 2.162102222909897,
+   "pairs_extra0_pct": 49.44923172139635
+  },
+  {
+   "band": "41〜60",
+   "lo": 41,
+   "hi": 60,
+   "n_pairs": 869173,
+   "mean_open": 49.702846268809544,
+   "mean_blocked": 51.95882292708126,
+   "ratio_pct": 4.538928507374895,
+   "ratio_pair_pct": 4.633507223119298,
+   "extra_steps_mean": 2.2559766582717136,
+   "pairs_extra0_pct": 52.00276584753553
+  },
+  {
+   "band": "61〜118",
+   "lo": 61,
+   "hi": 118,
+   "n_pairs": 463935,
+   "mean_open": 72.39247092803949,
+   "mean_blocked": 73.3055126256911,
+   "ratio_pct": 1.261238476801263,
+   "ratio_pair_pct": 1.3399926356332148,
+   "extra_steps_mean": 0.9130416976516107,
+   "pairs_extra0_pct": 72.98371539116471
+  }
+ ],
+ "per_start_ratio_pct": {
+  "mean": 4.675994614497032,
+  "q10": 2.726271668087521,
+  "q50": 4.145718926444442,
+  "q90": 6.764563498467013,
+  "min": 0.0,
+  "max": 25.99638015735235
+ },
+ "by_p": [
+  {
+   "mean_blocked": 40.43006412761875,
+   "mean_open": 40.03514242943413,
+   "ratio_pct": 0.9864376001177177,
+   "ratio_pair_pct": 1.4580483927202192,
+   "n_pairs": 3236515,
+   "n_possible": 3237185,
+   "excluded_share_pct": 0.02069699445660378,
+   "reach_share": 0.9997930939708509,
+   "extra_steps_mean": 0.3949216981846214,
+   "pairs_extra0_pct": 84.9255449148235,
+   "extra_q50": 0.0,
+   "extra_q90": 2.0,
+   "extra_max": 18.0,
+   "p": 0.1
+  },
+  {
+   "mean_blocked": 41.92694127742357,
+   "mean_open": 40.06275522896187,
+   "ratio_pct": 4.653164860498804,
+   "ratio_pair_pct": 6.400426033743864,
+   "n_pairs": 2862136,
+   "n_possible": 2878120,
+   "excluded_share_pct": 0.5553625283170938,
+   "reach_share": 0.994448303648337,
+   "extra_steps_mean": 1.8641860484617083,
+   "pairs_extra0_pct": 55.79416911006325,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 44.0,
+   "p": 0.2
+  },
+  {
+   "mean_blocked": 47.52722600578814,
+   "mean_open": 39.78984679310675,
+   "ratio_pct": 19.44561197461516,
+   "ratio_pair_pct": 24.670621820531196,
+   "n_pairs": 2361382,
+   "n_possible": 2518395,
+   "excluded_share_pct": 6.23464547856869,
+   "reach_share": 0.9376782918121216,
+   "extra_steps_mean": 7.737379212681388,
+   "pairs_extra0_pct": 18.119685844983994,
+   "extra_q50": 6.0,
+   "extra_q90": 18.0,
+   "extra_max": 160.0,
+   "p": 0.3
+  }
+ ],
+ "by_seed": [
+  {
+   "mean_blocked": 41.77349066270729,
+   "mean_open": 39.85972207699868,
+   "ratio_pct": 4.801259231089738,
+   "ratio_pair_pct": 6.54512544617998,
+   "n_pairs": 2869140,
+   "n_possible": 2879450,
+   "excluded_share_pct": 0.35805448957265673,
+   "reach_share": 0.9964206981548022,
+   "extra_steps_mean": 1.9137685857086095,
+   "pairs_extra0_pct": 55.480109022215714,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 44.0,
+   "seed": 246301
+  },
+  {
+   "mean_blocked": 42.40706723907351,
+   "mean_open": 40.53805306750879,
+   "ratio_pct": 4.610517847150231,
+   "ratio_pair_pct": 6.3265495912898135,
+   "n_pairs": 2847392,
+   "n_possible": 2877955,
+   "excluded_share_pct": 1.0619693497639804,
+   "reach_share": 0.9893839952343819,
+   "extra_steps_mean": 1.8690141715647162,
+   "pairs_extra0_pct": 55.47230588552612,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 40.0,
+   "seed": 246302
+  },
+  {
+   "mean_blocked": 41.597786640909284,
+   "mean_open": 39.79164521092004,
+   "ratio_pct": 4.538996617042579,
+   "ratio_pair_pct": 6.256106861988046,
+   "n_pairs": 2860539,
+   "n_possible": 2878590,
+   "excluded_share_pct": 0.6270778401925914,
+   "reach_share": 0.9937313992617004,
+   "extra_steps_mean": 1.8061414299892433,
+   "pairs_extra0_pct": 56.72147801515728,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 42.0,
+   "seed": 246303
+  },
+  {
+   "mean_blocked": 41.888176589903736,
+   "mean_open": 40.0766655743455,
+   "ratio_pct": 4.5201141102863,
+   "ratio_pair_pct": 6.200173684698161,
+   "n_pairs": 2862406,
+   "n_possible": 2881005,
+   "excluded_share_pct": 0.6455733329168156,
+   "reach_share": 0.9935465066854499,
+   "extra_steps_mean": 1.8115110155582401,
+   "pairs_extra0_pct": 56.80609249701125,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 34.0,
+   "seed": 246304
+  },
+  {
+   "mean_blocked": 41.73900502811067,
+   "mean_open": 39.89811125112258,
+   "ratio_pct": 4.613987277245601,
+   "ratio_pair_pct": 6.3529258684024565,
+   "n_pairs": 2845005,
+   "n_possible": 2878305,
+   "excluded_share_pct": 1.1569309020413088,
+   "reach_share": 0.9884347090704181,
+   "extra_steps_mean": 1.8408937769880898,
+   "pairs_extra0_pct": 55.60060527134398,
+   "extra_q50": 0.0,
+   "extra_q90": 6.0,
+   "extra_max": 38.0,
+   "seed": 246305
+  }
+ ],
+ "by_seed_range": {
+  "ratio_pct": [
+   4.5201141102863,
+   4.801259231089738
+  ],
+  "ratio_pair_pct": [
+   6.200173684698161,
+   6.54512544617998
+  ]
+ }
+}
