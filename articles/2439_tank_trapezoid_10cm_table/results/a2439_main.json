@@ -1,0 +1,200 @@
+{
+ "field_check": {
+  "expected": {
+   "full_L": 18849.556,
+   "frac_h05_pct": 19.55,
+   "frac_h05_fine_pct": 19.55,
+   "per_cm_bottom_L": 11.297,
+   "per_cm_middle_L": 119.999,
+   "cone_full_L": 544.543,
+   "dome_full_L": 9910.154,
+   "run1_use_first3": [
+    156.6,
+    186.348,
+    204.927
+   ],
+   "use_mean": 199.829,
+   "run1_h_day1to3": [
+    1.942013,
+    1.901806,
+    1.8653
+   ],
+   "run1_read_day1to3": [
+    1.94,
+    1.9,
+    1.87
+   ],
+   "run1_empty_day": 93,
+   "empty_day_mean": 94.867,
+   "empty_days_cont_mean": 94.35
+  },
+  "got": {
+   "full_L": 18849.556,
+   "frac_h05_pct": 19.55,
+   "frac_h05_fine_pct": 19.55,
+   "per_cm_bottom_L": 11.297,
+   "per_cm_middle_L": 119.999,
+   "cone_full_L": 544.543,
+   "dome_full_L": 9910.154,
+   "run1_use_first3": [
+    156.6,
+    186.348,
+    204.927
+   ],
+   "use_mean": 199.829,
+   "run1_h_day1to3": [
+    1.942013,
+    1.901806,
+    1.8653
+   ],
+   "run1_read_day1to3": [
+    1.94,
+    1.9,
+    1.87
+   ],
+   "run1_empty_day": 93,
+   "empty_day_mean": 94.867,
+   "empty_days_cont_mean": 94.35
+  },
+  "all_equal": true
+ },
+ "main": {
+  "full_true_L": 18849.55592153876,
+  "full_table_L": 18627.109957489913,
+  "full_diff_L": -222.44596404884476,
+  "full_pct": -1.1801124916405228,
+  "at_h": {
+   "0.1": -25.775536295665614,
+   "0.2": -9.983497997624147,
+   "0.5": -2.8616403521138913,
+   "1.0": -1.1801124916405228,
+   "1.5": -0.771484753040226
+  },
+  "bottom_slice_short_L": -90.82150465317018,
+  "bottom_slice_pct": -25.775536295665614,
+  "top_slice_short_L": -90.82150465317123,
+  "bottom_two_slices_share_of_short_pct": 44.02812159510318,
+  "ends_two_slices_share_of_short_pct": 81.65713865973139,
+  "any_slice_over": false,
+  "max_table_pct_1cm_grid": -0.6950068879046165,
+  "min_table_pct_1cm_grid": -76.8486894563878
+ },
+ "robust": [
+  {
+   "variant": "刻み1cm",
+   "D_m": 2.0,
+   "step_m": 0.01,
+   "step_over_D": 0.005,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 18842.502190674273,
+   "full_diff_L": -7.053730864484464,
+   "full_pct": -0.03742120447741902,
+   "quarter_h_pct": -0.09413916462907446
+  },
+  {
+   "variant": "刻み2cm",
+   "D_m": 2.0,
+   "step_m": 0.02,
+   "step_over_D": 0.01,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 18829.611066590995,
+   "full_diff_L": -19.94485494776299,
+   "full_pct": -0.10581074180624421,
+   "quarter_h_pct": -0.26434754904989666
+  },
+  {
+   "variant": "刻み5cm",
+   "D_m": 2.0,
+   "step_m": 0.05,
+   "step_over_D": 0.025,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 18770.789278529886,
+   "full_diff_L": -78.7666430088727,
+   "full_pct": -0.4178700195205591,
+   "quarter_h_pct": -1.0295561113741227
+  },
+  {
+   "variant": "刻み10cm（主）",
+   "D_m": 2.0,
+   "step_m": 0.1,
+   "step_over_D": 0.05,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 18627.109957489913,
+   "full_diff_L": -222.44596404884476,
+   "full_pct": -1.1801124916405228,
+   "quarter_h_pct": -2.8616403521138913
+  },
+  {
+   "variant": "刻み20cm",
+   "D_m": 2.0,
+   "step_m": 0.2,
+   "step_over_D": 0.1,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 18222.292973301308,
+   "full_diff_L": -627.2629482374512,
+   "full_pct": -3.3277332943462015,
+   "quarter_h_pct": -7.873703236019443
+  },
+  {
+   "variant": "刻み25cm",
+   "D_m": 2.0,
+   "step_m": 0.25,
+   "step_over_D": 0.125,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 17974.254408614644,
+   "full_diff_L": -875.3015129241141,
+   "full_pct": -4.643618749256243,
+   "quarter_h_pct": -10.902187598901666
+  },
+  {
+   "variant": "刻み50cm",
+   "D_m": 2.0,
+   "step_m": 0.5,
+   "step_over_D": 0.25,
+   "full_true_L": 18849.55592153876,
+   "full_table_L": 16392.304845413266,
+   "full_diff_L": -2457.251076125495,
+   "full_pct": -13.036121839441723,
+   "quarter_h_pct": -29.49798381014338
+  },
+  {
+   "variant": "直径1m・刻み10cm",
+   "D_m": 1.0,
+   "step_m": 0.1,
+   "step_over_D": 0.1,
+   "full_true_L": 4712.38898038469,
+   "full_table_L": 4555.573243325327,
+   "full_diff_L": -156.8157370593628,
+   "full_pct": -3.3277332943462015,
+   "quarter_h_pct": -7.873703236019443
+  },
+  {
+   "variant": "直径3m・刻み10cm",
+   "D_m": 3.0,
+   "step_m": 0.1,
+   "step_over_D": 0.03333333333333333,
+   "full_true_L": 42411.50082346221,
+   "full_table_L": 42138.78406842019,
+   "full_diff_L": -272.7167550420191,
+   "full_pct": -0.6430254759839839,
+   "quarter_h_pct": -1.5747981475493975
+  },
+  {
+   "variant": "直径1m・刻み5cm（刻み÷直径が同じ）",
+   "D_m": 1.0,
+   "step_m": 0.05,
+   "step_over_D": 0.05,
+   "full_true_L": 4712.38898038469,
+   "full_table_L": 4656.777489372478,
+   "full_diff_L": -55.61149101221119,
+   "full_pct": -1.1801124916405228,
+   "quarter_h_pct": -2.8616403521138913
+  }
+ ],
+ "fine_sum": {
+  "full_fine_L": 18849.557988147833,
+  "full_fine_pct_vs_formula": 1.096370165267546e-05,
+  "h0.5_fine_pct_vs_formula": 2.796166297845697e-05,
+  "full_table_pct_vs_fine": -1.1801233259569748
+ }
+}
