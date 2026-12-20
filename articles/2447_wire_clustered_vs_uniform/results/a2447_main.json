@@ -1,0 +1,262 @@
+{
+ "field_check": {
+  "expected": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "got": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "all_equal": true
+ },
+ "main": {
+  "tree_uni": {
+   "mean": 656.6425872575585,
+   "q10": 627.6986495511106,
+   "q50": 656.1360931449644,
+   "q90": 687.2716407453406,
+   "min": 585.5268501612394,
+   "max": 711.006677509974
+  },
+  "tree_clu": {
+   "mean": 388.32836591875923,
+   "q10": 343.30439585528666,
+   "q50": 386.85499548483176,
+   "q90": 438.6884983218108,
+   "min": 270.7075862627558,
+   "max": 485.4107953437717
+  },
+  "shorter_pct_of_means": 40.86153206410247,
+  "shorter_pct_per_layout": {
+   "mean": 40.77884416083159,
+   "q10": 32.45710221537329,
+   "q50": 40.867482961769184,
+   "q90": 47.506102874003794,
+   "min": 25.182594185186026,
+   "max": 60.57931015788001
+  },
+  "layouts_clu_shorter_pct": 100.0,
+  "radial_uni": {
+   "mean": 4007.1190091786516,
+   "q10": 3806.9462709685185,
+   "q50": 4004.35664019105,
+   "q90": 4229.896204247054,
+   "min": 3580.6515592584633,
+   "max": 4452.395501116622
+  },
+  "radial_clu": {
+   "mean": 3139.034698254735,
+   "q10": 2419.0081445818146,
+   "q50": 3102.888417617638,
+   "q90": 3880.855972228118,
+   "min": 2044.3507174391061,
+   "max": 4717.591470612382
+  },
+  "radial_shorter_pct_of_means": 21.66355201668567,
+  "tree_per_edge_uni": 6.566425872575585,
+  "tree_per_edge_clu": 3.883283659187592
+ },
+ "robust": [
+  {
+   "variant": "共通の場・塊5つ・振れ6m・100か所（主な比べ）",
+   "field": "共通の場（種2445）",
+   "n": 100,
+   "k_clu": 5,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 656.6425872575585,
+   "tree_clu_mean": 388.32836591875923,
+   "shorter_pct_of_means": 40.86153206410247,
+   "shorter_pct_per_layout_mean": 40.77884416083159,
+   "shorter_pct_q10": 32.45710221537329,
+   "shorter_pct_q90": 47.506102874003794,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "共通の場・塊5つ・振れ6m・50か所",
+   "field": "共通の場（種2445）",
+   "n": 50,
+   "k_clu": 5,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 470.7623781416232,
+   "tree_clu_mean": 276.2240049768563,
+   "shorter_pct_of_means": 41.3241121630672,
+   "shorter_pct_per_layout_mean": 41.18521553147604,
+   "shorter_pct_q10": 32.37847153201972,
+   "shorter_pct_q90": 49.3090347363046,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "共通の場・塊5つ・振れ6m・300か所",
+   "field": "共通の場（種2445）",
+   "n": 300,
+   "k_clu": 5,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 1113.263740133047,
+   "tree_clu_mean": 675.2999114809083,
+   "shorter_pct_of_means": 39.3405275734389,
+   "shorter_pct_per_layout_mean": 39.32454189423246,
+   "shorter_pct_q10": 33.12592378990741,
+   "shorter_pct_q90": 45.08468476410077,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "引き直し・塊の数5・振れ6m・100か所（引き直しの基準）",
+   "field": "場面の種2447で引き直し",
+   "n": 100,
+   "k_clu": 5,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 655.051354752512,
+   "tree_clu_mean": 386.335239385022,
+   "shorter_pct_of_means": 41.02214481626633,
+   "shorter_pct_per_layout_mean": 40.970171787187084,
+   "shorter_pct_q10": 32.97000440546229,
+   "shorter_pct_q90": 47.35123032089735,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "引き直し・塊の数5・振れ3m・100か所",
+   "field": "場面の種2447で引き直し",
+   "n": 100,
+   "k_clu": 5,
+   "clu_sd": 3.0,
+   "tree_uni_mean": 655.051354752512,
+   "tree_clu_mean": 253.2893429011059,
+   "shorter_pct_of_means": 61.33290297570604,
+   "shorter_pct_per_layout_mean": 61.296164539495614,
+   "shorter_pct_q10": 55.67408933353075,
+   "shorter_pct_q90": 66.1448067994658,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "引き直し・塊の数5・振れ12m・100か所",
+   "field": "場面の種2447で引き直し",
+   "n": 100,
+   "k_clu": 5,
+   "clu_sd": 12.0,
+   "tree_uni_mean": 655.051354752512,
+   "tree_clu_mean": 541.7918847191718,
+   "shorter_pct_of_means": 17.290166520780847,
+   "shorter_pct_per_layout_mean": 17.208025867597794,
+   "shorter_pct_q10": 7.545519716674032,
+   "shorter_pct_q90": 26.095007076532717,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "引き直し・塊の数3・振れ6m・100か所",
+   "field": "場面の種2447で引き直し",
+   "n": 100,
+   "k_clu": 3,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 655.2835787717406,
+   "tree_clu_mean": 331.07499528389303,
+   "shorter_pct_of_means": 49.47607325908305,
+   "shorter_pct_per_layout_mean": 49.43573055054976,
+   "shorter_pct_q10": 42.46920158895444,
+   "shorter_pct_q90": 55.84805095821292,
+   "layouts_clu_shorter_pct": 100.0
+  },
+  {
+   "variant": "引き直し・塊の数10・振れ6m・100か所",
+   "field": "場面の種2447で引き直し",
+   "n": 100,
+   "k_clu": 10,
+   "clu_sd": 6.0,
+   "tree_uni_mean": 653.3948459643831,
+   "tree_clu_mean": 454.5926929345813,
+   "shorter_pct_of_means": 30.426036302196145,
+   "shorter_pct_per_layout_mean": 30.341279708307784,
+   "shorter_pct_q10": 22.382567388346363,
+   "shorter_pct_q90": 38.132834490891454,
+   "layouts_clu_shorter_pct": 100.0
+  }
+ ]
+}

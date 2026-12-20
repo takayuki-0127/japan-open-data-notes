@@ -1,0 +1,325 @@
+{
+ "field_check": {
+  "expected": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "got": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "all_equal": true
+ },
+ "main": {
+  "zone_m": 10,
+  "zones": 60,
+  "cap": 8,
+  "devices": 500,
+  "naive_boxes": 63,
+  "boxes": {
+   "mean": 87.715,
+   "q10": 84.0,
+   "q50": 88.0,
+   "q90": 91.0,
+   "min": 81.0,
+   "max": 96.0
+  },
+  "extra_over_naive_mean": 24.715000000000003,
+  "extra_pct_over_naive": 39.230158730158735,
+  "spare_ports_mean": 201.72000000000003,
+  "empty_zones_mean": 0.01,
+  "partial_boxes_mean": 51.4,
+  "devices_per_zone": 8.333333333333334,
+  "formula_mean_boxes": 87.54866675335502,
+  "boxes_at_least_naive_plus_1_share": 1.0,
+  "clustered": {
+   "zone_m": 10,
+   "zones": 60,
+   "cap": 8,
+   "devices": 500,
+   "naive_boxes": 63,
+   "boxes": {
+    "mean": 80.945,
+    "q10": 77.0,
+    "q50": 81.0,
+    "q90": 85.0,
+    "min": 71.0,
+    "max": 90.0
+   },
+   "extra_over_naive_mean": 17.944999999999993,
+   "extra_pct_over_naive": 28.484126984126966,
+   "spare_ports_mean": 147.55999999999995,
+   "empty_zones_mean": 24.54,
+   "partial_boxes_mean": 32.54,
+   "devices_per_zone": 8.333333333333334
+  },
+  "layout1": {
+   "boxes": 89,
+   "zone_count_min": 3,
+   "zone_count_max": 15,
+   "empty_zones": 0
+  }
+ },
+ "robust": {
+  "一様_区画5m_上限8": {
+   "zone_m": 5,
+   "zones": 240,
+   "cap": 8,
+   "devices": 500,
+   "naive_boxes": 63,
+   "boxes": {
+    "mean": 210.345,
+    "q10": 205.0,
+    "q50": 210.0,
+    "q90": 215.0,
+    "min": 199.0,
+    "max": 225.0
+   },
+   "extra_over_naive_mean": 147.345,
+   "extra_pct_over_naive": 233.88095238095238,
+   "spare_ports_mean": 1182.76,
+   "empty_zones_mean": 29.72,
+   "partial_boxes_mean": 210.03,
+   "devices_per_zone": 2.0833333333333335,
+   "formula_mean_boxes": 210.319572873379
+  },
+  "塊_区画5m_上限8": {
+   "zone_m": 5,
+   "zones": 240,
+   "cap": 8,
+   "devices": 500,
+   "naive_boxes": 63,
+   "boxes": {
+    "mean": 123.0,
+    "q10": 111.0,
+    "q50": 124.0,
+    "q90": 135.0,
+    "min": 95.0,
+    "max": 145.0
+   },
+   "extra_over_naive_mean": 60.0,
+   "extra_pct_over_naive": 95.23809523809523,
+   "spare_ports_mean": 484.0,
+   "empty_zones_mean": 137.395,
+   "partial_boxes_mean": 97.05,
+   "devices_per_zone": 2.0833333333333335
+  },
+  "一様_区画10m_上限4": {
+   "zone_m": 10,
+   "zones": 60,
+   "cap": 4,
+   "devices": 500,
+   "naive_boxes": 125,
+   "boxes": {
+    "mean": 147.555,
+    "q10": 145.0,
+    "q50": 148.0,
+    "q90": 150.0,
+    "min": 141.0,
+    "max": 154.0
+   },
+   "extra_over_naive_mean": 22.555000000000007,
+   "extra_pct_over_naive": 18.044000000000015,
+   "spare_ports_mean": 90.22000000000003,
+   "empty_zones_mean": 0.01,
+   "partial_boxes_mean": 45.145,
+   "devices_per_zone": 8.333333333333334,
+   "formula_mean_boxes": 147.50503687568624
+  },
+  "塊_区画10m_上限4": {
+   "zone_m": 10,
+   "zones": 60,
+   "cap": 4,
+   "devices": 500,
+   "naive_boxes": 125,
+   "boxes": {
+    "mean": 140.08,
+    "q10": 137.0,
+    "q50": 140.0,
+    "q90": 143.0,
+    "min": 131.0,
+    "max": 146.0
+   },
+   "extra_over_naive_mean": 15.080000000000013,
+   "extra_pct_over_naive": 12.064000000000007,
+   "spare_ports_mean": 60.32000000000005,
+   "empty_zones_mean": 24.54,
+   "partial_boxes_mean": 28.535,
+   "devices_per_zone": 8.333333333333334
+  },
+  "一様_区画10m_上限16": {
+   "zone_m": 10,
+   "zones": 60,
+   "cap": 16,
+   "devices": 500,
+   "naive_boxes": 32,
+   "boxes": {
+    "mean": 60.31,
+    "q10": 60.0,
+    "q50": 60.0,
+    "q90": 61.0,
+    "min": 58.0,
+    "max": 63.0
+   },
+   "extra_over_naive_mean": 28.310000000000002,
+   "extra_pct_over_naive": 88.46875,
+   "spare_ports_mean": 464.96000000000004,
+   "empty_zones_mean": 0.01,
+   "partial_boxes_mean": 59.63,
+   "devices_per_zone": 8.333333333333334,
+   "formula_mean_boxes": 60.29277657082039
+  },
+  "塊_区画10m_上限16": {
+   "zone_m": 10,
+   "zones": 60,
+   "cap": 16,
+   "devices": 500,
+   "naive_boxes": 32,
+   "boxes": {
+    "mean": 52.485,
+    "q10": 48.0,
+    "q50": 52.0,
+    "q90": 57.0,
+    "min": 42.0,
+    "max": 61.0
+   },
+   "extra_over_naive_mean": 20.485,
+   "extra_pct_over_naive": 64.015625,
+   "spare_ports_mean": 339.76,
+   "empty_zones_mean": 24.54,
+   "partial_boxes_mean": 34.335,
+   "devices_per_zone": 8.333333333333334
+  },
+  "一様_区画20m_上限8": {
+   "zone_m": 20,
+   "zones": 15,
+   "cap": 8,
+   "devices": 500,
+   "naive_boxes": 63,
+   "boxes": {
+    "mean": 69.12,
+    "q10": 68.0,
+    "q50": 69.0,
+    "q90": 71.0,
+    "min": 67.0,
+    "max": 72.0
+   },
+   "extra_over_naive_mean": 6.1200000000000045,
+   "extra_pct_over_naive": 9.714285714285719,
+   "spare_ports_mean": 52.960000000000036,
+   "empty_zones_mean": 0.0,
+   "partial_boxes_mean": 13.225,
+   "devices_per_zone": 33.333333333333336,
+   "formula_mean_boxes": 69.06204513234238
+  },
+  "塊_区画20m_上限8": {
+   "zone_m": 20,
+   "zones": 15,
+   "cap": 8,
+   "devices": 500,
+   "naive_boxes": 63,
+   "boxes": {
+    "mean": 68.125,
+    "q10": 66.0,
+    "q50": 68.0,
+    "q90": 70.0,
+    "min": 65.0,
+    "max": 71.0
+   },
+   "extra_over_naive_mean": 5.125,
+   "extra_pct_over_naive": 8.13492063492063,
+   "spare_ports_mean": 45.0,
+   "empty_zones_mean": 3.105,
+   "partial_boxes_mean": 10.425,
+   "devices_per_zone": 33.333333333333336
+  }
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "field_check": {
+  "expected": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "got": {
+   "uni1_first3": [
+    [
+     11.312,
+     25.624
+    ],
+    [
+     7.19,
+     49.808
+    ],
+    [
+     14.792,
+     25.936
+    ]
+   ],
+   "clu1_first3": [
+    [
+     72.596,
+     44.315
+    ],
+    [
+     66.269,
+     46.697
+    ],
+    [
+     53.537,
+     9.269
+    ]
+   ],
+   "clu1_lab_first5": [
+    3,
+    3,
+    4,
+    0,
+    0
+   ],
+   "uni_mean_xy_all": [
+    50.058,
+    30.054
+   ],
+   "uni1_radial100": 4124.541,
+   "uni1_mst100": 675.672,
+   "uni_radial100_mean": 4007.119,
+   "uni_mst100_mean": 656.643,
+   "clu_radial100_mean": 3139.035,
+   "clu_mst100_mean": 388.328,
+   "uni_ratio_radial_over_mst_mean": 6.1086
+  },
+  "all_equal": true
+ },
+ "main": {
+  "cap_m": 50.0,
+  "metric": "route",
+  "grid_step_m": 5.0,
+  "layouts": 200,
+  "grid_points": 189,
+  "far_mean": 30.305,
+  "far_q10": 25.0,
+  "far_q50": 30.0,
+  "far_q90": 36.0,
+  "far_min": 19,
+  "far_max": 43,
+  "formula_far_pct": 30.000000000000004,
+  "formula_far_count": 30.000000000000004,
+  "boxes_mean": 2.0,
+  "boxes_dist": {
+   "2": 200
+  },
+  "not_coverable": 0,
+  "layout1_boxes": [
+   [
+    80.0,
+    25.0
+   ],
+   [
+    10.0,
+    20.0
+   ]
+  ],
+  "layout1_far": 30,
+  "whole_far_region_points_05m": 7320,
+  "single_box_covers_whole_region": 0,
+  "pairs_cover_whole_region": 25,
+  "pairs_cover_whole_region_examples": [
+   [
+    [
+     15.0,
+     25.0
+    ],
+    [
+     85.0,
+     25.0
+    ]
+   ],
+   [
+    [
+     15.0,
+     25.0
+    ],
+    [
+     80.0,
+     30.0
+    ]
+   ],
+   [
+    [
+     15.0,
+     25.0
+    ],
+    [
+     85.0,
+     30.0
+    ]
+   ]
+  ]
+ },
+ "robust": {
+  "上限40m": {
+   "cap_m": 40.0,
+   "metric": "route",
+   "grid_step_m": 5.0,
+   "layouts": 200,
+   "grid_points": 137,
+   "far_mean": 50.195,
+   "far_q10": 44.0,
+   "far_q50": 50.0,
+   "far_q90": 57.0,
+   "far_min": 37,
+   "far_max": 62,
+   "formula_far_pct": 50.0,
+   "formula_far_count": 50.0,
+   "boxes_mean": 3.065,
+   "boxes_dist": {
+    "2": 10,
+    "3": 167,
+    "4": 23
+   },
+   "not_coverable": 0
+  },
+  "上限60m": {
+   "cap_m": 60.0,
+   "metric": "route",
+   "grid_step_m": 5.0,
+   "layouts": 200,
+   "grid_points": 233,
+   "far_mean": 13.665,
+   "far_q10": 9.0,
+   "far_q50": 14.0,
+   "far_q90": 18.0,
+   "far_min": 4,
+   "far_max": 22,
+   "formula_far_pct": 13.33333333333333,
+   "formula_far_count": 13.33333333333333,
+   "boxes_mean": 1.99,
+   "boxes_dist": {
+    "1": 2,
+    "2": 198
+   },
+   "not_coverable": 0
+  },
+  "塊の置き方・上限50m": {
+   "cap_m": 50.0,
+   "metric": "route",
+   "grid_step_m": 5.0,
+   "layouts": 200,
+   "grid_points": 189,
+   "far_mean": 10.8,
+   "far_q10": 1.0,
+   "far_q50": 9.0,
+   "far_q90": 24.0,
+   "far_min": 0,
+   "far_max": 42,
+   "formula_far_pct": 30.000000000000004,
+   "formula_far_count": 30.000000000000004,
+   "boxes_mean": 1.26,
+   "boxes_dist": {
+    "0": 10,
+    "1": 128,
+    "2": 62
+   },
+   "not_coverable": 0
+  },
+  "箱の格子1m 刻み・上限50m": {
+   "cap_m": 50.0,
+   "metric": "route",
+   "grid_step_m": 1.0,
+   "layouts": 200,
+   "grid_points": 4301,
+   "far_mean": 30.305,
+   "far_q10": 25.0,
+   "far_q50": 30.0,
+   "far_q90": 36.0,
+   "far_min": 19,
+   "far_max": 43,
+   "formula_far_pct": 30.000000000000004,
+   "formula_far_count": 30.000000000000004,
+   "boxes_mean": 2.0,
+   "boxes_dist": {
+    "2": 200
+   },
+   "not_coverable": 0
+  },
+  "まっすぐの距離・上限50m": {
+   "cap_m": 50.0,
+   "metric": "straight",
+   "grid_step_m": 5.0,
+   "layouts": 200,
+   "grid_points": 241,
+   "far_mean": 6.69,
+   "far_q10": 4.0,
+   "far_q50": 7.0,
+   "far_q90": 10.0,
+   "far_min": 1,
+   "far_max": 14,
+   "formula_far_pct": 6.374907600559632,
+   "formula_far_count": 6.374907600559632,
+   "boxes_mean": 1.94,
+   "boxes_dist": {
+    "1": 12,
+    "2": 188
+   },
+   "not_coverable": 0
+  }
+ }
+}
