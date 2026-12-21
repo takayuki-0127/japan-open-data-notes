@@ -1,0 +1,727 @@
+{
+ "field_check": {
+  "expected": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "got": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "all_equal": true
+ },
+ "main": {
+  "stats": {
+   "look": {
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603392394122731,
+    "median_reached": 5.0,
+    "q90_reached": 8.0,
+    "start0": 0.0003,
+    "q25_all": 4.0,
+    "q75_all": 7.0,
+    "q90_all": 10.0,
+    "share_le_4": 0.2792,
+    "share_le_5": 0.5014,
+    "share_le_6": 0.6897,
+    "share_le_7": 0.801,
+    "n_runs": 10000
+   },
+   "infer": {
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.74484300375978,
+    "median_reached": 5.0,
+    "q90_reached": 6.0,
+    "start0": 0.0003,
+    "q25_all": 4.0,
+    "q75_all": 6.0,
+    "q90_all": 7.0,
+    "share_le_4": 0.433,
+    "share_le_5": 0.7266,
+    "share_le_6": 0.8977,
+    "share_le_7": 0.9582,
+    "n_runs": 10000
+   },
+   "random": {
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.493694829760403,
+    "median_reached": 7.0,
+    "q90_reached": 10.0,
+    "start0": 0.0003,
+    "q25_all": 6.0,
+    "q75_all": 9.0,
+    "q90_all": 12.0,
+    "share_le_4": 0.0586,
+    "share_le_5": 0.1681,
+    "share_le_6": 0.3533,
+    "share_le_7": 0.5497,
+    "n_runs": 10000
+   }
+  },
+  "diff_median_all": {
+   "random_minus_look": 2.0,
+   "random_minus_infer": 2.0,
+   "look_minus_infer": 0.0
+  },
+  "diff_mean_reached": {
+   "random_minus_look": 1.8903024356376719,
+   "look_minus_infer": 0.8585493903629509
+  },
+  "never_pt": {
+   "look_minus_infer": 5.85,
+   "random_minus_infer": 3.25
+  },
+  "never_ratio": {
+   "look_over_infer": 4.679245283018867,
+   "random_over_infer": 3.044025157232704
+  },
+  "paired_same_run": {
+   "look_vs_infer": {
+    "share_a_earlier": 0.1949,
+    "share_same": 0.2368,
+    "share_a_later": 0.5683
+   },
+   "look_vs_random": {
+    "share_a_earlier": 0.6623,
+    "share_same": 0.1165,
+    "share_a_later": 0.2212
+   },
+   "infer_vs_random": {
+    "share_a_earlier": 0.8215,
+    "share_same": 0.0973,
+    "share_a_later": 0.0812
+   }
+  },
+  "dist_labels": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12以上",
+   "そろわない"
+  ],
+  "dist": {
+   "look": [
+    3,
+    34,
+    312,
+    801,
+    1642,
+    2222,
+    1883,
+    1113,
+    585,
+    275,
+    137,
+    71,
+    178,
+    744
+   ],
+   "infer": [
+    3,
+    34,
+    463,
+    1285,
+    2545,
+    2936,
+    1711,
+    605,
+    154,
+    50,
+    14,
+    10,
+    31,
+    159
+   ],
+   "random": [
+    3,
+    14,
+    46,
+    132,
+    391,
+    1095,
+    1852,
+    1964,
+    1526,
+    1079,
+    525,
+    305,
+    584,
+    484
+   ]
+  }
+ },
+ "variants": [
+  {
+   "variant": "主な置き方を2,000回",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": 6.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.632289416846652,
+   "q90_reached": 8.0,
+   "never": 0.074,
+   "capped": 0.0,
+   "share_le_5": 0.4975
+  },
+  {
+   "variant": "主な置き方を2,000回",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.733163265306122,
+   "q90_reached": 6.0,
+   "never": 0.02,
+   "capped": 0.0,
+   "share_le_5": 0.731
+  },
+  {
+   "variant": "主な置き方を2,000回",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.438166311300639,
+   "q90_reached": 10.0,
+   "never": 0.062,
+   "capped": 0.0,
+   "share_le_5": 0.1715
+  },
+  {
+   "variant": "残す子まででたらめ",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "でたらめ",
+   "seed": 2505,
+   "median_all": Infinity,
+   "median_reached": 25.0,
+   "mean_reached": 30.422053231939163,
+   "q90_reached": 59.0,
+   "never": 0.8685,
+   "capped": 0.0,
+   "share_le_5": 0.0065
+  },
+  {
+   "variant": "1組2匹",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 2,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": 27.0,
+   "median_reached": 14.0,
+   "mean_reached": 18.602905569007262,
+   "q90_reached": 38.0,
+   "never": 0.3615,
+   "capped": 0.019,
+   "share_le_5": 0.067
+  },
+  {
+   "variant": "1組2匹",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 2,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": 13.0,
+   "median_reached": 11.0,
+   "mean_reached": 13.65953545232274,
+   "q90_reached": 25.0,
+   "never": 0.169,
+   "capped": 0.013,
+   "share_le_5": 0.1125
+  },
+  {
+   "variant": "1組2匹",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 2,
+   "keep": "既定",
+   "seed": 2505,
+   "median_all": Infinity,
+   "median_reached": 42.0,
+   "mean_reached": 49.438818565400844,
+   "q90_reached": 95.0,
+   "never": 0.8815,
+   "capped": 0.0,
+   "share_le_5": 0.004
+  },
+  {
+   "variant": "作り直す 251201",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251201,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.619816908992999,
+   "q90_reached": 8.0,
+   "never": 0.0715,
+   "capped": 0.0,
+   "share_le_5": 0.506
+  },
+  {
+   "variant": "作り直す 251201",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251201,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.715880263825469,
+   "q90_reached": 6.0,
+   "never": 0.0145,
+   "capped": 0.0,
+   "share_le_5": 0.7325
+  },
+  {
+   "variant": "作り直す 251201",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251201,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.401260504201681,
+   "q90_reached": 10.0,
+   "never": 0.048,
+   "capped": 0.0,
+   "share_le_5": 0.1905
+  },
+  {
+   "variant": "作り直す 251202",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251202,
+   "median_all": 6.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.67170626349892,
+   "q90_reached": 8.0,
+   "never": 0.074,
+   "capped": 0.0,
+   "share_le_5": 0.4905
+  },
+  {
+   "variant": "作り直す 251202",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251202,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.714213197969543,
+   "q90_reached": 6.0,
+   "never": 0.015,
+   "capped": 0.0,
+   "share_le_5": 0.731
+  },
+  {
+   "variant": "作り直す 251202",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251202,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.489517819706499,
+   "q90_reached": 11.0,
+   "never": 0.046,
+   "capped": 0.0,
+   "share_le_5": 0.183
+  },
+  {
+   "variant": "作り直す 251203",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251203,
+   "median_all": 6.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.614886731391586,
+   "q90_reached": 8.0,
+   "never": 0.073,
+   "capped": 0.0,
+   "share_le_5": 0.49
+  },
+  {
+   "variant": "作り直す 251203",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251203,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.789660415610745,
+   "q90_reached": 6.0,
+   "never": 0.0135,
+   "capped": 0.0,
+   "share_le_5": 0.7215
+  },
+  {
+   "variant": "作り直す 251203",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251203,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.493382742191636,
+   "q90_reached": 10.0,
+   "never": 0.0555,
+   "capped": 0.0,
+   "share_le_5": 0.17
+  },
+  {
+   "variant": "作り直す 251204",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251204,
+   "median_all": 6.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.6264800861141016,
+   "q90_reached": 8.0,
+   "never": 0.071,
+   "capped": 0.0,
+   "share_le_5": 0.496
+  },
+  {
+   "variant": "作り直す 251204",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251204,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.7351160443995965,
+   "q90_reached": 6.0,
+   "never": 0.009,
+   "capped": 0.0,
+   "share_le_5": 0.7185
+  },
+  {
+   "variant": "作り直す 251204",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251204,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.511286089238845,
+   "q90_reached": 10.0,
+   "never": 0.0475,
+   "capped": 0.0,
+   "share_le_5": 0.173
+  },
+  {
+   "variant": "作り直す 251205",
+   "rule": "look",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251205,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 5.530262453133369,
+   "q90_reached": 8.0,
+   "never": 0.0665,
+   "capped": 0.0,
+   "share_le_5": 0.526
+  },
+  {
+   "variant": "作り直す 251205",
+   "rule": "infer",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251205,
+   "median_all": 5.0,
+   "median_reached": 5.0,
+   "mean_reached": 4.723404255319149,
+   "q90_reached": 6.0,
+   "never": 0.013,
+   "capped": 0.0,
+   "share_le_5": 0.727
+  },
+  {
+   "variant": "作り直す 251205",
+   "rule": "random",
+   "runs": 2000,
+   "kids": 4,
+   "keep": "既定",
+   "seed": 251205,
+   "median_all": 7.0,
+   "median_reached": 7.0,
+   "mean_reached": 7.614210526315789,
+   "q90_reached": 11.0,
+   "never": 0.05,
+   "capped": 0.0,
+   "share_le_5": 0.16
+  }
+ ]
+}

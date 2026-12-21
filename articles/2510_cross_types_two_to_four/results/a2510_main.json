@@ -1,0 +1,579 @@
+{
+ "field_check": {
+  "expected": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "got": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "one_trait_k2": 0.25,
+  "one_trait_k4": 0.0625,
+  "ratio_one_trait": 0.25,
+  "all4_k2": 0.00390625,
+  "all4_k4": 1.52587890625e-05,
+  "ratio_all4": 0.00390625,
+  "inv_all4_k2": 256,
+  "inv_all4_k4": 65536,
+  "pair_sim": [
+   {
+    "k": 2,
+    "n_kids": 1000000,
+    "formula_one_trait": 0.25,
+    "sim_one_trait_by_trait": [
+     0.250261,
+     0.25,
+     0.250057,
+     0.25044
+    ],
+    "sim_one_trait_mean": 0.2501895,
+    "formula_all4": 0.00390625,
+    "sim_all4": 0.003955,
+    "sim_all4_count": 3955
+   },
+   {
+    "k": 3,
+    "n_kids": 1000000,
+    "formula_one_trait": 0.1111111111111111,
+    "sim_one_trait_by_trait": [
+     0.111306,
+     0.111718,
+     0.111086,
+     0.111091
+    ],
+    "sim_one_trait_mean": 0.11130025,
+    "formula_all4": 0.00015241579027587256,
+    "sim_all4": 0.000143,
+    "sim_all4_count": 143
+   },
+   {
+    "k": 4,
+    "n_kids": 1000000,
+    "formula_one_trait": 0.0625,
+    "sim_one_trait_by_trait": [
+     0.062383,
+     0.062275,
+     0.062865,
+     0.062281
+    ],
+    "sim_one_trait_mean": 0.062451,
+    "formula_all4": 1.52587890625e-05,
+    "sim_all4": 1.7e-05,
+    "sim_all4_count": 17
+   }
+  ]
+ },
+ "main": {
+  "k2": {
+   "reached": 0.9999,
+   "never": 0.0001,
+   "capped": 0.0,
+   "median_all": 2.0,
+   "mean_reached": 1.5219521952195219,
+   "median_reached": 2.0,
+   "q90_reached": 3.0,
+   "start0": 0.1454,
+   "share_le_1": 0.4965,
+   "share_le_2": 0.8567,
+   "share_le_4": 0.9984,
+   "share_le_5": 0.9996,
+   "share_le_6": 0.9999,
+   "n_runs": 10000
+  },
+  "k4": {
+   "reached": 0.9256,
+   "never": 0.0744,
+   "capped": 0.0,
+   "median_all": 5.0,
+   "mean_reached": 5.603392394122731,
+   "median_reached": 5.0,
+   "q90_reached": 8.0,
+   "start0": 0.0003,
+   "share_le_1": 0.0037,
+   "share_le_2": 0.0349,
+   "share_le_4": 0.2792,
+   "share_le_5": 0.5014,
+   "share_le_6": 0.6897,
+   "n_runs": 10000
+  },
+  "k4_equals_common_look_all_runs": true,
+  "diff_median_all": 3.0,
+  "diff_mean_reached": 4.081440198903209,
+  "ratio_mean_reached": 3.6817137960857664,
+  "diff_never_pt": 7.429999999999999,
+  "share_k4_later_than_k2": 0.9725,
+  "dist_labels": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12以上",
+   "そろわない"
+  ],
+  "dist_k2": [
+   1454,
+   3511,
+   3602,
+   1243,
+   174,
+   12,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "dist_k4": [
+   3,
+   34,
+   312,
+   801,
+   1642,
+   2222,
+   1883,
+   1113,
+   585,
+   275,
+   137,
+   71,
+   178,
+   744
+  ]
+ },
+ "variants": [
+  {
+   "variant": "4つとも2種",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 2505,
+   "median_all": 2.0,
+   "mean_reached": 1.533,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.143,
+   "share_le_5": 0.999
+  },
+  {
+   "variant": "4つとも3種",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 3,
+   "seed": 2505,
+   "median_all": 4.0,
+   "mean_reached": 3.781799899446958,
+   "q90_reached": 5.0,
+   "never": 0.0055,
+   "start0": 0.0045,
+   "share_le_5": 0.9
+  },
+  {
+   "variant": "4つとも4種",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 2505,
+   "median_all": 6.0,
+   "mean_reached": 5.632289416846652,
+   "q90_reached": 8.0,
+   "never": 0.074,
+   "start0": 0.001,
+   "share_le_5": 0.4975
+  },
+  {
+   "variant": "色だけ2種",
+   "runs": 2000,
+   "kinds": "color",
+   "k": 2,
+   "seed": 2505,
+   "median_all": 5.0,
+   "mean_reached": 4.845174973488866,
+   "q90_reached": 7.0,
+   "never": 0.057,
+   "start0": 0.003,
+   "share_le_5": 0.681
+  },
+  {
+   "variant": "色だけ4種",
+   "runs": 2000,
+   "kinds": "color",
+   "k": 4,
+   "seed": 2505,
+   "median_all": 6.0,
+   "mean_reached": 5.632289416846652,
+   "q90_reached": 8.0,
+   "never": 0.074,
+   "start0": 0.001,
+   "share_le_5": 0.4975
+  },
+  {
+   "variant": "4つとも2種・作り直す 251001",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 251001,
+   "median_all": 2.0,
+   "mean_reached": 1.589,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.138,
+   "share_le_5": 1.0
+  },
+  {
+   "variant": "4つとも2種・作り直す 251002",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 251002,
+   "median_all": 2.0,
+   "mean_reached": 1.5615,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.139,
+   "share_le_5": 0.9995
+  },
+  {
+   "variant": "4つとも2種・作り直す 251003",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 251003,
+   "median_all": 2.0,
+   "mean_reached": 1.515,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.152,
+   "share_le_5": 1.0
+  },
+  {
+   "variant": "4つとも2種・作り直す 251004",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 251004,
+   "median_all": 2.0,
+   "mean_reached": 1.5295,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.135,
+   "share_le_5": 1.0
+  },
+  {
+   "variant": "4つとも2種・作り直す 251005",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 2,
+   "seed": 251005,
+   "median_all": 2.0,
+   "mean_reached": 1.549,
+   "q90_reached": 3.0,
+   "never": 0.0,
+   "start0": 0.144,
+   "share_le_5": 1.0
+  },
+  {
+   "variant": "4つとも4種・作り直す 251001",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 251001,
+   "median_all": 6.0,
+   "mean_reached": 5.6506410256410255,
+   "q90_reached": 8.0,
+   "never": 0.064,
+   "start0": 0.0,
+   "share_le_5": 0.497
+  },
+  {
+   "variant": "4つとも4種・作り直す 251002",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 251002,
+   "median_all": 5.0,
+   "mean_reached": 5.629231595916174,
+   "q90_reached": 8.0,
+   "never": 0.0695,
+   "start0": 0.001,
+   "share_le_5": 0.505
+  },
+  {
+   "variant": "4つとも4種・作り直す 251003",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 251003,
+   "median_all": 6.0,
+   "mean_reached": 5.591693635382955,
+   "q90_reached": 8.0,
+   "never": 0.073,
+   "start0": 0.001,
+   "share_le_5": 0.493
+  },
+  {
+   "variant": "4つとも4種・作り直す 251004",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 251004,
+   "median_all": 5.0,
+   "mean_reached": 5.616210413311863,
+   "q90_reached": 8.0,
+   "never": 0.0685,
+   "start0": 0.0005,
+   "share_le_5": 0.506
+  },
+  {
+   "variant": "4つとも4種・作り直す 251005",
+   "runs": 2000,
+   "kinds": "all",
+   "k": 4,
+   "seed": 251005,
+   "median_all": 6.0,
+   "mean_reached": 5.621187800963082,
+   "q90_reached": 8.0,
+   "never": 0.0655,
+   "start0": 0.0,
+   "share_le_5": 0.495
+  }
+ ]
+}

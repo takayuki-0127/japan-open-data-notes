@@ -1,0 +1,502 @@
+{
+ "field_check": {
+  "expected": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "got": {
+   "pool_run1_first3": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "weak_share": 0.25022,
+   "rare_share_by_trait": [
+    0.06243,
+    0.06296,
+    0.06263,
+    0.06297
+   ],
+   "start_rare_count_run1": [
+    2,
+    5,
+    1,
+    0
+   ],
+   "look": {
+    "first5": [
+     5,
+     2,
+     5,
+     0,
+     4
+    ],
+    "reached": 0.9256,
+    "never": 0.0744,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 5.603,
+    "q90_reached": 8.0
+   },
+   "infer": {
+    "first5": [
+     4,
+     4,
+     6,
+     0,
+     4
+    ],
+    "reached": 0.9841,
+    "never": 0.0159,
+    "capped": 0.0,
+    "median_all": 5.0,
+    "mean_reached": 4.745,
+    "q90_reached": 6.0
+   },
+   "random": {
+    "first5": [
+     6,
+     6,
+     8,
+     0,
+     5
+    ],
+    "reached": 0.9516,
+    "never": 0.0484,
+    "capped": 0.0,
+    "median_all": 7.0,
+    "mean_reached": 7.494,
+    "q90_reached": 10.0
+   }
+  },
+  "all_equal": true
+ },
+ "main": {
+  "p_weak": 0.15,
+  "runs": 10000,
+  "formula_rare_share_one_trait": 0.0225,
+  "formula_rare_per40_one_trait": 0.8999999999999999,
+  "both": {
+   "reached": 0.8235,
+   "never": 0.1765,
+   "capped": 0.0,
+   "median_all": 4.0,
+   "mean_reached": 4.258166363084396,
+   "median_reached": 4.0,
+   "q90_reached": 7.0,
+   "start0": 0.021,
+   "n_runs": 10000
+  },
+  "one_by_one": {
+   "reached": 0.7148,
+   "never": 0.2852,
+   "capped": 0.0,
+   "median_all": 5.0,
+   "mean_reached": 4.370313374370453,
+   "median_reached": 4.0,
+   "q90_reached": 8.0,
+   "start0": 0.021,
+   "n_runs": 10000
+  },
+  "diff_median_all": 1.0,
+  "diff_never_pt": 10.870000000000001,
+  "ratio_never": 1.6158640226628898,
+  "diff_mean_reached": 0.11214701128605764,
+  "paired_both_reached_gen_gt0": {
+   "n": 6306,
+   "mean_diff": 0.28084364097684744,
+   "share_obo_later": 0.33444338725023787,
+   "share_same": 0.36378052648271486,
+   "share_obo_earlier": 0.30177608626704727
+  },
+  "cross_reached_never": {
+   "both_reached_obo_reached": 6516,
+   "both_reached_obo_never": 1719,
+   "both_never_obo_reached": 632,
+   "both_never_obo_never": 1133
+  },
+  "lost_gen_median": {
+   "both": 6.0,
+   "one_by_one": 6.0
+  },
+  "lost_by_gen1_share_of_never": {
+   "both": 0.0011331444759206798,
+   "one_by_one": 0.0007012622720897616
+  },
+  "dist_labels": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12以上",
+   "そろわない"
+  ],
+  "dist_both": [
+   210,
+   488,
+   1374,
+   1649,
+   1573,
+   1144,
+   667,
+   403,
+   192,
+   155,
+   96,
+   68,
+   216,
+   1765
+  ],
+  "dist_one_by_one": [
+   210,
+   498,
+   1280,
+   1393,
+   1255,
+   869,
+   519,
+   317,
+   196,
+   152,
+   98,
+   73,
+   288,
+   2852
+  ]
+ },
+ "variants": [
+  {
+   "variant": "主な置き方を2,000回",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 2505,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.1745,
+   "obo_never": 0.284,
+   "both_mean_reached": 4.1556632344033915,
+   "obo_mean_reached": 4.347765363128492,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.026,
+   "obo_start0": 0.026
+  },
+  {
+   "variant": "共通の場の0.25",
+   "runs": 2000,
+   "p_weak": 0.25,
+   "n": 40,
+   "kids": 4,
+   "seed": 2505,
+   "both_median_all": 2.0,
+   "obo_median_all": 2.0,
+   "both_never": 0.007,
+   "obo_never": 0.038,
+   "both_mean_reached": 1.9501510574018126,
+   "obo_mean_reached": 2.0764033264033266,
+   "both_median_reached": 2.0,
+   "obo_median_reached": 2.0,
+   "both_start0": 0.161,
+   "obo_start0": 0.161
+  },
+  {
+   "variant": "1組2匹",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 2,
+   "seed": 2505,
+   "both_median_all": 13.0,
+   "obo_median_all": 32.0,
+   "both_never": 0.3295,
+   "obo_never": 0.28,
+   "both_mean_reached": 10.794929157345265,
+   "obo_mean_reached": 10.380188679245283,
+   "both_median_reached": 7.0,
+   "obo_median_reached": 7.0,
+   "both_start0": 0.026,
+   "obo_start0": 0.026
+  },
+  {
+   "variant": "手もと20匹",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 20,
+   "kids": 4,
+   "seed": 2505,
+   "both_median_all": 8.0,
+   "obo_median_all": Infinity,
+   "both_never": 0.428,
+   "obo_never": 0.5025,
+   "both_mean_reached": 4.829545454545454,
+   "obo_mean_reached": 5.124623115577889,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.014,
+   "obo_start0": 0.014
+  },
+  {
+   "variant": "場を作り直す 250901",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 250901,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.1835,
+   "obo_never": 0.2755,
+   "both_mean_reached": 4.159828536436008,
+   "obo_mean_reached": 4.349896480331263,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.022,
+   "obo_start0": 0.022
+  },
+  {
+   "variant": "場を作り直す 250902",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 250902,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.179,
+   "obo_never": 0.2715,
+   "both_mean_reached": 4.18026796589525,
+   "obo_mean_reached": 4.42964996568291,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.0205,
+   "obo_start0": 0.0205
+  },
+  {
+   "variant": "場を作り直す 250903",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 250903,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.172,
+   "obo_never": 0.273,
+   "both_mean_reached": 4.125603864734299,
+   "obo_mean_reached": 4.295048143053645,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.0245,
+   "obo_start0": 0.0245
+  },
+  {
+   "variant": "場を作り直す 250904",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 250904,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.1685,
+   "obo_never": 0.2935,
+   "both_mean_reached": 4.194227300060132,
+   "obo_mean_reached": 4.373673036093418,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.0225,
+   "obo_start0": 0.0225
+  },
+  {
+   "variant": "場を作り直す 250905",
+   "runs": 2000,
+   "p_weak": 0.15,
+   "n": 40,
+   "kids": 4,
+   "seed": 250905,
+   "both_median_all": 4.0,
+   "obo_median_all": 5.0,
+   "both_never": 0.186,
+   "obo_never": 0.289,
+   "both_mean_reached": 4.248771498771498,
+   "obo_mean_reached": 4.491561181434599,
+   "both_median_reached": 4.0,
+   "obo_median_reached": 4.0,
+   "both_start0": 0.0215,
+   "obo_start0": 0.0215
+  }
+ ]
+}
