@@ -1,0 +1,328 @@
+{
+ "field_check": {
+  "expected": {
+   "dem_y1_d0_S01_S08": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "dem_y1_S01_first10": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1
+   ],
+   "dem_y1_total": 5754,
+   "dem_mean": 1.0003,
+   "protect": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    6,
+    7
+   ],
+   "S_site": 17,
+   "S_sep_total": 272,
+   "S_pool": 208,
+   "ratio_sep_pool": 1.3077,
+   "rate_site_formula": 1.6681,
+   "rate_pool_formula": 1.8039,
+   "rate_site_sim": 1.6554,
+   "rate_pool_sim": 1.7953,
+   "any_site_short_sim": 19.5583,
+   "y1_S01_short": 6
+  },
+  "got": {
+   "dem_y1_d0_S01_S08": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0
+   ],
+   "dem_y1_S01_first10": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1
+   ],
+   "dem_y1_total": 5754,
+   "dem_mean": 1.0003,
+   "protect": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    6,
+    7
+   ],
+   "S_site": 17,
+   "S_sep_total": 272,
+   "S_pool": 208,
+   "ratio_sep_pool": 1.3077,
+   "rate_site_formula": 1.6681,
+   "rate_pool_formula": 1.8039,
+   "rate_site_sim": 1.6554,
+   "rate_pool_sim": 1.7953,
+   "any_site_short_sim": 19.5583,
+   "y1_S01_short": 6
+  },
+  "all_equal": true
+ },
+ "main": {
+  "even": {
+   "setup": "そろった16拠点（どれも1個）",
+   "target_pct": 2.0,
+   "total_mu": 16.0,
+   "n_big": 0,
+   "S_by_mu": {
+    "1": 17
+   },
+   "S_sep_total": 272,
+   "S_pool": 208,
+   "cut_pct": 23.529411764705888,
+   "ratio_sep_pool": 1.3076923076923077,
+   "mean_need_total": 144.0,
+   "buffer_sep": 128.0,
+   "buffer_pool": 64.0,
+   "rate_sep_formula_pct": 1.6680995247063186,
+   "rate_pool_formula_pct": 1.80394823515359
+  },
+  "mix": {
+   "setup": "まぜた16拠点（3個が1つ・0.2個が15）",
+   "target_pct": 2.0,
+   "total_mu": 6.0,
+   "n_big": 1,
+   "S_by_mu": {
+    "3": 44,
+    "0.2": 5
+   },
+   "S_sep_total": 119,
+   "S_pool": 82,
+   "cut_pct": 31.092436974789916,
+   "ratio_sep_pool": 1.451219512195122,
+   "mean_need_total": 54.0,
+   "buffer_sep": 65.0,
+   "buffer_pool": 28.0,
+   "rate_sep_formula_pct": 1.4197433782761621,
+   "rate_pool_formula_pct": 1.9549601738581686
+  },
+  "diff_cut_pt": 7.563025210084028,
+  "sim_mix": {
+   "rate_sep_sim_pct": 1.4098090277777777,
+   "rate_pool_sim_pct": 1.9497222222222221,
+   "rate_S01_sim_pct": 1.660277777777778,
+   "rate_small_sim_pct": 1.3931111111111112,
+   "rate_S01_formula_pct": 1.6589857520259117,
+   "rate_small_formula_pct": 1.4037938866928454,
+   "dem_mean_S01": 3.0004916666666666,
+   "dem_mean_small": 0.20001833333333333
+  },
+  "sim_even": {
+   "rate_sep_sim_pct": 1.6553819444444444,
+   "rate_pool_sim_pct": 1.795277777777778
+  },
+  "mix_S01_part": 44,
+  "mix_small_part": 75
+ },
+ "variants": [
+  {
+   "setup": "そろった16拠点（どれも1個）",
+   "target_pct": 2.0,
+   "total_mu": 16.0,
+   "n_big": 0,
+   "S_by_mu": {
+    "1": 17
+   },
+   "S_sep_total": 272,
+   "S_pool": 208,
+   "cut_pct": 23.529411764705888,
+   "ratio_sep_pool": 1.3076923076923077,
+   "mean_need_total": 144.0,
+   "buffer_sep": 128.0,
+   "buffer_pool": 64.0,
+   "rate_sep_formula_pct": 1.6680995247063186,
+   "rate_pool_formula_pct": 1.80394823515359
+  },
+  {
+   "setup": "まぜた16拠点（3個が1つ・0.2個が15）",
+   "target_pct": 2.0,
+   "total_mu": 6.0,
+   "n_big": 1,
+   "S_by_mu": {
+    "3": 44,
+    "0.2": 5
+   },
+   "S_sep_total": 119,
+   "S_pool": 82,
+   "cut_pct": 31.092436974789916,
+   "ratio_sep_pool": 1.451219512195122,
+   "mean_need_total": 54.0,
+   "buffer_sep": 65.0,
+   "buffer_pool": 28.0,
+   "rate_sep_formula_pct": 1.4197433782761621,
+   "rate_pool_formula_pct": 1.9549601738581686
+  },
+  {
+   "setup": "合計6でそろえた16拠点（どれも0.375個）",
+   "target_pct": 2.0,
+   "total_mu": 6.0,
+   "n_big": 0,
+   "S_by_mu": {
+    "0.375": 8
+   },
+   "S_sep_total": 128,
+   "S_pool": 82,
+   "cut_pct": 35.9375,
+   "ratio_sep_pool": 1.5609756097560976,
+   "mean_need_total": 54.0,
+   "buffer_sep": 74.0,
+   "buffer_pool": 28.0,
+   "rate_sep_formula_pct": 1.3465546684152658,
+   "rate_pool_formula_pct": 1.9549601738581686
+  },
+  {
+   "setup": "3個の拠点を2つ（3個が2つ・0.2個が14）",
+   "target_pct": 2.0,
+   "total_mu": 8.8,
+   "n_big": 2,
+   "S_by_mu": {
+    "3": 44,
+    "0.2": 5
+   },
+   "S_sep_total": 158,
+   "S_pool": 118,
+   "cut_pct": 25.31645569620253,
+   "ratio_sep_pool": 1.3389830508474576,
+   "mean_need_total": 79.2,
+   "buffer_sep": 78.8,
+   "buffer_pool": 38.8,
+   "rate_sep_formula_pct": 1.4356928698594789,
+   "rate_pool_formula_pct": 1.7587233589748168
+  },
+  {
+   "setup": "そろった16拠点・上限1%",
+   "target_pct": 1.0,
+   "total_mu": 16.0,
+   "n_big": 0,
+   "S_by_mu": {
+    "1": 18
+   },
+   "S_sep_total": 288,
+   "S_pool": 213,
+   "cut_pct": 26.041666666666664,
+   "ratio_sep_pool": 1.352112676056338,
+   "mean_need_total": 144.0,
+   "buffer_sep": 144.0,
+   "buffer_pool": 69.0,
+   "rate_sep_formula_pct": 0.9359103991879416,
+   "rate_pool_formula_pct": 0.9333985368505191
+  },
+  {
+   "setup": "まぜた16拠点・上限1%",
+   "target_pct": 1.0,
+   "total_mu": 6.0,
+   "n_big": 1,
+   "S_by_mu": {
+    "3": 46,
+    "0.2": 6
+   },
+   "S_sep_total": 136,
+   "S_pool": 86,
+   "cut_pct": 36.76470588235294,
+   "ratio_sep_pool": 1.5813953488372092,
+   "mean_need_total": 54.0,
+   "buffer_sep": 82.0,
+   "buffer_pool": 32.0,
+   "rate_sep_formula_pct": 0.4333666329646258,
+   "rate_pool_formula_pct": 0.7891777786516887
+  },
+  {
+   "setup": "そろった16拠点・上限5%",
+   "target_pct": 5.0,
+   "total_mu": 16.0,
+   "n_big": 0,
+   "S_by_mu": {
+    "1": 15
+   },
+   "S_sep_total": 240,
+   "S_pool": 199,
+   "cut_pct": 17.08333333333333,
+   "ratio_sep_pool": 1.2060301507537687,
+   "mean_need_total": 144.0,
+   "buffer_sep": 96.0,
+   "buffer_pool": 55.0,
+   "rate_sep_formula_pct": 4.715871541648526,
+   "rate_pool_formula_pct": 4.7556787882081935
+  },
+  {
+   "setup": "まぜた16拠点・上限5%",
+   "target_pct": 5.0,
+   "total_mu": 6.0,
+   "n_big": 1,
+   "S_by_mu": {
+    "3": 41,
+    "0.2": 4
+   },
+   "S_sep_total": 101,
+   "S_pool": 78,
+   "cut_pct": 22.77227722772277,
+   "ratio_sep_pool": 1.294871794871795,
+   "mean_need_total": 54.0,
+   "buffer_sep": 47.0,
+   "buffer_pool": 24.0,
+   "rate_sep_formula_pct": 4.308541425636257,
+   "rate_pool_formula_pct": 4.229300501757879
+  }
+ ],
+ "reseed": [
+  {
+   "seed": 256801,
+   "rate_sep_sim_pct": 1.4377083333333334,
+   "rate_pool_sim_pct": 2.0236111111111112
+  },
+  {
+   "seed": 256802,
+   "rate_sep_sim_pct": 1.4181597222222222,
+   "rate_pool_sim_pct": 1.9780555555555555
+  },
+  {
+   "seed": 256803,
+   "rate_sep_sim_pct": 1.3957291666666667,
+   "rate_pool_sim_pct": 1.9447222222222222
+  },
+  {
+   "seed": 256804,
+   "rate_sep_sim_pct": 1.42359375,
+   "rate_pool_sim_pct": 1.9322222222222223
+  },
+  {
+   "seed": 256805,
+   "rate_sep_sim_pct": 1.4253298611111112,
+   "rate_pool_sim_pct": 1.9683333333333335
+  }
+ ]
+}
