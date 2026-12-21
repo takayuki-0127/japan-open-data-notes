@@ -1,0 +1,190 @@
+{
+ "field_check": {
+  "expected": {
+   "x_first3": [
+    219.47,
+    461.474,
+    552.728
+   ],
+   "skew_first3": [
+    264.662,
+    818.122,
+    503.989
+   ],
+   "skew_left_n": 6028,
+   "x_mean": 501.607,
+   "x_median": 503.119,
+   "skew_mean": 367.219,
+   "skew_median": 278.112,
+   "sq_first": [
+    33.047,
+    76.226
+   ],
+   "share_quarter": [
+    49.55,
+    50.45
+   ],
+   "dist_quarter": 125.541,
+   "dist_center": 249.174,
+   "br_250": [
+    251.0,
+    75.41
+   ],
+   "settle2": [
+    503.0,
+    503.0
+   ],
+   "settle2_moves": 250
+  },
+  "got": {
+   "x_first3": [
+    219.47,
+    461.474,
+    552.728
+   ],
+   "skew_first3": [
+    264.662,
+    818.122,
+    503.989
+   ],
+   "skew_left_n": 6028,
+   "x_mean": 501.607,
+   "x_median": 503.119,
+   "skew_mean": 367.219,
+   "skew_median": 278.112,
+   "sq_first": [
+    33.047,
+    76.226
+   ],
+   "share_quarter": [
+    49.55,
+    50.45
+   ],
+   "dist_quarter": 125.541,
+   "dist_center": 249.174,
+   "br_250": [
+    251.0,
+    75.41
+   ],
+   "settle2": [
+    503.0,
+    503.0
+   ],
+   "settle2_moves": 250
+  },
+  "all_equal": true
+ },
+ "main": {
+  "stores": [
+   [
+    30.0,
+    50.0
+   ],
+   [
+    80.0,
+    20.0
+   ]
+  ],
+  "straight": [
+   0.6442,
+   0.3558
+  ],
+  "aisle": [
+   0.5956,
+   0.4044
+  ],
+  "diff1_pt": -4.859999999999998,
+  "aisle_tie_share": 0.0,
+  "straight_tie_share": 0.0,
+  "straight_dist_mean": 32.24405254351562,
+  "aisle_dist_mean": 40.39743917290919
+ },
+ "pairs1000": {
+  "n_pairs": 1000,
+  "mean_abs_pt": 4.020185000000001,
+  "q50_abs_pt": 2.2500000000000018,
+  "q90_abs_pt": 10.259999999999991,
+  "max_abs_pt": 37.54,
+  "tie_share_mean_pct": 0.23479,
+  "pairs_no_change_pct": 2.1,
+  "same_point_pairs": 0
+ },
+ "by_group": [
+  {
+   "group": "横と縦の差が同じ組（同じ点は除く）",
+   "n_pairs": 11,
+   "mean_abs_pt": 5.499545454545455,
+   "q50_abs_pt": 5.6149999999999975,
+   "q90_abs_pt": 9.935000000000006,
+   "max_abs_pt": 11.540000000000006,
+   "tie_share_mean_pct": 21.344545454545454,
+   "pairs_no_change_pct": 0.0
+  },
+  {
+   "group": "そのほかの組",
+   "n_pairs": 989,
+   "mean_abs_pt": 4.0037310414560165,
+   "q50_abs_pt": 2.2500000000000018,
+   "q90_abs_pt": 10.260000000000002,
+   "max_abs_pt": 37.54,
+   "tie_share_mean_pct": 0.0,
+   "pairs_no_change_pct": 2.1233569261880687
+  },
+  {
+   "group": "同じ点に置いた組",
+   "n_pairs": 0
+  }
+ ],
+ "refield": [
+  {
+   "seed": 260801,
+   "base_straight1": 0.6443,
+   "base_aisle1": 0.597,
+   "base_diff1_pt": -4.73,
+   "mean_abs_pt": 4.0398499999999995,
+   "q90_abs_pt": 10.169999999999996,
+   "max_abs_pt": 38.160000000000004,
+   "tie_share_mean_pct": 0.23596000000000003
+  },
+  {
+   "seed": 260802,
+   "base_straight1": 0.6496,
+   "base_aisle1": 0.6092,
+   "base_diff1_pt": -4.039999999999999,
+   "mean_abs_pt": 4.025720000000001,
+   "q90_abs_pt": 10.07,
+   "max_abs_pt": 38.230000000000004,
+   "tie_share_mean_pct": 0.23442000000000002
+  },
+  {
+   "seed": 260803,
+   "base_straight1": 0.638,
+   "base_aisle1": 0.5917,
+   "base_diff1_pt": -4.630000000000001,
+   "mean_abs_pt": 4.04925,
+   "q90_abs_pt": 10.260000000000002,
+   "max_abs_pt": 37.31,
+   "tie_share_mean_pct": 0.2359
+  },
+  {
+   "seed": 260804,
+   "base_straight1": 0.6383,
+   "base_aisle1": 0.5917,
+   "base_diff1_pt": -4.6599999999999975,
+   "mean_abs_pt": 4.06365,
+   "q90_abs_pt": 10.130000000000006,
+   "max_abs_pt": 36.47,
+   "tie_share_mean_pct": 0.23541999999999993
+  },
+  {
+   "seed": 260805,
+   "base_straight1": 0.6339,
+   "base_aisle1": 0.5928,
+   "base_diff1_pt": -4.110000000000003,
+   "mean_abs_pt": 4.037675,
+   "q90_abs_pt": 10.109999999999996,
+   "max_abs_pt": 36.769999999999996,
+   "tie_share_mean_pct": 0.23618999999999996
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "field_check": {
+  "expected": {
+   "x_first3": [
+    219.47,
+    461.474,
+    552.728
+   ],
+   "skew_first3": [
+    264.662,
+    818.122,
+    503.989
+   ],
+   "skew_left_n": 6028,
+   "x_mean": 501.607,
+   "x_median": 503.119,
+   "skew_mean": 367.219,
+   "skew_median": 278.112,
+   "sq_first": [
+    33.047,
+    76.226
+   ],
+   "share_quarter": [
+    49.55,
+    50.45
+   ],
+   "dist_quarter": 125.541,
+   "dist_center": 249.174,
+   "br_250": [
+    251.0,
+    75.41
+   ],
+   "settle2": [
+    503.0,
+    503.0
+   ],
+   "settle2_moves": 250
+  },
+  "got": {
+   "x_first3": [
+    219.47,
+    461.474,
+    552.728
+   ],
+   "skew_first3": [
+    264.662,
+    818.122,
+    503.989
+   ],
+   "skew_left_n": 6028,
+   "x_mean": 501.607,
+   "x_median": 503.119,
+   "skew_mean": 367.219,
+   "skew_median": 278.112,
+   "sq_first": [
+    33.047,
+    76.226
+   ],
+   "share_quarter": [
+    49.55,
+    50.45
+   ],
+   "dist_quarter": 125.541,
+   "dist_center": 249.174,
+   "br_250": [
+    251.0,
+    75.41
+   ],
+   "settle2": [
+    503.0,
+    503.0
+   ],
+   "settle2_moves": 250
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "key": "corner",
+   "label": "角",
+   "x": 0.0,
+   "y": 0.0,
+   "share_pct": 12.46,
+   "center_share_pct": 87.53999999999999,
+   "formula_pct": 12.5,
+   "tie_share_pct": 0.0,
+   "diff_from_formula_pt": -0.03999999999999915
+  },
+  {
+   "key": "edge",
+   "label": "辺の中ほど",
+   "x": 50.0,
+   "y": 0.0,
+   "share_pct": 24.41,
+   "center_share_pct": 75.59,
+   "formula_pct": 25.0,
+   "tie_share_pct": 0.0,
+   "diff_from_formula_pt": -0.5899999999999999
+  },
+  {
+   "key": "beside",
+   "label": "真ん中のすぐ横",
+   "x": 51.0,
+   "y": 50.0,
+   "share_pct": 49.730000000000004,
+   "center_share_pct": 50.27,
+   "formula_pct": 49.5,
+   "tie_share_pct": 0.0,
+   "diff_from_formula_pt": 0.23000000000000398
+  },
+  {
+   "key": "same",
+   "label": "真ん中に重ねる",
+   "x": 50.0,
+   "y": 50.0,
+   "share_pct": 50.0,
+   "center_share_pct": 50.0,
+   "formula_pct": 50.0,
+   "tie_share_pct": 100.0,
+   "diff_from_formula_pt": 0.0
+  }
+ ],
+ "aisle": [
+  {
+   "key": "corner",
+   "label": "角",
+   "x": 0.0,
+   "y": 0.0,
+   "share_pct": 12.46,
+   "center_share_pct": 87.53999999999999,
+   "formula_pct": null,
+   "tie_share_pct": 0.0
+  },
+  {
+   "key": "edge",
+   "label": "辺の中ほど",
+   "x": 50.0,
+   "y": 0.0,
+   "share_pct": 24.41,
+   "center_share_pct": 75.59,
+   "formula_pct": null,
+   "tie_share_pct": 0.0
+  },
+  {
+   "key": "beside",
+   "label": "真ん中のすぐ横",
+   "x": 51.0,
+   "y": 50.0,
+   "share_pct": 49.730000000000004,
+   "center_share_pct": 50.27,
+   "formula_pct": null,
+   "tie_share_pct": 0.0
+  },
+  {
+   "key": "same",
+   "label": "真ん中に重ねる",
+   "x": 50.0,
+   "y": 50.0,
+   "share_pct": 50.0,
+   "center_share_pct": 50.0,
+   "formula_pct": null,
+   "tie_share_pct": 100.0
+  }
+ ],
+ "response": {
+  "max_pct": 50.0,
+  "max_points": [
+   [
+    50.0,
+    50.0
+   ]
+  ],
+  "min_pct": 12.139999999999999,
+  "min_point": [
+   100.0,
+   0.0
+  ],
+  "at_corner": 12.46,
+  "at_edge": 24.41,
+  "at_beside": 49.730000000000004,
+  "at_center": 50.0,
+  "points_ge_45_pct": 2.4899519654935793,
+  "points_lt_25_pct": 35.790608763846684
+ },
+ "remake": [
+  {
+   "seed": 261201,
+   "corner_pct": 12.24,
+   "edge_pct": 25.430000000000003,
+   "beside_pct": 49.3,
+   "same_pct": 50.0
+  },
+  {
+   "seed": 261202,
+   "corner_pct": 12.629999999999999,
+   "edge_pct": 25.5,
+   "beside_pct": 49.1,
+   "same_pct": 50.0
+  },
+  {
+   "seed": 261203,
+   "corner_pct": 12.82,
+   "edge_pct": 25.06,
+   "beside_pct": 49.87,
+   "same_pct": 50.0
+  },
+  {
+   "seed": 261204,
+   "corner_pct": 12.839999999999998,
+   "edge_pct": 24.87,
+   "beside_pct": 49.76,
+   "same_pct": 50.0
+  },
+  {
+   "seed": 261205,
+   "corner_pct": 11.940000000000001,
+   "edge_pct": 24.560000000000002,
+   "beside_pct": 50.01,
+   "same_pct": 50.0
+  }
+ ]
+}
