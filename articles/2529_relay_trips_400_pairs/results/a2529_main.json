@@ -1,0 +1,304 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "n_orig": 20,
+  "n_dest": 20,
+  "pairs": 400,
+  "relay_legs": 40,
+  "items_per_day": 1883.1555555555556,
+  "direct_trips_per_day": 337.52222222222224,
+  "relay_trips_per_day": 113.46666666666667,
+  "ratio_direct_over_relay": 2.9746376811594204,
+  "direct_load": 0.13948381999539125,
+  "relay_load": 0.8298276537406972,
+  "lower_direct_per_day": 47.07888888888889,
+  "lower_relay_per_day": 94.15777777777778,
+  "direct_trips_check_equal": true,
+  "relay_trips_check_equal": true,
+  "direct_active_pairs_per_day": 335.6,
+  "direct_extra_trucks_per_day": 1.9222222222222223,
+  "direct_pairs_zero_share": 0.16099999999999992,
+  "relay_active_legs_per_day": 40.0,
+  "relay_extra_trucks_per_day": 73.46666666666667,
+  "direct_trips_day_min_max": [
+   280,
+   381
+  ],
+  "relay_trips_day_min_max": [
+   64,
+   203
+  ],
+  "ratio_day_min_max": [
+   1.8768472906403941,
+   4.375
+  ],
+  "pairs_over_legs": 10.0
+ },
+ "by_size": [
+  {
+   "n_orig": 5,
+   "n_dest": 5,
+   "pairs": 25,
+   "relay_legs": 10,
+   "items_per_day": 155.94444444444446,
+   "direct_trips_per_day": 22.166666666666668,
+   "relay_trips_per_day": 12.122222222222222,
+   "ratio_direct_over_relay": 1.8285976168652611,
+   "direct_load": 0.17587719298245613,
+   "relay_load": 0.6432172318973419,
+   "lower_direct_per_day": 3.8986111111111112,
+   "lower_relay_per_day": 7.7972222222222225,
+   "variant": "出す所・届け先 5か所",
+   "pairs_over_legs": 2.5
+  },
+  {
+   "n_orig": 10,
+   "n_dest": 10,
+   "pairs": 100,
+   "relay_legs": 20,
+   "items_per_day": 506.6,
+   "direct_trips_per_day": 86.04444444444445,
+   "relay_trips_per_day": 34.77777777777778,
+   "ratio_direct_over_relay": 2.4741214057507985,
+   "direct_load": 0.14719137396694215,
+   "relay_load": 0.7283386581469649,
+   "lower_direct_per_day": 12.665000000000001,
+   "lower_relay_per_day": 25.330000000000002,
+   "variant": "出す所・届け先 10か所",
+   "pairs_over_legs": 5.0
+  },
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 1883.1555555555556,
+   "direct_trips_per_day": 337.52222222222224,
+   "relay_trips_per_day": 113.46666666666667,
+   "ratio_direct_over_relay": 2.9746376811594204,
+   "direct_load": 0.13948381999539125,
+   "relay_load": 0.8298276537406972,
+   "lower_direct_per_day": 47.07888888888889,
+   "lower_relay_per_day": 94.15777777777778,
+   "variant": "出す所・届け先 20か所",
+   "pairs_over_legs": 10.0
+  },
+  {
+   "n_orig": 30,
+   "n_dest": 30,
+   "pairs": 900,
+   "relay_legs": 60,
+   "items_per_day": 4428.977777777778,
+   "direct_trips_per_day": 771.2,
+   "relay_trips_per_day": 251.01111111111112,
+   "ratio_direct_over_relay": 3.0723739542295605,
+   "direct_load": 0.14357422775472567,
+   "relay_load": 0.8822274357044841,
+   "lower_direct_per_day": 110.72444444444446,
+   "lower_relay_per_day": 221.44888888888892,
+   "variant": "出す所・届け先 30か所",
+   "pairs_over_legs": 15.0
+  }
+ ],
+ "remake": [
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 2043.611111111111,
+   "direct_trips_per_day": 345.3222222222222,
+   "relay_trips_per_day": 121.05555555555556,
+   "ratio_direct_over_relay": 2.8525929325378616,
+   "direct_load": 0.1479495801023199,
+   "relay_load": 0.8440798531436439,
+   "lower_direct_per_day": 51.09027777777778,
+   "lower_relay_per_day": 102.18055555555556,
+   "seed": 252901
+  },
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 2055.0444444444443,
+   "direct_trips_per_day": 348.9222222222222,
+   "relay_trips_per_day": 122.36666666666666,
+   "ratio_direct_over_relay": 2.8514482883864525,
+   "direct_load": 0.14724230169092126,
+   "relay_load": 0.8397076182693181,
+   "lower_direct_per_day": 51.37611111111111,
+   "lower_relay_per_day": 102.75222222222222,
+   "seed": 252902
+  },
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 1890.5444444444445,
+   "direct_trips_per_day": 342.7111111111111,
+   "relay_trips_per_day": 114.21111111111111,
+   "ratio_direct_over_relay": 3.000681000097286,
+   "direct_load": 0.13791093891842823,
+   "relay_load": 0.8276534682362098,
+   "lower_direct_per_day": 47.26361111111111,
+   "lower_relay_per_day": 94.52722222222222,
+   "seed": 252903
+  },
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 2019.5222222222221,
+   "direct_trips_per_day": 342.94444444444446,
+   "relay_trips_per_day": 120.25555555555556,
+   "ratio_direct_over_relay": 2.8517970987711356,
+   "direct_load": 0.14721934229710026,
+   "relay_load": 0.8396793864917306,
+   "lower_direct_per_day": 50.488055555555555,
+   "lower_relay_per_day": 100.97611111111111,
+   "seed": 252904
+  },
+  {
+   "n_orig": 20,
+   "n_dest": 20,
+   "pairs": 400,
+   "relay_legs": 40,
+   "items_per_day": 2207.5666666666666,
+   "direct_trips_per_day": 348.93333333333334,
+   "relay_trips_per_day": 130.01111111111112,
+   "ratio_direct_over_relay": 2.683873173233057,
+   "direct_load": 0.15816536110049675,
+   "relay_load": 0.8489915391846851,
+   "lower_direct_per_day": 55.189166666666665,
+   "lower_relay_per_day": 110.37833333333333,
+   "seed": 252905
+  }
+ ],
+ "remake_ratio_min_max": [
+  2.683873173233057,
+  3.000681000097286
+ ],
+ "two_hubs": {
+  "n_orig": 20,
+  "n_dest": 20,
+  "pairs": 400,
+  "relay_legs": 60,
+  "items_per_day": 1883.1555555555556,
+  "direct_trips_per_day": 337.52222222222224,
+  "relay_trips_per_day": 122.17777777777778,
+  "ratio_direct_over_relay": 2.762550018188432,
+  "direct_load": 0.13948381999539125,
+  "relay_load": 0.7706620589305202,
+  "lower_direct_per_day": 47.07888888888889,
+  "lower_relay_per_day": 94.15777777777778
+ }
+}

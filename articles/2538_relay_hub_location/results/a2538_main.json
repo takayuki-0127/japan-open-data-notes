@@ -1,0 +1,292 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "orig_center": {
+   "hub": [
+    51.76631385852992,
+    96.75924129410785
+   ],
+   "item_km": 23885289.604756214,
+   "item_km_per_item": 140.92946593634923,
+   "leg1_km_per_item": 55.13174864966782,
+   "leg2_km_per_item": 85.79771728668142,
+   "formula_item_km": 23885289.604756214,
+   "formula_minus_sim": 0.0,
+   "truck_km_per_day": 7992.718849221689,
+   "trips_per_day": 113.46666666666667,
+   "median": 15.729110700045794
+  },
+  "dest_center": {
+   "hub": [
+    106.07598065287996,
+    110.22431753664259
+   ],
+   "item_km": 24086020.97531173,
+   "item_km_per_item": 142.11383360855143,
+   "leg1_km_per_item": 77.22841397633258,
+   "leg2_km_per_item": 64.88541963221883,
+   "formula_item_km": 24086020.975311726,
+   "formula_minus_sim": -3.725290298461914e-09,
+   "truck_km_per_day": 8087.012646509907,
+   "trips_per_day": 113.46666666666667,
+   "median": 15.31475918676233
+  },
+  "default_hub": {
+   "hub": [
+    78.92114725570494,
+    103.49177941537522
+   ],
+   "item_km": 22468127.53806768,
+   "item_km_per_item": 132.56783848662812,
+   "leg1_km_per_item": 60.09998141880878,
+   "leg2_km_per_item": 72.46785706781934,
+   "formula_item_km": 22468127.538067684,
+   "formula_minus_sim": 3.725290298461914e-09,
+   "truck_km_per_day": 7530.299633438412,
+   "trips_per_day": 113.46666666666667,
+   "median": 15.462784428026907
+  },
+  "grid_best": {
+   "hub": [
+    75.0,
+    110.0
+   ],
+   "item_km": 22395558.0304096,
+   "item_km_per_item": 132.13965938029312,
+   "leg1_km_per_item": 58.97499176978646,
+   "leg2_km_per_item": 73.16466761050667,
+   "formula_item_km": 22395558.0304096,
+   "formula_minus_sim": 0.0,
+   "truck_km_per_day": 7503.820632505738,
+   "trips_per_day": 113.46666666666667,
+   "median": 15.477149817353393
+  },
+  "direct_item_km_per_item": 99.65846803551767,
+  "dest_minus_orig_pct": 0.8403974742493547,
+  "dest_minus_orig_per_item_km": 1.184367672202192,
+  "orig_over_default_pct": 6.307432892605047,
+  "dest_over_default_pct": 7.20083787357384,
+  "n_items": 169484,
+  "items_by_orig_min_max": [
+   5798,
+   14636
+  ],
+  "items_by_dest_min_max": [
+   5039,
+   12135
+  ],
+  "grid_step_km": 5.0
+ },
+ "reseed": [
+  {
+   "variant": "場を作り直す（seed 253801）",
+   "seed": 253801,
+   "n_items": 195441,
+   "orig_center_x": 53.72816339550762,
+   "orig_center_y": 112.50349818108207,
+   "dest_center_x": 101.10640288783563,
+   "dest_center_y": 88.03687352772047,
+   "orig_per_item": 133.2886185836368,
+   "dest_per_item": 139.23324086230315,
+   "default_per_item": 128.49437560267117,
+   "grid_best_per_item": 128.27613922385376,
+   "dest_minus_orig_pct": 4.459962404769158,
+   "orig_over_default_pct": 3.7310916983559927,
+   "dest_over_default_pct": 8.357459390159283,
+   "direct_per_item": 97.4455443452629,
+   "max_abs_formula_minus_sim": 7.450580596923828e-09
+  },
+  {
+   "variant": "場を作り直す（seed 253802）",
+   "seed": 253802,
+   "n_items": 157483,
+   "orig_center_x": 48.42051531197724,
+   "orig_center_y": 100.02709929746221,
+   "dest_center_x": 83.54407805467528,
+   "dest_center_y": 84.71301667256672,
+   "orig_per_item": 139.51355107885112,
+   "dest_per_item": 138.66957812227173,
+   "default_per_item": 134.4454249018995,
+   "grid_best_per_item": 134.23364963859567,
+   "dest_minus_orig_pct": -0.604939771121149,
+   "orig_over_default_pct": 3.7696531366907315,
+   "dest_over_default_pct": 3.14190923451243,
+   "direct_per_item": 100.1855560461385,
+   "max_abs_formula_minus_sim": 3.725290298461914e-09
+  },
+  {
+   "variant": "場を作り直す（seed 253803）",
+   "seed": 253803,
+   "n_items": 185021,
+   "orig_center_x": 50.02234969722306,
+   "orig_center_y": 98.97606600905173,
+   "dest_center_x": 124.21797075608507,
+   "dest_center_y": 99.24890439552792,
+   "orig_per_item": 141.78549067687092,
+   "dest_per_item": 149.22966338966168,
+   "default_per_item": 131.08888762486072,
+   "grid_best_per_item": 130.35304034966748,
+   "dest_minus_orig_pct": 5.250306415171924,
+   "orig_over_default_pct": 8.159809153786446,
+   "dest_over_default_pct": 13.83853055242541,
+   "direct_per_item": 104.31878317586097,
+   "max_abs_formula_minus_sim": 3.725290298461914e-09
+  },
+  {
+   "variant": "場を作り直す（seed 253804）",
+   "seed": 253804,
+   "n_items": 193249,
+   "orig_center_x": 49.974487545522386,
+   "orig_center_y": 109.25019939011786,
+   "dest_center_x": 91.43564884009676,
+   "dest_center_y": 67.81496482076875,
+   "orig_per_item": 167.11483962588085,
+   "dest_per_item": 169.26453936611736,
+   "default_per_item": 161.45838595564686,
+   "grid_best_per_item": 159.54572937542855,
+   "dest_minus_orig_pct": 1.2863607714605374,
+   "orig_over_default_pct": 3.503350808788497,
+   "dest_over_default_pct": 4.834777310739913,
+   "direct_per_item": 116.61104458921514,
+   "max_abs_formula_minus_sim": 7.450580596923828e-09
+  },
+  {
+   "variant": "場を作り直す（seed 253805）",
+   "seed": 253805,
+   "n_items": 194360,
+   "orig_center_x": 52.78182137338477,
+   "orig_center_y": 97.9554288582635,
+   "dest_center_x": 96.22832394787184,
+   "dest_center_y": 102.15668256059094,
+   "orig_per_item": 149.70293250137811,
+   "dest_per_item": 151.4295197254864,
+   "default_per_item": 146.74168532734015,
+   "grid_best_per_item": 146.37651837309363,
+   "dest_minus_orig_pct": 1.1533422861254694,
+   "orig_over_default_pct": 2.0179999755572053,
+   "dest_over_default_pct": 3.1946167087347987,
+   "direct_per_item": 108.80943356381812,
+   "max_abs_formula_minus_sim": 3.725290298461914e-09
+  }
+ ],
+ "reseed_range": {
+  "dest_minus_orig_pct": [
+   -0.604939771121149,
+   5.250306415171924
+  ],
+  "orig_over_default_pct": [
+   2.0179999755572053,
+   8.159809153786446
+  ],
+  "dest_over_default_pct": [
+   3.14190923451243,
+   13.83853055242541
+  ]
+ }
+}

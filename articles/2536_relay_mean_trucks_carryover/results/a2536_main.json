@@ -1,0 +1,282 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "carry_pct": 18.202,
+  "trips_per_day": 107.0,
+  "load_pct": 88.0,
+  "median_h": 16.754,
+  "mean_h": 20.802,
+  "max_h": 112.301,
+  "needed_trips_per_day": 113.467,
+  "needed_load_pct": 82.98,
+  "needed_median_h": 15.463,
+  "needed_mean_h": 15.451,
+  "needed_max_h": 21.377,
+  "detail_equals_simulate": true,
+  "carry_leg1_pct": 9.335,
+  "carry_leg2_pct": 10.723,
+  "carry_both_pct": 1.855,
+  "leg1_trips_per_day": 53.444,
+  "leg2_trips_per_day": 53.556,
+  "trucks_leg1_total": 58,
+  "trucks_leg2_total": 57,
+  "cap_per_day_leg1": 2320,
+  "cap_per_day_leg2": 2280,
+  "items_per_day": 1883.156,
+  "days_late_dist_pct": {
+   "0": 81.798,
+   "1": 14.554,
+   "2": 3.22,
+   "3": 0.412,
+   "4": 0.017
+  },
+  "days_late_max": 4,
+  "max_h_minus_needed_max_h": 90.924
+ },
+ "by_day": {
+  "days_with_carry": 88,
+  "days_carry_over_50pct": 4,
+  "days_carry_over_50pct_list": [
+   {
+    "day": 15,
+    "g": 1.9161,
+    "items": 3679,
+    "carry_pct": 51.101
+   },
+   {
+    "day": 16,
+    "g": 0.9058,
+    "items": 1768,
+    "carry_pct": 61.934
+   },
+   {
+    "day": 17,
+    "g": 1.4034,
+    "items": 2628,
+    "carry_pct": 61.416
+   },
+   {
+    "day": 18,
+    "g": 0.8516,
+    "items": 1646,
+    "carry_pct": 54.678
+   }
+  ],
+  "corr_g_carry": 0.381,
+  "mean_carry_pct_g_ge_1": 19.674,
+  "mean_carry_pct_g_lt_1": 15.311,
+  "days_g_ge_1": 37
+ },
+ "robust": [
+  {
+   "case": "日ごとの倍率なし（day_sigma=0）",
+   "carry_pct": 1.999,
+   "trips_per_day": 112.833,
+   "load_pct": 84.89,
+   "median_h": 15.592,
+   "mean_h": 15.933,
+   "max_h": 60.767,
+   "needed_trips_per_day": 115.4,
+   "needed_load_pct": 83.0,
+   "needed_median_h": 15.469,
+   "needed_mean_h": 15.449,
+   "needed_max_h": 21.377
+  },
+  {
+   "case": "直接（組ごとの台数）",
+   "carry_pct": 0.388,
+   "trips_per_day": 337.067,
+   "load_pct": 13.97,
+   "median_h": 7.041,
+   "mean_h": 7.088,
+   "max_h": 33.142,
+   "needed_trips_per_day": 337.522,
+   "needed_load_pct": 13.95,
+   "needed_median_h": 7.003,
+   "needed_mean_h": 6.995,
+   "needed_max_h": 14.335
+  },
+  {
+   "case": "場の作り直し seed 253601",
+   "carry_pct": 16.966,
+   "trips_per_day": 112.833,
+   "load_pct": 88.29,
+   "median_h": 16.875,
+   "mean_h": 20.238,
+   "max_h": 115.513,
+   "needed_trips_per_day": 119.122,
+   "needed_load_pct": 83.62,
+   "needed_median_h": 15.508,
+   "needed_mean_h": 15.51,
+   "needed_max_h": 21.717
+  },
+  {
+   "case": "場の作り直し seed 253602",
+   "carry_pct": 10.971,
+   "trips_per_day": 99.233,
+   "load_pct": 86.4,
+   "median_h": 16.231,
+   "mean_h": 18.101,
+   "max_h": 84.72,
+   "needed_trips_per_day": 105.067,
+   "needed_load_pct": 81.6,
+   "needed_median_h": 15.381,
+   "needed_mean_h": 15.372,
+   "needed_max_h": 21.813
+  },
+  {
+   "case": "場の作り直し seed 253603",
+   "carry_pct": 17.038,
+   "trips_per_day": 109.644,
+   "load_pct": 88.01,
+   "median_h": 16.684,
+   "mean_h": 20.192,
+   "max_h": 92.885,
+   "needed_trips_per_day": 116.067,
+   "needed_load_pct": 83.14,
+   "needed_median_h": 15.395,
+   "needed_mean_h": 15.399,
+   "needed_max_h": 21.81
+  },
+  {
+   "case": "場の作り直し seed 253604",
+   "carry_pct": 22.798,
+   "trips_per_day": 112.511,
+   "load_pct": 87.81,
+   "median_h": 17.452,
+   "mean_h": 23.485,
+   "max_h": 184.902,
+   "needed_trips_per_day": 118.533,
+   "needed_load_pct": 83.35,
+   "needed_median_h": 15.721,
+   "needed_mean_h": 15.722,
+   "needed_max_h": 21.852
+  },
+  {
+   "case": "場の作り直し seed 253605",
+   "carry_pct": 22.716,
+   "trips_per_day": 116.844,
+   "load_pct": 88.94,
+   "median_h": 17.006,
+   "mean_h": 21.507,
+   "max_h": 107.802,
+   "needed_trips_per_day": 123.667,
+   "needed_load_pct": 84.04,
+   "needed_median_h": 15.188,
+   "needed_mean_h": 15.184,
+   "needed_max_h": 21.337
+  }
+ ],
+ "robust_reseed_range": {
+  "carry_pct": [
+   10.971,
+   22.798
+  ]
+ }
+}

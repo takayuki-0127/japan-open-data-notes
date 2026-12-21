@@ -1,0 +1,192 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "small_pairs": 247,
+  "small_items": 39960,
+  "fixed_small": {
+   "items": 39960,
+   "not_sent": 0,
+   "median_h": 6.95002630544991,
+   "max_h": 14.318362727517297,
+   "mean_h": 6.952281317009905,
+   "q90_h": 11.014579917660285
+  },
+  "full_small": {
+   "items": 39960,
+   "not_sent": 4720,
+   "median_h": 191.3005503646698,
+   "max_h": 2065.774027026267,
+   "mean_h": 237.38497019600362,
+   "q90_h": 485.5295497548942
+  },
+  "diff_median_h": 184.35052405921988,
+  "diff_max_h": 2051.45566429875,
+  "full_not_sent_small_pct": 11.811811811811811,
+  "fixed_trips_per_day": 337.52222222222224,
+  "full_trips_per_day": 44.955555555555556,
+  "fixed_load_pct": 13.948381999539125,
+  "full_load_pct": 100.0,
+  "full_not_sent_all": 7644,
+  "pairs_under_40_items_90d": 13
+ },
+ "robust": {
+  "large_fixed": {
+   "items": 129524,
+   "not_sent": 0,
+   "median_h": 7.02221963892498,
+   "max_h": 14.334992889676869,
+   "mean_h": 7.007920321512493,
+   "q90_h": 11.05820085636833
+  },
+  "large_full": {
+   "items": 129524,
+   "not_sent": 2924,
+   "median_h": 35.473140599446566,
+   "max_h": 312.6611965268662,
+   "mean_h": 51.192927373984865,
+   "q90_h": 119.57592699361248
+  },
+  "large_diff_median_h": 28.450920960521586,
+  "large_diff_max_h": 298.32620363718934,
+  "full_small_unsent_as_end": {
+   "items": 39960,
+   "not_sent": 0,
+   "median_h": 191.51727572564732,
+   "max_h": 2143.140233411972,
+   "mean_h": 244.8661246961252,
+   "q90_h": 506.4666228208938
+  },
+  "diff_median_unsent_as_end_h": 184.5672494201974,
+  "relay_fixed_small": {
+   "items": 39960,
+   "not_sent": 0,
+   "median_h": 15.423943757468578,
+   "max_h": 21.3735764353155,
+   "mean_h": 15.416410583948016,
+   "q90_h": 19.42802536333693
+  },
+  "relay_full_small": {
+   "items": 39960,
+   "not_sent": 238,
+   "median_h": 12.762050642037138,
+   "max_h": 51.222951632188256,
+   "mean_h": 17.377162702290445,
+   "q90_h": 28.289132721586498
+  },
+  "relay_diff_median_h": -2.6618931154314396,
+  "relay_diff_max_h": 29.849375196872757,
+  "relay_full_trips_per_day": 93.78888888888889,
+  "guide_pairs_with_sent": 234,
+  "guide_ratio_median_over_fill_q10_q50_q90": [
+   0.4069315017601488,
+   0.46710963835600977,
+   0.5347227545065882
+  ]
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "direct_trips_per_day": 337.52222222222224,
+  "relay_trips_per_day": 113.46666666666667,
+  "trips_ratio": 0.33617539585870887,
+  "direct_km_per_trip": 100.07480947350604,
+  "relay_km_per_trip": 66.36574295039729,
+  "direct_truck_km_per_day": 33777.47208196325,
+  "relay_truck_km_per_day": 7530.299633438412,
+  "direct_item_km_per_item": 99.65846803551767,
+  "relay_item_km_per_item": 132.56783848662812,
+  "direct_load": 0.13948381999539125,
+  "relay_load": 0.8298276537406972,
+  "pair_dist_mean": 100.05925589607982,
+  "km_per_trip_ratio": 0.6631613220104812,
+  "truck_km_ratio": 0.22293851994505823,
+  "item_km_ratio": 1.3302215165436995,
+  "roundtrip_truck_km_ratio": 0.22293851994505823,
+  "relay_legs": {
+   "leg1_trips": 5095,
+   "leg1_km": 307103.3043715761,
+   "leg1_load": 0.8316192345436703,
+   "leg2_trips": 5117,
+   "leg2_km": 370623.6626378809,
+   "leg2_load": 0.8280437756497948,
+   "leg1_mean_dist_by_orig": 60.82460980061571,
+   "leg2_mean_dist_by_dest": 72.53623893746038,
+   "sum_trips_equals_simulate": true,
+   "sum_km_minus_simulate": 0.0,
+   "leg1_trips_per_day": 56.611111111111114,
+   "leg1_km_per_trip": 60.27542774711994,
+   "leg1_km_per_day": 3412.258937461957,
+   "leg2_trips_per_day": 56.855555555555554,
+   "leg2_km_per_trip": 72.42987348795796,
+   "leg2_km_per_day": 4118.040695976454
+  },
+  "n_items": 169484,
+  "days": 90
+ },
+ "by_top": [
+  {
+   "top_pct": 0,
+   "direct_pairs": 0,
+   "direct_item_share": 0.0,
+   "trips_per_day": 113.46666666666667,
+   "trips_ratio": 0.33617539585870887,
+   "km_per_trip": 66.36574295039729,
+   "km_per_trip_ratio": 0.6631613220104812,
+   "truck_km_per_day": 7530.299633438412,
+   "truck_km_ratio": 0.22293851994505823,
+   "item_km_ratio": 1.3302215165436995,
+   "load": 0.8298276537406972
+  },
+  {
+   "top_pct": 5,
+   "direct_pairs": 20,
+   "direct_item_share": 0.2438637275495032,
+   "trips_per_day": 112.52222222222223,
+   "trips_ratio": 0.33337722619086807,
+   "km_per_trip": 72.26909209062663,
+   "km_per_trip_ratio": 0.7221506837818089,
+   "truck_km_per_day": 8131.878840019731,
+   "truck_km_ratio": 0.24074859185101816,
+   "item_km_ratio": 1.2594240881863603,
+   "load": 0.7347610348573121
+  },
+  {
+   "top_pct": 10,
+   "direct_pairs": 40,
+   "direct_item_share": 0.3800830756885606,
+   "trips_per_day": 120.64444444444445,
+   "trips_ratio": 0.357441485334299,
+   "km_per_trip": 79.2818943485852,
+   "km_per_trip_ratio": 0.7922262831744328,
+   "truck_km_per_day": 9564.9200981882,
+   "truck_km_ratio": 0.2831745393787402,
+   "item_km_ratio": 1.2257923749700015,
+   "load": 0.632137594400442
+  },
+  {
+   "top_pct": 20,
+   "direct_pairs": 80,
+   "direct_item_share": 0.5619350499162162,
+   "trips_per_day": 141.04444444444445,
+   "trips_ratio": 0.4178819501596603,
+   "km_per_trip": 85.61727696665697,
+   "km_per_trip_ratio": 0.8555327501205329,
+   "truck_km_per_day": 12075.841264608262,
+   "truck_km_ratio": 0.3575116940458256,
+   "item_km_ratio": 1.1500807773507518,
+   "load": 0.48000827162438947
+  },
+  {
+   "top_pct": 30,
+   "direct_pairs": 120,
+   "direct_item_share": 0.68504991621628,
+   "trips_per_day": 167.63333333333333,
+   "trips_ratio": 0.4966586562201666,
+   "km_per_trip": 91.15814659689039,
+   "km_per_trip_ratio": 0.9109000264549466,
+   "truck_km_per_day": 15281.143974525394,
+   "truck_km_ratio": 0.452406383090028,
+   "item_km_ratio": 1.1031743777791054,
+   "load": 0.3692964141313714
+  },
+  {
+   "top_pct": 40,
+   "direct_pairs": 160,
+   "direct_item_share": 0.778439262703264,
+   "trips_per_day": 201.87777777777777,
+   "trips_ratio": 0.5981169964117589,
+   "km_per_trip": 95.4522258924628,
+   "km_per_trip_ratio": 0.9538087196432083,
+   "truck_km_per_day": 19269.68324711285,
+   "truck_km_ratio": 0.5704892065443412,
+   "item_km_ratio": 1.0686788026616225,
+   "load": 0.28487396114260555
+  },
+  {
+   "top_pct": 50,
+   "direct_pairs": 200,
+   "direct_item_share": 0.8480505534445729,
+   "trips_per_day": 239.04444444444445,
+   "trips_ratio": 0.7082332027520821,
+   "km_per_trip": 95.66682684259412,
+   "km_per_trip_ratio": 0.9559531249262194,
+   "truck_km_per_day": 22868.623474350778,
+   "truck_km_ratio": 0.6770377433473577,
+   "item_km_ratio": 1.0480357455861002,
+   "load": 0.2268720368132379
+  },
+  {
+   "top_pct": 70,
+   "direct_pairs": 280,
+   "direct_item_share": 0.9396521205541526,
+   "trips_per_day": 308.0111111111111,
+   "trips_ratio": 0.9125654277907628,
+   "km_per_trip": 96.24714370798459,
+   "km_per_trip_ratio": 0.9617519555054982,
+   "truck_km_per_day": 29645.189674767124,
+   "truck_km_ratio": 0.8776615847044777,
+   "item_km_ratio": 1.0204003638610912,
+   "load": 0.16207207532195808
+  },
+  {
+   "top_pct": 100,
+   "direct_pairs": 400,
+   "direct_item_share": 1.0,
+   "trips_per_day": 337.52222222222224,
+   "trips_ratio": 1.0,
+   "km_per_trip": 100.07480947350604,
+   "km_per_trip_ratio": 1.0,
+   "truck_km_per_day": 33777.47208196325,
+   "truck_km_ratio": 1.0,
+   "item_km_ratio": 1.0,
+   "load": 0.13948381999539125
+  }
+ ],
+ "half_trips": {
+  "top_pct": 30,
+  "direct_pairs": 120,
+  "direct_item_share": 0.68504991621628,
+  "trips_per_day": 167.63333333333333,
+  "trips_ratio": 0.4966586562201666,
+  "km_per_trip": 91.15814659689039,
+  "km_per_trip_ratio": 0.9109000264549466,
+  "truck_km_per_day": 15281.143974525394,
+  "truck_km_ratio": 0.452406383090028,
+  "item_km_ratio": 1.1031743777791054,
+  "load": 0.3692964141313714
+ },
+ "reseed": [
+  {
+   "variant": "場を作り直す（seed 253901）",
+   "seed": 253901,
+   "n_items": 175533,
+   "direct_trips_per_day": 349.52222222222224,
+   "relay_trips_per_day": 117.03333333333333,
+   "trips_ratio": 0.33483803287026737,
+   "direct_km_per_trip": 107.54455526357576,
+   "relay_km_per_trip": 71.36665750939632,
+   "km_per_trip_ratio": 0.6636008427808104,
+   "truck_km_ratio": 0.22219880080777812,
+   "item_km_ratio": 1.3644043735599978
+  },
+  {
+   "variant": "場を作り直す（seed 253902）",
+   "seed": 253902,
+   "n_items": 167875,
+   "direct_trips_per_day": 344.4222222222222,
+   "relay_trips_per_day": 112.9,
+   "trips_ratio": 0.32779534163494417,
+   "direct_km_per_trip": 93.86472856249898,
+   "relay_km_per_trip": 66.30684644592785,
+   "km_per_trip_ratio": 0.7064085462280758,
+   "truck_km_ratio": 0.23155743074467633,
+   "item_km_ratio": 1.3489498104176048
+  },
+  {
+   "variant": "場を作り直す（seed 253903）",
+   "seed": 253903,
+   "n_items": 169179,
+   "direct_trips_per_day": 337.93333333333334,
+   "relay_trips_per_day": 113.62222222222222,
+   "trips_ratio": 0.3362267376865917,
+   "direct_km_per_trip": 106.58132661332398,
+   "relay_km_per_trip": 71.84299335173763,
+   "km_per_trip_ratio": 0.6740673590260639,
+   "truck_km_ratio": 0.22663946910635002,
+   "item_km_ratio": 1.3470329733674662
+  },
+  {
+   "variant": "場を作り直す（seed 253904）",
+   "seed": 253904,
+   "n_items": 189977,
+   "direct_trips_per_day": 345.4111111111111,
+   "relay_trips_per_day": 124.85555555555555,
+   "trips_ratio": 0.3614694245182874,
+   "direct_km_per_trip": 105.22545805475944,
+   "relay_km_per_trip": 71.90532160251486,
+   "km_per_trip_ratio": 0.6833452943022139,
+   "truck_km_ratio": 0.24700843027870104,
+   "item_km_ratio": 1.4073162531848449
+  },
+  {
+   "variant": "場を作り直す（seed 253905）",
+   "seed": 253905,
+   "n_items": 164555,
+   "direct_trips_per_day": 342.22222222222223,
+   "relay_trips_per_day": 111.26666666666667,
+   "trips_ratio": 0.3251298701298701,
+   "direct_km_per_trip": 99.56623851169988,
+   "relay_km_per_trip": 70.10712257065211,
+   "km_per_trip_ratio": 0.7041254507411558,
+   "truck_km_ratio": 0.22893221635460825,
+   "item_km_ratio": 1.3621277302052408
+  }
+ ],
+ "reseed_range": {
+  "trips_ratio": [
+   0.3251298701298701,
+   0.3614694245182874
+  ],
+  "km_per_trip_ratio": [
+   0.6636008427808104,
+   0.7064085462280758
+  ],
+  "truck_km_ratio": [
+   0.22219880080777812,
+   0.24700843027870104
+  ],
+  "item_km_ratio": [
+   1.3470329733674662,
+   1.4073162531848449
+  ]
+ }
+}

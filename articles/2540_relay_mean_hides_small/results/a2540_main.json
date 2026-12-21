@@ -1,0 +1,381 @@
+{
+ "field_check": {
+  "expected": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "got": {
+   "orig_first2": [
+    [
+     66.81,
+     121.981
+    ],
+    [
+     80.604,
+     174.449
+    ]
+   ],
+   "dest_first2": [
+    [
+     28.14,
+     136.451
+    ],
+    [
+     61.106,
+     185.972
+    ]
+   ],
+   "lam_first5": [
+    10.7524,
+    15.3951,
+    2.6686,
+    5.7476,
+    1.3935
+   ],
+   "g_first3": [
+    0.8515,
+    1.1532,
+    1.1433
+   ],
+   "n_items": 169484,
+   "t_first3": [
+    11.0194,
+    14.5936,
+    17.0619
+   ],
+   "items_per_day": 1883.156,
+   "small_pairs": 247,
+   "hub": [
+    78.921,
+    103.492
+   ],
+   "direct_trips_per_day": 337.522,
+   "direct_load": 0.1395,
+   "direct_median": 7.003,
+   "relay_trips_per_day": 113.467,
+   "relay_load": 0.8298,
+   "relay_median": 15.463
+  },
+  "all_equal": true
+ },
+ "main": {
+  "all": {
+   "items": 169484,
+   "direct": 91.73548538836907,
+   "relay": 16.51752363703202,
+   "diff": 75.21796175133704,
+   "not_shipped_direct": 7644,
+   "not_shipped_relay": 884
+  },
+  "small": {
+   "items": 39960,
+   "direct": 237.3849701960036,
+   "relay": 17.37716270229044,
+   "diff": 220.00780749371316,
+   "not_shipped_direct": 4720,
+   "not_shipped_relay": 238
+  },
+  "large": {
+   "items": 129524,
+   "direct": 51.192927373984865,
+   "relay": 16.25257086813279,
+   "diff": 34.94035650585208,
+   "not_shipped_direct": 2924,
+   "not_shipped_relay": 646
+  },
+  "widen_ratio": 2.9249371077221777,
+  "small_item_share": 0.23577446838639635,
+  "small_pairs": 247,
+  "direct_weight_small_shipped": 0.21774592189817105,
+  "direct_weighted_check": 0.0,
+  "full_trips_per_day": {
+   "direct": 44.955555555555556,
+   "relay": 93.78888888888889
+  },
+  "full_load": {
+   "direct": 1.0,
+   "relay": 1.0
+  },
+  "direct_pairs_none_shipped": 13,
+  "relay_pairs_none_shipped": 0
+ },
+ "fill_end": {
+  "all": {
+   "items": 169484,
+   "direct": 96.83194533361377,
+   "relay": 16.478348178055995,
+   "diff": 80.35359715555778,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "small": {
+   "items": 39960,
+   "direct": 244.8661246961252,
+   "relay": 17.32918328632753,
+   "diff": 227.5369414097977,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "large": {
+   "items": 129524,
+   "direct": 51.16129118977977,
+   "relay": 16.21585342089492,
+   "diff": 34.945437768884844,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "widen_ratio": 2.8316957729883003
+ },
+ "first60": {
+  "all": {
+   "items": 114683,
+   "direct": 100.59320043546664,
+   "relay": 16.359630764842624,
+   "diff": 84.23356967062402,
+   "not_shipped_direct": 444,
+   "not_shipped_relay": 0
+  },
+  "small": {
+   "items": 27015,
+   "direct": 261.4843701318579,
+   "relay": 17.24027248310283,
+   "diff": 244.24409764875503,
+   "not_shipped_direct": 444,
+   "not_shipped_relay": 0
+  },
+  "large": {
+   "items": 87668,
+   "direct": 51.82923559079343,
+   "relay": 16.088259956579634,
+   "diff": 35.7409756342138,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "widen_ratio": 2.8996052120765547
+ },
+ "median_full": {
+  "all": {
+   "items": 169484,
+   "direct": 49.48709666438998,
+   "relay": 11.93528230899949,
+   "diff": 37.55181435539049,
+   "not_shipped_direct": 7644,
+   "not_shipped_relay": 884
+  },
+  "small": {
+   "items": 39960,
+   "direct": 191.3005503646698,
+   "relay": 12.762050642037138,
+   "diff": 178.53849972263265,
+   "not_shipped_direct": 4720,
+   "not_shipped_relay": 238
+  },
+  "large": {
+   "items": 129524,
+   "direct": 35.473140599446566,
+   "relay": 11.732335769450856,
+   "diff": 23.74080482999571,
+   "not_shipped_direct": 2924,
+   "not_shipped_relay": 646
+  },
+  "widen_ratio": 4.754457348796618
+ },
+ "fixed": {
+  "all": {
+   "items": 169484,
+   "direct": 6.9948020648043485,
+   "relay": 15.45098984545038,
+   "diff": -8.456187780646031,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "small": {
+   "items": 39960,
+   "direct": 6.952281317009905,
+   "relay": 15.416410583948016,
+   "diff": -8.464129266938112,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "large": {
+   "items": 129524,
+   "direct": 7.007920321512493,
+   "relay": 15.461658040453887,
+   "diff": -8.453737718941394,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "widen_ratio": 1.0009391331529152
+ },
+ "fixed_median": {
+  "all": {
+   "items": 169484,
+   "direct": 7.0032613764615235,
+   "relay": 15.462784428026907,
+   "diff": -8.459523051565384,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "small": {
+   "items": 39960,
+   "direct": 6.95002630544991,
+   "relay": 15.423943757468578,
+   "diff": -8.473917452018668,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "large": {
+   "items": 129524,
+   "direct": 7.02221963892498,
+   "relay": 15.474198864877735,
+   "diff": -8.451979225952755,
+   "not_shipped_direct": 0,
+   "not_shipped_relay": 0
+  },
+  "widen_ratio": 1.0017015617033658
+ },
+ "reseed": [
+  {
+   "variant": "場を作り直す（seed 254001）",
+   "seed": 254001,
+   "n_items": 166596,
+   "small_pairs": 255,
+   "all_direct": 96.08716818381494,
+   "all_relay": 16.936905677970948,
+   "all_diff": 79.15026250584398,
+   "small_direct": 223.08096375787747,
+   "small_relay": 17.690396248470645,
+   "small_diff": 205.39056750940682,
+   "large_diff": 35.85590780141459,
+   "widen_ratio": 2.5949448682402285,
+   "not_shipped_direct": 7996,
+   "not_shipped_relay": 636
+  },
+  {
+   "variant": "場を作り直す（seed 254002）",
+   "seed": 254002,
+   "n_items": 174497,
+   "small_pairs": 239,
+   "all_direct": 91.16147100589934,
+   "all_relay": 16.249131204618905,
+   "all_diff": 74.91233980128044,
+   "small_direct": 222.12040604386212,
+   "small_relay": 17.058662507707787,
+   "small_diff": 205.06174353615432,
+   "large_diff": 37.09245886105381,
+   "widen_ratio": 2.737356009438772,
+   "not_shipped_direct": 8297,
+   "not_shipped_relay": 817
+  },
+  {
+   "variant": "場を作り直す（seed 254003）",
+   "seed": 254003,
+   "n_items": 169241,
+   "small_pairs": 272,
+   "all_direct": 91.97452139378993,
+   "all_relay": 17.191610037714916,
+   "all_diff": 74.782911356075,
+   "small_direct": 222.1924329858179,
+   "small_relay": 18.083113828403853,
+   "small_diff": 204.10931915741406,
+   "large_diff": 29.440308774807132,
+   "widen_ratio": 2.7293577564205544,
+   "not_shipped_direct": 8001,
+   "not_shipped_relay": 881
+  },
+  {
+   "variant": "場を作り直す（seed 254004）",
+   "seed": 254004,
+   "n_items": 171723,
+   "small_pairs": 248,
+   "all_direct": 90.88900214915624,
+   "all_relay": 16.418210782543213,
+   "all_diff": 74.47079136661303,
+   "small_direct": 225.94079829043943,
+   "small_relay": 17.598632240501992,
+   "small_diff": 208.34216604993745,
+   "large_diff": 34.77648247628096,
+   "widen_ratio": 2.797635988911245,
+   "not_shipped_direct": 7963,
+   "not_shipped_relay": 683
+  },
+  {
+   "variant": "場を作り直す（seed 254005）",
+   "seed": 254005,
+   "n_items": 171446,
+   "small_pairs": 252,
+   "all_direct": 92.3802617705532,
+   "all_relay": 16.694753761193677,
+   "all_diff": 75.68550800935952,
+   "small_direct": 232.5494900399277,
+   "small_relay": 17.82274967044703,
+   "small_diff": 214.72674036948067,
+   "large_diff": 33.94771863313254,
+   "widen_ratio": 2.8370918821464057,
+   "not_shipped_direct": 8006,
+   "not_shipped_relay": 686
+  }
+ ],
+ "reseed_range": {
+  "all_diff": [
+   74.47079136661303,
+   79.15026250584398
+  ],
+  "small_diff": [
+   204.10931915741406,
+   214.72674036948067
+  ],
+  "widen_ratio": [
+   2.5949448682402285,
+   2.8370918821464057
+  ]
+ }
+}
