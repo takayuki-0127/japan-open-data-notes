@@ -1,0 +1,393 @@
+{
+ "field_check": {
+  "expected": {
+   "S_first5": [
+    97.696,
+    109.724,
+    93.038,
+    99.982,
+    99.059
+   ],
+   "weak_count": 49659,
+   "weak_first3": [
+    [
+     0,
+     21
+    ],
+    [
+     0,
+     223
+    ],
+    [
+     0,
+     325
+    ]
+   ],
+   "cell_mean": 99.753,
+   "mean_10cm": 90.245,
+   "mean_50cm": 80.036,
+   "mean_1m": 72.125,
+   "mean_10m": 37.873,
+   "q01_10m": 28.066,
+   "has_weak_10m": 0.9926,
+   "thread1_10m": 40.911
+  },
+  "got": {
+   "S_first5": [
+    97.696,
+    109.724,
+    93.038,
+    99.982,
+    99.059
+   ],
+   "weak_count": 49659,
+   "weak_first3": [
+    [
+     0,
+     21
+    ],
+    [
+     0,
+     223
+    ],
+    [
+     0,
+     325
+    ]
+   ],
+   "cell_mean": 99.753,
+   "mean_10cm": 90.245,
+   "mean_50cm": 80.036,
+   "mean_1m": 72.125,
+   "mean_10m": 37.873,
+   "q01_10m": 28.066,
+   "has_weak_10m": 0.9926,
+   "thread1_10m": 40.911
+  },
+  "all_equal": true
+ },
+ "main": {
+  "bundle_size": 50,
+  "n_bundles": 200,
+  "single_mean": 37.87316963144947,
+  "m_times_mean": 1893.6584815724736,
+  "share_mean": 1439.30561972127,
+  "noshare_mean": 1413.751553571078,
+  "share_below_m_times_mean_pct": 23.993389846827817,
+  "noshare_below_m_times_mean_pct": 25.342844693034937,
+  "share_above_noshare_pct": 1.80753584925466,
+  "share_per_thread": 28.7861123944254,
+  "noshare_per_thread": 28.27503107142156,
+  "share_q10": 1397.2846114759045,
+  "share_q90": 1480.1526521052003,
+  "noshare_q10": 1352.9816311512009,
+  "noshare_q90": 1468.3800992711854,
+  "share_min": 1346.9286607582762,
+  "share_max": 1561.043088084995,
+  "formula_limit_per_thread": 28.12626439681809,
+  "formula_limit_at_strength": 29.062062819609515,
+  "formula_limit_share_alive": 0.9678,
+  "formula_limit_below_mean_pct": 25.73564697510201,
+  "single_sd": 8.40404436463355,
+  "single_min": 25.754301976265,
+  "single_q01": 28.066417187732128
+ },
+ "robust_1m": {
+  "bundle_size": 50,
+  "n_bundles": 200,
+  "single_mean": 72.2667642939976,
+  "m_times_mean": 3613.3382146998797,
+  "share_mean": 2512.43197826395,
+  "noshare_mean": 1567.124881672655,
+  "share_below_m_times_mean_pct": 30.46784361223628,
+  "noshare_below_m_times_mean_pct": 56.62944378422049,
+  "share_above_noshare_pct": 60.321108269452715,
+  "share_per_thread": 50.248639565279,
+  "noshare_per_thread": 31.3424976334531,
+  "share_q10": 2148.3789392419712,
+  "share_q90": 2846.051965893632,
+  "noshare_q10": 1449.3866119186723,
+  "noshare_q90": 1714.152412232312,
+  "share_min": 1828.3043099641723,
+  "share_max": 3165.3914479366713,
+  "formula_limit_per_thread": 49.20502695200787,
+  "formula_limit_at_strength": 81.57332054377963,
+  "formula_limit_share_alive": 0.6032,
+  "formula_limit_below_mean_pct": 31.911955056088225,
+  "single_sd": 20.391306213167642
+ },
+ "by_size": [
+  {
+   "length": "10m",
+   "bundle_size": 1,
+   "n_bundles": 10000,
+   "m_times_mean": 37.87316963144947,
+   "share_mean": 37.87316963144947,
+   "noshare_mean": 37.87316963144947,
+   "share_below_m_times_mean_pct": 0.0,
+   "noshare_below_m_times_mean_pct": 0.0,
+   "share_above_noshare_pct": 0.0,
+   "share_per_thread": 37.87316963144947,
+   "noshare_per_thread": 37.87316963144947
+  },
+  {
+   "length": "10m",
+   "bundle_size": 2,
+   "n_bundles": 5000,
+   "m_times_mean": 75.74633926289894,
+   "share_mean": 67.71773487433411,
+   "noshare_mean": 67.50258535573474,
+   "share_below_m_times_mean_pct": 10.59932990385094,
+   "noshare_below_m_times_mean_pct": 10.883369397631137,
+   "share_above_noshare_pct": 0.31872781977986264,
+   "share_per_thread": 33.858867437167056,
+   "noshare_per_thread": 33.75129267786737
+  },
+  {
+   "length": "10m",
+   "bundle_size": 4,
+   "n_bundles": 2500,
+   "m_times_mean": 151.49267852579788,
+   "share_mean": 126.36852430012436,
+   "noshare_mean": 126.06772704944807,
+   "share_below_m_times_mean_pct": 16.584401616078825,
+   "noshare_below_m_times_mean_pct": 16.782957251640497,
+   "share_above_noshare_pct": 0.23859972549382658,
+   "share_per_thread": 31.59213107503109,
+   "noshare_per_thread": 31.516931762362017
+  },
+  {
+   "length": "10m",
+   "bundle_size": 5,
+   "n_bundles": 2000,
+   "m_times_mean": 189.36584815724734,
+   "share_mean": 155.4862209178031,
+   "noshare_mean": 155.11704558508558,
+   "share_below_m_times_mean_pct": 17.891096820853857,
+   "noshare_below_m_times_mean_pct": 18.086050312367796,
+   "share_above_noshare_pct": 0.2379979139784716,
+   "share_per_thread": 31.097244183560623,
+   "noshare_per_thread": 31.023409117017117
+  },
+  {
+   "length": "10m",
+   "bundle_size": 8,
+   "n_bundles": 1250,
+   "m_times_mean": 302.98535705159577,
+   "share_mean": 242.04613812779087,
+   "noshare_mean": 241.45433556745644,
+   "share_below_m_times_mean_pct": 20.11292542874522,
+   "noshare_below_m_times_mean_pct": 20.308249244421784,
+   "share_above_noshare_pct": 0.24509916500095041,
+   "share_per_thread": 30.25576726597386,
+   "noshare_per_thread": 30.181791945932055
+  },
+  {
+   "length": "10m",
+   "bundle_size": 10,
+   "n_bundles": 1000,
+   "m_times_mean": 378.7316963144947,
+   "share_mean": 299.69167707477163,
+   "noshare_mean": 298.7863927696609,
+   "share_below_m_times_mean_pct": 20.86966050343172,
+   "noshare_below_m_times_mean_pct": 21.10869101339965,
+   "share_above_noshare_pct": 0.3029871262606898,
+   "share_per_thread": 29.969167707477162,
+   "noshare_per_thread": 29.87863927696609
+  },
+  {
+   "length": "10m",
+   "bundle_size": 20,
+   "n_bundles": 500,
+   "m_times_mean": 757.4633926289894,
+   "share_mean": 586.0425345114488,
+   "noshare_mean": 581.0911525198012,
+   "share_below_m_times_mean_pct": 22.63090992722121,
+   "noshare_below_m_times_mean_pct": 23.284589304974702,
+   "share_above_noshare_pct": 0.8520835277179506,
+   "share_per_thread": 29.302126725572442,
+   "noshare_per_thread": 29.05455762599006
+  },
+  {
+   "length": "10m",
+   "bundle_size": 25,
+   "n_bundles": 400,
+   "m_times_mean": 946.8292407862368,
+   "share_mean": 728.5701949508258,
+   "noshare_mean": 720.7849633630991,
+   "share_below_m_times_mean_pct": 23.051574289591127,
+   "noshare_below_m_times_mean_pct": 23.873816701671892,
+   "share_above_noshare_pct": 1.0801046058732444,
+   "share_per_thread": 29.142807798033033,
+   "noshare_per_thread": 28.831398534523963
+  },
+  {
+   "length": "10m",
+   "bundle_size": 40,
+   "n_bundles": 250,
+   "m_times_mean": 1514.9267852579787,
+   "share_mean": 1155.1039454235856,
+   "noshare_mean": 1137.049937932026,
+   "share_below_m_times_mean_pct": 23.751830341630566,
+   "noshare_below_m_times_mean_pct": 24.943571597197923,
+   "share_above_noshare_pct": 1.5877937185762248,
+   "share_per_thread": 28.877598635589642,
+   "noshare_per_thread": 28.42624844830065
+  },
+  {
+   "length": "10m",
+   "bundle_size": 50,
+   "n_bundles": 200,
+   "m_times_mean": 1893.6584815724736,
+   "share_mean": 1439.30561972127,
+   "noshare_mean": 1413.751553571078,
+   "share_below_m_times_mean_pct": 23.993389846827817,
+   "noshare_below_m_times_mean_pct": 25.342844693034937,
+   "share_above_noshare_pct": 1.80753584925466,
+   "share_per_thread": 28.7861123944254,
+   "noshare_per_thread": 28.27503107142156
+  },
+  {
+   "length": "1m",
+   "bundle_size": 1,
+   "n_bundles": 10000,
+   "m_times_mean": 72.2667642939976,
+   "share_mean": 72.2667642939976,
+   "noshare_mean": 72.2667642939976,
+   "share_below_m_times_mean_pct": 0.0,
+   "noshare_below_m_times_mean_pct": 0.0,
+   "share_above_noshare_pct": 0.0,
+   "share_per_thread": 72.2667642939976,
+   "noshare_per_thread": 72.2667642939976
+  },
+  {
+   "length": "1m",
+   "bundle_size": 2,
+   "n_bundles": 5000,
+   "m_times_mean": 144.5335285879952,
+   "share_mean": 125.82312125400672,
+   "noshare_mean": 123.1022321932356,
+   "share_below_m_times_mean_pct": 12.945375039811037,
+   "noshare_below_m_times_mean_pct": 14.82790644090015,
+   "share_above_noshare_pct": 2.210267849976999,
+   "share_per_thread": 62.91156062700336,
+   "noshare_per_thread": 61.5511160966178
+  },
+  {
+   "length": "1m",
+   "bundle_size": 4,
+   "n_bundles": 2500,
+   "m_times_mean": 289.0670571759904,
+   "share_mean": 229.9053088831353,
+   "noshare_mean": 198.5022953894868,
+   "share_below_m_times_mean_pct": 20.46644431601077,
+   "noshare_below_m_times_mean_pct": 31.33001825640954,
+   "share_above_noshare_pct": 15.819974994259777,
+   "share_per_thread": 57.47632722078382,
+   "noshare_per_thread": 49.6255738473717
+  },
+  {
+   "length": "1m",
+   "bundle_size": 5,
+   "n_bundles": 2000,
+   "m_times_mean": 361.333821469988,
+   "share_mean": 280.4914280905729,
+   "noshare_mean": 230.47519788061126,
+   "share_below_m_times_mean_pct": 22.373325876478944,
+   "noshare_below_m_times_mean_pct": 36.215437308640006,
+   "share_above_noshare_pct": 21.70135037084149,
+   "share_per_thread": 56.09828561811459,
+   "noshare_per_thread": 46.095039576122254
+  },
+  {
+   "length": "1m",
+   "bundle_size": 8,
+   "n_bundles": 1250,
+   "m_times_mean": 578.1341143519808,
+   "share_mean": 431.73556418840076,
+   "noshare_mean": 322.2716021523486,
+   "share_below_m_times_mean_pct": 25.32259324078727,
+   "noshare_below_m_times_mean_pct": 44.25660168599867,
+   "share_above_noshare_pct": 33.96636914483855,
+   "share_per_thread": 53.966945523550095,
+   "noshare_per_thread": 40.28395026904357
+  },
+  {
+   "length": "1m",
+   "bundle_size": 10,
+   "n_bundles": 1000,
+   "m_times_mean": 722.667642939976,
+   "share_mean": 531.4565605223205,
+   "noshare_mean": 380.27649905772034,
+   "share_below_m_times_mean_pct": 26.45906237613813,
+   "noshare_below_m_times_mean_pct": 47.37878431768866,
+   "share_above_noshare_pct": 39.75529958838011,
+   "share_per_thread": 53.14565605223205,
+   "noshare_per_thread": 38.02764990577204
+  },
+  {
+   "length": "1m",
+   "bundle_size": 20,
+   "n_bundles": 500,
+   "m_times_mean": 1445.335285879952,
+   "share_mean": 1029.8127093876792,
+   "noshare_mean": 680.892582455201,
+   "share_below_m_times_mean_pct": 28.749216915388143,
+   "noshare_below_m_times_mean_pct": 52.8903369960515,
+   "share_above_noshare_pct": 51.24451872780318,
+   "share_per_thread": 51.49063546938396,
+   "noshare_per_thread": 34.04462912276005
+  },
+  {
+   "length": "1m",
+   "bundle_size": 25,
+   "n_bundles": 400,
+   "m_times_mean": 1806.6691073499398,
+   "share_mean": 1276.191849677459,
+   "noshare_mean": 829.8164218616705,
+   "share_below_m_times_mean_pct": 29.36217016798367,
+   "noshare_below_m_times_mean_pct": 54.069263791261555,
+   "share_above_noshare_pct": 53.79206967420065,
+   "share_per_thread": 51.047673987098364,
+   "noshare_per_thread": 33.19265687446682
+  },
+  {
+   "length": "1m",
+   "bundle_size": 40,
+   "n_bundles": 250,
+   "m_times_mean": 2890.670571759904,
+   "share_mean": 2017.5552325277918,
+   "noshare_mean": 1269.8876479234334,
+   "share_below_m_times_mean_pct": 30.2045950085741,
+   "noshare_below_m_times_mean_pct": 56.0694442206779,
+   "share_above_noshare_pct": 58.87667195022897,
+   "share_per_thread": 50.43888081319479,
+   "noshare_per_thread": 31.747191198085837
+  },
+  {
+   "length": "1m",
+   "bundle_size": 50,
+   "n_bundles": 200,
+   "m_times_mean": 3613.3382146998797,
+   "share_mean": 2512.43197826395,
+   "noshare_mean": 1567.124881672655,
+   "share_below_m_times_mean_pct": 30.46784361223628,
+   "noshare_below_m_times_mean_pct": 56.62944378422049,
+   "share_above_noshare_pct": 60.321108269452715,
+   "share_per_thread": 50.248639565279,
+   "noshare_per_thread": 31.3424976334531
+  }
+ ],
+ "robust_perm": {
+  "n_perm": 100,
+  "share_below_m_times_mean_pct_mean": 24.049411819855713,
+  "share_below_m_times_mean_pct_min": 23.953653005062357,
+  "share_below_m_times_mean_pct_max": 24.14381194702717,
+  "share_above_noshare_pct_mean": 1.7905974554817703,
+  "share_above_noshare_pct_min": 1.5747777296960308,
+  "share_above_noshare_pct_max": 2.1027843755424325,
+  "share_mean_mean": 1438.2447548774828,
+  "share_mean_min": 1436.4571388626855,
+  "share_mean_max": 1440.0580997956702
+ }
+}
