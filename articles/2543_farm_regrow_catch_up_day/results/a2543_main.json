@@ -1,0 +1,413 @@
+{
+ "field_check": {
+  "expected": {
+   "base_total": 484,
+   "base_daily_first10": [
+    0,
+    0,
+    4,
+    8,
+    4,
+    16,
+    12,
+    20,
+    4,
+    24
+   ],
+   "base_by_crop": [
+    56,
+    72,
+    112,
+    80,
+    84,
+    80
+   ],
+   "base_plantings": 180,
+   "base_lost": 24,
+   "type_first10": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "offset_first10": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "k_first10": [
+    3,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    1,
+    2
+   ],
+   "fav_first3": [
+    [
+     "A",
+     "E",
+     "F"
+    ],
+    [
+     "A",
+     "F"
+    ],
+    [
+     "A"
+    ]
+   ],
+   "choice_p1_tile1_first5": [
+    "E",
+    "A",
+    "F",
+    "F",
+    "F"
+   ],
+   "n_daily": 48,
+   "players_total_first5": [
+    399,
+    360,
+    224,
+    112,
+    437
+   ],
+   "players_mean_total": 410.73,
+   "players_mean_daily_type": 470.229,
+   "players_mean_2day_type": 355.808,
+   "players_plantings_by_crop": [
+    3012,
+    2387,
+    2324,
+    2058,
+    1444,
+    1567
+   ],
+   "players_planters_by_crop": [
+    37,
+    35,
+    35,
+    32,
+    27,
+    32
+   ],
+   "players_late_tile_days_mean": 11.01
+  },
+  "got": {
+   "base_total": 484,
+   "base_daily_first10": [
+    0,
+    0,
+    4,
+    8,
+    4,
+    16,
+    12,
+    20,
+    4,
+    24
+   ],
+   "base_by_crop": [
+    56,
+    72,
+    112,
+    80,
+    84,
+    80
+   ],
+   "base_plantings": 180,
+   "base_lost": 24,
+   "type_first10": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "offset_first10": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "k_first10": [
+    3,
+    2,
+    1,
+    1,
+    3,
+    3,
+    3,
+    3,
+    1,
+    2
+   ],
+   "fav_first3": [
+    [
+     "A",
+     "E",
+     "F"
+    ],
+    [
+     "A",
+     "F"
+    ],
+    [
+     "A"
+    ]
+   ],
+   "choice_p1_tile1_first5": [
+    "E",
+    "A",
+    "F",
+    "F",
+    "F"
+   ],
+   "n_daily": 48,
+   "players_total_first5": [
+    399,
+    360,
+    224,
+    112,
+    437
+   ],
+   "players_mean_total": 410.73,
+   "players_mean_daily_type": 470.229,
+   "players_mean_2day_type": 355.808,
+   "players_plantings_by_crop": [
+    3012,
+    2387,
+    2324,
+    2058,
+    1444,
+    1567
+   ],
+   "players_planters_by_crop": [
+    37,
+    35,
+    35,
+    32,
+    27,
+    32
+   ],
+   "players_late_tile_days_mean": 11.01
+  },
+  "all_equal": true
+ },
+ "main": {
+  "tiles": 1,
+  "days": 30,
+  "G_total": 24,
+  "E_total": 21,
+  "G_harvests_tile1": 8,
+  "E_harvests_tile1": 3,
+  "G_harvest_count": 8,
+  "E_harvest_count": 3,
+  "first_tie_day": 15,
+  "stay_tie_day": 27,
+  "lead_switches": [
+   {
+    "day": 15,
+    "ahead": "G",
+    "G_cum": 9,
+    "E_cum": 7
+   },
+   {
+    "day": 17,
+    "ahead": "E",
+    "G_cum": 9,
+    "E_cum": 14
+   },
+   {
+    "day": 21,
+    "ahead": "G",
+    "G_cum": 15,
+    "E_cum": 14
+   },
+   {
+    "day": 25,
+    "ahead": "E",
+    "G_cum": 18,
+    "E_cum": 21
+   },
+   {
+    "day": 30,
+    "ahead": "G",
+    "G_cum": 24,
+    "E_cum": 21
+   }
+  ],
+  "formula_G_days": [
+   9,
+   12,
+   15,
+   18,
+   21,
+   24,
+   27,
+   30
+  ],
+  "formula_E_days": [
+   9,
+   17,
+   25
+  ],
+  "formula_G_total": 24,
+  "formula_E_total": 21,
+  "G_over_E_minus1": 0.1428571428571428,
+  "rate_per_day_G_long": 1.0,
+  "rate_per_day_E": 0.875
+ },
+ "tiles24": {
+  "tiles": 24,
+  "days": 30,
+  "G_total": 528,
+  "E_total": 504,
+  "G_harvests_tile1": 8,
+  "E_harvests_tile1": 3,
+  "G_harvest_count": 176,
+  "E_harvest_count": 72,
+  "first_tie_day": 15,
+  "stay_tie_day": 29,
+  "lead_switches": [
+   {
+    "day": 16,
+    "ahead": "G",
+    "G_cum": 192,
+    "E_cum": 168
+   },
+   {
+    "day": 17,
+    "ahead": "E",
+    "G_cum": 216,
+    "E_cum": 224
+   },
+   {
+    "day": 23,
+    "ahead": "G",
+    "G_cum": 360,
+    "E_cum": 336
+   },
+   {
+    "day": 26,
+    "ahead": "E",
+    "G_cum": 432,
+    "E_cum": 448
+   },
+   {
+    "day": 30,
+    "ahead": "G",
+    "G_cum": 528,
+    "E_cum": 504
+   }
+  ]
+ },
+ "robust": [
+  {
+   "variant": "1マス・毎日・30日（主な比べ）",
+   "tiles": 1,
+   "days": 30,
+   "G_total": 24,
+   "E_total": 21,
+   "G_over_E": 1.1428571428571428,
+   "G_harvests_tile1": 8,
+   "E_harvests_tile1": 3,
+   "first_tie_day": 15,
+   "stay_tie_day": 27,
+   "n_lead_switches": 5
+  },
+  {
+   "variant": "24マス・毎日・上限8",
+   "tiles": 24,
+   "days": 30,
+   "G_total": 528,
+   "E_total": 504,
+   "G_over_E": 1.0476190476190477,
+   "G_harvests_tile1": 8,
+   "E_harvests_tile1": 3,
+   "first_tie_day": 15,
+   "stay_tie_day": 29,
+   "n_lead_switches": 5
+  },
+  {
+   "variant": "1マス・2日に1回（奇数日）",
+   "tiles": 1,
+   "days": 30,
+   "G_total": 18,
+   "E_total": 21,
+   "G_over_E": 0.8571428571428571,
+   "G_harvests_tile1": 6,
+   "E_harvests_tile1": 3,
+   "first_tie_day": "",
+   "stay_tie_day": "",
+   "n_lead_switches": 0
+  },
+  {
+   "variant": "24マス・2日に1回（奇数日）・上限8",
+   "tiles": 24,
+   "days": 30,
+   "G_total": 384,
+   "E_total": 504,
+   "G_over_E": 0.7619047619047619,
+   "G_harvests_tile1": 6,
+   "E_harvests_tile1": 3,
+   "first_tie_day": "",
+   "stay_tie_day": "",
+   "n_lead_switches": 0
+  },
+  {
+   "variant": "1マス・毎日・40日",
+   "tiles": 1,
+   "days": 40,
+   "G_total": 33,
+   "E_total": 28,
+   "G_over_E": 1.1785714285714286,
+   "G_harvests_tile1": 11,
+   "E_harvests_tile1": 4,
+   "first_tie_day": 15,
+   "stay_tie_day": 36,
+   "n_lead_switches": 7
+  },
+  {
+   "variant": "24マス・毎日・上限8・40日",
+   "tiles": 24,
+   "days": 40,
+   "G_total": 768,
+   "E_total": 672,
+   "G_over_E": 1.1428571428571428,
+   "G_harvests_tile1": 11,
+   "E_harvests_tile1": 4,
+   "first_tie_day": 15,
+   "stay_tie_day": 36,
+   "n_lead_switches": 7
+  }
+ ]
+}
