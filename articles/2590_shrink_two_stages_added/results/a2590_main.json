@@ -1,0 +1,314 @@
+{
+ "field_check": {
+  "expected": {
+   "t_first3": [
+    11.8,
+    12.759,
+    12.173
+   ],
+   "zd_first3": [
+    -0.9445,
+    -0.5517,
+    -1.3241
+   ],
+   "d_first3": [
+    0.05532,
+    0.05714,
+    0.05332
+   ],
+   "fx_first3": [
+    0.10312,
+    0.10796,
+    0.09687
+   ],
+   "fin_first3": [
+    100.149,
+    99.417,
+    101.061
+   ],
+   "t_mean": 11.559,
+   "d_mean": 0.05998,
+   "fx_mean": 0.1,
+   "fy_mean": 0.10999,
+   "fin_mean": 100.002,
+   "fin_sd": 0.7793,
+   "fin_y_mean": 98.893,
+   "pass_x": 0.8127,
+   "pass_y": 0.4352,
+   "pass_both": 0.3575,
+   "mold": 118.2033
+  },
+  "got": {
+   "t_first3": [
+    11.8,
+    12.759,
+    12.173
+   ],
+   "zd_first3": [
+    -0.9445,
+    -0.5517,
+    -1.3241
+   ],
+   "d_first3": [
+    0.05532,
+    0.05714,
+    0.05332
+   ],
+   "fx_first3": [
+    0.10312,
+    0.10796,
+    0.09687
+   ],
+   "fin_first3": [
+    100.149,
+    99.417,
+    101.061
+   ],
+   "t_mean": 11.559,
+   "d_mean": 0.05998,
+   "fx_mean": 0.1,
+   "fy_mean": 0.10999,
+   "fin_mean": 100.002,
+   "fin_sd": 0.7793,
+   "fin_y_mean": 98.893,
+   "pass_x": 0.8127,
+   "pass_y": 0.4352,
+   "pass_both": 0.3575,
+   "mold": 118.2033
+  },
+  "all_equal": true
+ },
+ "main": {
+  "d_mean": 0.06,
+  "f_mean": 0.1,
+  "sd_scale": 1.0,
+  "s_prod": 0.15400000000000003,
+  "s_add": 0.16,
+  "s_gap": 0.005999999999999978,
+  "mold_prod": 118.2033096926714,
+  "mold_add": 119.04761904761905,
+  "mold_mul_add": 115.99999999999999,
+  "formula_fin_prod": 99.99999999999999,
+  "formula_fin_add": 100.71428571428571,
+  "formula_shift_add": 0.7142857142857082,
+  "formula_fin_mul_add": 98.13599999999998,
+  "fin_prod_mean": 100.00196356887298,
+  "fin_add_mean": 100.71626330865065,
+  "fin_mul_add_mean": 98.13792696794918,
+  "pass_prod": 0.8127,
+  "pass_add": 0.6377,
+  "pass_mul_add": 0.1175,
+  "pass_drop_pt": 17.499999999999993,
+  "field_prod": {
+   "mean": 100.00196356887298,
+   "sd": 0.7793498596860186,
+   "q10": 99.03112045031081,
+   "q90": 100.96880251456419,
+   "pass": 0.8127,
+   "below": 0.0936,
+   "above": 0.0937
+  },
+  "field_add": {
+   "mean": 100.71626330865065,
+   "sd": 0.7849166443980615,
+   "q10": 99.73848559638445,
+   "q90": 101.69000824681108,
+   "pass": 0.6377,
+   "below": 0.0169,
+   "above": 0.3454
+  },
+  "field_mul_add": {
+   "mean": 98.13792696794918,
+   "sd": 0.7648227783014708,
+   "q10": 97.18518036511699,
+   "q90": 99.0867440356927,
+   "pass": 0.1175,
+   "below": 0.882,
+   "above": 0.0005
+  },
+  "mold_gap_add_minus_prod": 0.8443093549476544,
+  "mold_prod_equals_common": true
+ },
+ "robust": [
+  {
+   "variant": "乾かす4%・焼く6%",
+   "d_mean": 0.04,
+   "f_mean": 0.06,
+   "sd_scale": 1.0,
+   "s_prod": 0.09760000000000013,
+   "s_add": 0.1,
+   "s_gap": 0.0023999999999998745,
+   "mold_prod": 110.81560283687945,
+   "mold_add": 111.11111111111111,
+   "mold_mul_add": 110.00000000000001,
+   "formula_fin_prod": 100.0,
+   "formula_fin_add": 100.26666666666667,
+   "formula_shift_add": 0.2666666666666657,
+   "formula_fin_mul_add": 99.264,
+   "fin_prod_mean": 100.00192606757285,
+   "fin_add_mean": 100.26859787041971,
+   "fin_mul_add_mean": 99.26591189171552,
+   "pass_prod": 0.8266,
+   "pass_add": 0.8021,
+   "pass_mul_add": 0.634,
+   "pass_drop_pt": 2.4499999999999966
+  },
+  {
+   "variant": "乾かす6%・焼く10%（主な比べ）",
+   "d_mean": 0.06,
+   "f_mean": 0.1,
+   "sd_scale": 1.0,
+   "s_prod": 0.15400000000000003,
+   "s_add": 0.16,
+   "s_gap": 0.005999999999999978,
+   "mold_prod": 118.2033096926714,
+   "mold_add": 119.04761904761905,
+   "mold_mul_add": 115.99999999999999,
+   "formula_fin_prod": 99.99999999999999,
+   "formula_fin_add": 100.71428571428571,
+   "formula_shift_add": 0.7142857142857082,
+   "formula_fin_mul_add": 98.13599999999998,
+   "fin_prod_mean": 100.00196356887298,
+   "fin_add_mean": 100.71626330865065,
+   "fin_mul_add_mean": 98.13792696794918,
+   "pass_prod": 0.8127,
+   "pass_add": 0.6377,
+   "pass_mul_add": 0.1175,
+   "pass_drop_pt": 17.499999999999993
+  },
+  {
+   "variant": "乾かす8%・焼く12%",
+   "d_mean": 0.08,
+   "f_mean": 0.12,
+   "sd_scale": 1.0,
+   "s_prod": 0.1904,
+   "s_add": 0.2,
+   "s_gap": 0.009599999999999997,
+   "mold_prod": 123.51778656126483,
+   "mold_add": 125.0,
+   "mold_mul_add": 120.0,
+   "formula_fin_prod": 100.0,
+   "formula_fin_add": 101.2,
+   "formula_shift_add": 1.2000000000000028,
+   "formula_fin_mul_add": 97.152,
+   "fin_prod_mean": 100.00200617677064,
+   "fin_add_mean": 101.20203025089188,
+   "fin_mul_add_mean": 97.15394904085622,
+   "pass_prod": 0.8038,
+   "pass_add": 0.388,
+   "pass_mul_add": 0.0124,
+   "pass_drop_pt": 41.58
+  },
+  {
+   "variant": "乾かす6%・焼く10%・ばらつき0.5倍",
+   "d_mean": 0.06,
+   "f_mean": 0.1,
+   "sd_scale": 0.5,
+   "s_prod": 0.15400000000000003,
+   "s_add": 0.16,
+   "s_gap": 0.005999999999999978,
+   "mold_prod": 118.2033096926714,
+   "mold_add": 119.04761904761905,
+   "mold_mul_add": 115.99999999999999,
+   "formula_fin_prod": 99.99999999999999,
+   "formula_fin_add": 100.71428571428571,
+   "formula_shift_add": 0.7142857142857082,
+   "formula_fin_mul_add": 98.13599999999998,
+   "fin_prod_mean": 100.00098088656716,
+   "fin_add_mean": 100.7152736071855,
+   "fin_mul_add_mean": 98.13696260284152,
+   "pass_prod": 0.9844,
+   "pass_add": 0.7813,
+   "pass_mul_add": 0.0169,
+   "pass_drop_pt": 20.310000000000006
+  },
+  {
+   "variant": "乾かす6%・焼く10%・ばらつき2倍",
+   "d_mean": 0.06,
+   "f_mean": 0.1,
+   "sd_scale": 2.0,
+   "s_prod": 0.15400000000000003,
+   "s_add": 0.16,
+   "s_gap": 0.005999999999999978,
+   "mold_prod": 118.2033096926714,
+   "mold_add": 119.04761904761905,
+   "mold_mul_add": 115.99999999999999,
+   "formula_fin_prod": 99.99999999999999,
+   "formula_fin_add": 100.71428571428571,
+   "formula_shift_add": 0.7142857142857082,
+   "formula_fin_mul_add": 98.13599999999998,
+   "fin_prod_mean": 100.00393432070067,
+   "fin_add_mean": 100.71824813727712,
+   "fin_mul_add_mean": 98.1398609849628,
+   "pass_prod": 0.507,
+   "pass_add": 0.4526,
+   "pass_mul_add": 0.2372,
+   "pass_drop_pt": 5.44
+  },
+  {
+   "variant": "乾かす6%・焼く10%・ばらつき0",
+   "d_mean": 0.06,
+   "f_mean": 0.1,
+   "sd_scale": 0.0,
+   "s_prod": 0.15400000000000003,
+   "s_add": 0.16,
+   "s_gap": 0.005999999999999978,
+   "mold_prod": 118.2033096926714,
+   "mold_add": 119.04761904761905,
+   "mold_mul_add": 115.99999999999999,
+   "formula_fin_prod": 99.99999999999999,
+   "formula_fin_add": 100.71428571428571,
+   "formula_shift_add": 0.7142857142857082,
+   "formula_fin_mul_add": 98.13599999999998,
+   "fin_prod_mean": 99.99999999999999,
+   "fin_add_mean": 100.71428571428568,
+   "fin_mul_add_mean": 98.13599999999998,
+   "pass_prod": 1.0,
+   "pass_add": 1.0,
+   "pass_mul_add": 0.0,
+   "pass_drop_pt": 0.0
+  }
+ ],
+ "refield": [
+  {
+   "seed": 259001,
+   "pass_prod": 0.8186,
+   "pass_add": 0.6366,
+   "pass_drop_pt": 18.199999999999996,
+   "fin_add_mean": 100.72312520617609
+  },
+  {
+   "seed": 259002,
+   "pass_prod": 0.8207,
+   "pass_add": 0.6355,
+   "pass_drop_pt": 18.520000000000003,
+   "fin_add_mean": 100.70279222222685
+  },
+  {
+   "seed": 259003,
+   "pass_prod": 0.8193,
+   "pass_add": 0.6359,
+   "pass_drop_pt": 18.34,
+   "fin_add_mean": 100.72371741175408
+  },
+  {
+   "seed": 259004,
+   "pass_prod": 0.8154,
+   "pass_add": 0.6435,
+   "pass_drop_pt": 17.190000000000005,
+   "fin_add_mean": 100.6976229967443
+  },
+  {
+   "seed": 259005,
+   "pass_prod": 0.8189,
+   "pass_add": 0.6408,
+   "pass_drop_pt": 17.80999999999999,
+   "fin_add_mean": 100.70810884495472
+  }
+ ],
+ "refield_range": {
+  "pass_drop_pt_min": 17.190000000000005,
+  "pass_drop_pt_max": 18.520000000000003
+ },
+ "grid_max_shift": 1.8421052631578902
+}
