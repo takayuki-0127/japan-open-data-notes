@@ -1,0 +1,420 @@
+{
+ "field_check": {
+  "expected": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "got": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "all_equal": true
+ },
+ "main": {
+  "stop": {
+   "all": {
+    "n_sets": 10000,
+    "value_gap_mean_pct": 46.48540075935339,
+    "ratio_gap_mean_pct": 9.113467212776717,
+    "value_gap_of_means_pct": 46.67808042587359,
+    "ratio_gap_of_means_pct": 7.611594153077794,
+    "value_better_share_pct": 4.38,
+    "tie_share_pct": 0.52,
+    "ratio_better_share_pct": 95.1,
+    "value_gap_max_pct": 87.43169398907104,
+    "ratio_gap_max_pct": 51.11111111111111
+   },
+   "by_rel": [
+    {
+     "rel": 0,
+     "rel_name": "無関係",
+     "n_sets": 3359,
+     "value_gap_mean_pct": 39.748731488678594,
+     "ratio_gap_mean_pct": 5.046244291291593,
+     "value_gap_of_means_pct": 39.86568149989448,
+     "ratio_gap_of_means_pct": 4.734446213676313,
+     "value_better_share_pct": 1.637392080976481,
+     "tie_share_pct": 0.3870199464126228,
+     "ratio_better_share_pct": 97.9755879726109,
+     "value_gap_max_pct": 87.43169398907104,
+     "ratio_gap_max_pct": 33.064516129032256
+    },
+    {
+     "rel": 1,
+     "rel_name": "重さに比例",
+     "n_sets": 3371,
+     "value_gap_mean_pct": 42.05197954571928,
+     "ratio_gap_mean_pct": 15.300853968971493,
+     "value_gap_of_means_pct": 41.99759865237805,
+     "ratio_gap_of_means_pct": 15.234519670740598,
+     "value_better_share_pct": 11.331948976564817,
+     "tie_share_pct": 1.156926727973895,
+     "ratio_better_share_pct": 87.51112429546129,
+     "value_gap_max_pct": 63.541666666666664,
+     "ratio_gap_max_pct": 51.11111111111111
+    },
+    {
+     "rel": 2,
+     "rel_name": "重さの平方根",
+     "n_sets": 3270,
+     "value_gap_mean_pct": 57.975778432551316,
+     "ratio_gap_mean_pct": 6.912892606702082,
+     "value_gap_of_means_pct": 58.261730722214935,
+     "ratio_gap_of_means_pct": 6.809718349283733,
+     "value_better_share_pct": 0.03058103975535168,
+     "tie_share_pct": 0.0,
+     "ratio_better_share_pct": 99.96941896024465,
+     "value_gap_max_pct": 78.43137254901961,
+     "ratio_gap_max_pct": 31.61764705882353
+    }
+   ]
+  },
+  "skip": {
+   "all": {
+    "n_sets": 10000,
+    "value_gap_mean_pct": 19.75768210434123,
+    "ratio_gap_mean_pct": 2.5676683244786407,
+    "value_gap_of_means_pct": 21.48440665231046,
+    "ratio_gap_of_means_pct": 2.4537331463916012,
+    "value_better_share_pct": 7.3,
+    "tie_share_pct": 3.9699999999999998,
+    "ratio_better_share_pct": 88.73,
+    "value_gap_max_pct": 70.41800643086816,
+    "ratio_gap_max_pct": 22.22222222222222
+   },
+   "by_rel": [
+    {
+     "rel": 0,
+     "rel_name": "無関係",
+     "n_sets": 3359,
+     "value_gap_mean_pct": 17.29422801947386,
+     "ratio_gap_mean_pct": 1.6133787229130947,
+     "value_gap_of_means_pct": 17.474971154821183,
+     "ratio_gap_of_means_pct": 1.5328369130588437,
+     "value_better_share_pct": 8.544209586186364,
+     "tie_share_pct": 6.460256028579934,
+     "ratio_better_share_pct": 84.9955343852337,
+     "value_gap_max_pct": 70.41800643086816,
+     "ratio_gap_max_pct": 21.678321678321677
+    },
+    {
+     "rel": 1,
+     "rel_name": "重さに比例",
+     "n_sets": 3371,
+     "value_gap_mean_pct": 8.352424289479266,
+     "ratio_gap_mean_pct": 2.3775327635668986,
+     "value_gap_of_means_pct": 8.38112134571043,
+     "ratio_gap_of_means_pct": 2.373272164677498,
+     "value_better_share_pct": 12.87451794719668,
+     "tie_share_pct": 5.339661821417977,
+     "ratio_better_share_pct": 81.78582023138534,
+     "value_gap_max_pct": 33.33333333333333,
+     "ratio_gap_max_pct": 22.22222222222222
+    },
+    {
+     "rel": 2,
+     "rel_name": "重さの平方根",
+     "n_sets": 3270,
+     "value_gap_mean_pct": 34.04571463185474,
+     "ratio_gap_mean_pct": 3.7439391952713463,
+     "value_gap_of_means_pct": 34.44029493779874,
+     "ratio_gap_of_means_pct": 3.6920373172140364,
+     "value_better_share_pct": 0.27522935779816515,
+     "tie_share_pct": 0.0,
+     "ratio_better_share_pct": 99.72477064220183,
+     "value_gap_max_pct": 56.666666666666664,
+     "ratio_gap_max_pct": 20.97902097902098
+    }
+   ]
+  },
+  "example_value_wins_rel1": {
+   "set_no": 764,
+   "w": [
+    26,
+    7,
+    28,
+    24,
+    18,
+    22,
+    3,
+    19,
+    29,
+    29,
+    29,
+    15,
+    19,
+    16,
+    11,
+    12,
+    30,
+    19,
+    29,
+    14
+   ],
+   "v": [
+    50,
+    11,
+    39,
+    50,
+    27,
+    42,
+    6,
+    34,
+    50,
+    49,
+    50,
+    18,
+    26,
+    26,
+    13,
+    20,
+    39,
+    24,
+    50,
+    17
+   ],
+   "ratio_got": 56.0,
+   "value_got": 100.0,
+   "best": 100.0
+  }
+ },
+ "robust": [
+  {
+   "variant": "共通の場（上限50・やめる）",
+   "value_gap_mean_pct": 46.48540075935339,
+   "ratio_gap_mean_pct": 9.113467212776717,
+   "value_gap_rel0": 39.748731488678594,
+   "value_gap_rel1": 42.05197954571928,
+   "value_gap_rel2": 57.975778432551316,
+   "ratio_gap_rel0": 5.046244291291593,
+   "ratio_gap_rel1": 15.300853968971493,
+   "ratio_gap_rel2": 6.912892606702082,
+   "value_better_share_pct": 4.38,
+   "value_better_rel0": 1.637392080976481,
+   "value_better_rel1": 11.331948976564817,
+   "value_better_rel2": 0.03058103975535168
+  },
+  {
+   "variant": "飛ばして詰める",
+   "value_gap_mean_pct": 19.75768210434123,
+   "ratio_gap_mean_pct": 2.5676683244786407,
+   "value_gap_rel0": 17.29422801947386,
+   "value_gap_rel1": 8.352424289479266,
+   "value_gap_rel2": 34.04571463185474,
+   "ratio_gap_rel0": 1.6133787229130947,
+   "ratio_gap_rel1": 2.3775327635668986,
+   "ratio_gap_rel2": 3.7439391952713463,
+   "value_better_share_pct": 7.3,
+   "value_better_rel0": 8.544209586186364,
+   "value_better_rel1": 12.87451794719668,
+   "value_better_rel2": 0.27522935779816515
+  },
+  {
+   "variant": "上限100（やめる）",
+   "value_gap_mean_pct": 26.805025721178904,
+   "ratio_gap_mean_pct": 5.73206338759381,
+   "value_gap_rel0": 20.195349487165785,
+   "value_gap_rel1": 20.485549676774884,
+   "value_gap_rel2": 40.10926309602171,
+   "ratio_gap_rel0": 3.628153808985351,
+   "ratio_gap_rel1": 8.567737824074195,
+   "ratio_gap_rel2": 4.96997584911382,
+   "value_better_share_pct": 5.62,
+   "value_better_rel0": 4.733551652277463,
+   "value_better_rel1": 11.925244734500149,
+   "value_better_rel2": 0.03058103975535168
+  },
+  {
+   "variant": "上限100（飛ばして詰める）",
+   "value_gap_mean_pct": 14.276216176076591,
+   "ratio_gap_mean_pct": 1.7258866569142224,
+   "value_gap_rel0": 8.805041205502652,
+   "value_gap_rel1": 7.460355457031592,
+   "value_gap_rel2": 26.92268198955015,
+   "ratio_gap_rel0": 1.0765349437116525,
+   "ratio_gap_rel1": 1.47109754796616,
+   "ratio_gap_rel2": 2.655570599088948,
+   "value_better_share_pct": 5.489999999999999,
+   "value_better_rel0": 11.04495385531408,
+   "value_better_rel1": 5.22100266983091,
+   "value_better_rel2": 0.06116207951070336
+  },
+  {
+   "variant": "物の組を作り直す（seed 261401）",
+   "value_gap_mean_pct": 46.572965452438886,
+   "ratio_gap_mean_pct": 9.21290554812435,
+   "value_gap_rel0": 39.70681545766067,
+   "value_gap_rel1": 42.685162836781366,
+   "value_gap_rel2": 57.908854018193004,
+   "ratio_gap_rel0": 4.9872635695340355,
+   "ratio_gap_rel1": 15.566071962768413,
+   "ratio_gap_rel2": 7.1398851967153085,
+   "value_better_share_pct": 4.15,
+   "value_better_rel0": 1.8626309662398137,
+   "value_better_rel1": 10.42540443379269,
+   "value_better_rel2": 0.09299442033477992
+  },
+  {
+   "variant": "物の組を作り直す（seed 261402）",
+   "value_gap_mean_pct": 46.68194158022353,
+   "ratio_gap_mean_pct": 9.019786071296885,
+   "value_gap_rel0": 39.54306711547067,
+   "value_gap_rel1": 42.73014477453804,
+   "value_gap_rel2": 57.95846590996641,
+   "ratio_gap_rel0": 4.850850528843078,
+   "ratio_gap_rel1": 15.268432884916104,
+   "ratio_gap_rel2": 7.001965611331151,
+   "value_better_share_pct": 3.9899999999999998,
+   "value_better_rel0": 1.9538188277087036,
+   "value_better_rel1": 10.0,
+   "value_better_rel2": 0.03028467595396729
+  },
+  {
+   "variant": "物の組を作り直す（seed 261403）",
+   "value_gap_mean_pct": 46.745383616499076,
+   "ratio_gap_mean_pct": 9.210681285206755,
+   "value_gap_rel0": 39.76257051235055,
+   "value_gap_rel1": 42.28293401026156,
+   "value_gap_rel2": 57.952446784533265,
+   "ratio_gap_rel0": 4.81285528072587,
+   "ratio_gap_rel1": 15.597518077645791,
+   "ratio_gap_rel2": 7.213231711233028,
+   "value_better_share_pct": 4.49,
+   "value_better_rel0": 1.9720873786407769,
+   "value_better_rel1": 11.515333734215274,
+   "value_better_rel2": 0.029603315571343988
+  },
+  {
+   "variant": "物の組を作り直す（seed 261404）",
+   "value_gap_mean_pct": 46.47028280797941,
+   "ratio_gap_mean_pct": 8.968649679710111,
+   "value_gap_rel0": 39.68693869076406,
+   "value_gap_rel1": 42.54831172571454,
+   "value_gap_rel2": 57.40660189584379,
+   "ratio_gap_rel0": 4.832037817917074,
+   "ratio_gap_rel1": 15.116967515906484,
+   "ratio_gap_rel2": 7.043353213845853,
+   "value_better_share_pct": 4.07,
+   "value_better_rel0": 1.6799292661361624,
+   "value_better_rel1": 10.44055522027761,
+   "value_better_rel2": 0.12146978439113272
+  },
+  {
+   "variant": "物の組を作り直す（seed 261405）",
+   "value_gap_mean_pct": 46.569918647938586,
+   "ratio_gap_mean_pct": 9.133087380338623,
+   "value_gap_rel0": 39.782006777611905,
+   "value_gap_rel1": 41.764610013193526,
+   "value_gap_rel2": 57.85951818062191,
+   "ratio_gap_rel0": 4.968891739381294,
+   "ratio_gap_rel1": 15.27741186472733,
+   "ratio_gap_rel2": 7.1624295257791575,
+   "value_better_share_pct": 4.4799999999999995,
+   "value_better_rel0": 1.7319963536918872,
+   "value_better_rel1": 11.693791440626883,
+   "value_better_rel2": 0.08846947803007962
+  }
+ ]
+}

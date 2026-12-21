@@ -1,0 +1,488 @@
+{
+ "field_check": {
+  "expected": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "got": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "all_equal": true
+ },
+ "main": {
+  "mean": 3.4851862168681946,
+  "max": 47.91666666666667,
+  "equal_share_pct": 61.7,
+  "q50": 0.0,
+  "q90": 14.285714285714285,
+  "q99": 30.18867924528302,
+  "best_mean": 500.4642,
+  "best_only_mean": 496.1655,
+  "gap_of_means_pct": 0.858942557729403,
+  "leftover_mean": 2.1457,
+  "count_mean": 22.9877,
+  "by_rel": [
+   {
+    "rel": "無関係",
+    "n_sets": 3359,
+    "mean": 0.42976842979720686,
+    "max": 19.553072625698324,
+    "equal_share_pct": 84.01309913664781,
+    "q50": 0.0,
+    "q90": 1.7543859649122806,
+    "q99": 5.369127516778524,
+    "leftover_mean": 0.6743078297112236,
+    "best_mean": 1015.1396248883597,
+    "best_only_mean": 1013.3206311402203,
+    "best_item_w_mean": 2.650491217624293
+   },
+   {
+    "rel": "重さに比例",
+    "n_sets": 3371,
+    "mean": 9.495468660726493,
+    "max": 47.91666666666667,
+    "equal_share_pct": 17.73954316226639,
+    "q50": 6.796116504854369,
+    "q90": 23.364485981308412,
+    "q99": 31.372549019607842,
+    "leftover_mean": 5.19697419163453,
+    "best_mean": 104.28507861168792,
+    "best_only_mean": 94.41293384752299,
+    "best_item_w_mean": 12.854049243547909
+   },
+   {
+    "rel": "重さの平方根",
+    "n_sets": 3270,
+    "mean": 0.4278425558667027,
+    "max": 14.838709677419354,
+    "equal_share_pct": 84.09785932721712,
+    "q50": 0.0,
+    "q90": 2.2222222222222223,
+    "q99": 4.0,
+    "leftover_mean": 0.5116207951070336,
+    "best_mean": 380.1966360856269,
+    "best_only_mean": 379.0963302752294,
+    "best_item_w_mean": 2.2122324159021405
+   }
+  ],
+  "worst_set": {
+   "set_no": 5950,
+   "rel": "重さに比例",
+   "best": 96.0,
+   "best_only": 50.0,
+   "gap_pct": 47.91666666666667,
+   "best_item_no": 6,
+   "best_item_w": 26,
+   "best_item_v": 50,
+   "best_item_count": 1,
+   "best_choice": [
+    {
+     "item_no": 6,
+     "w": 26,
+     "v": 50,
+     "count": 1
+    },
+    {
+     "item_no": 15,
+     "w": 12,
+     "v": 23,
+     "count": 2
+    }
+   ],
+   "best_check_by_single_table": 96.0
+  },
+  "by_best_item_weight": [
+   {
+    "w_best": 1,
+    "n_sets": 2961,
+    "gap_mean": 0.0,
+    "gap_max": 0.0,
+    "leftover_mean": 0.0
+   },
+   {
+    "w_best": 2,
+    "n_sets": 1598,
+    "gap_mean": 0.0,
+    "gap_max": 0.0,
+    "leftover_mean": 0.0
+   },
+   {
+    "w_best": 3,
+    "n_sets": 959,
+    "gap_mean": 1.4834403806044736,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 4,
+    "n_sets": 649,
+    "gap_mean": 1.7987461410215317,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 5,
+    "n_sets": 517,
+    "gap_mean": 0.0,
+    "gap_max": 0.0,
+    "leftover_mean": 0.0
+   },
+   {
+    "w_best": 6,
+    "n_sets": 374,
+    "gap_mean": 2.110603471195302,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 7,
+    "n_sets": 312,
+    "gap_mean": 0.8538798023821983,
+    "gap_max": 2.0,
+    "leftover_mean": 1.0
+   },
+   {
+    "w_best": 8,
+    "n_sets": 217,
+    "gap_mean": 2.5953040205383555,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 9,
+    "n_sets": 180,
+    "gap_mean": 8.268492554107763,
+    "gap_max": 10.0,
+    "leftover_mean": 5.0
+   },
+   {
+    "w_best": 10,
+    "n_sets": 167,
+    "gap_mean": 0.0,
+    "gap_max": 0.0,
+    "leftover_mean": 0.0
+   },
+   {
+    "w_best": 11,
+    "n_sets": 160,
+    "gap_mean": 10.731331009479307,
+    "gap_max": 12.0,
+    "leftover_mean": 6.0
+   },
+   {
+    "w_best": 12,
+    "n_sets": 157,
+    "gap_mean": 2.998189375028107,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 13,
+    "n_sets": 168,
+    "gap_mean": 20.48337549754145,
+    "gap_max": 22.0,
+    "leftover_mean": 11.0
+   },
+   {
+    "w_best": 14,
+    "n_sets": 156,
+    "gap_mean": 14.843177930200595,
+    "gap_max": 16.0,
+    "leftover_mean": 8.0
+   },
+   {
+    "w_best": 15,
+    "n_sets": 123,
+    "gap_mean": 8.652926324273011,
+    "gap_max": 10.0,
+    "leftover_mean": 5.0
+   },
+   {
+    "w_best": 16,
+    "n_sets": 152,
+    "gap_mean": 3.1477136173382516,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 17,
+    "n_sets": 147,
+    "gap_mean": 30.57333745877791,
+    "gap_max": 32.0,
+    "leftover_mean": 16.0
+   },
+   {
+    "w_best": 18,
+    "n_sets": 150,
+    "gap_mean": 26.75572889694668,
+    "gap_max": 28.000000000000004,
+    "leftover_mean": 14.0
+   },
+   {
+    "w_best": 19,
+    "n_sets": 148,
+    "gap_mean": 22.66673008484862,
+    "gap_max": 24.0,
+    "leftover_mean": 12.0
+   },
+   {
+    "w_best": 20,
+    "n_sets": 154,
+    "gap_mean": 18.5228140727888,
+    "gap_max": 20.0,
+    "leftover_mean": 10.0
+   },
+   {
+    "w_best": 21,
+    "n_sets": 131,
+    "gap_mean": 14.722756078828462,
+    "gap_max": 16.0,
+    "leftover_mean": 8.0
+   },
+   {
+    "w_best": 22,
+    "n_sets": 156,
+    "gap_mean": 10.787308027998364,
+    "gap_max": 12.0,
+    "leftover_mean": 6.0
+   },
+   {
+    "w_best": 23,
+    "n_sets": 136,
+    "gap_mean": 6.710958665625582,
+    "gap_max": 8.0,
+    "leftover_mean": 4.0
+   },
+   {
+    "w_best": 24,
+    "n_sets": 95,
+    "gap_mean": 3.0194835352126415,
+    "gap_max": 4.0,
+    "leftover_mean": 2.0
+   },
+   {
+    "w_best": 25,
+    "n_sets": 30,
+    "gap_mean": 0.0,
+    "gap_max": 0.0,
+    "leftover_mean": 0.0
+   },
+   {
+    "w_best": 26,
+    "n_sets": 3,
+    "gap_mean": 47.15501792114696,
+    "gap_max": 47.91666666666667,
+    "leftover_mean": 24.0
+   }
+  ]
+ },
+ "robust_cap_rule": [
+  {
+   "cap": 20,
+   "rule": "いちばん良い物だけ",
+   "gap_mean": 10.356425291902852,
+   "gap_max": 100.0,
+   "equal_share_pct": 66.62,
+   "q90": 30.0,
+   "gap_mean_rel0": 1.3384309301278448,
+   "gap_mean_rel1": 28.37873962740381,
+   "gap_mean_rel2": 1.0408966791287013,
+   "leftover_mean": 2.3706
+  },
+  {
+   "cap": 20,
+   "rule": "残りに次の順を詰める",
+   "gap_mean": 0.6608235179896523,
+   "gap_max": 33.33333333333333,
+   "equal_share_pct": 88.88000000000001,
+   "q90": 2.380952380952381,
+   "gap_mean_rel0": 0.2964016404818637,
+   "gap_mean_rel1": 1.166921414069126,
+   "gap_mean_rel2": 0.513434245471229,
+   "leftover_mean": 0.3291
+  },
+  {
+   "cap": 50,
+   "rule": "いちばん良い物だけ",
+   "gap_mean": 3.4851862168681946,
+   "gap_max": 47.91666666666667,
+   "equal_share_pct": 61.7,
+   "q90": 14.285714285714285,
+   "gap_mean_rel0": 0.42976842979720686,
+   "gap_mean_rel1": 9.495468660726493,
+   "gap_mean_rel2": 0.4278425558667027,
+   "leftover_mean": 2.1457
+  },
+  {
+   "cap": 50,
+   "rule": "残りに次の順を詰める",
+   "gap_mean": 0.33117966002349086,
+   "gap_max": 15.568862275449103,
+   "equal_share_pct": 85.14,
+   "q90": 1.1764705882352942,
+   "gap_mean_rel0": 0.12510880449171788,
+   "gap_mean_rel1": 0.5907208681526049,
+   "gap_mean_rel2": 0.2753015533348003,
+   "leftover_mean": 0.4082
+  },
+  {
+   "cap": 100,
+   "rule": "いちばん良い物だけ",
+   "gap_mean": 1.554997451161207,
+   "gap_max": 21.875,
+   "equal_share_pct": 69.17999999999999,
+   "q90": 6.122448979591836,
+   "gap_mean_rel0": 0.14297720661540905,
+   "gap_mean_rel1": 4.354519123274955,
+   "gap_mean_rel2": 0.1194587492449655,
+   "leftover_mean": 1.8524
+  },
+  {
+   "cap": 100,
+   "rule": "残りに次の順を詰める",
+   "gap_mean": 0.13207726089666913,
+   "gap_max": 6.796116504854369,
+   "equal_share_pct": 87.77000000000001,
+   "q90": 0.4716981132075472,
+   "gap_mean_rel0": 0.04311152636511906,
+   "gap_mean_rel1": 0.26545308008185525,
+   "gap_mean_rel2": 0.08596900885330946,
+   "leftover_mean": 0.2882
+  }
+ ],
+ "robust_refield": [
+  {
+   "seed": 261701,
+   "gap_mean": 3.4996712316699776,
+   "gap_max": 47.368421052631575,
+   "equal_share_pct": 62.239999999999995
+  },
+  {
+   "seed": 261702,
+   "gap_mean": 3.5896610568852325,
+   "gap_max": 47.368421052631575,
+   "equal_share_pct": 61.050000000000004
+  },
+  {
+   "seed": 261703,
+   "gap_mean": 3.457388637647967,
+   "gap_max": 47.91666666666667,
+   "equal_share_pct": 62.41
+  },
+  {
+   "seed": 261704,
+   "gap_mean": 3.321438133122312,
+   "gap_max": 47.91666666666667,
+   "equal_share_pct": 62.01
+  },
+  {
+   "seed": 261705,
+   "gap_mean": 3.44335778948574,
+   "gap_max": 47.368421052631575,
+   "equal_share_pct": 62.050000000000004
+  }
+ ]
+}

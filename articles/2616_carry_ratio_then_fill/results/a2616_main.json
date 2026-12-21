@@ -1,0 +1,328 @@
+{
+ "field_check": {
+  "expected": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "got": {
+   "rel_counts": [
+    3359,
+    3371,
+    3270
+   ],
+   "set1_w_first5": [
+    7,
+    28,
+    15,
+    11,
+    29
+   ],
+   "set1_v_first5": [
+    2,
+    31,
+    12,
+    40,
+    23
+   ],
+   "w_mean": 15.5127,
+   "v_mean": 28.0989,
+   "v_mean_by_rel": [
+    25.4495,
+    25.4673,
+    33.5332
+   ],
+   "best_first5": [
+    190,
+    163,
+    104,
+    208,
+    191
+   ],
+   "brute_first3": [
+    190,
+    163,
+    104
+   ],
+   "best_mean": 162.9028,
+   "best_weight_mean": 49.3301,
+   "best_items_mean": 5.8849,
+   "ratio_first5": [
+    187,
+    145,
+    71,
+    165,
+    168
+   ],
+   "ratio_mean": 150.5033,
+   "ratio_gap_mean_pct": 9.1135,
+   "ratio_gap_max_pct": 51.1111,
+   "value_mean": 86.8629,
+   "value_gap_mean_pct": 46.4854
+  },
+  "all_equal": true
+ },
+ "main": {
+  "best_mean": 162.9028,
+  "stop": {
+   "gap_mean_pct": 9.113467212776717,
+   "gap_max_pct": 51.11111111111111,
+   "equal_share_pct": 21.16,
+   "gap_q50_pct": 6.25,
+   "gap_q90_pct": 22.772277227722775,
+   "gap_q99_pct": 42.10526315789473,
+   "got_mean": 150.5033,
+   "gap_of_means_pct": 7.611594153077794
+  },
+  "skip": {
+   "gap_mean_pct": 2.5676683244786407,
+   "gap_max_pct": 22.22222222222222,
+   "equal_share_pct": 42.03,
+   "gap_q50_pct": 1.0416666666666665,
+   "gap_q90_pct": 7.471264367816093,
+   "gap_q99_pct": 13.855421686746988,
+   "got_mean": 158.9056,
+   "gap_of_means_pct": 2.4537331463916012
+  },
+  "skip_or_best_single": {
+   "gap_mean_pct": 2.5676683244786407,
+   "gap_max_pct": 22.22222222222222,
+   "equal_share_pct": 42.03,
+   "gap_q50_pct": 1.0416666666666665,
+   "gap_q90_pct": 7.471264367816093,
+   "gap_q99_pct": 13.855421686746988,
+   "got_mean": 158.9056,
+   "gap_of_means_pct": 2.4537331463916012
+  },
+  "gap_shrink_pt": 6.545798888298076,
+  "skip_added_items_mean": 0.771,
+  "skip_added_any_share_pct": 52.43,
+  "skip_added_value_mean": 8.4023,
+  "weight_stop_mean": 42.6299,
+  "weight_skip_mean": 47.3032,
+  "weight_best_mean": 49.3301,
+  "skip_better_than_stop_share_pct": 52.43,
+  "best_single_better_share_pct": 0.0,
+  "worst_skip": {
+   "set_no": 1097,
+   "rel": 1,
+   "best": 99.0,
+   "skip": 77.0,
+   "stop": 57.0,
+   "gap_pct": 22.22222222222222,
+   "skip_items_w": [
+    15,
+    3,
+    6,
+    1,
+    6,
+    3,
+    6
+   ],
+   "skip_items_v": [
+    31,
+    6,
+    9,
+    2,
+    11,
+    6,
+    12
+   ],
+   "best_items_w": [
+    15,
+    26,
+    3,
+    6
+   ],
+   "best_items_v": [
+    31,
+    50,
+    6,
+    12
+   ]
+  }
+ },
+ "by_rel": [
+  {
+   "rel": 0,
+   "rel_name": "無関係",
+   "n_sets": 3359,
+   "stop_gap_mean_pct": 5.046244291291593,
+   "skip_gap_mean_pct": 1.6133787229130947,
+   "stop_gap_max_pct": 33.064516129032256,
+   "skip_gap_max_pct": 21.678321678321677,
+   "stop_equal_share_pct": 30.038701994641265,
+   "skip_equal_share_pct": 54.897290860375115
+  },
+  {
+   "rel": 1,
+   "rel_name": "重さに比例",
+   "n_sets": 3371,
+   "stop_gap_mean_pct": 15.300853968971493,
+   "skip_gap_mean_pct": 2.3775327635668986,
+   "stop_gap_max_pct": 51.11111111111111,
+   "skip_gap_max_pct": 22.22222222222222,
+   "stop_equal_share_pct": 9.967368733313558,
+   "skip_equal_share_pct": 37.02165529516464
+  },
+  {
+   "rel": 2,
+   "rel_name": "重さの平方根",
+   "n_sets": 3270,
+   "stop_gap_mean_pct": 6.912892606702082,
+   "skip_gap_mean_pct": 3.7439391952713463,
+   "stop_gap_max_pct": 31.61764705882353,
+   "skip_gap_max_pct": 20.97902097902098,
+   "stop_equal_share_pct": 23.57798165137615,
+   "skip_equal_share_pct": 33.97553516819572
+  }
+ ],
+ "robust": [
+  {
+   "variant": "共通の場（上限50）",
+   "cap": 50,
+   "stop_gap_mean_pct": 9.113467212776717,
+   "skip_gap_mean_pct": 2.5676683244786407,
+   "skip_or_single_gap_mean_pct": 2.5676683244786407,
+   "stop_gap_max_pct": 51.11111111111111,
+   "skip_gap_max_pct": 22.22222222222222,
+   "skip_or_single_gap_max_pct": 22.22222222222222,
+   "stop_equal_share_pct": 21.16,
+   "skip_equal_share_pct": 42.03
+  },
+  {
+   "variant": "上限20",
+   "cap": 20,
+   "stop_gap_mean_pct": 19.094041645338315,
+   "skip_gap_mean_pct": 4.203828693660048,
+   "skip_or_single_gap_mean_pct": 3.6121488102748756,
+   "stop_gap_max_pct": 100.0,
+   "skip_gap_max_pct": 55.26315789473685,
+   "skip_or_single_gap_max_pct": 35.36585365853659,
+   "stop_equal_share_pct": 29.14,
+   "skip_equal_share_pct": 53.1
+  },
+  {
+   "variant": "上限100",
+   "cap": 100,
+   "stop_gap_mean_pct": 5.73206338759381,
+   "skip_gap_mean_pct": 1.7258866569142224,
+   "skip_or_single_gap_mean_pct": 1.7258866569142224,
+   "stop_gap_max_pct": 27.586206896551722,
+   "skip_gap_max_pct": 14.015151515151514,
+   "skip_or_single_gap_max_pct": 14.015151515151514,
+   "stop_equal_share_pct": 18.459999999999997,
+   "skip_equal_share_pct": 38.4
+  },
+  {
+   "variant": "物の組を作り直す（seed 261601）",
+   "cap": 50,
+   "stop_gap_mean_pct": 9.132443440027073,
+   "skip_gap_mean_pct": 2.5880789159794695,
+   "skip_or_single_gap_mean_pct": 2.5880789159794695,
+   "stop_gap_max_pct": 51.06382978723404,
+   "skip_gap_max_pct": 29.591836734693878,
+   "skip_or_single_gap_max_pct": 29.591836734693878,
+   "stop_equal_share_pct": 22.14,
+   "skip_equal_share_pct": 42.71
+  },
+  {
+   "variant": "物の組を作り直す（seed 261602）",
+   "cap": 50,
+   "stop_gap_mean_pct": 9.243193872264872,
+   "skip_gap_mean_pct": 2.5692788535642155,
+   "skip_or_single_gap_mean_pct": 2.5692788535642155,
+   "stop_gap_max_pct": 50.56179775280899,
+   "skip_gap_max_pct": 22.448979591836736,
+   "skip_or_single_gap_max_pct": 22.448979591836736,
+   "stop_equal_share_pct": 21.33,
+   "skip_equal_share_pct": 42.620000000000005
+  },
+  {
+   "variant": "物の組を作り直す（seed 261603）",
+   "cap": 50,
+   "stop_gap_mean_pct": 9.084182492732157,
+   "skip_gap_mean_pct": 2.536748456951994,
+   "skip_or_single_gap_mean_pct": 2.536748456951994,
+   "stop_gap_max_pct": 51.08695652173913,
+   "skip_gap_max_pct": 21.794871794871796,
+   "skip_or_single_gap_max_pct": 21.794871794871796,
+   "stop_equal_share_pct": 21.88,
+   "skip_equal_share_pct": 43.01
+  },
+  {
+   "variant": "物の組を作り直す（seed 261604）",
+   "cap": 50,
+   "stop_gap_mean_pct": 8.944591454478077,
+   "skip_gap_mean_pct": 2.538516061751519,
+   "skip_or_single_gap_mean_pct": 2.538516061751519,
+   "stop_gap_max_pct": 51.68539325842697,
+   "skip_gap_max_pct": 23.61111111111111,
+   "skip_or_single_gap_max_pct": 23.61111111111111,
+   "stop_equal_share_pct": 22.57,
+   "skip_equal_share_pct": 43.47
+  },
+  {
+   "variant": "物の組を作り直す（seed 261605）",
+   "cap": 50,
+   "stop_gap_mean_pct": 9.03585603498678,
+   "skip_gap_mean_pct": 2.5260439407006015,
+   "skip_or_single_gap_mean_pct": 2.5260439407006015,
+   "stop_gap_max_pct": 50.54945054945055,
+   "skip_gap_max_pct": 24.271844660194176,
+   "skip_or_single_gap_max_pct": 24.271844660194176,
+   "stop_equal_share_pct": 22.02,
+   "skip_equal_share_pct": 43.59
+  }
+ ]
+}
