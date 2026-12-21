@@ -1,0 +1,367 @@
+{
+ "field_check": {
+  "expected": {
+   "hand": [
+    12,
+    14,
+    17,
+    18,
+    21,
+    23,
+    24,
+    25,
+    32,
+    34,
+    35,
+    36,
+    39,
+    41,
+    43,
+    46,
+    48,
+    53,
+    54,
+    57
+   ],
+   "hand10": [
+    14,
+    18,
+    21,
+    23,
+    35,
+    36,
+    41,
+    43,
+    46,
+    48
+   ],
+   "order_first5": [
+    16,
+    5,
+    15,
+    4,
+    13
+   ],
+   "hand_mean": 33.6,
+   "n_trains": [
+    380,
+    29070,
+    775200
+   ],
+   "n_distinct_1to10": [
+    166,
+    8035
+   ],
+   "mean_r1_reduce": 1.855,
+   "best1": [
+    14,
+    53,
+    3.785714
+   ],
+   "best2_r": 3.70068,
+   "best3_r": 3.699994,
+   "bike_mean": 2.3249,
+   "bike_minmax": [
+    1.0,
+    4.3636
+   ]
+  },
+  "got": {
+   "hand": [
+    12,
+    14,
+    17,
+    18,
+    21,
+    23,
+    24,
+    25,
+    32,
+    34,
+    35,
+    36,
+    39,
+    41,
+    43,
+    46,
+    48,
+    53,
+    54,
+    57
+   ],
+   "hand10": [
+    14,
+    18,
+    21,
+    23,
+    35,
+    36,
+    41,
+    43,
+    46,
+    48
+   ],
+   "order_first5": [
+    16,
+    5,
+    15,
+    4,
+    13
+   ],
+   "hand_mean": 33.6,
+   "n_trains": [
+    380,
+    29070,
+    775200
+   ],
+   "n_distinct_1to10": [
+    166,
+    8035
+   ],
+   "mean_r1_reduce": 1.855,
+   "best1": [
+    14,
+    53,
+    3.785714
+   ],
+   "best2_r": 3.70068,
+   "best3_r": 3.699994,
+   "bike_mean": 2.3249,
+   "bike_minmax": [
+    1.0,
+    4.3636
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "one_stage_reduce": {
+   "n_pairs": 190,
+   "n_distinct": 166,
+   "n_dup": 24,
+   "n_values_multi": 17,
+   "n_pairs_in_multi": 41,
+   "n_gcd_gt1": 72,
+   "n_gcd_1": 118,
+   "dup_share_pct": 12.631578947368421,
+   "max_coprime_pairs_in_one_value": 1,
+   "dup_le_gcd_pairs": true,
+   "dup_check_from_groups": 24
+  },
+  "n_values_reduced_in_hand": 7,
+  "dup_groups": [
+   {
+    "num": 24,
+    "den": 23,
+    "r": 1.0434782608695652,
+    "n_pairs": 2,
+    "pairs": "23→24 46→48",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 18,
+    "den": 17,
+    "r": 1.0588235294117647,
+    "n_pairs": 2,
+    "pairs": "17→18 34→36",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 9,
+    "den": 8,
+    "r": 1.125,
+    "n_pairs": 2,
+    "pairs": "32→36 48→54",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 7,
+    "den": 6,
+    "r": 1.1666666666666667,
+    "n_pairs": 2,
+    "pairs": "12→14 18→21",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 23,
+    "den": 18,
+    "r": 1.2777777777777777,
+    "n_pairs": 2,
+    "pairs": "18→23 36→46",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 4,
+    "den": 3,
+    "r": 1.3333333333333333,
+    "n_pairs": 3,
+    "pairs": "18→24 24→32 36→48",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 23,
+    "den": 17,
+    "r": 1.3529411764705883,
+    "n_pairs": 2,
+    "pairs": "17→23 34→46",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 24,
+    "den": 17,
+    "r": 1.411764705882353,
+    "n_pairs": 2,
+    "pairs": "17→24 34→48",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 17,
+    "den": 12,
+    "r": 1.4166666666666667,
+    "n_pairs": 2,
+    "pairs": "12→17 24→34",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 3,
+    "den": 2,
+    "r": 1.5,
+    "n_pairs": 5,
+    "pairs": "12→18 14→21 24→36 32→48 36→54",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 12,
+    "den": 7,
+    "r": 1.7142857142857142,
+    "n_pairs": 2,
+    "pairs": "14→24 21→36",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 23,
+    "den": 12,
+    "r": 1.9166666666666667,
+    "n_pairs": 2,
+    "pairs": "12→23 24→46",
+    "reduced_in_hand": true
+   },
+   {
+    "num": 2,
+    "den": 1,
+    "r": 2.0,
+    "n_pairs": 5,
+    "pairs": "12→24 17→34 18→36 23→46 24→48",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 16,
+    "den": 7,
+    "r": 2.2857142857142856,
+    "n_pairs": 2,
+    "pairs": "14→32 21→48",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 18,
+    "den": 7,
+    "r": 2.5714285714285716,
+    "n_pairs": 2,
+    "pairs": "14→36 21→54",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 8,
+    "den": 3,
+    "r": 2.6666666666666665,
+    "n_pairs": 2,
+    "pairs": "12→32 18→48",
+    "reduced_in_hand": false
+   },
+   {
+    "num": 3,
+    "den": 1,
+    "r": 3.0,
+    "n_pairs": 2,
+    "pairs": "12→36 18→54",
+    "reduced_in_hand": false
+   }
+  ],
+  "both_directions_380": {
+   "n_pairs": 380,
+   "n_distinct": 332,
+   "n_dup": 48,
+   "n_values_multi": 34,
+   "n_pairs_in_multi": 82,
+   "distinct_ratio_to_reduce": 2.0,
+   "dup_ratio_to_reduce": 2.0
+  },
+  "robust_seeds": [
+   {
+    "seed": 2517,
+    "n_pairs": 190,
+    "n_distinct": 166,
+    "n_dup": 24,
+    "n_values_multi": 17,
+    "n_pairs_in_multi": 41,
+    "n_gcd_gt1": 72,
+    "hand": "12 14 17 18 21 23 24 25 32 34 35 36 39 41 43 46 48 53 54 57"
+   },
+   {
+    "seed": 251701,
+    "n_pairs": 190,
+    "n_distinct": 173,
+    "n_dup": 17,
+    "n_values_multi": 14,
+    "n_pairs_in_multi": 31,
+    "n_gcd_gt1": 100,
+    "hand": "12 13 15 21 22 24 31 32 36 38 39 42 44 45 47 49 51 54 57 60"
+   },
+   {
+    "seed": 251702,
+    "n_pairs": 190,
+    "n_distinct": 168,
+    "n_dup": 22,
+    "n_values_multi": 18,
+    "n_pairs_in_multi": 40,
+    "n_gcd_gt1": 101,
+    "hand": "14 15 18 22 24 29 30 31 36 39 44 47 48 51 53 54 56 57 58 60"
+   },
+   {
+    "seed": 251703,
+    "n_pairs": 190,
+    "n_distinct": 175,
+    "n_dup": 15,
+    "n_values_multi": 13,
+    "n_pairs_in_multi": 28,
+    "n_gcd_gt1": 79,
+    "hand": "13 17 18 20 24 28 33 35 36 39 42 45 46 48 49 50 51 53 55 59"
+   },
+   {
+    "seed": 251704,
+    "n_pairs": 190,
+    "n_distinct": 157,
+    "n_dup": 33,
+    "n_values_multi": 23,
+    "n_pairs_in_multi": 56,
+    "n_gcd_gt1": 102,
+    "hand": "12 13 17 21 23 24 25 26 28 30 35 36 39 40 44 45 51 54 58 60"
+   },
+   {
+    "seed": 251705,
+    "n_pairs": 190,
+    "n_distinct": 165,
+    "n_dup": 25,
+    "n_values_multi": 17,
+    "n_pairs_in_multi": 42,
+    "n_gcd_gt1": 73,
+    "hand": "13 14 18 19 21 22 24 25 26 27 34 35 36 41 44 45 48 52 55 59"
+   }
+  ],
+  "robust_dup_range": [
+   15,
+   33
+  ],
+  "robust_corr_gcd_pairs_vs_dup": 0.17202970386116875
+ }
+}
