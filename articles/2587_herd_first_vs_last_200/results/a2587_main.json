@@ -1,0 +1,370 @@
+{
+ "field_check": {
+  "expected": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "got": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "first200": {
+   "start": 0,
+   "end": 200,
+   "w": 20,
+   "det_peak_days": [
+    27,
+    151
+   ],
+   "det_period": 124.0,
+   "det_ratio": 47.27987868316747,
+   "det_peak_mean": 675.0308584648444,
+   "det_trough_mean": 14.277339055549822,
+   "runs_alive": 778,
+   "runs_2peaks": 771,
+   "runs_lt2peaks": 7,
+   "runs_1peak": 7,
+   "runs_0peak": 0,
+   "run_period": {
+    "n": 771,
+    "mean": 125.76977950713359,
+    "q10": 112.0,
+    "q50": 125.0,
+    "q90": 141.0,
+    "median_interp": 125.0
+   },
+   "run_ratio": {
+    "n": 771,
+    "mean": 125.7636014230904,
+    "q10": 27.357142857142858,
+    "q50": 70.81818181818181,
+    "q90": 257.8333333333333,
+    "median_interp": 70.81818181818181
+   }
+  },
+  "last200": {
+   "start": 800,
+   "end": 1000,
+   "w": 20,
+   "det_peak_days": [
+    847,
+    962
+   ],
+   "det_period": 115.0,
+   "det_ratio": 24.627155690086745,
+   "det_peak_mean": 531.167764097127,
+   "det_trough_mean": 21.56837642078739,
+   "runs_alive": 778,
+   "runs_2peaks": 431,
+   "runs_lt2peaks": 347,
+   "runs_1peak": 347,
+   "runs_0peak": 0,
+   "run_period": {
+    "n": 431,
+    "mean": 111.23008507347254,
+    "q10": 94.0,
+    "q50": 113.0,
+    "q90": 128.0,
+    "median_interp": 113.0
+   },
+   "run_ratio": {
+    "n": 431,
+    "mean": 40.33933171489405,
+    "q10": 4.849206349206349,
+    "q50": 24.523809523809526,
+    "q90": 85.5,
+    "median_interp": 24.523809523809526
+   }
+  },
+  "det_ratio_first_over_last": 1.919827010400523,
+  "det_period_first_minus_last": 9.0,
+  "run_ratio_median_first_over_last": 2.8877316857899378,
+  "paired": {
+   "runs": 425,
+   "ratio_first_over_last": {
+    "n": 425,
+    "mean": 9.977938231348201,
+    "q10": 0.5582582018532432,
+    "q50": 3.0437636761487963,
+    "q90": 23.594392071549432,
+    "median_interp": 3.0437636761487963
+   },
+   "period_first_minus_last": {
+    "n": 425,
+    "mean": 13.459607843137254,
+    "q10": -10.0,
+    "q50": 12.0,
+    "q90": 38.0,
+    "median_interp": 12.0
+   },
+   "share_first_ratio_larger_pct": 79.05882352941175
+  }
+ },
+ "robust": [
+  {
+   "variant": "最初の200日（主な比べ）",
+   "start": 0,
+   "end": 200,
+   "w": 20,
+   "det_period": 124.0,
+   "det_ratio": 47.27987868316747,
+   "det_n_peaks": 2,
+   "runs_2peaks": 771,
+   "run_period_mean": 125.76977950713359,
+   "run_ratio_median": 70.81818181818181
+  },
+  {
+   "variant": "終わりの200日（主な比べ）",
+   "start": 800,
+   "end": 1000,
+   "w": 20,
+   "det_period": 115.0,
+   "det_ratio": 24.627155690086745,
+   "det_n_peaks": 2,
+   "runs_2peaks": 431,
+   "run_period_mean": 111.23008507347254,
+   "run_ratio_median": 24.523809523809526
+  },
+  {
+   "variant": "最初の300日",
+   "start": 0,
+   "end": 300,
+   "w": 20,
+   "det_period": 121.0,
+   "det_ratio": 37.15599165066231,
+   "det_n_peaks": 3,
+   "runs_2peaks": 773,
+   "run_period_mean": 122.79107373868047,
+   "run_ratio_median": 52.2962962962963
+  },
+  {
+   "variant": "終わりの300日",
+   "start": 700,
+   "end": 1000,
+   "w": 20,
+   "det_period": 115.5,
+   "det_ratio": 24.622693573473583,
+   "det_n_peaks": 3,
+   "runs_2peaks": 775,
+   "run_period_mean": 114.94679569892473,
+   "run_ratio_median": 28.105263157894736
+  },
+  {
+   "variant": "1,000日全体",
+   "start": 0,
+   "end": 1000,
+   "w": 20,
+   "det_period": 116.875,
+   "det_ratio": 27.769645988543356,
+   "det_n_peaks": 9,
+   "runs_2peaks": 778,
+   "run_period_mean": 117.62521124619454,
+   "run_ratio_median": 33.214999999999996
+  },
+  {
+   "variant": "最初の200日・前後10日",
+   "start": 0,
+   "end": 200,
+   "w": 10,
+   "det_period": 124.0,
+   "det_ratio": 47.27987868316747,
+   "det_n_peaks": 2,
+   "runs_2peaks": 776,
+   "run_period_mean": 102.69308419243987,
+   "run_ratio_median": 60.42307692307692
+  },
+  {
+   "variant": "終わりの200日・前後10日",
+   "start": 800,
+   "end": 1000,
+   "w": 10,
+   "det_period": 115.0,
+   "det_ratio": 24.627155690086745,
+   "det_n_peaks": 2,
+   "runs_2peaks": 618,
+   "run_period_mean": 89.19852249961473,
+   "run_ratio_median": 21.280701754385962
+  },
+  {
+   "variant": "最初の200日・前後30日",
+   "start": 0,
+   "end": 200,
+   "w": 30,
+   "det_period": null,
+   "det_ratio": null,
+   "det_n_peaks": 1,
+   "runs_2peaks": 209,
+   "run_period_mean": 127.77033492822966,
+   "run_ratio_median": 78.65
+  },
+  {
+   "variant": "終わりの200日・前後30日",
+   "start": 800,
+   "end": 1000,
+   "w": 30,
+   "det_period": 115.0,
+   "det_ratio": 24.627155690086745,
+   "det_n_peaks": 2,
+   "runs_2peaks": 355,
+   "run_period_mean": 111.40516431924881,
+   "run_ratio_median": 22.51851851851852
+  }
+ ],
+ "reseed": [
+  {
+   "seed": 258701,
+   "runs_alive": 803,
+   "first_runs_2peaks": 795,
+   "first_period_mean": 125.31761006289308,
+   "first_ratio_median": 69.85,
+   "last_runs_2peaks": 437,
+   "last_period_mean": 108.68382913806253,
+   "last_ratio_median": 23.782608695652176
+  },
+  {
+   "seed": 258702,
+   "runs_alive": 786,
+   "first_runs_2peaks": 781,
+   "first_period_mean": 125.65813060179258,
+   "first_ratio_median": 76.0,
+   "last_runs_2peaks": 439,
+   "last_period_mean": 109.97114654517843,
+   "last_ratio_median": 22.76
+  },
+  {
+   "seed": 258703,
+   "runs_alive": 808,
+   "first_runs_2peaks": 803,
+   "first_period_mean": 125.62577833125778,
+   "first_ratio_median": 70.3,
+   "last_runs_2peaks": 442,
+   "last_period_mean": 109.82315233785823,
+   "last_ratio_median": 23.217391304347824
+  },
+  {
+   "seed": 258704,
+   "runs_alive": 789,
+   "first_runs_2peaks": 780,
+   "first_period_mean": 125.83846153846154,
+   "first_ratio_median": 71.0909090909091,
+   "last_runs_2peaks": 434,
+   "last_period_mean": 109.37442396313364,
+   "last_ratio_median": 21.571428571428573
+  },
+  {
+   "seed": 258705,
+   "runs_alive": 794,
+   "first_runs_2peaks": 790,
+   "first_period_mean": 125.61518987341772,
+   "first_ratio_median": 69.94444444444444,
+   "last_runs_2peaks": 425,
+   "last_period_mean": 110.76588235294118,
+   "last_ratio_median": 23.136363636363637
+  }
+ ]
+}

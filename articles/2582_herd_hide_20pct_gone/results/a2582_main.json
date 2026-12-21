@@ -1,0 +1,360 @@
+{
+ "field_check": {
+  "expected": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "got": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "label": "共通の場（隠れる場所なし）",
+   "seed": 2577,
+   "hide": 0.0,
+   "hide_cap": 0.0,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_N_runs": 222,
+   "gone_P_runs": 220,
+   "gone_N_by200_pct": 8.4,
+   "gone_N_by500_pct": 15.9,
+   "gone_N_mean_day": 354.31531531531533,
+   "mean_N_all": 162.05758,
+   "mean_P_all": 77.855036,
+   "min_N_median_aliveN": 4.0,
+   "min_N_q10_aliveN": 1.0,
+   "hidden_share_mean": 0.0
+  },
+  "hide20": {
+   "label": "隠れる場所2割（50匹まで）",
+   "seed": 2582,
+   "hide": 0.2,
+   "hide_cap": 50.0,
+   "gone_N_pct": 0.0,
+   "gone_P_pct": 0.1,
+   "gone_both_pct": 0.0,
+   "gone_N_runs": 0,
+   "gone_P_runs": 1,
+   "gone_N_by200_pct": 0.0,
+   "gone_N_by500_pct": 0.0,
+   "gone_N_mean_day": NaN,
+   "mean_N_all": 201.506852,
+   "mean_P_all": 114.764256,
+   "min_N_median_aliveN": 27.0,
+   "min_N_q10_aliveN": 14.0,
+   "hidden_share_mean": 0.1711437137631429
+  },
+  "drop_gone_N_points": 22.2,
+  "drop_gone_P_points": 21.9
+ },
+ "by_setting": [
+  {
+   "label": "共通の場（隠れる場所なし）",
+   "seed": 2577,
+   "hide": 0.0,
+   "hide_cap": 0.0,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_N_runs": 222,
+   "gone_P_runs": 220,
+   "gone_N_by200_pct": 8.4,
+   "gone_N_by500_pct": 15.9,
+   "gone_N_mean_day": 354.31531531531533,
+   "mean_N_all": 162.05758,
+   "mean_P_all": 77.855036,
+   "min_N_median_aliveN": 4.0,
+   "min_N_q10_aliveN": 1.0,
+   "hidden_share_mean": 0.0
+  },
+  {
+   "label": "隠れる場所なし（同じ種2582）",
+   "seed": 2582,
+   "hide": 0.0,
+   "hide_cap": 0.0,
+   "gone_N_pct": 21.0,
+   "gone_P_pct": 21.4,
+   "gone_both_pct": 19.3,
+   "gone_N_runs": 210,
+   "gone_P_runs": 214,
+   "gone_N_by200_pct": 6.7,
+   "gone_N_by500_pct": 13.700000000000001,
+   "gone_N_mean_day": 388.0047619047619,
+   "mean_N_all": 169.13471,
+   "mean_P_all": 78.857072,
+   "min_N_median_aliveN": 4.0,
+   "min_N_q10_aliveN": 1.0,
+   "hidden_share_mean": 0.0
+  },
+  {
+   "label": "隠れる場所5%（12.5匹まで）",
+   "seed": 2582,
+   "hide": 0.05,
+   "hide_cap": 12.5,
+   "gone_N_pct": 7.6,
+   "gone_P_pct": 8.0,
+   "gone_both_pct": 7.199999999999999,
+   "gone_N_runs": 76,
+   "gone_P_runs": 80,
+   "gone_N_by200_pct": 4.1000000000000005,
+   "gone_N_by500_pct": 5.800000000000001,
+   "gone_N_mean_day": 306.9342105263158,
+   "mean_N_all": 177.115566,
+   "mean_P_all": 90.694066,
+   "min_N_median_aliveN": 7.0,
+   "min_N_q10_aliveN": 2.0,
+   "hidden_share_mean": 0.03449047499303364
+  },
+  {
+   "label": "隠れる場所10%（25匹まで）",
+   "seed": 2582,
+   "hide": 0.1,
+   "hide_cap": 25.0,
+   "gone_N_pct": 2.0,
+   "gone_P_pct": 2.1,
+   "gone_both_pct": 2.0,
+   "gone_N_runs": 20,
+   "gone_P_runs": 21,
+   "gone_N_by200_pct": 1.3,
+   "gone_N_by500_pct": 1.7999999999999998,
+   "gone_N_mean_day": 211.6,
+   "mean_N_all": 179.285994,
+   "mean_P_all": 100.224558,
+   "min_N_median_aliveN": 11.0,
+   "min_N_q10_aliveN": 5.0,
+   "hidden_share_mean": 0.07876708428211074
+  },
+  {
+   "label": "隠れる場所2割（50匹まで）",
+   "seed": 2582,
+   "hide": 0.2,
+   "hide_cap": 50.0,
+   "gone_N_pct": 0.0,
+   "gone_P_pct": 0.1,
+   "gone_both_pct": 0.0,
+   "gone_N_runs": 0,
+   "gone_P_runs": 1,
+   "gone_N_by200_pct": 0.0,
+   "gone_N_by500_pct": 0.0,
+   "gone_N_mean_day": NaN,
+   "mean_N_all": 201.506852,
+   "mean_P_all": 114.764256,
+   "min_N_median_aliveN": 27.0,
+   "min_N_q10_aliveN": 14.0,
+   "hidden_share_mean": 0.1711437137631429
+  },
+  {
+   "label": "隠れる場所2割・入れる数の上限なし",
+   "seed": 2582,
+   "hide": 0.2,
+   "hide_cap": "none",
+   "gone_N_pct": 0.3,
+   "gone_P_pct": 0.4,
+   "gone_both_pct": 0.3,
+   "gone_N_runs": 3,
+   "gone_P_runs": 4,
+   "gone_N_by200_pct": 0.3,
+   "gone_N_by500_pct": 0.3,
+   "gone_N_mean_day": 124.0,
+   "mean_N_all": 212.556744,
+   "mean_P_all": 115.485388,
+   "min_N_median_aliveN": 20.0,
+   "min_N_q10_aliveN": 9.0,
+   "hidden_share_mean": 0.21774217617861139
+  }
+ ],
+ "robust_seeds": [
+  {
+   "seed": 258201,
+   "gone_N_pct": 0.0,
+   "gone_P_pct": 0.0,
+   "gone_both_pct": 0.0
+  },
+  {
+   "seed": 258202,
+   "gone_N_pct": 0.1,
+   "gone_P_pct": 0.1,
+   "gone_both_pct": 0.1
+  },
+  {
+   "seed": 258203,
+   "gone_N_pct": 0.2,
+   "gone_P_pct": 0.4,
+   "gone_both_pct": 0.2
+  },
+  {
+   "seed": 258204,
+   "gone_N_pct": 0.0,
+   "gone_P_pct": 0.2,
+   "gone_both_pct": 0.0
+  },
+  {
+   "seed": 258205,
+   "gone_N_pct": 0.0,
+   "gone_P_pct": 0.1,
+   "gone_both_pct": 0.0
+  }
+ ],
+ "robust_seeds_max_gone_N_pct": 0.2,
+ "det": [
+  {
+   "label": "隠れる場所なし",
+   "hide": 0.0,
+   "period": 116.875,
+   "ratio": 27.769645988543356,
+   "n_peaks": 9,
+   "peak_mean": 565.7087958987204,
+   "trough_mean": 20.371480289381765,
+   "min_N": 14.277339055549822,
+   "min_P": 9.640011687490798,
+   "gone_N_day": -1,
+   "gone_P_day": -1
+  },
+  {
+   "label": "隠れる場所5%",
+   "hide": 0.05,
+   "period": 113.75,
+   "ratio": 19.64411289684044,
+   "n_peaks": 9,
+   "peak_mean": 533.9259593240089,
+   "trough_mean": 27.179947607096352,
+   "min_N": 18.60471948146145,
+   "min_P": 9.562362101625476,
+   "gone_N_day": -1,
+   "gone_P_day": -1
+  },
+  {
+   "label": "隠れる場所10%",
+   "hide": 0.1,
+   "period": 110.375,
+   "ratio": 12.951325305671393,
+   "n_peaks": 9,
+   "peak_mean": 493.9085999732172,
+   "trough_mean": 38.13575740831205,
+   "min_N": 24.295501769018603,
+   "min_P": 9.466253344728711,
+   "gone_N_day": -1,
+   "gone_P_day": -1
+  },
+  {
+   "label": "隠れる場所2割",
+   "hide": 0.2,
+   "period": 102.88888888888889,
+   "ratio": 3.6241523450891346,
+   "n_peaks": 10,
+   "peak_mean": 369.85205159974987,
+   "trough_mean": 102.05201558397886,
+   "min_N": 41.667713519992546,
+   "min_P": 9.248182558640416,
+   "gone_N_day": -1,
+   "gone_P_day": -1
+  }
+ ]
+}

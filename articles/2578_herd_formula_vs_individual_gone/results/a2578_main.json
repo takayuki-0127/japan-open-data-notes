@@ -1,0 +1,239 @@
+{
+ "field_check": {
+  "expected": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "got": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "formula": {
+   "gone_P": false,
+   "gone_N": false,
+   "gone_P_pct": 0.0,
+   "P_min": 9.64,
+   "P_min_day": 5,
+   "P_min_after_day100": 23.855,
+   "P_min_after_day100_day": 128,
+   "N_min": 14.277,
+   "N_min_day": 79
+  },
+  "individual": {
+   "runs": 1000,
+   "gone_P_pct": 22.0,
+   "gone_P_runs": 220,
+   "gone_N_pct": 22.2,
+   "gone_N_runs": 222,
+   "gone_both_pct": 20.9,
+   "gone_both_runs": 209,
+   "gone_P_by200_pct": 4.8,
+   "gone_P_by500_pct": 14.4,
+   "gone_P_by1000_pct": 22.0,
+   "gone_P_day_mean": 425.414,
+   "gone_P_day_median": 358.0,
+   "gone_P_day_q10": 186.0,
+   "gone_P_day_q90": 790.0,
+   "gone_P_day_min": 151,
+   "gone_P_day_max": 995,
+   "P_gone_N_stayed_runs": 11,
+   "both_N_first_runs": 209,
+   "both_P_first_runs": 0,
+   "both_same_day_runs": 0,
+   "P_stayed_runs": 780,
+   "P_stayed_min_median": 7.0,
+   "P_stayed_min_q10": 4.0,
+   "P_stayed_min_q90": 10.0,
+   "P_stayed_min_le3_runs": 72
+  }
+ },
+ "robust": [
+  {
+   "variant": "種2577（共通の場）",
+   "seed": 2577,
+   "gone_P_pct": 22.0,
+   "gone_P_runs": 220,
+   "gone_N_pct": 22.2,
+   "gone_N_runs": 222,
+   "gone_both_pct": 20.9,
+   "gone_both_runs": 209,
+   "gone_P_by200_pct": 4.8,
+   "gone_P_by500_pct": 14.4,
+   "gone_P_by1000_pct": 22.0
+  },
+  {
+   "variant": "種257801",
+   "seed": 257801,
+   "gone_P_pct": 20.7,
+   "gone_P_runs": 207,
+   "gone_N_pct": 21.1,
+   "gone_N_runs": 211,
+   "gone_both_pct": 19.0,
+   "gone_both_runs": 190,
+   "gone_P_by200_pct": 2.9,
+   "gone_P_by500_pct": 12.2,
+   "gone_P_by1000_pct": 20.7
+  },
+  {
+   "variant": "種257802",
+   "seed": 257802,
+   "gone_P_pct": 20.0,
+   "gone_P_runs": 200,
+   "gone_N_pct": 19.7,
+   "gone_N_runs": 197,
+   "gone_both_pct": 18.0,
+   "gone_both_runs": 180,
+   "gone_P_by200_pct": 3.2,
+   "gone_P_by500_pct": 12.4,
+   "gone_P_by1000_pct": 20.0
+  },
+  {
+   "variant": "種257803",
+   "seed": 257803,
+   "gone_P_pct": 20.9,
+   "gone_P_runs": 209,
+   "gone_N_pct": 20.3,
+   "gone_N_runs": 203,
+   "gone_both_pct": 18.6,
+   "gone_both_runs": 186,
+   "gone_P_by200_pct": 3.6,
+   "gone_P_by500_pct": 12.9,
+   "gone_P_by1000_pct": 20.9
+  },
+  {
+   "variant": "種257804",
+   "seed": 257804,
+   "gone_P_pct": 19.6,
+   "gone_P_runs": 196,
+   "gone_N_pct": 20.1,
+   "gone_N_runs": 201,
+   "gone_both_pct": 18.0,
+   "gone_both_runs": 180,
+   "gone_P_by200_pct": 3.8,
+   "gone_P_by500_pct": 10.9,
+   "gone_P_by1000_pct": 19.6
+  },
+  {
+   "variant": "種257805",
+   "seed": 257805,
+   "gone_P_pct": 18.7,
+   "gone_P_runs": 187,
+   "gone_N_pct": 18.1,
+   "gone_N_runs": 181,
+   "gone_both_pct": 16.7,
+   "gone_both_runs": 167,
+   "gone_P_by200_pct": 4.1,
+   "gone_P_by500_pct": 10.7,
+   "gone_P_by1000_pct": 18.7
+  }
+ ],
+ "robust_range_gone_P_pct": [
+  18.7,
+  20.9
+ ]
+}

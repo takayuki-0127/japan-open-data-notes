@@ -1,0 +1,289 @@
+{
+ "field_check": {
+  "expected": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "got": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "formula": {
+   "peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "peak_values": [
+    755.227,
+    594.834,
+    548.719,
+    535.467,
+    531.71,
+    531.654,
+    531.433,
+    530.855,
+    531.48
+   ],
+   "trough_days": [
+    79,
+    199,
+    316,
+    431,
+    547,
+    662,
+    778,
+    893
+   ],
+   "trough_values": [
+    14.277,
+    19.791,
+    21.17,
+    21.475,
+    21.562,
+    21.544,
+    21.583,
+    21.568
+   ],
+   "period": 116.875,
+   "peak_mean": 565.709,
+   "trough_mean": 20.371,
+   "ratio": 27.77,
+   "first_peak": 755.227,
+   "first_trough": 14.277,
+   "first_ratio": 52.897,
+   "last_peak": 531.48,
+   "peak_gaps": [
+    124,
+    118,
+    116,
+    115,
+    116,
+    115,
+    116,
+    115
+   ]
+  },
+  "individual": {
+   "runs_alive_N": 778,
+   "runs_with_2peaks": 778,
+   "n_peaks_mean": 8.654,
+   "period_mean": 117.625,
+   "period_median": 118.134,
+   "period_q10": 107.5,
+   "period_q90": 127.143,
+   "ratio_median": 33.223,
+   "ratio_mean": 35.938,
+   "ratio_q10": 12.639,
+   "ratio_q90": 63.132,
+   "first_ratio_median": 80.422,
+   "runs_predator_gone_among": 11,
+   "ratio_lt3_runs": 12,
+   "ratio_lt3_runs_predator_gone": 11,
+   "ratio_median_predator_gone_runs": 1.109,
+   "ratio_median_both_stayed": 33.548,
+   "runs_both_stayed": 767
+  }
+ },
+ "robust": [
+  {
+   "variant": "山の見つけ方 前後10日",
+   "seed": 2577,
+   "det_n_peaks": 9,
+   "det_period": 116.875,
+   "det_ratio": 27.77,
+   "runs_alive_N": 778,
+   "sto_period_mean": 93.706,
+   "sto_ratio_median": 26.575,
+   "sto_first_ratio_median": 77.05
+  },
+  {
+   "variant": "山の見つけ方 前後20日（主な数え方）",
+   "seed": 2577,
+   "det_n_peaks": 9,
+   "det_period": 116.875,
+   "det_ratio": 27.77,
+   "runs_alive_N": 778,
+   "sto_period_mean": 117.625,
+   "sto_ratio_median": 33.223,
+   "sto_first_ratio_median": 80.422
+  },
+  {
+   "variant": "山の見つけ方 前後30日",
+   "seed": 2577,
+   "det_n_peaks": 8,
+   "det_period": 115.857,
+   "det_ratio": 25.516,
+   "runs_alive_N": 778,
+   "sto_period_mean": 118.558,
+   "sto_ratio_median": 31.659,
+   "sto_first_ratio_median": 52.41
+  },
+  {
+   "variant": "種257701",
+   "seed": 257701,
+   "det_n_peaks": "",
+   "det_period": "",
+   "det_ratio": "",
+   "runs_alive_N": 802,
+   "sto_period_mean": 117.461,
+   "sto_ratio_median": 33.663,
+   "sto_first_ratio_median": 76.889
+  },
+  {
+   "variant": "種257702",
+   "seed": 257702,
+   "det_n_peaks": "",
+   "det_period": "",
+   "det_ratio": "",
+   "runs_alive_N": 804,
+   "sto_period_mean": 117.677,
+   "sto_ratio_median": 33.956,
+   "sto_first_ratio_median": 74.955
+  },
+  {
+   "variant": "種257703",
+   "seed": 257703,
+   "det_n_peaks": "",
+   "det_period": "",
+   "det_ratio": "",
+   "runs_alive_N": 799,
+   "sto_period_mean": 117.248,
+   "sto_ratio_median": 32.11,
+   "sto_first_ratio_median": 78.636
+  },
+  {
+   "variant": "種257704",
+   "seed": 257704,
+   "det_n_peaks": "",
+   "det_period": "",
+   "det_ratio": "",
+   "runs_alive_N": 799,
+   "sto_period_mean": 117.123,
+   "sto_ratio_median": 33.34,
+   "sto_first_ratio_median": 81.2
+  },
+  {
+   "variant": "種257705",
+   "seed": 257705,
+   "det_n_peaks": "",
+   "det_period": "",
+   "det_ratio": "",
+   "runs_alive_N": 768,
+   "sto_period_mean": 117.588,
+   "sto_ratio_median": 33.117,
+   "sto_first_ratio_median": 79.588
+  }
+ ]
+}

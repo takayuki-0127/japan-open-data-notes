@@ -1,0 +1,255 @@
+{
+ "field_check": {
+  "expected": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "got": {
+   "det_N_d10_50_100_200": [
+    235.215,
+    110.664,
+    25.621,
+    19.799
+   ],
+   "det_P_d10_50_100_200": [
+    10.139,
+    237.522,
+    44.575,
+    91.596
+   ],
+   "det_N_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "det_N_period": 116.875,
+   "det_N_ratio": 27.77,
+   "run1_N_d1_5": [
+    113,
+    118,
+    128,
+    136,
+    149
+   ],
+   "run1_P_d1_5": [
+    10,
+    10,
+    9,
+    10,
+    10
+   ],
+   "run1to5_N_d100": [
+    14,
+    11,
+    15,
+    41,
+    12
+   ],
+   "mean_N_d50": 134.056,
+   "mean_N_all": 162.058,
+   "mean_P_all": 77.855,
+   "gone_N_pct": 22.2,
+   "gone_P_pct": 22.0,
+   "gone_both_pct": 20.9,
+   "gone_P_mean_day": 425.414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "formula": {
+   "prey_peak_days": [
+    27,
+    151,
+    269,
+    385,
+    500,
+    616,
+    731,
+    847,
+    962
+   ],
+   "predator_peak_days": [
+    48,
+    169,
+    285,
+    401,
+    516,
+    632,
+    747,
+    863,
+    978
+   ],
+   "lags": [
+    21,
+    18,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "lag_mean": 16.778,
+   "lag_mean_from_wave2": 16.25,
+   "same_day_corr_201_1000": 0.002,
+   "best_corr_201_1000": 0.938,
+   "best_lag_201_1000": 22
+  },
+  "individual": {
+   "runs_alive_both": 767,
+   "same_day_corr_mean": -0.015,
+   "same_day_corr_q10": -0.059,
+   "same_day_corr_q90": 0.026,
+   "best_corr_mean": 0.913,
+   "best_lag_median": 23.0,
+   "best_lag_q10": 22.0,
+   "best_lag_q90": 24.0,
+   "same_day_corr_abs_lt_0_2_pct": 100.0,
+   "best_corr_gt_0_8_pct": 100.0,
+   "peak_lag_runs": 767,
+   "peak_lag_run_mean_median": 18.333,
+   "peak_lag_run_mean_q10": 16.333,
+   "peak_lag_run_mean_q90": 21.0
+  }
+ },
+ "robust": [
+  {
+   "variant": "201〜1,000日目、ずらす上限80日（主な数え方）",
+   "days": "201〜1000",
+   "max_lag": 80,
+   "det_same_day_corr": 0.002,
+   "det_best_corr": 0.938,
+   "det_best_lag": 22,
+   "sto_same_day_corr_mean": -0.015,
+   "sto_same_day_corr_q10": -0.059,
+   "sto_same_day_corr_q90": 0.026,
+   "sto_best_corr_mean": 0.913,
+   "sto_best_lag_median": 23.0,
+   "sto_best_lag_q10": 22.0,
+   "sto_best_lag_q90": 24.0,
+   "sto_best_lag_at_max_pct": 0.0
+  },
+  {
+   "variant": "1〜1,000日目",
+   "days": "1〜1000",
+   "max_lag": 80,
+   "det_same_day_corr": -0.045,
+   "det_best_corr": 0.93,
+   "det_best_lag": 23,
+   "sto_same_day_corr_mean": -0.057,
+   "sto_same_day_corr_q10": -0.094,
+   "sto_same_day_corr_q90": -0.02,
+   "sto_best_corr_mean": 0.907,
+   "sto_best_lag_median": 23.0,
+   "sto_best_lag_q10": 23.0,
+   "sto_best_lag_q90": 24.0,
+   "sto_best_lag_at_max_pct": 0.0
+  },
+  {
+   "variant": "501〜1,000日目",
+   "days": "501〜1000",
+   "max_lag": 80,
+   "det_same_day_corr": 0.001,
+   "det_best_corr": 0.936,
+   "det_best_lag": 22,
+   "sto_same_day_corr_mean": -0.024,
+   "sto_same_day_corr_q10": -0.079,
+   "sto_same_day_corr_q90": 0.032,
+   "sto_best_corr_mean": 0.916,
+   "sto_best_lag_median": 23.0,
+   "sto_best_lag_q10": 22.0,
+   "sto_best_lag_q90": 24.0,
+   "sto_best_lag_at_max_pct": 0.0
+  },
+  {
+   "variant": "ずらす上限60日",
+   "days": "201〜1000",
+   "max_lag": 60,
+   "det_same_day_corr": 0.002,
+   "det_best_corr": 0.938,
+   "det_best_lag": 22,
+   "sto_same_day_corr_mean": -0.015,
+   "sto_same_day_corr_q10": -0.059,
+   "sto_same_day_corr_q90": 0.026,
+   "sto_best_corr_mean": 0.913,
+   "sto_best_lag_median": 23.0,
+   "sto_best_lag_q10": 22.0,
+   "sto_best_lag_q90": 24.0,
+   "sto_best_lag_at_max_pct": 0.0
+  },
+  {
+   "variant": "ずらす上限120日",
+   "days": "201〜1000",
+   "max_lag": 120,
+   "det_same_day_corr": 0.002,
+   "det_best_corr": 0.938,
+   "det_best_lag": 22,
+   "sto_same_day_corr_mean": -0.015,
+   "sto_same_day_corr_q10": -0.059,
+   "sto_same_day_corr_q90": 0.026,
+   "sto_best_corr_mean": 0.913,
+   "sto_best_lag_median": 23.0,
+   "sto_best_lag_q10": 22.0,
+   "sto_best_lag_q90": 24.0,
+   "sto_best_lag_at_max_pct": 0.0
+  }
+ ]
+}
