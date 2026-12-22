@@ -1,0 +1,620 @@
+{
+ "field_check": {
+  "expected": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "got": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "all_equal": true
+ },
+ "naive_2000_mismatch": 0,
+ "screens_%": {
+  "12": [
+   77.0075,
+   76.9241,
+   77.0909
+  ],
+  "20": [
+   31.8481,
+   31.7524,
+   31.9438
+  ],
+  "32": [
+   4.5671,
+   4.5295,
+   4.6047
+  ]
+ },
+ "main": {
+  "small_%": [
+   77.0075,
+   76.9241,
+   77.0909
+  ],
+  "plain_mean_%": [
+   37.8076,
+   37.7524,
+   37.8627
+  ],
+  "small_minus_plain_pt": [
+   39.1999,
+   39.1478,
+   39.252
+  ],
+  "weighted_%": [
+   56.2156,
+   56.1472,
+   56.2841
+  ],
+  "small_minus_weighted_pt": [
+   20.7919,
+   20.7579,
+   20.8258
+  ],
+  "weighted_minus_plain_pt": [
+   18.4081,
+   18.3866,
+   18.4296
+  ],
+  "plain_lower_than_small_%": [
+   50.9041,
+   50.8602,
+   50.9481
+  ],
+  "small_minus_plain_spread": [
+   38.8567,
+   39.61
+  ],
+  "plain_minus_middle_pt": [
+   5.9595,
+   5.9028,
+   6.0162
+  ]
+ },
+ "viewer_shares": [
+  {
+   "share": "6:3:1",
+   "weighted_%": 56.2156,
+   "weighted_%_low": 56.1472,
+   "weighted_%_high": 56.2841,
+   "weighted_minus_plain_pt": 18.4081,
+   "weighted_minus_plain_pt_low": 18.3866,
+   "weighted_minus_plain_pt_high": 18.4296,
+   "small_minus_weighted_pt": 20.7919,
+   "small_minus_weighted_pt_low": 20.7579,
+   "small_minus_weighted_pt_high": 20.8258,
+   "part_12_pt": 46.2045,
+   "part_20_pt": 9.5544,
+   "part_32_pt": 0.4567
+  },
+  {
+   "share": "5:3:2",
+   "weighted_%": 48.9716,
+   "weighted_%_low": 48.9094,
+   "weighted_%_high": 49.0338,
+   "weighted_minus_plain_pt": 11.164,
+   "weighted_minus_plain_pt_low": 11.1509,
+   "weighted_minus_plain_pt_high": 11.1772,
+   "small_minus_weighted_pt": 28.0359,
+   "small_minus_weighted_pt_low": 27.9958,
+   "small_minus_weighted_pt_high": 28.076,
+   "part_12_pt": 38.5038,
+   "part_20_pt": 9.5544,
+   "part_32_pt": 0.9134
+  },
+  {
+   "share": "7:2:1",
+   "weighted_%": 60.7316,
+   "weighted_%_low": 60.6619,
+   "weighted_%_high": 60.8012,
+   "weighted_minus_plain_pt": 22.924,
+   "weighted_minus_plain_pt_low": 22.8957,
+   "weighted_minus_plain_pt_high": 22.9523,
+   "small_minus_weighted_pt": 16.2759,
+   "small_minus_weighted_pt_low": 16.2513,
+   "small_minus_weighted_pt_high": 16.3005,
+   "part_12_pt": 53.9052,
+   "part_20_pt": 6.3696,
+   "part_32_pt": 0.4567
+  },
+  {
+   "share": "4:3:3",
+   "weighted_%": 41.7276,
+   "weighted_%_low": 41.6711,
+   "weighted_%_high": 41.784,
+   "weighted_minus_plain_pt": 3.92,
+   "weighted_minus_plain_pt_low": 3.9148,
+   "weighted_minus_plain_pt_high": 3.9252,
+   "small_minus_weighted_pt": 35.2799,
+   "small_minus_weighted_pt_low": 35.233,
+   "small_minus_weighted_pt_high": 35.3268,
+   "part_12_pt": 30.803,
+   "part_20_pt": 9.5544,
+   "part_32_pt": 1.3701
+  }
+ ],
+ "width_of_mean": {
+  "plain": [
+   18.5,
+   19.0
+  ],
+  "weighted": [
+   15.5,
+   16.0
+  ]
+ },
+ "by_kind": {
+  "全角だけ": {
+   "width12_%": [
+    91.5323,
+    91.4285,
+    91.6361
+   ],
+   "width20_%": [
+    48.4242,
+    48.2541,
+    48.5943
+   ],
+   "width32_%": [
+    8.7598,
+    8.6591,
+    8.8605
+   ],
+   "small_%": [
+    91.5323,
+    91.4285,
+    91.6361
+   ],
+   "plain_mean_%": [
+    49.5721,
+    49.4865,
+    49.6577
+   ],
+   "small_minus_plain_pt": [
+    41.9602,
+    41.868,
+    42.0524
+   ],
+   "weighted_%": [
+    70.3226,
+    70.2332,
+    70.412
+   ],
+   "small_minus_weighted_pt": [
+    21.2097,
+    21.147,
+    21.2724
+   ],
+   "weighted_minus_plain_pt": [
+    20.7505,
+    20.7146,
+    20.7864
+   ]
+  },
+  "まざる": {
+   "width12_%": [
+    77.852,
+    77.7294,
+    77.9747
+   ],
+   "width20_%": [
+    30.0928,
+    29.9485,
+    30.2372
+   ],
+   "width32_%": [
+    3.6251,
+    3.5788,
+    3.6714
+   ],
+   "small_%": [
+    77.852,
+    77.7294,
+    77.9747
+   ],
+   "plain_mean_%": [
+    37.19,
+    37.1064,
+    37.2736
+   ],
+   "small_minus_plain_pt": [
+    40.662,
+    40.5882,
+    40.7359
+   ],
+   "weighted_%": [
+    56.1016,
+    55.9985,
+    56.2047
+   ],
+   "small_minus_weighted_pt": [
+    21.7505,
+    21.702,
+    21.7989
+   ],
+   "weighted_minus_plain_pt": [
+    18.9116,
+    18.8814,
+    18.9418
+   ]
+  },
+  "半角が多い": {
+   "width12_%": [
+    53.2565,
+    53.0594,
+    53.4535
+   ],
+   "width20_%": [
+    11.4941,
+    11.3544,
+    11.6339
+   ],
+   "width32_%": [
+    0.6573,
+    0.6219,
+    0.6927
+   ],
+   "small_%": [
+    53.2565,
+    53.0594,
+    53.4535
+   ],
+   "plain_mean_%": [
+    21.8026,
+    21.7035,
+    21.9017
+   ],
+   "small_minus_plain_pt": [
+    31.4538,
+    31.3357,
+    31.572
+   ],
+   "weighted_%": [
+    35.4678,
+    35.3257,
+    35.61
+   ],
+   "small_minus_weighted_pt": [
+    17.7886,
+    17.717,
+    17.8602
+   ],
+   "weighted_minus_plain_pt": [
+    13.6652,
+    13.6155,
+    13.7149
+   ]
+  }
+ },
+ "variants": [
+  {
+   "case": "主な場",
+   "sets": 100,
+   "small_%": 77.0075,
+   "small_%_low": 76.9241,
+   "small_%_high": 77.0909,
+   "plain_mean_%": 37.8076,
+   "plain_mean_%_low": 37.7524,
+   "plain_mean_%_high": 37.8627,
+   "small_minus_plain_pt": 39.1999,
+   "small_minus_plain_pt_low": 39.1478,
+   "small_minus_plain_pt_high": 39.252,
+   "weighted_%": 56.2156,
+   "weighted_%_low": 56.1472,
+   "weighted_%_high": 56.2841,
+   "small_minus_weighted_pt": 20.7919,
+   "small_minus_weighted_pt_low": 20.7579,
+   "small_minus_weighted_pt_high": 20.8258,
+   "weighted_minus_plain_pt": 18.4081,
+   "weighted_minus_plain_pt_low": 18.3866,
+   "weighted_minus_plain_pt_high": 18.4296
+  },
+  {
+   "case": "長さのばらつき0.25",
+   "sets": 20,
+   "small_%": 81.64,
+   "small_%_low": 81.5305,
+   "small_%_high": 81.7495,
+   "plain_mean_%": 36.9812,
+   "plain_mean_%_low": 36.8997,
+   "plain_mean_%_high": 37.0627,
+   "small_minus_plain_pt": 44.6588,
+   "small_minus_plain_pt_low": 44.5929,
+   "small_minus_plain_pt_high": 44.7248,
+   "weighted_%": 57.5263,
+   "weighted_%_low": 57.4228,
+   "weighted_%_high": 57.6299,
+   "small_minus_weighted_pt": 24.1137,
+   "small_minus_weighted_pt_low": 24.0681,
+   "small_minus_weighted_pt_high": 24.1592,
+   "weighted_minus_plain_pt": 20.5452,
+   "weighted_minus_plain_pt_low": 20.5142,
+   "weighted_minus_plain_pt_high": 20.5762
+  },
+  {
+   "case": "長さのばらつき0.45",
+   "sets": 20,
+   "small_%": 72.966,
+   "small_%_low": 72.7411,
+   "small_%_high": 73.1909,
+   "plain_mean_%": 38.8798,
+   "plain_mean_%_low": 38.7353,
+   "plain_mean_%_high": 39.0243,
+   "small_minus_plain_pt": 34.0862,
+   "small_minus_plain_pt_low": 33.9735,
+   "small_minus_plain_pt_high": 34.1988,
+   "weighted_%": 55.1289,
+   "weighted_%_low": 54.9458,
+   "weighted_%_high": 55.3119,
+   "small_minus_weighted_pt": 17.8372,
+   "small_minus_weighted_pt_low": 17.7718,
+   "small_minus_weighted_pt_high": 17.9025,
+   "weighted_minus_plain_pt": 16.249,
+   "weighted_minus_plain_pt_low": 16.1963,
+   "weighted_minus_plain_pt_high": 16.3017
+  },
+  {
+   "case": "全角だけの見出し1割",
+   "sets": 20,
+   "small_%": 71.884,
+   "small_%_low": 71.6898,
+   "small_%_high": 72.0782,
+   "plain_mean_%": 33.9305,
+   "plain_mean_%_low": 33.8189,
+   "plain_mean_%_high": 34.0421,
+   "small_minus_plain_pt": 37.9535,
+   "small_minus_plain_pt_low": 37.8476,
+   "small_minus_plain_pt_high": 38.0594,
+   "weighted_%": 51.438,
+   "weighted_%_low": 51.2822,
+   "weighted_%_high": 51.5937,
+   "small_minus_weighted_pt": 20.4461,
+   "small_minus_weighted_pt_low": 20.3902,
+   "small_minus_weighted_pt_high": 20.5019,
+   "weighted_minus_plain_pt": 17.5075,
+   "weighted_minus_plain_pt_low": 17.4534,
+   "weighted_minus_plain_pt_high": 17.5615
+  },
+  {
+   "case": "全角だけの見出し5割",
+   "sets": 20,
+   "small_%": 82.251,
+   "small_%_low": 82.0833,
+   "small_%_high": 82.4187,
+   "plain_mean_%": 41.858,
+   "plain_mean_%_low": 41.7329,
+   "plain_mean_%_high": 41.9831,
+   "small_minus_plain_pt": 40.393,
+   "small_minus_plain_pt_low": 40.2917,
+   "small_minus_plain_pt_high": 40.4943,
+   "weighted_%": 61.1704,
+   "weighted_%_low": 61.0209,
+   "weighted_%_high": 61.3199,
+   "small_minus_weighted_pt": 21.0806,
+   "small_minus_weighted_pt_low": 21.0179,
+   "small_minus_weighted_pt_high": 21.1433,
+   "weighted_minus_plain_pt": 19.3124,
+   "weighted_minus_plain_pt_low": 19.2649,
+   "weighted_minus_plain_pt_high": 19.3599
+  },
+  {
+   "case": "語が短い（全角1〜6字）",
+   "sets": 20,
+   "small_%": 75.175,
+   "small_%_low": 75.0057,
+   "small_%_high": 75.3443,
+   "plain_mean_%": 36.3635,
+   "plain_mean_%_low": 36.2504,
+   "plain_mean_%_high": 36.4766,
+   "small_minus_plain_pt": 38.8115,
+   "small_minus_plain_pt_low": 38.7213,
+   "small_minus_plain_pt_high": 38.9017,
+   "weighted_%": 54.4442,
+   "weighted_%_low": 54.2978,
+   "weighted_%_high": 54.5905,
+   "small_minus_weighted_pt": 20.7309,
+   "small_minus_weighted_pt_low": 20.6786,
+   "small_minus_weighted_pt_high": 20.7831,
+   "weighted_minus_plain_pt": 18.0807,
+   "weighted_minus_plain_pt_low": 18.0338,
+   "weighted_minus_plain_pt_high": 18.1275
+  },
+  {
+   "case": "語が長い（7字以上4割）",
+   "sets": 20,
+   "small_%": 78.552,
+   "small_%_low": 78.4148,
+   "small_%_high": 78.6892,
+   "plain_mean_%": 39.0352,
+   "plain_mean_%_low": 38.9135,
+   "plain_mean_%_high": 39.1569,
+   "small_minus_plain_pt": 39.5168,
+   "small_minus_plain_pt_low": 39.4329,
+   "small_minus_plain_pt_high": 39.6007,
+   "weighted_%": 57.7004,
+   "weighted_%_low": 57.5602,
+   "weighted_%_high": 57.8407,
+   "small_minus_weighted_pt": 20.8515,
+   "small_minus_weighted_pt_low": 20.7989,
+   "small_minus_weighted_pt_high": 20.9042,
+   "weighted_minus_plain_pt": 18.6653,
+   "weighted_minus_plain_pt_low": 18.622,
+   "weighted_minus_plain_pt_high": 18.7086
+  }
+ ],
+ "remade_fields": {
+  "292501": {
+   "small_%": [
+    77.1567,
+    77.0221,
+    77.2912
+   ],
+   "plain_mean_%": [
+    37.8362,
+    37.7559,
+    37.9165
+   ],
+   "small_minus_plain_pt": [
+    39.3204,
+    39.2267,
+    39.4142
+   ],
+   "weighted_%": [
+    56.296,
+    56.1971,
+    56.3949
+   ],
+   "small_minus_weighted_pt": [
+    20.8607,
+    20.7968,
+    20.9246
+   ],
+   "weighted_minus_plain_pt": [
+    18.4598,
+    18.4248,
+    18.4947
+   ]
+  },
+  "292502": {
+   "small_%": [
+    77.0953,
+    76.9291,
+    77.2616
+   ],
+   "plain_mean_%": [
+    37.8291,
+    37.7357,
+    37.9226
+   ],
+   "small_minus_plain_pt": [
+    39.2662,
+    39.1579,
+    39.3745
+   ],
+   "weighted_%": [
+    56.2611,
+    56.1375,
+    56.3848
+   ],
+   "small_minus_weighted_pt": [
+    20.8342,
+    20.7691,
+    20.8993
+   ],
+   "weighted_minus_plain_pt": [
+    18.432,
+    18.3858,
+    18.4782
+   ]
+  },
+  "292503": {
+   "small_%": [
+    77.0773,
+    76.9127,
+    77.2419
+   ],
+   "plain_mean_%": [
+    37.8622,
+    37.7576,
+    37.9668
+   ],
+   "small_minus_plain_pt": [
+    39.2151,
+    39.1115,
+    39.3187
+   ],
+   "weighted_%": [
+    56.2841,
+    56.1529,
+    56.4154
+   ],
+   "small_minus_weighted_pt": [
+    20.7932,
+    20.7299,
+    20.8565
+   ],
+   "weighted_minus_plain_pt": [
+    18.4219,
+    18.3775,
+    18.4664
+   ]
+  }
+ }
+}

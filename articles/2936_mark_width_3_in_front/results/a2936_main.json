@@ -1,0 +1,703 @@
+{
+ "field_check": {
+  "expected": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "got": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "all_equal": true
+ },
+ "naive_2000_mismatch": 0,
+ "main": {
+  "no_mark_%": [
+   31.8481,
+   31.7524,
+   31.9438
+  ],
+  "mark_%": [
+   47.2129,
+   47.102,
+   47.3238
+  ],
+  "up_pt": [
+   15.3648,
+   15.2877,
+   15.4419
+  ],
+  "times": [
+   1.4826,
+   1.4795,
+   1.4856
+  ],
+  "up_spread": [
+   14.83,
+   15.85
+  ],
+  "times_spread": [
+   1.4645,
+   1.5013
+  ]
+ },
+ "chars": {
+  "old_cut_lose": [
+   3.291,
+   3.2884,
+   3.2936
+  ],
+  "old_cut_kept_no_mark": [
+   20.8459,
+   20.8341,
+   20.8578
+  ],
+  "old_cut_kept_mark": [
+   17.5549,
+   17.5446,
+   17.5652
+  ],
+  "new_cut_chars": [
+   21.8255,
+   21.8079,
+   21.843
+  ],
+  "new_cut_lose": [
+   3.431,
+   3.4249,
+   3.4371
+  ],
+  "new_cut_per_10000": [
+   1536.48,
+   1528.7679,
+   1544.1921
+  ]
+ },
+ "formula_full_only": {
+  "12": {
+   "no_mark_%": 91.4859,
+   "mark_%": 98.4435,
+   "up_pt": 6.9576,
+   "times": 1.0761
+  },
+  "20": {
+   "no_mark_%": 48.3201,
+   "mark_%": 65.9078,
+   "up_pt": 17.5877,
+   "times": 1.364
+  },
+  "32": {
+   "no_mark_%": 8.7115,
+   "mark_%": 13.9621,
+   "up_pt": 5.2506,
+   "times": 1.6027
+  }
+ },
+ "mark_width": [
+  {
+   "width": 12,
+   "mark": 0,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 77.0075,
+   "mark_%_low": 76.9241,
+   "mark_%_high": 77.0909,
+   "up_pt": 0.0,
+   "up_pt_low": 0.0,
+   "up_pt_high": 0.0,
+   "times": 1.0,
+   "times_low": 1.0,
+   "times_high": 1.0
+  },
+  {
+   "width": 12,
+   "mark": 1,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 82.3394,
+   "mark_%_low": 82.2567,
+   "mark_%_high": 82.4221,
+   "up_pt": 5.3319,
+   "up_pt_low": 5.2871,
+   "up_pt_high": 5.3767,
+   "times": 1.0692,
+   "times_low": 1.0686,
+   "times_high": 1.0699
+  },
+  {
+   "width": 12,
+   "mark": 2,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 87.0706,
+   "mark_%_low": 86.9981,
+   "mark_%_high": 87.1431,
+   "up_pt": 10.0631,
+   "up_pt_low": 10.0011,
+   "up_pt_high": 10.1251,
+   "times": 1.1307,
+   "times_low": 1.1298,
+   "times_high": 1.1316
+  },
+  {
+   "width": 12,
+   "mark": 3,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 91.9738,
+   "mark_%_low": 91.9177,
+   "mark_%_high": 92.0299,
+   "up_pt": 14.9663,
+   "up_pt_low": 14.896,
+   "up_pt_high": 15.0366,
+   "times": 1.1944,
+   "times_low": 1.1933,
+   "times_high": 1.1955
+  },
+  {
+   "width": 12,
+   "mark": 4,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 94.8694,
+   "mark_%_low": 94.8228,
+   "mark_%_high": 94.916,
+   "up_pt": 17.8619,
+   "up_pt_low": 17.7886,
+   "up_pt_high": 17.9352,
+   "times": 1.232,
+   "times_low": 1.2308,
+   "times_high": 1.2331
+  },
+  {
+   "width": 12,
+   "mark": 5,
+   "no_mark_%": 77.0075,
+   "no_mark_%_low": 76.9241,
+   "no_mark_%_high": 77.0909,
+   "mark_%": 97.1041,
+   "mark_%_low": 97.0684,
+   "mark_%_high": 97.1398,
+   "up_pt": 20.0966,
+   "up_pt_low": 20.0196,
+   "up_pt_high": 20.1736,
+   "times": 1.261,
+   "times_low": 1.2597,
+   "times_high": 1.2623
+  },
+  {
+   "width": 20,
+   "mark": 0,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 31.8481,
+   "mark_%_low": 31.7524,
+   "mark_%_high": 31.9438,
+   "up_pt": 0.0,
+   "up_pt_low": 0.0,
+   "up_pt_high": 0.0,
+   "times": 1.0,
+   "times_low": 1.0,
+   "times_high": 1.0
+  },
+  {
+   "width": 20,
+   "mark": 1,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 36.5211,
+   "mark_%_low": 36.4213,
+   "mark_%_high": 36.6209,
+   "up_pt": 4.673,
+   "up_pt_low": 4.629,
+   "up_pt_high": 4.717,
+   "times": 1.1468,
+   "times_low": 1.1453,
+   "times_high": 1.1483
+  },
+  {
+   "width": 20,
+   "mark": 2,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 41.6864,
+   "mark_%_low": 41.5797,
+   "mark_%_high": 41.7931,
+   "up_pt": 9.8383,
+   "up_pt_low": 9.7796,
+   "up_pt_high": 9.897,
+   "times": 1.309,
+   "times_low": 1.3068,
+   "times_high": 1.3112
+  },
+  {
+   "width": 20,
+   "mark": 3,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 47.2129,
+   "mark_%_low": 47.102,
+   "mark_%_high": 47.3238,
+   "up_pt": 15.3648,
+   "up_pt_low": 15.2877,
+   "up_pt_high": 15.4419,
+   "times": 1.4826,
+   "times_low": 1.4795,
+   "times_high": 1.4856
+  },
+  {
+   "width": 20,
+   "mark": 4,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 53.0778,
+   "mark_%_low": 52.9693,
+   "mark_%_high": 53.1863,
+   "up_pt": 21.2297,
+   "up_pt_low": 21.1463,
+   "up_pt_high": 21.3131,
+   "times": 1.6668,
+   "times_low": 1.6631,
+   "times_high": 1.6705
+  },
+  {
+   "width": 20,
+   "mark": 5,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 59.1268,
+   "mark_%_low": 59.0179,
+   "mark_%_high": 59.2357,
+   "up_pt": 27.2787,
+   "up_pt_low": 27.1899,
+   "up_pt_high": 27.3675,
+   "times": 1.8568,
+   "times_low": 1.8524,
+   "times_high": 1.8611
+  },
+  {
+   "width": 32,
+   "mark": 0,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 4.5671,
+   "mark_%_low": 4.5295,
+   "mark_%_high": 4.6047,
+   "up_pt": 0.0,
+   "up_pt_low": 0.0,
+   "up_pt_high": 0.0,
+   "times": 1.0,
+   "times_low": 1.0,
+   "times_high": 1.0
+  },
+  {
+   "width": 32,
+   "mark": 1,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 5.4227,
+   "mark_%_low": 5.3809,
+   "mark_%_high": 5.4645,
+   "up_pt": 0.8556,
+   "up_pt_low": 0.8383,
+   "up_pt_high": 0.8729,
+   "times": 1.1876,
+   "times_low": 1.1836,
+   "times_high": 1.1917
+  },
+  {
+   "width": 32,
+   "mark": 2,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 6.4426,
+   "mark_%_low": 6.3985,
+   "mark_%_high": 6.4867,
+   "up_pt": 1.8755,
+   "up_pt_low": 1.8499,
+   "up_pt_high": 1.9011,
+   "times": 1.4114,
+   "times_low": 1.4047,
+   "times_high": 1.4182
+  },
+  {
+   "width": 32,
+   "mark": 3,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 7.646,
+   "mark_%_low": 7.6012,
+   "mark_%_high": 7.6908,
+   "up_pt": 3.0789,
+   "up_pt_low": 3.0455,
+   "up_pt_high": 3.1123,
+   "times": 1.6756,
+   "times_low": 1.6655,
+   "times_high": 1.6857
+  },
+  {
+   "width": 32,
+   "mark": 4,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 9.0583,
+   "mark_%_low": 9.0111,
+   "mark_%_high": 9.1055,
+   "up_pt": 4.4912,
+   "up_pt_low": 4.4495,
+   "up_pt_high": 4.5329,
+   "times": 1.9857,
+   "times_low": 1.9717,
+   "times_high": 1.9996
+  },
+  {
+   "width": 32,
+   "mark": 5,
+   "no_mark_%": 4.5671,
+   "no_mark_%_low": 4.5295,
+   "no_mark_%_high": 4.6047,
+   "mark_%": 10.6979,
+   "mark_%_low": 10.644,
+   "mark_%_high": 10.7518,
+   "up_pt": 6.1308,
+   "up_pt_low": 6.0824,
+   "up_pt_high": 6.1792,
+   "times": 2.3452,
+   "times_low": 2.3281,
+   "times_high": 2.3624
+  }
+ ],
+ "by_kind": {
+  "全角だけ": {
+   "no_mark_%": [
+    48.4242,
+    48.2541,
+    48.5943
+   ],
+   "mark_%": [
+    66.0402,
+    65.879,
+    66.2014
+   ],
+   "up_pt": [
+    17.616,
+    17.473,
+    17.759
+   ],
+   "times": [
+    1.364,
+    1.3603,
+    1.3678
+   ]
+  },
+  "まざる": {
+   "no_mark_%": [
+    30.0928,
+    29.9485,
+    30.2372
+   ],
+   "mark_%": [
+    46.1889,
+    46.0324,
+    46.3455
+   ],
+   "up_pt": [
+    16.0961,
+    15.9948,
+    16.1974
+   ],
+   "times": [
+    1.5353,
+    1.5307,
+    1.5399
+   ]
+  },
+  "半角が多い": {
+   "no_mark_%": [
+    11.4941,
+    11.3544,
+    11.6339
+   ],
+   "mark_%": [
+    21.6826,
+    21.507,
+    21.8581
+   ],
+   "up_pt": [
+    10.1884,
+    10.0688,
+    10.308
+   ],
+   "times": [
+    1.8902,
+    1.8742,
+    1.9061
+   ]
+  }
+ },
+ "mark_on_30%": {
+  "marked_%": [
+   30.0098,
+   29.9214,
+   30.0982
+  ],
+  "cut_%": [
+   36.4558,
+   36.3605,
+   36.5511
+  ],
+  "up_pt": [
+   4.6077,
+   4.5639,
+   4.6515
+  ],
+  "times": [
+   1.1447,
+   1.1432,
+   1.1463
+  ],
+  "main_up_times_0.3": 4.6094
+ },
+ "variants": [
+  {
+   "case": "主な場",
+   "sets": 100,
+   "no_mark_%": 31.8481,
+   "no_mark_%_low": 31.7524,
+   "no_mark_%_high": 31.9438,
+   "mark_%": 47.2129,
+   "mark_%_low": 47.102,
+   "mark_%_high": 47.3238,
+   "up_pt": 15.3648,
+   "up_pt_low": 15.2877,
+   "up_pt_high": 15.4419,
+   "times": 1.4826,
+   "times_low": 1.4795,
+   "times_high": 1.4856
+  },
+  {
+   "case": "長さのばらつき0.25",
+   "sets": 20,
+   "no_mark_%": 28.06,
+   "no_mark_%_low": 27.8854,
+   "no_mark_%_high": 28.2346,
+   "mark_%": 47.4165,
+   "mark_%_low": 47.2094,
+   "mark_%_high": 47.6236,
+   "up_pt": 19.3565,
+   "up_pt_low": 19.2165,
+   "up_pt_high": 19.4965,
+   "times": 1.69,
+   "times_low": 1.6829,
+   "times_high": 1.6971
+  },
+  {
+   "case": "長さのばらつき0.45",
+   "sets": 20,
+   "no_mark_%": 34.9095,
+   "no_mark_%_low": 34.7187,
+   "no_mark_%_high": 35.1003,
+   "mark_%": 47.52,
+   "mark_%_low": 47.3167,
+   "mark_%_high": 47.7233,
+   "up_pt": 12.6105,
+   "up_pt_low": 12.4721,
+   "up_pt_high": 12.7489,
+   "times": 1.3613,
+   "times_low": 1.3564,
+   "times_high": 1.3662
+  },
+  {
+   "case": "全角だけの見出し1割",
+   "sets": 20,
+   "no_mark_%": 26.584,
+   "no_mark_%_low": 26.4189,
+   "no_mark_%_high": 26.7491,
+   "mark_%": 41.0275,
+   "mark_%_low": 40.8501,
+   "mark_%_high": 41.2049,
+   "up_pt": 14.4435,
+   "up_pt_low": 14.3116,
+   "up_pt_high": 14.5754,
+   "times": 1.5435,
+   "times_low": 1.5367,
+   "times_high": 1.5503
+  },
+  {
+   "case": "全角だけの見出し5割",
+   "sets": 20,
+   "no_mark_%": 37.4375,
+   "no_mark_%_low": 37.2242,
+   "no_mark_%_high": 37.6508,
+   "mark_%": 53.7125,
+   "mark_%_low": 53.4847,
+   "mark_%_high": 53.9403,
+   "up_pt": 16.275,
+   "up_pt_low": 16.185,
+   "up_pt_high": 16.365,
+   "times": 1.4348,
+   "times_low": 1.4313,
+   "times_high": 1.4383
+  },
+  {
+   "case": "語が短い（全角1〜6字）",
+   "sets": 20,
+   "no_mark_%": 29.738,
+   "no_mark_%_low": 29.5476,
+   "no_mark_%_high": 29.9284,
+   "mark_%": 44.6865,
+   "mark_%_low": 44.4326,
+   "mark_%_high": 44.9404,
+   "up_pt": 14.9485,
+   "up_pt_low": 14.8417,
+   "up_pt_high": 15.0553,
+   "times": 1.5027,
+   "times_low": 1.499,
+   "times_high": 1.5064
+  },
+  {
+   "case": "語が長い（7字以上4割）",
+   "sets": 20,
+   "no_mark_%": 33.5695,
+   "no_mark_%_low": 33.3427,
+   "no_mark_%_high": 33.7963,
+   "mark_%": 49.248,
+   "mark_%_low": 49.0203,
+   "mark_%_high": 49.4757,
+   "up_pt": 15.6785,
+   "up_pt_low": 15.5728,
+   "up_pt_high": 15.7842,
+   "times": 1.4672,
+   "times_low": 1.4622,
+   "times_high": 1.4721
+  }
+ ],
+ "remade_fields": {
+  "292501": {
+   "up_pt": [
+    15.318,
+    15.1908,
+    15.4452
+   ],
+   "times": [
+    1.4813,
+    1.4762,
+    1.4864
+   ]
+  },
+  "292502": {
+   "up_pt": [
+    15.412,
+    15.2966,
+    15.5274
+   ],
+   "times": [
+    1.4844,
+    1.4801,
+    1.4886
+   ]
+  },
+  "292503": {
+   "up_pt": [
+    15.407,
+    15.2784,
+    15.5356
+   ],
+   "times": [
+    1.4826,
+    1.4769,
+    1.4884
+   ]
+  }
+ }
+}

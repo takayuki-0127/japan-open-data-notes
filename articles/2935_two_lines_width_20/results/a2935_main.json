@@ -1,0 +1,709 @@
+{
+ "field_check": {
+  "expected": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "got": {
+   "first3": [
+    "半半半|半半|全全全全全全|全全全全全全全全全全|",
+    "全全全|半半半半半半半半半|全記|半半半半半|全|",
+    "全全全全全|全全全全全全|半半半|半|"
+   ],
+   "first5_len": [
+    21,
+    20,
+    15,
+    19,
+    30
+   ],
+   "first5_width": [
+    18.5,
+    13.0,
+    13.0,
+    17.0,
+    23.0
+   ],
+   "len_mean": 21.4924,
+   "width_mean": 18.0315,
+   "width_median": 17.0,
+   "has_half_pct": 61.3174,
+   "has_sym_pct": 54.1686,
+   "words_mean": 4.7323,
+   "sum_chars": 21492428,
+   "sum_width": 18031521.0,
+   "cut_set1_12": 7718,
+   "cut_all_12": 770075,
+   "midword_all_12": 621350,
+   "keep_mean_12": 12.7695,
+   "cut_set1_20": 3248,
+   "cut_all_20": 318481,
+   "midword_all_20": 256653,
+   "keep_mean_20": 20.8459,
+   "cut_set1_32": 460,
+   "cut_all_32": 45671,
+   "midword_all_32": 36998,
+   "keep_mean_32": 32.8931
+  },
+  "all_equal": true
+ },
+ "naive_2000_mismatch": 0,
+ "one_line_cut_%": [
+  31.8481,
+  31.7524,
+  31.9438
+ ],
+ "main": {
+  "幅で折る": {
+   "saved_%": [
+    96.4911,
+    96.4301,
+    96.5522
+   ],
+   "mid_break_%": [
+    80.6021,
+    80.4515,
+    80.7527
+   ],
+   "still_cut_%_of_all": [
+    1.1175,
+    1.0978,
+    1.1372
+   ],
+   "saved_spread": [
+    96.1331,
+    96.873
+   ],
+   "mid_break_spread": [
+    79.4045,
+    81.5651
+   ],
+   "no_break_in_line1_%": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "line1_spare_width": [
+    0.0835,
+    0.0828,
+    0.0841
+   ],
+   "saved_and_not_broken_%": [
+    18.7425,
+    18.5948,
+    18.8901
+   ],
+   "still_cut_per_10000": [
+    111.75,
+    109.7795,
+    113.7205
+   ]
+  },
+  "語の切れ目で折る": {
+   "saved_%": [
+    92.9328,
+    92.8441,
+    93.0214
+   ],
+   "mid_break_%": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "still_cut_%_of_all": [
+    2.2508,
+    2.2218,
+    2.2798
+   ],
+   "saved_spread": [
+    92.2226,
+    93.4353
+   ],
+   "mid_break_spread": [
+    0.0,
+    0.0
+   ],
+   "no_break_in_line1_%": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "line1_spare_width": [
+    3.0556,
+    3.0457,
+    3.0656
+   ],
+   "saved_and_not_broken_%": [
+    92.9328,
+    92.8441,
+    93.0214
+   ],
+   "still_cut_per_10000": [
+    225.08,
+    222.1756,
+    227.9844
+   ]
+  }
+ },
+ "word_minus_width": {
+  "saved_pt": [
+   -3.5584,
+   -3.6209,
+   -3.4959
+  ],
+  "still_cut_pt_of_all": [
+   1.1333,
+   1.113,
+   1.1536
+  ],
+  "still_cut_times": [
+   2.022,
+   1.9968,
+   2.0472
+  ],
+  "cut_only_when_word": 11333,
+  "cut_only_when_width": 0
+ },
+ "one_line_40": {
+  "cut_%": [
+   1.1088,
+   1.0889,
+   1.1287
+  ],
+  "two_lines_minus_one_line40_pt": [
+   0.0087,
+   0.0069,
+   0.0105
+  ],
+  "word_fold_minus_one_line40_pt": [
+   1.142,
+   1.1218,
+   1.1622
+  ]
+ },
+ "by_width": [
+  {
+   "width": 12,
+   "fold": "幅で折る",
+   "one_line_cut_%": 77.0075,
+   "saved_%": 77.1359,
+   "saved_%_low": 77.0452,
+   "saved_%_high": 77.2266,
+   "mid_break_%": 80.6406,
+   "mid_break_%_low": 80.5469,
+   "mid_break_%_high": 80.7342,
+   "still_cut_%_of_all": 17.6071,
+   "still_cut_%_of_all_low": 17.5346,
+   "still_cut_%_of_all_high": 17.6796,
+   "no_break_in_line1_%": 0.0,
+   "one_line_cut_n": 770075,
+   "two_line_cut_n": 176071
+  },
+  {
+   "width": 12,
+   "fold": "語の切れ目で折る",
+   "one_line_cut_%": 77.0075,
+   "saved_%": 64.0372,
+   "saved_%_low": 63.927,
+   "saved_%_high": 64.1473,
+   "mid_break_%": 3.1029,
+   "mid_break_%_low": 3.0706,
+   "mid_break_%_high": 3.1352,
+   "still_cut_%_of_all": 27.6946,
+   "still_cut_%_of_all_low": 27.5988,
+   "still_cut_%_of_all_high": 27.7904,
+   "no_break_in_line1_%": 3.1029,
+   "one_line_cut_n": 770075,
+   "two_line_cut_n": 276946
+  },
+  {
+   "width": 20,
+   "fold": "幅で折る",
+   "one_line_cut_%": 31.8481,
+   "saved_%": 96.4911,
+   "saved_%_low": 96.4301,
+   "saved_%_high": 96.5522,
+   "mid_break_%": 80.6021,
+   "mid_break_%_low": 80.4515,
+   "mid_break_%_high": 80.7527,
+   "still_cut_%_of_all": 1.1175,
+   "still_cut_%_of_all_low": 1.0978,
+   "still_cut_%_of_all_high": 1.1372,
+   "no_break_in_line1_%": 0.0,
+   "one_line_cut_n": 318481,
+   "two_line_cut_n": 11175
+  },
+  {
+   "width": 20,
+   "fold": "語の切れ目で折る",
+   "one_line_cut_%": 31.8481,
+   "saved_%": 92.9328,
+   "saved_%_low": 92.8441,
+   "saved_%_high": 93.0214,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 2.2508,
+   "still_cut_%_of_all_low": 2.2218,
+   "still_cut_%_of_all_high": 2.2798,
+   "no_break_in_line1_%": 0.0,
+   "one_line_cut_n": 318481,
+   "two_line_cut_n": 22508
+  },
+  {
+   "width": 32,
+   "fold": "幅で折る",
+   "one_line_cut_%": 4.5671,
+   "saved_%": 100.0,
+   "saved_%_low": 100.0,
+   "saved_%_high": 100.0,
+   "mid_break_%": 80.4251,
+   "mid_break_%_low": 80.0432,
+   "mid_break_%_high": 80.8069,
+   "still_cut_%_of_all": 0.0,
+   "still_cut_%_of_all_low": 0.0,
+   "still_cut_%_of_all_high": 0.0,
+   "no_break_in_line1_%": 0.0,
+   "one_line_cut_n": 45671,
+   "two_line_cut_n": 0
+  },
+  {
+   "width": 32,
+   "fold": "語の切れ目で折る",
+   "one_line_cut_%": 4.5671,
+   "saved_%": 99.7156,
+   "saved_%_low": 99.6702,
+   "saved_%_high": 99.761,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 0.0129,
+   "still_cut_%_of_all_low": 0.0108,
+   "still_cut_%_of_all_high": 0.015,
+   "no_break_in_line1_%": 0.0,
+   "one_line_cut_n": 45671,
+   "two_line_cut_n": 129
+  }
+ ],
+ "by_kind": [
+  {
+   "kind": "全角だけ",
+   "one_line_cut_%": 48.4242,
+   "fold": "幅で折る",
+   "saved_%": 95.0898,
+   "saved_%_low": 94.9812,
+   "saved_%_high": 95.1984,
+   "mid_break_%": 80.4411,
+   "mid_break_%_low": 80.2064,
+   "mid_break_%_high": 80.6757
+  },
+  {
+   "kind": "全角だけ",
+   "one_line_cut_%": 48.4242,
+   "fold": "語の切れ目で折る",
+   "saved_%": 90.6914,
+   "saved_%_low": 90.5334,
+   "saved_%_high": 90.8494,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0
+  },
+  {
+   "kind": "まざる",
+   "one_line_cut_%": 30.0928,
+   "fold": "幅で折る",
+   "saved_%": 97.3953,
+   "saved_%_low": 97.3232,
+   "saved_%_high": 97.4674,
+   "mid_break_%": 80.5055,
+   "mid_break_%_low": 80.3113,
+   "mid_break_%_high": 80.6996
+  },
+  {
+   "kind": "まざる",
+   "one_line_cut_%": 30.0928,
+   "fold": "語の切れ目で折る",
+   "saved_%": 94.3519,
+   "saved_%_low": 94.2507,
+   "saved_%_high": 94.4532,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0
+  },
+  {
+   "kind": "半角が多い",
+   "one_line_cut_%": 11.4941,
+   "fold": "幅で折る",
+   "saved_%": 99.4299,
+   "saved_%_low": 99.3415,
+   "saved_%_high": 99.5184,
+   "mid_break_%": 82.2803,
+   "mid_break_%_low": 81.8026,
+   "mid_break_%_high": 82.7579
+  },
+  {
+   "kind": "半角が多い",
+   "one_line_cut_%": 11.4941,
+   "fold": "語の切れ目で折る",
+   "saved_%": 97.7795,
+   "saved_%_low": 97.5852,
+   "saved_%_high": 97.9738,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0
+  }
+ ],
+ "variants": [
+  {
+   "case": "主な場",
+   "sets": 100,
+   "fold": "幅で折る",
+   "saved_%": 96.4911,
+   "saved_%_low": 96.4301,
+   "saved_%_high": 96.5522,
+   "mid_break_%": 80.6021,
+   "mid_break_%_low": 80.4515,
+   "mid_break_%_high": 80.7527,
+   "still_cut_%_of_all": 1.1175,
+   "still_cut_%_of_all_low": 1.0978,
+   "still_cut_%_of_all_high": 1.1372
+  },
+  {
+   "case": "主な場",
+   "sets": 100,
+   "fold": "語の切れ目で折る",
+   "saved_%": 92.9328,
+   "saved_%_low": 92.8441,
+   "saved_%_high": 93.0214,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 2.2508,
+   "still_cut_%_of_all_low": 2.2218,
+   "still_cut_%_of_all_high": 2.2798
+  },
+  {
+   "case": "長さのばらつき0.25",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 99.5987,
+   "saved_%_low": 99.5532,
+   "saved_%_high": 99.6442,
+   "mid_break_%": 80.4219,
+   "mid_break_%_low": 79.9999,
+   "mid_break_%_high": 80.8439,
+   "still_cut_%_of_all": 0.1125,
+   "still_cut_%_of_all_low": 0.1,
+   "still_cut_%_of_all_high": 0.125
+  },
+  {
+   "case": "長さのばらつき0.25",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 98.1718,
+   "saved_%_low": 98.0559,
+   "saved_%_high": 98.2878,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 0.5125,
+   "still_cut_%_of_all_low": 0.4816,
+   "still_cut_%_of_all_high": 0.5434
+  },
+  {
+   "case": "長さのばらつき0.45",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 90.397,
+   "saved_%_low": 90.1799,
+   "saved_%_high": 90.6141,
+   "mid_break_%": 80.3991,
+   "mid_break_%_low": 80.0191,
+   "mid_break_%_high": 80.779,
+   "still_cut_%_of_all": 3.3515,
+   "still_cut_%_of_all_low": 3.2821,
+   "still_cut_%_of_all_high": 3.4209
+  },
+  {
+   "case": "長さのばらつき0.45",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 85.3141,
+   "saved_%_low": 85.0175,
+   "saved_%_high": 85.6107,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 5.1265,
+   "still_cut_%_of_all_low": 5.0223,
+   "still_cut_%_of_all_high": 5.2307
+  },
+  {
+   "case": "全角だけの見出し1割",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 97.2544,
+   "saved_%_low": 97.0893,
+   "saved_%_high": 97.4195,
+   "mid_break_%": 80.463,
+   "mid_break_%_low": 80.0584,
+   "mid_break_%_high": 80.8676,
+   "still_cut_%_of_all": 0.73,
+   "still_cut_%_of_all_low": 0.6856,
+   "still_cut_%_of_all_high": 0.7744
+  },
+  {
+   "case": "全角だけの見出し1割",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 94.2765,
+   "saved_%_low": 94.0139,
+   "saved_%_high": 94.539,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 1.521,
+   "still_cut_%_of_all_low": 1.4533,
+   "still_cut_%_of_all_high": 1.5887
+  },
+  {
+   "case": "全角だけの見出し5割",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 96.0436,
+   "saved_%_low": 95.9033,
+   "saved_%_high": 96.184,
+   "mid_break_%": 80.4946,
+   "mid_break_%_low": 80.1026,
+   "mid_break_%_high": 80.8866,
+   "still_cut_%_of_all": 1.481,
+   "still_cut_%_of_all_low": 1.4287,
+   "still_cut_%_of_all_high": 1.5333
+  },
+  {
+   "case": "全角だけの見出し5割",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 92.2946,
+   "saved_%_low": 92.1062,
+   "saved_%_high": 92.4829,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 2.884,
+   "still_cut_%_of_all_low": 2.8181,
+   "still_cut_%_of_all_high": 2.9499
+  },
+  {
+   "case": "語が短い（全角1〜6字）",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 96.626,
+   "saved_%_low": 96.4713,
+   "saved_%_high": 96.7807,
+   "mid_break_%": 74.3089,
+   "mid_break_%_low": 73.9869,
+   "mid_break_%_high": 74.6309,
+   "still_cut_%_of_all": 1.003,
+   "still_cut_%_of_all_low": 0.9582,
+   "still_cut_%_of_all_high": 1.0478
+  },
+  {
+   "case": "語が短い（全角1〜6字）",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 95.2844,
+   "saved_%_low": 95.107,
+   "saved_%_high": 95.4618,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 1.4015,
+   "still_cut_%_of_all_low": 1.3529,
+   "still_cut_%_of_all_high": 1.4501
+  },
+  {
+   "case": "語が長い（7字以上4割）",
+   "sets": 20,
+   "fold": "幅で折る",
+   "saved_%": 96.4054,
+   "saved_%_low": 96.2643,
+   "saved_%_high": 96.5464,
+   "mid_break_%": 84.1783,
+   "mid_break_%_low": 83.8681,
+   "mid_break_%_high": 84.4884,
+   "still_cut_%_of_all": 1.206,
+   "still_cut_%_of_all_low": 1.1616,
+   "still_cut_%_of_all_high": 1.2504
+  },
+  {
+   "case": "語が長い（7字以上4割）",
+   "sets": 20,
+   "fold": "語の切れ目で折る",
+   "saved_%": 91.5759,
+   "saved_%_low": 91.3782,
+   "saved_%_high": 91.7735,
+   "mid_break_%": 0.0,
+   "mid_break_%_low": 0.0,
+   "mid_break_%_high": 0.0,
+   "still_cut_%_of_all": 2.8275,
+   "still_cut_%_of_all_low": 2.7621,
+   "still_cut_%_of_all_high": 2.8929
+  }
+ ],
+ "remade_fields": {
+  "292501": {
+   "幅で折る": {
+    "saved_%": [
+     96.5218,
+     96.397,
+     96.6466
+    ],
+    "mid_break_%": [
+     80.5961,
+     80.301,
+     80.8913
+    ],
+    "still_cut_%_of_all": [
+     1.1073,
+     1.067,
+     1.1476
+    ]
+   },
+   "語の切れ目で折る": {
+    "saved_%": [
+     92.9126,
+     92.7504,
+     93.0748
+    ],
+    "mid_break_%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "still_cut_%_of_all": [
+     2.2557,
+     2.2064,
+     2.3049
+    ]
+   }
+  },
+  "292502": {
+   "幅で折る": {
+    "saved_%": [
+     96.4939,
+     96.3649,
+     96.6229
+    ],
+    "mid_break_%": [
+     80.5729,
+     80.3042,
+     80.8415
+    ],
+    "still_cut_%_of_all": [
+     1.116,
+     1.0737,
+     1.1583
+    ]
+   },
+   "語の切れ目で折る": {
+    "saved_%": [
+     92.9769,
+     92.8082,
+     93.1456
+    ],
+    "mid_break_%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "still_cut_%_of_all": [
+     2.2353,
+     2.1791,
+     2.2915
+    ]
+   }
+  },
+  "292503": {
+   "幅で折る": {
+    "saved_%": [
+     96.4971,
+     96.3693,
+     96.6249
+    ],
+    "mid_break_%": [
+     80.52,
+     80.2988,
+     80.7413
+    ],
+    "still_cut_%_of_all": [
+     1.1187,
+     1.0775,
+     1.1599
+    ]
+   },
+   "語の切れ目で折る": {
+    "saved_%": [
+     92.9297,
+     92.7675,
+     93.092
+    ],
+    "mid_break_%": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "still_cut_%_of_all": [
+     2.258,
+     2.2039,
+     2.3121
+    ]
+   }
+  }
+ },
+ "example": {
+  "headline_no": 375,
+  "chars": 47,
+  "width": 39.5,
+  "line1_chars_width_fold": 23,
+  "line1_chars_word_fold": 20,
+  "marks": "全全全全全|半半半記|全全全全全全|半半半|全全|全全全全全全全全全記|半半半半半半|半半記|半|全全全全全全全|"
+ }
+}
