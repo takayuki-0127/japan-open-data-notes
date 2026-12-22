@@ -1,0 +1,211 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "got": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "all_equal": true
+ },
+ "main": {
+  "cap": 4,
+  "mean_items_design": 2.0,
+  "n": {
+   "mean": 1504.9,
+   "q10": 1462.0,
+   "q90": 1543.0,
+   "min": 1438.0,
+   "max": 1583.0
+  },
+  "items": {
+   "mean": 3009.61,
+   "q10": 2922.0,
+   "q90": 3100.0,
+   "min": 2852.0,
+   "max": 3188.0
+  },
+  "by_people": {
+   "mean": 376.59,
+   "q10": 366.0,
+   "q90": 386.0,
+   "min": 360.0,
+   "max": 396.0
+  },
+  "by_items": {
+   "mean": 752.73,
+   "q10": 731.0,
+   "q90": 775.0,
+   "min": 713.0,
+   "max": 797.0
+  },
+  "nosplit": {
+   "mean": 920.79,
+   "q10": 886.0,
+   "q90": 947.0,
+   "min": 863.0,
+   "max": 981.0
+  },
+  "diff_items_people": {
+   "mean": 376.14,
+   "q10": 359.0,
+   "q90": 389.0,
+   "min": 347.0,
+   "max": 406.0
+  },
+  "diff_nosplit_people": {
+   "mean": 544.2,
+   "q10": 517.0,
+   "q90": 565.0,
+   "min": 497.0,
+   "max": 592.0
+  },
+  "diff_nosplit_items": {
+   "mean": 168.06,
+   "q10": 157.0,
+   "q90": 178.0,
+   "min": 149.0,
+   "max": 186.0
+  },
+  "formula_actual": {
+   "mean": 376.1775,
+   "q10": 359.5,
+   "q90": 389.5,
+   "min": 347.75,
+   "max": 406.5
+  },
+  "empty_slots_nosplit": {
+   "mean": 673.55,
+   "q10": 628.0,
+   "q90": 712.0,
+   "min": 598.0,
+   "max": 745.0
+  },
+  "items_per_person_mean": 1.9998420545608218,
+  "formula_design": 376.225,
+  "empty_share_nosplit_pct": 18.28010575283925,
+  "nosplit_over_people": 2.4450728909424044,
+  "items_over_people": 1.998805066517964,
+  "share_1_2_3_pct": [
+   33.41108165464957,
+   33.193631234618685,
+   33.39528711073175
+  ],
+  "tana_by_people": 75.318,
+  "tana_by_items": 150.546,
+  "tana_nosplit": 184.158,
+  "diff_minus_formula_actual_mean": -0.03750000000002274
+ },
+ "robust": [
+  {
+   "variant": "1段4個・1〜3個が同じ割合（主な値）",
+   "cap": 4,
+   "items_per_person": 1.9998420545608218,
+   "by_people": 376.59,
+   "by_items": 752.73,
+   "nosplit": 920.79,
+   "diff_items_people": 376.14,
+   "formula_design": 376.225,
+   "formula_actual": 376.1775,
+   "diff_nosplit_people": 544.2,
+   "diff_nosplit_items": 168.06,
+   "empty_share_nosplit_pct": 18.28010575283925
+  },
+  {
+   "variant": "1段6個・1〜3個が同じ割合",
+   "cap": 6,
+   "items_per_person": 1.9998420545608218,
+   "by_people": 251.23,
+   "by_items": 501.99,
+   "nosplit": 557.94,
+   "diff_items_people": 250.76,
+   "formula_design": 250.8166666666667,
+   "formula_actual": 250.785,
+   "diff_nosplit_people": 306.71,
+   "diff_nosplit_items": 55.95,
+   "empty_share_nosplit_pct": 10.095489192144138
+  },
+  {
+   "variant": "1段4個・1個5割・2個3割・3個2割",
+   "cap": 4,
+   "items_per_person": 1.6997986839928072,
+   "by_people": 376.59,
+   "by_items": 639.91,
+   "nosplit": 741.54,
+   "diff_items_people": 263.32,
+   "formula_design": 263.3575,
+   "formula_actual": 263.29,
+   "diff_nosplit_people": 364.95,
+   "diff_nosplit_items": 101.63,
+   "empty_share_nosplit_pct": 13.751549121221291
+  },
+  {
+   "variant": "1段6個・1個5割・2個3割・3個2割",
+   "cap": 6,
+   "items_per_person": 1.6997986839928072,
+   "by_people": 251.23,
+   "by_items": 426.79,
+   "nosplit": 466.44,
+   "diff_items_people": 175.56,
+   "formula_design": 175.5716666666667,
+   "formula_actual": 175.5266666666666,
+   "diff_nosplit_people": 215.21,
+   "diff_nosplit_items": 39.65,
+   "empty_share_nosplit_pct": 8.591068951518427
+  }
+ ]
+}

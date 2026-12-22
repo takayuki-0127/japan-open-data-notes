@@ -1,0 +1,240 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "got": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "all_equal": true
+ },
+ "check_batch1_same_as_one_by_one_max_abs_s": 1.673470251262188e-10,
+ "main": {
+  "one_by_one": {
+   "batch": 1,
+   "look_s": 5.0,
+   "clear_min": 125.10959446830904,
+   "wait_min": 50.922429158194085,
+   "wait_max_min": 96.577093321426,
+   "done_min": 51.25318057354977,
+   "waited_pct": 99.58164403030896,
+   "line_max": 1168.63,
+   "clear_q10": 120.64893869962621,
+   "clear_q90": 128.91691021358903,
+   "round_size_mean": 1.0,
+   "clear_cut_from_one_by_one_min": 0.0
+  },
+  "batch5": {
+   "batch": 5,
+   "look_s": 5.0,
+   "clear_min": 96.33682932606627,
+   "wait_min": 36.06713598457613,
+   "wait_max_min": 67.7024198325083,
+   "done_min": 37.05880296972744,
+   "waited_pct": 99.47395900376503,
+   "line_max": 1071.09,
+   "clear_q10": 93.46374682047171,
+   "clear_q90": 98.78845238549548,
+   "round_size_mean": 4.95288504643586,
+   "clear_cut_from_one_by_one_min": 28.772765142242775
+  },
+  "clear_cut_min": 28.772765142242775,
+  "clear_ratio": 0.7700195155733554,
+  "clear_cut_per_day": {
+   "mean": 28.77276514224279,
+   "q10": 27.31345717603665,
+   "q90": 30.205938587813137,
+   "min": 26.492350656255624,
+   "max": 31.663482112338585
+  },
+  "days_batch5_shorter_pct": 100.0,
+  "wait_cut_min": 14.855293173617952,
+  "ret_svc_one_by_one_mean_s": 19.84508492134187,
+  "walk_one_by_one_mean_s": 6.843904093238905
+ },
+ "look0": {
+  "one_by_one": {
+   "batch": 1,
+   "look_s": 0.0,
+   "clear_min": 93.80448236349258,
+   "wait_min": 35.36514170278785,
+   "wait_max_min": 65.83377134416891,
+   "done_min": 35.61255978481022,
+   "waited_pct": 99.42960058924616,
+   "line_max": 1064.6,
+   "clear_q10": 90.27369313799257,
+   "clear_q90": 96.78717090185025,
+   "round_size_mean": 1.0,
+   "clear_cut_from_one_by_one_min": 0.0
+  },
+  "batch5": {
+   "batch": 5,
+   "look_s": 0.0,
+   "clear_min": 65.01263438992648,
+   "wait_min": 20.769614899384884,
+   "wait_max_min": 37.60378550749431,
+   "done_min": 21.346691693942,
+   "waited_pct": 99.29511215576713,
+   "line_max": 887.52,
+   "clear_q10": 63.11143639695571,
+   "clear_q90": 66.65844240038423,
+   "round_size_mean": 4.93500271298651,
+   "clear_cut_from_one_by_one_min": 28.791847973566107
+  },
+  "clear_cut_min": 28.791847973566107
+ },
+ "by_batch": [
+  {
+   "batch": 1,
+   "look_s": 5.0,
+   "clear_min": 125.10959446830904,
+   "wait_min": 50.922429158194085,
+   "wait_max_min": 96.577093321426,
+   "done_min": 51.25318057354977,
+   "waited_pct": 99.58164403030896,
+   "line_max": 1168.63,
+   "clear_q10": 120.64893869962621,
+   "clear_q90": 128.91691021358903,
+   "round_size_mean": 1.0,
+   "clear_cut_from_one_by_one_min": 0.0
+  },
+  {
+   "batch": 2,
+   "look_s": 5.0,
+   "clear_min": 110.04993700730985,
+   "wait_min": 43.2795335092876,
+   "wait_max_min": 81.57219641030228,
+   "done_min": 43.792461104017086,
+   "waited_pct": 99.5504259006032,
+   "line_max": 1124.41,
+   "clear_q10": 106.48546818458205,
+   "clear_q90": 113.13709453159949,
+   "round_size_mean": 1.9973896453718916,
+   "clear_cut_from_one_by_one_min": 15.05965746099919
+  },
+  {
+   "batch": 3,
+   "look_s": 5.0,
+   "clear_min": 103.06581809889336,
+   "wait_min": 39.666138812932694,
+   "wait_max_min": 74.56943555093626,
+   "done_min": 40.344485766773644,
+   "waited_pct": 99.51994975324092,
+   "line_max": 1099.42,
+   "clear_q10": 99.98034874145002,
+   "clear_q90": 105.68691867086805,
+   "round_size_mean": 2.9893798647016765,
+   "clear_cut_from_one_by_one_min": 22.04377636941568
+  },
+  {
+   "batch": 5,
+   "look_s": 5.0,
+   "clear_min": 96.33682932606627,
+   "wait_min": 36.06713598457613,
+   "wait_max_min": 67.7024198325083,
+   "done_min": 37.05880296972744,
+   "waited_pct": 99.47395900376503,
+   "line_max": 1071.09,
+   "clear_q10": 93.46374682047171,
+   "clear_q90": 98.78845238549548,
+   "round_size_mean": 4.95288504643586,
+   "clear_cut_from_one_by_one_min": 28.772765142242775
+  },
+  {
+   "batch": 10,
+   "look_s": 5.0,
+   "clear_min": 90.54023103422837,
+   "wait_min": 32.53609322745523,
+   "wait_max_min": 61.41079023665,
+   "done_min": 34.277791826924506,
+   "waited_pct": 99.45200480935446,
+   "line_max": 1039.34,
+   "clear_q10": 87.8057633474374,
+   "clear_q90": 92.67961029177125,
+   "round_size_mean": 9.677775707801482,
+   "clear_cut_from_one_by_one_min": 34.56936343408067
+  },
+  {
+   "batch": 1,
+   "look_s": 0.0,
+   "clear_min": 93.80448236349258,
+   "wait_min": 35.36514170278785,
+   "wait_max_min": 65.83377134416891,
+   "done_min": 35.61255978481022,
+   "waited_pct": 99.42960058924616,
+   "line_max": 1064.6,
+   "clear_q10": 90.27369313799257,
+   "clear_q90": 96.78717090185025,
+   "round_size_mean": 1.0,
+   "clear_cut_from_one_by_one_min": 0.0
+  },
+  {
+   "batch": 5,
+   "look_s": 0.0,
+   "clear_min": 65.01263438992648,
+   "wait_min": 20.769614899384884,
+   "wait_max_min": 37.60378550749431,
+   "done_min": 21.346691693942,
+   "waited_pct": 99.29511215576713,
+   "line_max": 887.52,
+   "clear_q10": 63.11143639695571,
+   "clear_q90": 66.65844240038423,
+   "round_size_mean": 4.93500271298651,
+   "clear_cut_from_one_by_one_min": 28.791847973566107
+  }
+ ]
+}

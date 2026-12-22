@@ -1,0 +1,203 @@
+{
+ "field_check": {
+  "expected": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "got": {
+   "day1_u_dep_first3": [
+    0.800283,
+    0.94171,
+    0.059379
+   ],
+   "day1_u_in_first3": [
+    0.421441,
+    0.353883,
+    0.315385
+   ],
+   "day1_r_day": 0.376391,
+   "day1_n_dep": 1459,
+   "day1_dep_wait_mean_s": 2.4836,
+   "day1_ret_wait_mean_min": 48.5673,
+   "day1_clear_min": 120.3094,
+   "n_dep_mean": 1504.9,
+   "dep_wait_mean_s": 3.4531,
+   "ret_wait_mean_min": 50.9224,
+   "clear_mean_min": 125.1096,
+   "clear_min_max_min": [
+    117.7869,
+    133.533
+   ],
+   "dep_svc_mean_s": 11.8435,
+   "ret_svc_mean_s": 19.8451,
+   "dist_mean_m": 4.2774,
+   "dep_line_max_mean": 12.37,
+   "ret_line_max_mean": 1168.63
+  },
+  "all_equal": true
+ },
+ "main": {
+  "near": {
+   "dep_svc_mean_s": 11.843538599864836,
+   "ret_svc_mean_s": 19.84508492134187,
+   "dist_mean_m": 4.277440058274317,
+   "clear_mean_min": 125.10959446830904,
+   "dep_wait_mean_s": 3.4531361488830914,
+   "ret_wait_mean_min": 50.922429158194085,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 8.0
+  },
+  "numbered": {
+   "dep_svc_mean_s": 13.203637013262291,
+   "ret_svc_mean_s": 16.205183334739317,
+   "dist_mean_m": 5.127501566647722,
+   "clear_mean_min": 102.32853802357764,
+   "dep_wait_mean_s": 2.3260259112331623,
+   "ret_wait_mean_min": 39.592494697517076,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 11.0
+  },
+  "dep_svc_diff_num_minus_near_s": 1.3600984133974556,
+  "ret_svc_diff_near_minus_num_s": 3.6399015866025515,
+  "dist_diff_num_minus_near_m": 0.8500615083734049,
+  "walk_diff_num_minus_near_s": 1.3600984133974479,
+  "formula_ret_diff_near_minus_num_s": 3.6399015866025524,
+  "formula_dep_diff_num_minus_near_s": 1.3600984133974479,
+  "look_where_swap_disappears_s": 1.3600984133974479,
+  "clear_diff_near_minus_num_min": 22.781056444731405,
+  "dep_wait_diff_near_minus_num_s": 1.1271102376499291
+ },
+ "robust": [
+  {
+   "variant": "近い棚・見る5秒（共通の場）",
+   "policy": "near",
+   "look_s": 5.0,
+   "prep": 0,
+   "dep_svc_mean_s": 11.843538599864836,
+   "ret_svc_mean_s": 19.84508492134187,
+   "dist_mean_m": 4.277440058274317,
+   "clear_mean_min": 125.10959446830904,
+   "dep_wait_mean_s": 3.4531361488830914,
+   "ret_wait_mean_min": 50.922429158194085,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 8.0,
+   "ret_shorter_than_numbered2400": false
+  },
+  {
+   "variant": "番号札・用意2,400個（共通の場）",
+   "policy": "numbered",
+   "look_s": 0.0,
+   "prep": 2400,
+   "dep_svc_mean_s": 13.203637013262291,
+   "ret_svc_mean_s": 16.205183334739317,
+   "dist_mean_m": 5.127501566647722,
+   "clear_mean_min": 102.32853802357764,
+   "dep_wait_mean_s": 2.3260259112331623,
+   "ret_wait_mean_min": 39.592494697517076,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 11.0,
+   "ret_shorter_than_numbered2400": null
+  },
+  {
+   "variant": "近い棚・見る0秒",
+   "policy": "near",
+   "look_s": 0.0,
+   "prep": 0,
+   "dep_svc_mean_s": 11.843538599864836,
+   "ret_svc_mean_s": 14.845084921341869,
+   "dist_mean_m": 4.277440058274317,
+   "clear_mean_min": 93.80448236349258,
+   "dep_wait_mean_s": 3.4531361488830914,
+   "ret_wait_mean_min": 35.36514170278785,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 8.0,
+   "ret_shorter_than_numbered2400": true
+  },
+  {
+   "variant": "近い棚・見る2.5秒",
+   "policy": "near",
+   "look_s": 2.5,
+   "prep": 0,
+   "dep_svc_mean_s": 11.843538599864836,
+   "ret_svc_mean_s": 17.34508492134187,
+   "dist_mean_m": 4.277440058274317,
+   "clear_mean_min": 109.44921611733928,
+   "dep_wait_mean_s": 3.4531361488830914,
+   "ret_wait_mean_min": 43.13645055273693,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 8.0,
+   "ret_shorter_than_numbered2400": false
+  },
+  {
+   "variant": "近い棚・見る10秒",
+   "policy": "near",
+   "look_s": 10.0,
+   "prep": 0,
+   "dep_svc_mean_s": 11.843538599864836,
+   "ret_svc_mean_s": 24.84508492134187,
+   "dist_mean_m": 4.277440058274317,
+   "clear_mean_min": 156.45538996209936,
+   "dep_wait_mean_s": 3.4531361488830914,
+   "ret_wait_mean_min": 66.52157997779385,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 8.0,
+   "ret_shorter_than_numbered2400": false
+  },
+  {
+   "variant": "番号札・用意1,600個",
+   "policy": "numbered",
+   "look_s": 0.0,
+   "prep": 1600,
+   "dep_svc_mean_s": 12.037182880891455,
+   "ret_svc_mean_s": 15.038729202368538,
+   "dist_mean_m": 4.398467733915985,
+   "clear_mean_min": 95.02505695822019,
+   "dep_wait_mean_s": 1.9707096653556724,
+   "ret_wait_mean_min": 35.977836130007724,
+   "over_prep_mean": 65.9,
+   "rows_used_mean": 9.0,
+   "ret_shorter_than_numbered2400": null
+  },
+  {
+   "variant": "番号札・用意3,200個",
+   "policy": "numbered",
+   "look_s": 0.0,
+   "prep": 3200,
+   "dep_svc_mean_s": 14.614478466551805,
+   "ret_svc_mean_s": 17.616024788028792,
+   "dist_mean_m": 6.0092774749536515,
+   "clear_mean_min": 111.16608181374627,
+   "dep_wait_mean_s": 4.242517881192587,
+   "ret_wait_mean_min": 43.943119810960745,
+   "over_prep_mean": 0.0,
+   "rows_used_mean": 14.0,
+   "ret_shorter_than_numbered2400": null
+  }
+ ]
+}
