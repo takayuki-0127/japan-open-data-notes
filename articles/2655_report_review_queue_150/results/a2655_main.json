@@ -1,0 +1,388 @@
+{
+ "field_check": {
+  "expected": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "got": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "all_equal": true
+ },
+ "main": {
+  "line": 3,
+  "cap_per_day": 150,
+  "end_queue": 940,
+  "max_queue": 940,
+  "days_with_queue": 29,
+  "first_day_with_queue": 2,
+  "days_arrivals_over_cap": 29,
+  "arrivals_mean_per_day": 178.8,
+  "arrivals_total_in30": 5364,
+  "hidden_total": 5535,
+  "arrivals_bad_in30": 632,
+  "arrivals_day1_5": [
+   74,
+   157,
+   175,
+   199,
+   191
+  ],
+  "arrivals_min_day2_30": 157,
+  "arrivals_max": 212,
+  "arrivals_mean_day2_30": 182.41379310344828,
+  "over_cap_total": 940,
+  "reviewed_total": 4424,
+  "arrivals_after30": 171,
+  "unused_cap_day1": 76,
+  "arrivals_day2_30_minus_cap_x29": 940
+ },
+ "n10": {
+  "arrivals_mean_per_day": 34.56666666666667,
+  "arrivals_total_in30": 1037,
+  "hidden_total": 1080,
+  "arrivals_day1_5": [
+   14,
+   36,
+   32,
+   25,
+   44
+  ],
+  "arrivals_max": 49,
+  "cap100": {
+   "line": 10,
+   "cap_per_day": 100,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  "cap150": {
+   "line": 10,
+   "cap_per_day": 150,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  "cap200": {
+   "line": 10,
+   "cap_per_day": 200,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  "cap250": {
+   "line": 10,
+   "cap_per_day": 250,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  }
+ },
+ "robust": [
+  {
+   "line": 3,
+   "cap_per_day": 100,
+   "end_queue": 2390,
+   "max_queue": 2390,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 150,
+   "end_queue": 940,
+   "max_queue": 940,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 200,
+   "end_queue": 0,
+   "max_queue": 12,
+   "days_with_queue": 2,
+   "first_day_with_queue": 18,
+   "days_arrivals_over_cap": 2
+  },
+  {
+   "line": 3,
+   "cap_per_day": 250,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 10,
+   "cap_per_day": 100,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 10,
+   "cap_per_day": 150,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 10,
+   "cap_per_day": 200,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 10,
+   "cap_per_day": 250,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  }
+ ],
+ "cap_sweep_line3": [
+  {
+   "line": 3,
+   "cap_per_day": 100,
+   "end_queue": 2390,
+   "max_queue": 2390,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 110,
+   "end_queue": 2100,
+   "max_queue": 2100,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 120,
+   "end_queue": 1810,
+   "max_queue": 1810,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 130,
+   "end_queue": 1520,
+   "max_queue": 1520,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 140,
+   "end_queue": 1230,
+   "max_queue": 1230,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 150,
+   "end_queue": 940,
+   "max_queue": 940,
+   "days_with_queue": 29,
+   "first_day_with_queue": 2,
+   "days_arrivals_over_cap": 29
+  },
+  {
+   "line": 3,
+   "cap_per_day": 160,
+   "end_queue": 653,
+   "max_queue": 653,
+   "days_with_queue": 28,
+   "first_day_with_queue": 3,
+   "days_arrivals_over_cap": 27
+  },
+  {
+   "line": 3,
+   "cap_per_day": 170,
+   "end_queue": 373,
+   "max_queue": 378,
+   "days_with_queue": 28,
+   "first_day_with_queue": 3,
+   "days_arrivals_over_cap": 24
+  },
+  {
+   "line": 3,
+   "cap_per_day": 180,
+   "end_queue": 98,
+   "max_queue": 113,
+   "days_with_queue": 27,
+   "first_day_with_queue": 4,
+   "days_arrivals_over_cap": 16
+  },
+  {
+   "line": 3,
+   "cap_per_day": 190,
+   "end_queue": 0,
+   "max_queue": 26,
+   "days_with_queue": 12,
+   "first_day_with_queue": 4,
+   "days_arrivals_over_cap": 8
+  },
+  {
+   "line": 3,
+   "cap_per_day": 200,
+   "end_queue": 0,
+   "max_queue": 12,
+   "days_with_queue": 2,
+   "first_day_with_queue": 18,
+   "days_arrivals_over_cap": 2
+  },
+  {
+   "line": 3,
+   "cap_per_day": 210,
+   "end_queue": 0,
+   "max_queue": 2,
+   "days_with_queue": 1,
+   "first_day_with_queue": 18,
+   "days_arrivals_over_cap": 1
+  },
+  {
+   "line": 3,
+   "cap_per_day": 220,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 3,
+   "cap_per_day": 230,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 3,
+   "cap_per_day": 240,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  },
+  {
+   "line": 3,
+   "cap_per_day": 250,
+   "end_queue": 0,
+   "max_queue": 0,
+   "days_with_queue": 0,
+   "first_day_with_queue": 0,
+   "days_arrivals_over_cap": 0
+  }
+ ]
+}

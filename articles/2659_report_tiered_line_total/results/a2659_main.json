@@ -1,0 +1,376 @@
+{
+ "field_check": {
+  "expected": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "got": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "all_equal": true
+ },
+ "main": {
+  "tiered": {
+   "name": "段の線（1,000回まで3件・上は0.3%）",
+   "v_edge": 1000,
+   "frac_high_pct": 0.3,
+   "false_hide": 7,
+   "miss": 365,
+   "total": 372,
+   "prec_pct": 98.9231
+  },
+  "single3": {
+   "false_hide": 4888,
+   "miss": 361,
+   "total": 5249,
+   "prec_pct": 11.6893
+  },
+  "single10": {
+   "false_hide": 700,
+   "miss": 628,
+   "total": 1328,
+   "prec_pct": 35.1852
+  },
+  "single30": {
+   "false_hide": 97,
+   "miss": 824,
+   "total": 921,
+   "prec_pct": 65.4804
+  },
+  "best_single_n": 32,
+  "best_single": {
+   "false_hide": 83,
+   "miss": 833,
+   "total": 916,
+   "prec_pct": 67.8295
+  },
+  "less_than": {
+   "single3": 4877,
+   "single10": 956,
+   "single30": 549
+  },
+  "times_fewer": {
+   "single3": 14.1102,
+   "single10": 3.5699,
+   "single30": 2.4758
+  },
+  "less_than_best": 544,
+  "times_fewer_best": 2.4624
+ },
+ "tier_variants": [
+  {
+   "name": "段の線（1,000回まで3件・上は0.3%）",
+   "v_edge": 1000,
+   "frac_high_pct": 0.3,
+   "false_hide": 7,
+   "miss": 365,
+   "total": 372,
+   "prec_pct": 98.9231
+  },
+  {
+   "name": "企画案の段の線（1万回まで3件・上は0.03%）",
+   "v_edge": 10000,
+   "frac_high_pct": 0.03,
+   "false_hide": 1441,
+   "miss": 361,
+   "total": 1802,
+   "prec_pct": 30.9866
+  },
+  {
+   "name": "段の境2,000回（上は0.15%）",
+   "v_edge": 2000,
+   "frac_high_pct": 0.15,
+   "false_hide": 57,
+   "miss": 361,
+   "total": 418,
+   "prec_pct": 91.9034
+  },
+  {
+   "name": "段の境3,000回（上は0.1%）",
+   "v_edge": 3000,
+   "frac_high_pct": 0.1,
+   "false_hide": 129,
+   "miss": 361,
+   "total": 490,
+   "prec_pct": 83.3763
+  }
+ ],
+ "by_view_band": [
+  {
+   "band": "〜1,000回",
+   "posts": 50287,
+   "bad_posts": 503,
+   "false_tiered": 0,
+   "miss_tiered": 354,
+   "false_single3": 0,
+   "miss_single3": 354,
+   "false_single30": 0,
+   "miss_single30": 503
+  },
+  {
+   "band": "1,000〜1万回",
+   "posts": 39268,
+   "bad_posts": 400,
+   "false_tiered": 6,
+   "miss_tiered": 11,
+   "false_single3": 442,
+   "miss_single3": 7,
+   "false_single30": 0,
+   "miss_single30": 321
+  },
+  {
+   "band": "1万〜10万回",
+   "posts": 9846,
+   "bad_posts": 103,
+   "false_tiered": 1,
+   "miss_tiered": 0,
+   "false_single3": 3849,
+   "miss_single3": 0,
+   "false_single30": 0,
+   "miss_single30": 0
+  },
+  {
+   "band": "10万回超",
+   "posts": 599,
+   "bad_posts": 2,
+   "false_tiered": 0,
+   "miss_tiered": 0,
+   "false_single3": 597,
+   "miss_single3": 0,
+   "false_single30": 97,
+   "miss_single30": 0
+  }
+ ],
+ "miss_weight": [
+  {
+   "miss_weight": 0.2,
+   "tiered_cost": 80.0,
+   "best_single_n": 59,
+   "best_single_cost": 204.2,
+   "single3_cost": 4960.2,
+   "single10_cost": 825.6,
+   "single30_cost": 261.8,
+   "plan_tiered_cost": 1513.2,
+   "tiered_minus_best": -124.2,
+   "best_single_n_upto200": 109,
+   "best_single_cost_upto200": 192.4
+  },
+  {
+   "miss_weight": 0.5,
+   "tiered_cost": 189.5,
+   "best_single_n": 53,
+   "best_single_cost": 475.5,
+   "single3_cost": 5068.5,
+   "single10_cost": 1014.0,
+   "single30_cost": 509.0,
+   "plan_tiered_cost": 1621.5,
+   "tiered_minus_best": -286.0,
+   "best_single_n_upto200": 53,
+   "best_single_cost_upto200": 475.5
+  },
+  {
+   "miss_weight": 1,
+   "tiered_cost": 372.0,
+   "best_single_n": 32,
+   "best_single_cost": 916.0,
+   "single3_cost": 5249.0,
+   "single10_cost": 1328.0,
+   "single30_cost": 921.0,
+   "plan_tiered_cost": 1802.0,
+   "tiered_minus_best": -544.0,
+   "best_single_n_upto200": 32,
+   "best_single_cost_upto200": 916.0
+  },
+  {
+   "miss_weight": 2,
+   "tiered_cost": 737.0,
+   "best_single_n": 20,
+   "best_single_cost": 1702.0,
+   "single3_cost": 5610.0,
+   "single10_cost": 1956.0,
+   "single30_cost": 1745.0,
+   "plan_tiered_cost": 2163.0,
+   "tiered_minus_best": -965.0,
+   "best_single_n_upto200": 20,
+   "best_single_cost_upto200": 1702.0
+  },
+  {
+   "miss_weight": 5,
+   "tiered_cost": 1832.0,
+   "best_single_n": 12,
+   "best_single_cost": 3815.0,
+   "single3_cost": 6693.0,
+   "single10_cost": 3840.0,
+   "single30_cost": 4217.0,
+   "plan_tiered_cost": 3246.0,
+   "tiered_minus_best": -1983.0,
+   "best_single_n_upto200": 12,
+   "best_single_cost_upto200": 3815.0
+  }
+ ],
+ "refield": [
+  {
+   "seed": 265901,
+   "tiered_false": 13,
+   "tiered_miss": 367,
+   "tiered_total": 380,
+   "single3_total": 5180,
+   "single10_total": 1362,
+   "single30_total": 927,
+   "min_single_n": 30,
+   "min_single_total": 927,
+   "less_than_min": 547
+  },
+  {
+   "seed": 265902,
+   "tiered_false": 10,
+   "tiered_miss": 381,
+   "tiered_total": 391,
+   "single3_total": 5190,
+   "single10_total": 1344,
+   "single30_total": 942,
+   "min_single_n": 30,
+   "min_single_total": 942,
+   "less_than_min": 551
+  },
+  {
+   "seed": 265903,
+   "tiered_false": 11,
+   "tiered_miss": 363,
+   "tiered_total": 374,
+   "single3_total": 5263,
+   "single10_total": 1401,
+   "single30_total": 920,
+   "min_single_n": 30,
+   "min_single_total": 920,
+   "less_than_min": 546
+  },
+  {
+   "seed": 265904,
+   "tiered_false": 10,
+   "tiered_miss": 325,
+   "tiered_total": 335,
+   "single3_total": 5212,
+   "single10_total": 1325,
+   "single30_total": 876,
+   "min_single_n": 30,
+   "min_single_total": 876,
+   "less_than_min": 541
+  },
+  {
+   "seed": 265905,
+   "tiered_false": 10,
+   "tiered_miss": 394,
+   "tiered_total": 404,
+   "single3_total": 5294,
+   "single10_total": 1416,
+   "single30_total": 988,
+   "min_single_n": 30,
+   "min_single_total": 988,
+   "less_than_min": 584
+  }
+ ],
+ "refield_kbrief_seeds_264901_5": {
+  "tiered_total": [
+   359,
+   398
+  ],
+  "min_single_total": [
+   912,
+   975
+  ]
+ },
+ "refield_range": {
+  "tiered_total": [
+   335,
+   404
+  ],
+  "min_single_total": [
+   876,
+   988
+  ],
+  "less_than_min": [
+   541,
+   584
+  ]
+ }
+}

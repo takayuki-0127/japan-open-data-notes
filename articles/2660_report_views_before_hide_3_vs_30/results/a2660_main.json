@@ -1,0 +1,218 @@
+{
+ "field_check": {
+  "expected": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "got": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "all_equal": true
+ },
+ "main": {
+  "line3": {
+   "line": 3,
+   "bad_posts": 1008,
+   "hidden_bad": 647,
+   "unhidden_bad": 361,
+   "views_sum": 446773,
+   "views_hidden_part": 354365,
+   "views_unhidden_part": 92408,
+   "views_mean_per_bad": 443.2272,
+   "views_median_per_bad": 377.0,
+   "views_mean_hidden": 547.7048,
+   "share_of_bad_V_pct": 8.785
+  },
+  "line10": {
+   "line": 10,
+   "bad_posts": 1008,
+   "hidden_bad": 380,
+   "unhidden_bad": 628,
+   "views_sum": 1092137,
+   "views_hidden_part": 725260,
+   "views_unhidden_part": 366877,
+   "views_mean_per_bad": 1083.4692,
+   "views_median_per_bad": 932.0,
+   "views_mean_hidden": 1908.5789,
+   "share_of_bad_V_pct": 21.4749
+  },
+  "line30": {
+   "line": 30,
+   "bad_posts": 1008,
+   "hidden_bad": 184,
+   "unhidden_bad": 824,
+   "views_sum": 2091130,
+   "views_hidden_part": 1067527,
+   "views_unhidden_part": 1023603,
+   "views_mean_per_bad": 2074.5337,
+   "views_median_per_bad": 1004.0,
+   "views_mean_hidden": 5801.7772,
+   "share_of_bad_V_pct": 41.1183
+  },
+  "ratio_30_over_3": 4.6805,
+  "ratio_10_over_3": 2.4445,
+  "ratio_30_over_10": 1.9147,
+  "bad_V_sum": 5085639,
+  "increase_3_to_30": 1644357,
+  "increase_from_unhidden_pct": 56.6297,
+  "both_hidden_posts": 184,
+  "both_hidden_views_3": 112890,
+  "both_hidden_views_30": 1067527,
+  "both_hidden_ratio": 9.4563
+ },
+ "p_bad": [
+  {
+   "p_bad_pct": 0.25,
+   "views_line3": 752164,
+   "views_line30": 2841473,
+   "ratio": 3.7777,
+   "miss_line3": 520,
+   "miss_line30": 921
+  },
+  {
+   "p_bad_pct": 0.5,
+   "views_line3": 446773,
+   "views_line30": 2091130,
+   "ratio": 4.6805,
+   "miss_line3": 361,
+   "miss_line30": 824
+  },
+  {
+   "p_bad_pct": 1.0,
+   "views_line3": 259187,
+   "views_line30": 1434915,
+   "ratio": 5.5362,
+   "miss_line3": 250,
+   "miss_line30": 713
+  }
+ ],
+ "refield": [
+  {
+   "seed": 266001,
+   "bad_posts": 999,
+   "views_line3": 427141,
+   "views_line10": 1093067,
+   "views_line30": 2093927,
+   "ratio_30_over_3": 4.9022
+  },
+  {
+   "seed": 266002,
+   "bad_posts": 1039,
+   "views_line3": 448313,
+   "views_line10": 1104455,
+   "views_line30": 2134757,
+   "ratio_30_over_3": 4.7618
+  },
+  {
+   "seed": 266003,
+   "bad_posts": 984,
+   "views_line3": 437574,
+   "views_line10": 1092200,
+   "views_line30": 2116086,
+   "ratio_30_over_3": 4.836
+  },
+  {
+   "seed": 266004,
+   "bad_posts": 1021,
+   "views_line3": 426187,
+   "views_line10": 1064571,
+   "views_line30": 1993928,
+   "ratio_30_over_3": 4.6785
+  },
+  {
+   "seed": 266005,
+   "bad_posts": 999,
+   "views_line3": 429660,
+   "views_line10": 1071007,
+   "views_line30": 2043444,
+   "ratio_30_over_3": 4.756
+  }
+ ],
+ "refield_range": [
+  4.6785,
+  4.9022
+ ],
+ "refield_kbrief_seeds_264901_5": [
+  4.4548,
+  4.8106
+ ]
+}

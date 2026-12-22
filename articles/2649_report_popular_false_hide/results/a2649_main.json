@@ -1,0 +1,425 @@
+{
+ "field_check": {
+  "expected": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "got": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "all_equal": true
+ },
+ "main": {
+  "line": 3,
+  "bands": [
+   {
+    "band": "1,000以下",
+    "v_lo": 0,
+    "v_hi": 1000,
+    "good_posts": 49784,
+    "hidden": 0,
+    "hidden_pct": 0.0,
+    "formula_poisson_pct": 0.0022351743638228515,
+    "formula_binom_pct": 0.0022259223211797156,
+    "formula_expected_hidden": 1.1081531683761097,
+    "formula_expected_not_hidden": 49782.891846831626,
+    "formula_prob_all_hidden": 0.0
+   },
+   {
+    "band": "1,000超〜1万",
+    "v_lo": 1000,
+    "v_hi": 10000,
+    "good_posts": 38868,
+    "hidden": 442,
+    "hidden_pct": 1.1371822578985284,
+    "formula_poisson_pct": 1.0432631039970042,
+    "formula_binom_pct": 1.0429333408951942,
+    "formula_expected_hidden": 405.3673309391441,
+    "formula_expected_not_hidden": 38462.632669060855,
+    "formula_prob_all_hidden": 0.0
+   },
+   {
+    "band": "1万超〜10万",
+    "v_lo": 10000,
+    "v_hi": 100000,
+    "good_posts": 9743,
+    "hidden": 3849,
+    "hidden_pct": 39.50528584624859,
+    "formula_poisson_pct": 38.929712426626395,
+    "formula_binom_pct": 38.929735954334674,
+    "formula_expected_hidden": 3792.9241740308275,
+    "formula_expected_not_hidden": 5950.075825969172,
+    "formula_prob_all_hidden": 0.0
+   },
+   {
+    "band": "10万超",
+    "v_lo": 100000,
+    "v_hi": 10000000,
+    "good_posts": 597,
+    "hidden": 597,
+    "hidden_pct": 100.0,
+    "formula_poisson_pct": 99.95316648540137,
+    "formula_binom_pct": 99.95318395617554,
+    "formula_expected_hidden": 596.720508218368,
+    "formula_expected_not_hidden": 0.27949178163204735,
+    "formula_prob_all_hidden": 0.7560054377273594
+   }
+  ],
+  "over100k_good_posts": 597,
+  "over100k_hidden": 597,
+  "over100k_hidden_pct": 100.0,
+  "over100k_formula_poisson_pct": 99.95316648540137,
+  "over100k_formula_binom_pct": 99.95318395617554,
+  "over100k_formula_expected_not_hidden": 0.27949178163204735,
+  "over100k_formula_prob_all_hidden": 0.7560054377273594,
+  "over100k_V_min": 100188,
+  "over100k_V_median": 145975.0,
+  "over100k_V_max": 1000000,
+  "formula_at_V100000_poisson_pct": 99.72306042844885,
+  "formula_at_V100000_binom_pct": 99.72315121994721,
+  "formula_at_V100000_not_reach_pct": 0.2769395715511602,
+  "formula_at_Vmin_poisson_pct": 99.7272960848637,
+  "good_posts_total": 98992,
+  "false_hide_total": 4888,
+  "false_hide_over100k_share_pct": 12.213584288052374,
+  "over100k_share_of_good_pct": 0.6030790366898335,
+  "band_minus_formula_pt": {
+   "1,000以下": -0.0022259223211797156,
+   "1,000超〜1万": 0.09424891700333426,
+   "1万超〜10万": 0.5755498919139157,
+   "10万超": 0.046816043824463804
+  },
+  "binom_minus_poisson_pt_max": 0.0003297631018099878
+ },
+ "fine_bands_n3": [
+  {
+   "band": "0-1000",
+   "v_lo": 0,
+   "v_hi": 1000,
+   "good_posts": 49784,
+   "hidden": 0,
+   "hidden_pct": 0.0,
+   "formula_poisson_pct": 0.0022351743638228515,
+   "formula_binom_pct": 0.0022259223211797156,
+   "formula_expected_hidden": 1.1081531683761097,
+   "formula_expected_not_hidden": 49782.891846831626,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "1000-2000",
+   "v_lo": 1000,
+   "v_hi": 2000,
+   "good_posts": 14294,
+   "hidden": 5,
+   "hidden_pct": 0.034979711767175035,
+   "formula_poisson_pct": 0.049273632954008655,
+   "formula_binom_pct": 0.04918869463000909,
+   "formula_expected_hidden": 7.031032010413499,
+   "formula_expected_not_hidden": 14286.968967989586,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "2000-5000",
+   "v_lo": 2000,
+   "v_hi": 5000,
+   "good_posts": 16049,
+   "hidden": 86,
+   "hidden_pct": 0.5358589320206867,
+   "formula_poisson_pct": 0.501795004757276,
+   "formula_binom_pct": 0.5014807342783263,
+   "formula_expected_hidden": 80.4826430443286,
+   "formula_expected_not_hidden": 15968.51735695567,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "5000-10000",
+   "v_lo": 5000,
+   "v_hi": 10000,
+   "good_posts": 8525,
+   "hidden": 351,
+   "hidden_pct": 4.117302052785924,
+   "formula_poisson_pct": 3.729258062798996,
+   "formula_binom_pct": 3.7284886320750963,
+   "formula_expected_hidden": 317.853655884402,
+   "formula_expected_not_hidden": 8207.146344115597,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "10000-20000",
+   "v_lo": 10000,
+   "v_hi": 20000,
+   "good_posts": 5319,
+   "hidden": 968,
+   "hidden_pct": 18.198909569467943,
+   "formula_poisson_pct": 17.05246389752092,
+   "formula_binom_pct": 17.05180045740052,
+   "formula_expected_hidden": 906.9852663291337,
+   "formula_expected_not_hidden": 4412.014733670867,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "20000-50000",
+   "v_lo": 20000,
+   "v_hi": 50000,
+   "good_posts": 3393,
+   "hidden": 1900,
+   "hidden_pct": 55.99764220453876,
+   "formula_poisson_pct": 56.20682542385717,
+   "formula_binom_pct": 56.20771964240517,
+   "formula_expected_hidden": 1907.1279274668077,
+   "formula_expected_not_hidden": 1485.8720725331923,
+   "formula_prob_all_hidden": 0.0
+  },
+  {
+   "band": "50000-100000",
+   "v_lo": 50000,
+   "v_hi": 100000,
+   "good_posts": 1031,
+   "hidden": 981,
+   "hidden_pct": 95.15033947623667,
+   "formula_poisson_pct": 94.93731720519868,
+   "formula_binom_pct": 94.93801942142447,
+   "formula_expected_hidden": 978.8109802348863,
+   "formula_expected_not_hidden": 52.189019765113656,
+   "formula_prob_all_hidden": 2.5013521823241733e-24
+  },
+  {
+   "band": "100000-200000",
+   "v_lo": 100000,
+   "v_hi": 200000,
+   "good_posts": 425,
+   "hidden": 425,
+   "hidden_pct": 100.0,
+   "formula_poisson_pct": 99.93421409252153,
+   "formula_binom_pct": 99.93423863261383,
+   "formula_expected_hidden": 424.7205141886088,
+   "formula_expected_not_hidden": 0.27948581139124673,
+   "formula_prob_all_hidden": 0.7560099512759162
+  },
+  {
+   "band": "200000-1000000",
+   "v_lo": 200000,
+   "v_hi": 1000000,
+   "good_posts": 172,
+   "hidden": 172,
+   "hidden_pct": 100.0,
+   "formula_poisson_pct": 99.9999965259475,
+   "formula_binom_pct": 99.99999652892977,
+   "formula_expected_hidden": 171.9999940297592,
+   "formula_expected_not_hidden": 5.970240800623472e-06,
+   "formula_prob_all_hidden": 0.9999940297762626
+  }
+ ],
+ "lines": [
+  {
+   "line": 3,
+   "1,000以下": 0.0,
+   "1,000超〜1万": 1.1371822578985284,
+   "1万超〜10万": 39.50528584624859,
+   "10万超": 100.0,
+   "over100k_formula_poisson_pct": 99.95316648540137,
+   "over100k_formula_binom_pct": 99.95318395617554,
+   "over100k_hidden": 597,
+   "over100k_good_posts": 597
+  },
+  {
+   "line": 10,
+   "1,000以下": 0.0,
+   "1,000超〜1万": 0.0,
+   "1万超〜10万": 1.8987991378425537,
+   "10万超": 86.26465661641541,
+   "over100k_formula_poisson_pct": 85.5627797716792,
+   "over100k_formula_binom_pct": 85.56347206450768,
+   "over100k_hidden": 515,
+   "over100k_good_posts": 597
+  },
+  {
+   "line": 30,
+   "1,000以下": 0.0,
+   "1,000超〜1万": 0.0,
+   "1万超〜10万": 0.0,
+   "10万超": 16.24790619765494,
+   "over100k_formula_poisson_pct": 16.247911212824608,
+   "over100k_formula_binom_pct": 16.247846535227875,
+   "over100k_hidden": 97,
+   "over100k_good_posts": 597
+  }
+ ],
+ "robust": [
+  {
+   "variant": "共通の場（seed 2649・ばらつき0.8）",
+   "over100k_good_posts": 597,
+   "over100k_hidden": 597,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.95318395617554,
+   "over100k_formula_expected_not_hidden": 0.27949178163204735,
+   "band_10k_100k_hidden_pct": 39.50528584624859,
+   "band_1k_10k_hidden_pct": 1.1371822578985284,
+   "band_le1k_hidden_pct": 0.0
+  },
+  {
+   "variant": "作り直し seed 264901",
+   "over100k_good_posts": 626,
+   "over100k_hidden": 626,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.95914372783888,
+   "over100k_formula_expected_not_hidden": 0.25576026372869953,
+   "band_10k_100k_hidden_pct": 39.51907467532468,
+   "band_1k_10k_hidden_pct": 1.0330842027395863,
+   "band_le1k_hidden_pct": 0.0
+  },
+  {
+   "variant": "作り直し seed 264902",
+   "over100k_good_posts": 657,
+   "over100k_hidden": 657,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.95716566108555,
+   "over100k_formula_expected_not_hidden": 0.2814216066678501,
+   "band_10k_100k_hidden_pct": 40.507748776508976,
+   "band_1k_10k_hidden_pct": 1.0736117532234035,
+   "band_le1k_hidden_pct": 0.0
+  },
+  {
+   "variant": "作り直し seed 264903",
+   "over100k_good_posts": 601,
+   "over100k_hidden": 601,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.96235550691588,
+   "over100k_formula_expected_not_hidden": 0.22624340343545102,
+   "band_10k_100k_hidden_pct": 38.776341239947065,
+   "band_1k_10k_hidden_pct": 0.9361050886366535,
+   "band_le1k_hidden_pct": 0.002024660363224069
+  },
+  {
+   "variant": "作り直し seed 264904",
+   "over100k_good_posts": 605,
+   "over100k_hidden": 604,
+   "over100k_hidden_pct": 99.83471074380165,
+   "over100k_formula_binom_pct": 99.96066671126718,
+   "over100k_formula_expected_not_hidden": 0.2379663968336223,
+   "band_10k_100k_hidden_pct": 39.566670041510584,
+   "band_1k_10k_hidden_pct": 1.0507880910683012,
+   "band_le1k_hidden_pct": 0.0020123153700647967
+  },
+  {
+   "variant": "作り直し seed 264905",
+   "over100k_good_posts": 653,
+   "over100k_hidden": 653,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.95245250012313,
+   "over100k_formula_expected_not_hidden": 0.31048517419590294,
+   "band_10k_100k_hidden_pct": 38.686280518949836,
+   "band_1k_10k_hidden_pct": 0.9263500788924517,
+   "band_le1k_hidden_pct": 0.0
+  },
+  {
+   "variant": "見られる数のばらつき0.6",
+   "over100k_good_posts": 36,
+   "over100k_hidden": 36,
+   "over100k_hidden_pct": 100.0,
+   "over100k_formula_binom_pct": 99.92572944814412,
+   "over100k_formula_expected_not_hidden": 0.026737398668117973,
+   "band_10k_100k_hidden_pct": 28.98930364549225,
+   "band_1k_10k_hidden_pct": 0.8320437776133126,
+   "band_le1k_hidden_pct": 0.0020085967942795164
+  },
+  {
+   "variant": "見られる数のばらつき1.0",
+   "over100k_good_posts": 2210,
+   "over100k_hidden": 2208,
+   "over100k_hidden_pct": 99.90950226244344,
+   "over100k_formula_binom_pct": 99.97173375206006,
+   "over100k_formula_expected_not_hidden": 0.6246840794732104,
+   "band_10k_100k_hidden_pct": 45.34857821664563,
+   "band_1k_10k_hidden_pct": 1.1809966896304913,
+   "band_le1k_hidden_pct": 0.0
+  }
+ ],
+ "robust_over100k_range_pct": [
+  99.83471074380165,
+  100.0
+ ],
+ "robust_10k_100k_range_pct": [
+  28.98930364549225,
+  45.34857821664563
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "field_check": {
+  "expected": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "got": {
+   "V_first5": [
+    1702,
+    13386,
+    6359,
+    392,
+    1336
+   ],
+   "s_first3": [
+    25.9028,
+    11.6391,
+    22.898
+   ],
+   "bad_count": 1008,
+   "first_bad_index": 120,
+   "V_mean": 5248.4316,
+   "V_median": 989.0,
+   "V_sum": 524843160,
+   "V_over_100k": 599,
+   "V_under_100": 10537,
+   "reports_total": 77772,
+   "reports_bad": 25548,
+   "reports_good": 52224,
+   "K_first5": [
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n3_false_hide": 4888,
+   "n3_miss": 361,
+   "n3_prec_pct": 11.6893,
+   "n3_bad_views_sum": 446773,
+   "n10_false_hide": 700,
+   "n10_miss": 628,
+   "n10_prec_pct": 35.1852,
+   "n10_bad_views_sum": 1092137,
+   "n30_false_hide": 97,
+   "n30_miss": 824,
+   "n30_prec_pct": 65.4804,
+   "n30_bad_views_sum": 2091130
+  },
+  "all_equal": true
+ },
+ "main": {
+  "variant": "戻すまで平均1日（右に長い形、主な値）",
+  "posts": 4732,
+  "hours_sum": 111464.29494754944,
+  "hours_mean": 23.555430039634285,
+  "hours_median": 16.393978525868157,
+  "hours_q90": 54.911319160571075,
+  "hours_max": 187.1221248215708,
+  "views_lost_sum": 83343669.50207022,
+  "views_lost_mean": 17612.77884659134,
+  "views_lost_median": 5074.017908617188,
+  "false_hide_all": 4888,
+  "false_hide_in30": 4732,
+  "false_hide_after30": 156,
+  "delay_mean_day_all": 1.0149277566771708,
+  "delay_mean_day_in30": 1.012254588587478,
+  "clipped_by_day30": 162,
+  "hours_sum_without_clip": 114959.7291167027,
+  "share_of_never_restore_pct": 6.72317640958843
+ },
+ "robust": [
+  {
+   "variant": "戻すまで平均1日（右に長い形、主な値）",
+   "posts": 4732,
+   "hours_sum": 111464.29494754944,
+   "hours_mean": 23.555430039634285,
+   "hours_median": 16.393978525868157,
+   "hours_q90": 54.911319160571075,
+   "hours_max": 187.1221248215708,
+   "views_lost_sum": 83343669.50207022,
+   "views_lost_mean": 17612.77884659134,
+   "views_lost_median": 5074.017908617188
+  },
+  {
+   "variant": "戻すまで一定1日",
+   "posts": 4732,
+   "hours_sum": 111720.82979044408,
+   "hours_mean": 23.609642812858006,
+   "hours_median": 24.0,
+   "hours_q90": 24.0,
+   "hours_max": 24.0,
+   "views_lost_sum": 106953406.6558564,
+   "views_lost_mean": 22602.156943333983,
+   "views_lost_median": 8136.655833243628
+  },
+  {
+   "variant": "戻すまで平均0.5日（同じ乱数を0.5倍）",
+   "posts": 4732,
+   "hours_sum": 56659.15323840581,
+   "hours_mean": 11.973616491632672,
+   "hours_median": 8.3415134625053,
+   "hours_q90": 27.807443931359558,
+   "hours_max": 97.63274715563458,
+   "views_lost_sum": 56075874.48581665,
+   "views_lost_mean": 11850.353864289233,
+   "views_lost_median": 3165.5111701952846
+  },
+  {
+   "variant": "戻すまで平均2日（同じ乱数を2倍）",
+   "posts": 4732,
+   "hours_sum": 215074.89017714534,
+   "hours_mean": 45.4511602234035,
+   "hours_median": 31.471478384418383,
+   "hours_q90": 105.9915428925967,
+   "hours_max": 350.663642365601,
+   "views_lost_sum": 110075452.02163428,
+   "views_lost_mean": 23261.929843963288,
+   "views_lost_median": 7465.138386761274
+  },
+  {
+   "variant": "戻さない（30日の終わりまで）",
+   "posts": 4732,
+   "hours_sum": 1657911.2038259443,
+   "hours_mean": 350.3616238009181,
+   "hours_median": 347.2260737207903,
+   "hours_q90": 631.9806834164527,
+   "hours_max": 717.440515821795,
+   "views_lost_sum": 165217509.75718617,
+   "views_lost_mean": 34914.94289036056,
+   "views_lost_median": 12637.999977593037
+  }
+ ],
+ "views_lost_compare": {
+  "formula_mean_1_minus_exp_d_exp1": 0.5,
+  "formula_1_minus_exp_1": 0.6321205588285577,
+  "formula_ratio": 0.7909883534346632,
+  "counted_mean_1_minus_exp_d_exp1": 0.49512845702780905,
+  "counted_mean_1_minus_exp_d_const1": 0.6235425453475892,
+  "counted_ratio_views_lost": 0.7792521258368595
+ },
+ "by_hide_day": [
+  {
+   "day": 1,
+   "posts": 55,
+   "hours_sum": 1113.2234107433892,
+   "hours_mean": 20.240425649879803
+  },
+  {
+   "day": 2,
+   "posts": 136,
+   "hours_sum": 3264.9858448454556,
+   "hours_mean": 24.007248859157762
+  },
+  {
+   "day": 3,
+   "posts": 157,
+   "hours_sum": 3753.771994124043,
+   "hours_mean": 23.909375758751867
+  },
+  {
+   "day": 4,
+   "posts": 175,
+   "hours_sum": 4248.380950236398,
+   "hours_mean": 24.27646257277942
+  },
+  {
+   "day": 5,
+   "posts": 170,
+   "hours_sum": 4367.131361393456,
+   "hours_mean": 25.6890080081968
+  },
+  {
+   "day": 6,
+   "posts": 155,
+   "hours_sum": 4109.549942702144,
+   "hours_mean": 26.513225436788026
+  },
+  {
+   "day": 7,
+   "posts": 158,
+   "hours_sum": 3835.683281095876,
+   "hours_mean": 24.276476462632125
+  },
+  {
+   "day": 8,
+   "posts": 165,
+   "hours_sum": 4014.689991169199,
+   "hours_mean": 24.33145449193454
+  },
+  {
+   "day": 9,
+   "posts": 161,
+   "hours_sum": 4606.878636045646,
+   "hours_mean": 28.614153018917058
+  },
+  {
+   "day": 10,
+   "posts": 158,
+   "hours_sum": 4075.2051109619156,
+   "hours_mean": 25.792437411151365
+  },
+  {
+   "day": 11,
+   "posts": 179,
+   "hours_sum": 4208.319728433298,
+   "hours_mean": 23.510166080632953
+  },
+  {
+   "day": 12,
+   "posts": 154,
+   "hours_sum": 3954.9529276799835,
+   "hours_mean": 25.681512517402492
+  },
+  {
+   "day": 13,
+   "posts": 156,
+   "hours_sum": 3601.4931251731978,
+   "hours_mean": 23.086494392135883
+  },
+  {
+   "day": 14,
+   "posts": 134,
+   "hours_sum": 3390.081698364132,
+   "hours_mean": 25.299117151971135
+  },
+  {
+   "day": 15,
+   "posts": 154,
+   "hours_sum": 4147.209942934513,
+   "hours_mean": 26.929934694379952
+  },
+  {
+   "day": 16,
+   "posts": 172,
+   "hours_sum": 4137.469707318172,
+   "hours_mean": 24.05505643789635
+  },
+  {
+   "day": 17,
+   "posts": 169,
+   "hours_sum": 3924.7581455375794,
+   "hours_mean": 23.223420979512305
+  },
+  {
+   "day": 18,
+   "posts": 190,
+   "hours_sum": 4313.425827827481,
+   "hours_mean": 22.702241199092004
+  },
+  {
+   "day": 19,
+   "posts": 163,
+   "hours_sum": 3986.3188020258517,
+   "hours_mean": 24.455943570710748
+  },
+  {
+   "day": 20,
+   "posts": 168,
+   "hours_sum": 4016.8340660238546,
+   "hours_mean": 23.909726583475326
+  },
+  {
+   "day": 21,
+   "posts": 155,
+   "hours_sum": 3666.0090729587664,
+   "hours_mean": 23.651671438443653
+  },
+  {
+   "day": 22,
+   "posts": 154,
+   "hours_sum": 3491.654911146392,
+   "hours_mean": 22.673083838612936
+  },
+  {
+   "day": 23,
+   "posts": 169,
+   "hours_sum": 4340.750323626633,
+   "hours_mean": 25.684913157554043
+  },
+  {
+   "day": 24,
+   "posts": 146,
+   "hours_sum": 3530.7869285588795,
+   "hours_mean": 24.183472113416983
+  },
+  {
+   "day": 25,
+   "posts": 156,
+   "hours_sum": 3381.084574861572,
+   "hours_mean": 21.673619069625463
+  },
+  {
+   "day": 26,
+   "posts": 156,
+   "hours_sum": 3785.6444413275485,
+   "hours_mean": 24.266951546971466
+  },
+  {
+   "day": 27,
+   "posts": 160,
+   "hours_sum": 3640.063399112478,
+   "hours_mean": 22.750396244452986
+  },
+  {
+   "day": 28,
+   "posts": 172,
+   "hours_sum": 3878.021333611623,
+   "hours_mean": 22.546635660532694
+  },
+  {
+   "day": 29,
+   "posts": 183,
+   "hours_sum": 3280.5659014009757,
+   "hours_mean": 17.926589625141943
+  },
+  {
+   "day": 30,
+   "posts": 152,
+   "hours_sum": 1399.349566308973,
+   "hours_mean": 9.20624714676956
+  }
+ ]
+}
