@@ -1,0 +1,595 @@
+{
+ "no": 2760,
+ "field_check": {
+  "expected": {
+   "day1_3_counts": [
+    [
+     3334,
+     3333,
+     3333
+    ],
+    [
+     3198,
+     3509,
+     3293
+    ],
+    [
+     3061,
+     3756,
+     3183
+    ]
+   ],
+   "day1_3_winrate_pct": [
+    [
+     48.0444,
+     51.6322,
+     50.072
+    ],
+    [
+     48.3333,
+     51.8324,
+     49.3532
+    ],
+    [
+     48.6377,
+     51.672,
+     49.2931
+    ]
+   ],
+   "day200_counts": [
+    3703,
+    4109,
+    2188
+   ],
+   "mean_101_200_pct": [
+    36.0122,
+    42.9471,
+    21.0407
+   ],
+   "mean_1_200_pct": [
+    35.3563,
+    43.2663,
+    21.3775
+   ],
+   "wave_width_101_200_pt": [
+    4.34,
+    4.67,
+    3.33
+   ],
+   "iter_day200_pct": [
+    35.8664,
+    43.0718,
+    21.0618
+   ],
+   "eq_iter_pct": [
+    35.8697,
+    43.0741,
+    21.0562
+   ],
+   "equilibrium3_pct": [
+    40.0,
+    40.0,
+    20.0
+   ],
+   "equilibrium5_pct": [
+    0.0,
+    6.25,
+    0.0,
+    56.25,
+    37.5
+   ],
+   "table5_pick": "A",
+   "sim5_mean_101_200_pct": [
+    1.3345,
+    6.6895,
+    0.3984,
+    46.1254,
+    45.4522
+   ],
+   "random_table1_upper_pct": [
+    44,
+    38,
+    46,
+    31,
+    41,
+    59,
+    49,
+    65,
+    68,
+    54
+   ]
+  },
+  "got": {
+   "day1_3_counts": [
+    [
+     3334,
+     3333,
+     3333
+    ],
+    [
+     3198,
+     3509,
+     3293
+    ],
+    [
+     3061,
+     3756,
+     3183
+    ]
+   ],
+   "day1_3_winrate_pct": [
+    [
+     48.0444,
+     51.6322,
+     50.072
+    ],
+    [
+     48.3333,
+     51.8324,
+     49.3532
+    ],
+    [
+     48.6377,
+     51.672,
+     49.2931
+    ]
+   ],
+   "day200_counts": [
+    3703,
+    4109,
+    2188
+   ],
+   "mean_101_200_pct": [
+    36.0122,
+    42.9471,
+    21.0407
+   ],
+   "mean_1_200_pct": [
+    35.3563,
+    43.2663,
+    21.3775
+   ],
+   "wave_width_101_200_pt": [
+    4.34,
+    4.67,
+    3.33
+   ],
+   "iter_day200_pct": [
+    35.8664,
+    43.0718,
+    21.0618
+   ],
+   "eq_iter_pct": [
+    35.8697,
+    43.0741,
+    21.0562
+   ],
+   "equilibrium3_pct": [
+    40.0,
+    40.0,
+    20.0
+   ],
+   "equilibrium5_pct": [
+    0.0,
+    6.25,
+    0.0,
+    56.25,
+    37.5
+   ],
+   "table5_pick": "A",
+   "sim5_mean_101_200_pct": [
+    1.3345,
+    6.6895,
+    0.3984,
+    46.1254,
+    45.4522
+   ],
+   "random_table1_upper_pct": [
+    44,
+    38,
+    46,
+    31,
+    41,
+    59,
+    49,
+    65,
+    68,
+    54
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "formula": [
+   40.0,
+   40.0,
+   20.0
+  ],
+  "none": {
+   "setting": "いない（全員が選び直す側）",
+   "fixed_pct": 0.0,
+   "m_pct": 5.0,
+   "width_pt": 4.2489,
+   "width_A": 4.418,
+   "width_B": 4.57,
+   "width_C": 3.7587,
+   "width_q10": 3.15,
+   "width_q90": 5.37,
+   "sd_pt": 1.0083,
+   "iter_width_pt": 0.3402,
+   "settled_start_width_pt": 4.2096,
+   "sim_A": 35.7806,
+   "sim_B": 43.1291,
+   "sim_C": 21.0904,
+   "eq_iter_A": 35.8697,
+   "eq_iter_B": 43.0741,
+   "eq_iter_C": 21.0562,
+   "formula_reachable": true,
+   "choosers_A": 35.8697,
+   "choosers_B": 43.0741,
+   "choosers_C": 21.0562,
+   "win_settled_A": 50.0481,
+   "win_settled_B": 50.3121,
+   "win_settled_C": 49.2796,
+   "width_shrink_pct": 0.0
+  },
+  "loyal30": {
+   "setting": "3割（型ごとに1,000人）",
+   "fixed_pct": 30.0,
+   "m_pct": 5.0,
+   "width_pt": 2.6944,
+   "width_A": 2.8265,
+   "width_B": 3.0353,
+   "width_C": 2.2215,
+   "width_q10": 2.0467,
+   "width_q90": 3.3933,
+   "sd_pt": 0.6432,
+   "iter_width_pt": 0.1299,
+   "settled_start_width_pt": 2.6747,
+   "sim_A": 33.916,
+   "sim_B": 44.01,
+   "sim_C": 22.0739,
+   "eq_iter_A": 33.9958,
+   "eq_iter_B": 43.9942,
+   "eq_iter_C": 22.01,
+   "formula_reachable": true,
+   "choosers_A": 34.2797,
+   "choosers_B": 48.5631,
+   "choosers_C": 17.1572,
+   "win_settled_A": 49.9987,
+   "win_settled_B": 50.5012,
+   "win_settled_C": 49.0002,
+   "width_shrink_pct": 36.5851
+  },
+  "width_shrink_pct": 36.5851,
+  "sd_shrink_pct": 36.2087,
+  "move_A": -1.8645,
+  "move_B": 0.881,
+  "move_C": 0.9835,
+  "move_iter_A": -1.8739,
+  "move_iter_B": 0.9201,
+  "move_iter_C": 0.9538,
+  "shrink_A": 36.0233,
+  "shrink_B": 33.5816,
+  "shrink_C": 40.8973
+ },
+ "robust": [
+  {
+   "setting": "いない（全員が選び直す側）",
+   "fixed_pct": 0.0,
+   "m_pct": 5.0,
+   "width_pt": 4.2489,
+   "width_A": 4.418,
+   "width_B": 4.57,
+   "width_C": 3.7587,
+   "width_q10": 3.15,
+   "width_q90": 5.37,
+   "sd_pt": 1.0083,
+   "iter_width_pt": 0.3402,
+   "settled_start_width_pt": 4.2096,
+   "sim_A": 35.7806,
+   "sim_B": 43.1291,
+   "sim_C": 21.0904,
+   "eq_iter_A": 35.8697,
+   "eq_iter_B": 43.0741,
+   "eq_iter_C": 21.0562,
+   "formula_reachable": true,
+   "choosers_A": 35.8697,
+   "choosers_B": 43.0741,
+   "choosers_C": 21.0562,
+   "win_settled_A": 50.0481,
+   "win_settled_B": 50.3121,
+   "win_settled_C": 49.2796,
+   "width_shrink_pct": 0.0
+  },
+  {
+   "setting": "3割（型ごとに1,000人）",
+   "fixed_pct": 30.0,
+   "m_pct": 5.0,
+   "width_pt": 2.6944,
+   "width_A": 2.8265,
+   "width_B": 3.0353,
+   "width_C": 2.2215,
+   "width_q10": 2.0467,
+   "width_q90": 3.3933,
+   "sd_pt": 0.6432,
+   "iter_width_pt": 0.1299,
+   "settled_start_width_pt": 2.6747,
+   "sim_A": 33.916,
+   "sim_B": 44.01,
+   "sim_C": 22.0739,
+   "eq_iter_A": 33.9958,
+   "eq_iter_B": 43.9942,
+   "eq_iter_C": 22.01,
+   "formula_reachable": true,
+   "choosers_A": 34.2797,
+   "choosers_B": 48.5631,
+   "choosers_C": 17.1572,
+   "win_settled_A": 49.9987,
+   "win_settled_B": 50.5012,
+   "win_settled_C": 49.0002,
+   "width_shrink_pct": 36.5851
+  },
+  {
+   "setting": "1割（334・333・333人）",
+   "fixed_pct": 10.0,
+   "m_pct": 5.0,
+   "width_pt": 3.7182,
+   "width_A": 3.8743,
+   "width_B": 4.047,
+   "width_C": 3.2332,
+   "width_q10": 2.86,
+   "width_q90": 4.71,
+   "sd_pt": 0.8885,
+   "iter_width_pt": 0.2518,
+   "settled_start_width_pt": 3.6957,
+   "sim_A": 35.254,
+   "sim_B": 43.4129,
+   "sim_C": 21.333,
+   "eq_iter_A": 35.3752,
+   "eq_iter_B": 43.3417,
+   "eq_iter_C": 21.2831,
+   "formula_reachable": true,
+   "choosers_A": 35.5947,
+   "choosers_B": 44.4575,
+   "choosers_C": 19.9478,
+   "win_settled_A": 50.0388,
+   "win_settled_B": 50.3595,
+   "win_settled_C": 49.2034,
+   "width_shrink_pct": 12.4908
+  },
+  {
+   "setting": "5割（1,667・1,667・1,666人）",
+   "fixed_pct": 50.0,
+   "m_pct": 5.0,
+   "width_pt": 1.7943,
+   "width_A": 1.9025,
+   "width_B": 2.1062,
+   "width_C": 1.3743,
+   "width_q10": 1.4,
+   "width_q90": 2.2267,
+   "sd_pt": 0.4296,
+   "iter_width_pt": 0.0762,
+   "settled_start_width_pt": 1.8037,
+   "sim_A": 31.8229,
+   "sim_B": 44.5899,
+   "sim_C": 23.5872,
+   "eq_iter_A": 31.8852,
+   "eq_iter_B": 44.608,
+   "eq_iter_C": 23.5069,
+   "formula_reachable": true,
+   "choosers_A": 30.4303,
+   "choosers_B": 55.8759,
+   "choosers_C": 13.6937,
+   "win_settled_A": 49.8797,
+   "win_settled_B": 50.7564,
+   "win_settled_C": 48.7277,
+   "width_shrink_pct": 57.7691
+  },
+  {
+   "setting": "3割が全部 型A",
+   "fixed_pct": 30.0,
+   "m_pct": 5.0,
+   "width_pt": 2.6409,
+   "width_A": 1.8436,
+   "width_B": 2.9961,
+   "width_C": 3.0831,
+   "width_q10": 2.0167,
+   "width_q90": 3.3367,
+   "sd_pt": 0.631,
+   "iter_width_pt": 0.181,
+   "settled_start_width_pt": 2.6232,
+   "sim_A": 38.8925,
+   "sim_B": 33.4066,
+   "sim_C": 27.7009,
+   "eq_iter_A": 38.8982,
+   "eq_iter_B": 33.4586,
+   "eq_iter_C": 27.6432,
+   "formula_reachable": true,
+   "choosers_A": 12.7117,
+   "choosers_B": 47.798,
+   "choosers_C": 39.4903,
+   "win_settled_A": 48.9086,
+   "win_settled_B": 50.8194,
+   "win_settled_C": 50.544,
+   "width_shrink_pct": 37.8442
+  },
+  {
+   "setting": "3割が全部 型B",
+   "fixed_pct": 30.0,
+   "m_pct": 5.0,
+   "width_pt": 2.732,
+   "width_A": 3.1719,
+   "width_B": 2.4615,
+   "width_C": 2.5626,
+   "width_q10": 2.0767,
+   "width_q90": 3.4233,
+   "sd_pt": 0.6531,
+   "iter_width_pt": 0.1729,
+   "settled_start_width_pt": 2.7302,
+   "sim_A": 39.4628,
+   "sim_B": 45.8568,
+   "sim_C": 14.6804,
+   "eq_iter_A": 39.5984,
+   "eq_iter_B": 45.7295,
+   "eq_iter_C": 14.6721,
+   "formula_reachable": true,
+   "choosers_A": 56.5692,
+   "choosers_B": 22.4707,
+   "choosers_C": 20.9602,
+   "win_settled_A": 50.8193,
+   "win_settled_B": 49.4873,
+   "win_settled_C": 49.3869,
+   "width_shrink_pct": 35.7008
+  },
+  {
+   "setting": "3割が全部 型C",
+   "fixed_pct": 30.0,
+   "m_pct": 5.0,
+   "width_pt": 1.4933,
+   "width_A": 2.1241,
+   "width_B": 2.1283,
+   "width_C": 0.2276,
+   "width_q10": 1.1067,
+   "width_q90": 1.94,
+   "sd_pt": 0.3541,
+   "iter_width_pt": 0.4461,
+   "settled_start_width_pt": 1.4426,
+   "sim_A": 10.218,
+   "sim_B": 59.4163,
+   "sim_C": 30.3657,
+   "eq_iter_A": 9.9705,
+   "eq_iter_B": 59.7014,
+   "eq_iter_C": 30.3281,
+   "formula_reachable": false,
+   "choosers_A": 14.2435,
+   "choosers_B": 85.2877,
+   "choosers_C": 0.4687,
+   "win_settled_A": 49.9523,
+   "win_settled_B": 52.5343,
+   "win_settled_C": 45.0269,
+   "width_shrink_pct": 64.8537
+  },
+  {
+   "setting": "1日10%・いない",
+   "fixed_pct": 0.0,
+   "m_pct": 10.0,
+   "width_pt": 7.4115,
+   "width_A": 7.6857,
+   "width_B": 7.9679,
+   "width_C": 6.581,
+   "width_q10": 5.7367,
+   "width_q90": 9.1667,
+   "sd_pt": 1.6569,
+   "iter_width_pt": 0.1149,
+   "settled_start_width_pt": 7.3953,
+   "sim_A": 35.7034,
+   "sim_B": 43.171,
+   "sim_C": 21.1256,
+   "eq_iter_A": 35.8697,
+   "eq_iter_B": 43.0741,
+   "eq_iter_C": 21.0562,
+   "formula_reachable": true,
+   "choosers_A": 35.8697,
+   "choosers_B": 43.0741,
+   "choosers_C": 21.0562,
+   "win_settled_A": 50.0481,
+   "win_settled_B": 50.3121,
+   "win_settled_C": 49.2796,
+   "width_shrink_pct": 0.0
+  },
+  {
+   "setting": "1日10%・3割",
+   "fixed_pct": 30.0,
+   "m_pct": 10.0,
+   "width_pt": 4.1832,
+   "width_A": 4.3842,
+   "width_B": 4.699,
+   "width_C": 3.4665,
+   "width_q10": 3.35,
+   "width_q90": 5.1067,
+   "sd_pt": 0.9288,
+   "iter_width_pt": 0.0042,
+   "settled_start_width_pt": 4.1394,
+   "sim_A": 33.8896,
+   "sim_B": 44.0226,
+   "sim_C": 22.0878,
+   "eq_iter_A": 33.9958,
+   "eq_iter_B": 43.9942,
+   "eq_iter_C": 22.01,
+   "formula_reachable": true,
+   "choosers_A": 34.2797,
+   "choosers_B": 48.5631,
+   "choosers_C": 17.1572,
+   "win_settled_A": 49.9987,
+   "win_settled_B": 50.5012,
+   "win_settled_C": 49.0002,
+   "width_shrink_pct": 43.5577
+  },
+  {
+   "setting": "いない・1日3.5%（選び直す人数を3割のときとそろえる）",
+   "fixed_pct": 0.0,
+   "m_pct": 3.5,
+   "width_pt": 3.3876,
+   "width_A": 3.5498,
+   "width_B": 3.6252,
+   "width_C": 2.9878,
+   "width_q10": 2.4933,
+   "width_q90": 4.4033,
+   "sd_pt": 0.8436,
+   "iter_width_pt": 0.8346,
+   "settled_start_width_pt": 3.3396,
+   "sim_A": 35.8028,
+   "sim_B": 43.069,
+   "sim_C": 21.1283,
+   "eq_iter_A": 35.8697,
+   "eq_iter_B": 43.0741,
+   "eq_iter_C": 21.0562,
+   "formula_reachable": true,
+   "choosers_A": 35.8697,
+   "choosers_B": 43.0741,
+   "choosers_C": 21.0562,
+   "win_settled_A": 50.0481,
+   "win_settled_B": 50.3121,
+   "win_settled_C": 49.2796,
+   "width_shrink_pct": 20.2711
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 276001,
+   "width0": 4.2648,
+   "width30": 2.6847,
+   "width_shrink_pct": 37.0508,
+   "move_A": -1.8548
+  },
+  {
+   "seed": 276002,
+   "width0": 4.248,
+   "width30": 2.6998,
+   "width_shrink_pct": 36.4445,
+   "move_A": -1.8743
+  },
+  {
+   "seed": 276003,
+   "width0": 4.2085,
+   "width30": 2.7142,
+   "width_shrink_pct": 35.5067,
+   "move_A": -1.8448
+  },
+  {
+   "seed": 276004,
+   "width0": 4.173,
+   "width30": 2.7057,
+   "width_shrink_pct": 35.1625,
+   "move_A": -1.8646
+  },
+  {
+   "seed": 276005,
+   "width0": 4.2259,
+   "width30": 2.699,
+   "width_shrink_pct": 36.1328,
+   "move_A": -1.853
+  }
+ ]
+}
