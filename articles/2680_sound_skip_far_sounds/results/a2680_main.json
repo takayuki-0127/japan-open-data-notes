@@ -1,0 +1,280 @@
+{
+ "field_check": {
+  "expected": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "got": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "all_equal": true
+ },
+ "main": {
+  "variant": "遠い音4割（共通の場の far）",
+  "limit": 32,
+  "far_share_pct": 40.0022629260283,
+  "n_all": 4003666,
+  "n_near": 2402109,
+  "near_loss_pct": 0.19815920093551126,
+  "near_lost_per_scene": 0.476,
+  "all_view_not_played_pct": 40.12115396239347,
+  "near_rate_per_s": 23.99909482958868,
+  "near_dur_mean": 0.7992298922815749,
+  "formula_near_pct": 0.20070690526920948,
+  "formula_equiv_limit": 48,
+  "formula_equiv_extra": 16,
+  "base_loss_pct": 12.865758532305142,
+  "equiv_limit": 48,
+  "equiv_extra": 16,
+  "equiv_limit_loss_pct": 0.18105905937208547,
+  "equiv_prev_limit": 47,
+  "equiv_prev_loss_pct": 0.2716760089378085,
+  "formula_base_pct": 12.809767710993004
+ },
+ "robust": [
+  {
+   "variant": "遠い音4割（共通の場の far）",
+   "limit": 32,
+   "far_share_pct": 40.0022629260283,
+   "n_all": 4003666,
+   "n_near": 2402109,
+   "near_loss_pct": 0.19815920093551126,
+   "near_lost_per_scene": 0.476,
+   "all_view_not_played_pct": 40.12115396239347,
+   "near_rate_per_s": 23.99909482958868,
+   "near_dur_mean": 0.7992298922815749,
+   "formula_near_pct": 0.20070690526920948,
+   "formula_equiv_limit": 48,
+   "formula_equiv_extra": 16,
+   "base_loss_pct": 12.865758532305142,
+   "equiv_limit": 48,
+   "equiv_extra": 16,
+   "equiv_limit_loss_pct": 0.18105905937208547,
+   "equiv_prev_limit": 47,
+   "equiv_prev_loss_pct": 0.2716760089378085,
+   "formula_base_pct": 12.809767710993004
+  },
+  {
+   "variant": "遠い音2割（seed 2680 で置き直し）",
+   "limit": 32,
+   "far_share_pct": 20.003441845548554,
+   "n_all": 4003666,
+   "n_near": 3202795,
+   "near_loss_pct": 3.6862490418525065,
+   "near_lost_per_scene": 11.8063,
+   "all_view_not_played_pct": 22.952314204032003,
+   "near_rate_per_s": 31.99862326178058,
+   "near_dur_mean": 0.7991019631158133,
+   "formula_near_pct": 3.6546483395019354,
+   "formula_equiv_limit": 39,
+   "formula_equiv_extra": 7
+  },
+  {
+   "variant": "遠い音4割（seed 2680 で置き直し）",
+   "limit": 32,
+   "far_share_pct": 39.99004911998154,
+   "n_all": 4003666,
+   "n_near": 2402598,
+   "near_loss_pct": 0.1985767073809268,
+   "near_lost_per_scene": 0.4771,
+   "all_view_not_played_pct": 40.10921490453999,
+   "near_rate_per_s": 24.003980352007382,
+   "near_dur_mean": 0.7988918844321694,
+   "formula_near_pct": 0.20014127900198556,
+   "formula_equiv_limit": 48,
+   "formula_equiv_extra": 16
+  },
+  {
+   "variant": "遠い音6割（seed 2680 で置き直し）",
+   "limit": 32,
+   "far_share_pct": 59.96147031245863,
+   "n_all": 4003666,
+   "n_near": 1603009,
+   "near_loss_pct": 0.0004366787709863139,
+   "near_lost_per_scene": 0.0007,
+   "all_view_not_played_pct": 59.96164515221799,
+   "near_rate_per_s": 16.015411875016547,
+   "near_dur_mean": 0.7987882038981472,
+   "formula_near_pct": 0.0002798760189942195,
+   "formula_equiv_limit": 61,
+   "formula_equiv_extra": 29
+  },
+  {
+   "variant": "上限24（遠い音4割、共通の場の far）",
+   "limit": 24,
+   "far_share_pct": 40.0022629260283,
+   "n_all": 4003666,
+   "n_near": 2402109,
+   "near_loss_pct": 5.278653050298717,
+   "near_lost_per_scene": 12.6799,
+   "all_view_not_played_pct": 43.16933530419371,
+   "near_rate_per_s": 23.99909482958868,
+   "near_dur_mean": 0.7992298922815749,
+   "formula_near_pct": 5.236046727924137,
+   "formula_equiv_limit": 38,
+   "formula_equiv_extra": 14,
+   "base_loss_pct": 30.80216981136788
+  }
+ ],
+ "sweep_all_sounds": [
+  {
+   "limit": 32,
+   "loss_pct": 12.865758532305142,
+   "formula_pct": 12.809767710993004,
+   "lost_per_scene": 51.5102
+  },
+  {
+   "limit": 33,
+   "loss_pct": 11.098478244688744,
+   "formula_pct": 11.039173720362836,
+   "lost_per_scene": 44.4346
+  },
+  {
+   "limit": 34,
+   "loss_pct": 9.45820655369354,
+   "formula_pct": 9.403303583523325,
+   "lost_per_scene": 37.8675
+  },
+  {
+   "limit": 35,
+   "loss_pct": 7.960129541275421,
+   "formula_pct": 7.909309790162662,
+   "lost_per_scene": 31.8697
+  },
+  {
+   "limit": 36,
+   "loss_pct": 6.613738508656816,
+   "formula_pct": 6.562477751529038,
+   "lost_per_scene": 26.4792
+  },
+  {
+   "limit": 37,
+   "loss_pct": 5.411315529317381,
+   "formula_pct": 5.365685407005726,
+   "lost_per_scene": 21.6651
+  },
+  {
+   "limit": 38,
+   "loss_pct": 4.3583805442312125,
+   "formula_pct": 4.318948201842479,
+   "lost_per_scene": 17.4495
+  },
+  {
+   "limit": 39,
+   "loss_pct": 3.4546088509880697,
+   "formula_pct": 3.41912493028593,
+   "lost_per_scene": 13.8311
+  },
+  {
+   "limit": 40,
+   "loss_pct": 2.691832935114967,
+   "formula_pct": 2.6598517227611285,
+   "lost_per_scene": 10.7772
+  },
+  {
+   "limit": 41,
+   "loss_pct": 2.0584134640601888,
+   "formula_pct": 2.0317458627829255,
+   "lost_per_scene": 8.2412
+  },
+  {
+   "limit": 42,
+   "loss_pct": 1.5456334269641874,
+   "formula_pct": 1.5228806724636381,
+   "lost_per_scene": 6.1882
+  },
+  {
+   "limit": 43,
+   "loss_pct": 1.1364584358435494,
+   "formula_pct": 1.1194857782645482,
+   "lost_per_scene": 4.55
+  },
+  {
+   "limit": 44,
+   "loss_pct": 0.8207477846553634,
+   "formula_pct": 0.8067859231696234,
+   "lost_per_scene": 3.286
+  },
+  {
+   "limit": 45,
+   "loss_pct": 0.5796187793886903,
+   "formula_pct": 0.5698679854143327,
+   "lost_per_scene": 2.3206
+  },
+  {
+   "limit": 46,
+   "loss_pct": 0.40103245375613256,
+   "formula_pct": 0.3944666919484638,
+   "lost_per_scene": 1.6056
+  },
+  {
+   "limit": 47,
+   "loss_pct": 0.2716760089378085,
+   "formula_pct": 0.26758346148443063,
+   "lost_per_scene": 1.0877
+  },
+  {
+   "limit": 48,
+   "loss_pct": 0.18105905937208547,
+   "formula_pct": 0.17789150703419063,
+   "lost_per_scene": 0.7249
+  },
+  {
+   "limit": 49,
+   "loss_pct": 0.11849140262949007,
+   "formula_pct": 0.11592199445134736,
+   "lost_per_scene": 0.4744
+  },
+  {
+   "limit": 50,
+   "loss_pct": 0.07682958568471995,
+   "formula_pct": 0.0740601397447097,
+   "lost_per_scene": 0.3076
+  },
+  {
+   "limit": 51,
+   "loss_pct": 0.048930155512472824,
+   "formula_pct": 0.046400561325902305,
+   "lost_per_scene": 0.1959
+  }
+ ]
+}

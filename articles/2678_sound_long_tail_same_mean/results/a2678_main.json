@@ -1,0 +1,182 @@
+{
+ "field_check": {
+  "expected": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "got": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "variant": "共通の場（長い音を足さない）",
+   "share_pct": 0.0,
+   "c": 1.0,
+   "limit": 32,
+   "dur_mean": 0.7991907595908202,
+   "dur_sd": 0.4201573121202716,
+   "loss_pct": 12.865758532305142,
+   "formula_pct": 12.809767710993004,
+   "diff_from_base_pt": 0.0,
+   "sim_minus_formula_pt": 0.05599082131213784
+  },
+  "mix5": {
+   "variant": "3秒の音5%",
+   "share_pct": 5.0,
+   "c": 0.8552631578947368,
+   "limit": 32,
+   "dur_mean": 0.7992355268554834,
+   "dur_sd": 0.6143334272984479,
+   "loss_pct": 12.904847707076463,
+   "formula_pct": 12.812729323515503,
+   "long_share_pct": 4.997020230958327,
+   "loss_long_pct": 12.932861484325016,
+   "loss_short_pct": 12.903374222644745,
+   "diff_from_base_pt": 0.039089174771321566,
+   "sim_minus_formula_pt": 0.09211838356096003
+  },
+  "diff_pt": 0.039089174771321566,
+  "scene_diff_pt_mean": 0.03985601022675349,
+  "scene_diff_pt_q10": -2.6315789473684195,
+  "scene_diff_pt_q90": 2.8423772609819142,
+  "scene_mix5_higher_pct": 46.57
+ },
+ "variants": [
+  {
+   "variant": "共通の場（長い音を足さない）",
+   "share_pct": 0.0,
+   "c": 1.0,
+   "limit": 32,
+   "dur_mean": 0.7991907595908202,
+   "dur_sd": 0.4201573121202716,
+   "loss_pct": 12.865758532305142,
+   "formula_pct": 12.809767710993004,
+   "diff_from_base_pt": 0.0,
+   "sim_minus_formula_pt": 0.05599082131213784
+  },
+  {
+   "variant": "3秒の音2%",
+   "share_pct": 2.0,
+   "c": 0.943877551020408,
+   "limit": 32,
+   "dur_mean": 0.7990453745902798,
+   "dur_sd": 0.502587755338695,
+   "loss_pct": 12.872227603401482,
+   "formula_pct": 12.800150192788767,
+   "long_share_pct": 1.9928485542999843,
+   "loss_long_pct": 12.990838106458447,
+   "loss_short_pct": 12.869815812363225,
+   "diff_from_base_pt": 0.0064690710963404285,
+   "sim_minus_formula_pt": 0.07207741061271555
+  },
+  {
+   "variant": "3秒の音5%",
+   "share_pct": 5.0,
+   "c": 0.8552631578947368,
+   "limit": 32,
+   "dur_mean": 0.7992355268554834,
+   "dur_sd": 0.6143334272984479,
+   "loss_pct": 12.904847707076463,
+   "formula_pct": 12.812729323515503,
+   "long_share_pct": 4.997020230958327,
+   "loss_long_pct": 12.932861484325016,
+   "loss_short_pct": 12.903374222644745,
+   "diff_from_base_pt": 0.039089174771321566,
+   "sim_minus_formula_pt": 0.09211838356096003
+  },
+  {
+   "variant": "3秒の音10%",
+   "share_pct": 10.0,
+   "c": 0.6944444444444444,
+   "limit": 32,
+   "dur_mean": 0.7996650247960665,
+   "dur_sd": 0.7842196293176026,
+   "loss_pct": 13.005930065095338,
+   "formula_pct": 12.841147022858754,
+   "long_share_pct": 10.007628008929816,
+   "loss_long_pct": 12.930526715118601,
+   "loss_short_pct": 13.01431531665054,
+   "diff_from_base_pt": 0.14017153279019645,
+   "sim_minus_formula_pt": 0.1647830422365839
+  },
+  {
+   "variant": "どの音も0.8秒",
+   "share_pct": 0.0,
+   "c": null,
+   "limit": 32,
+   "dur_mean": 0.8000000000000003,
+   "dur_sd": 2.220446049250313e-16,
+   "loss_pct": 12.91266554203073,
+   "formula_pct": 12.86331554145196,
+   "diff_from_base_pt": 0.04690700972558837,
+   "sim_minus_formula_pt": 0.04935000057876948
+  }
+ ],
+ "by_limit": [
+  {
+   "limit": 24,
+   "base_loss_pct": 30.80216981136788,
+   "base_formula_pct": 30.73796002606528,
+   "mix5_loss_pct": 30.83004426443165,
+   "mix5_formula_pct": 30.741160014742004,
+   "diff_pt": 0.027874453063770233
+  },
+  {
+   "limit": 32,
+   "base_loss_pct": 12.865758532305142,
+   "base_formula_pct": 12.809767710993004,
+   "mix5_loss_pct": 12.904847707076463,
+   "mix5_formula_pct": 12.812729323515503,
+   "diff_pt": 0.039089174771321566
+  },
+  {
+   "limit": 40,
+   "base_loss_pct": 2.691832935114967,
+   "base_formula_pct": 2.6598517227611285,
+   "mix5_loss_pct": 2.698776571272429,
+   "mix5_formula_pct": 2.6611753760313404,
+   "diff_pt": 0.006943636157461963
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "field_check": {
+  "expected": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "got": {
+   "scene1_first3_t": [
+    -2.997767,
+    -2.978832,
+    -2.859673
+   ],
+   "scene1_first3_dur": [
+    1.094828,
+    0.44232,
+    0.352496
+   ],
+   "scene1_n": 375,
+   "mean_n": 400.3666,
+   "dur_mean": 0.799191,
+   "imp_share": 0.100011,
+   "far_share": 0.400023,
+   "vol_mean": 0.500053,
+   "scene1_lost": 34,
+   "loss_pct": 12.8658,
+   "loss_scene_mean_pct": 12.7366,
+   "loss_scene_max_pct": 24.9433,
+   "formula_pct": 12.8098
+  },
+  "all_equal": true
+ },
+ "main": {
+  "rate_per_s": 40.0,
+  "limit": 32,
+  "dur_mean_s": 0.7991907595908202,
+  "offered_mean_a": 31.96763038363281,
+  "n_total": 4003666,
+  "lost_total": 515102,
+  "loss_pct": 12.865758532305142,
+  "formula_pct": 12.809767710993004,
+  "formula_pct_a32": 12.863315541451936,
+  "sim_minus_formula_pt": 0.05599082131213784,
+  "scene_pct_mean": 12.736623673535151,
+  "scene_pct_q10": 8.571428571428571,
+  "scene_pct_q50": 12.718204488778055,
+  "scene_pct_q90": 16.911764705882355,
+  "scene_pct_min": 0.0,
+  "scene_pct_max": 24.94331065759637,
+  "scene_zero_share_pct": 0.01,
+  "lost_per_scene_mean": 51.5102,
+  "n_per_scene_mean": 400.3666
+ },
+ "by_limit": [
+  {
+   "limit": 16,
+   "loss_pct": 52.59164975300138,
+   "formula_pct": 52.53612599406507
+  },
+  {
+   "limit": 20,
+   "loss_pct": 41.41104677563013,
+   "formula_pct": 41.34299052372178
+  },
+  {
+   "limit": 24,
+   "loss_pct": 30.80216981136788,
+   "formula_pct": 30.73796002606528
+  },
+  {
+   "limit": 28,
+   "loss_pct": 21.121766900635567,
+   "formula_pct": 21.060877443299756
+  },
+  {
+   "limit": 32,
+   "loss_pct": 12.865758532305142,
+   "formula_pct": 12.809767710993004
+  },
+  {
+   "limit": 36,
+   "loss_pct": 6.613738508656816,
+   "formula_pct": 6.562477751529038
+  },
+  {
+   "limit": 40,
+   "loss_pct": 2.691832935114967,
+   "formula_pct": 2.6598517227611285
+  },
+  {
+   "limit": 44,
+   "loss_pct": 0.8207477846553634,
+   "formula_pct": 0.8067859231696234
+  },
+  {
+   "limit": 48,
+   "loss_pct": 0.18105905937208547,
+   "formula_pct": 0.17789150703419063
+  },
+  {
+   "limit": 52,
+   "loss_pct": 0.03097161451529673,
+   "formula_pct": 0.028517172966766584
+  },
+  {
+   "limit": 56,
+   "loss_pct": 0.003971360248332403,
+   "formula_pct": 0.003377292180143495
+  },
+  {
+   "limit": 60,
+   "loss_pct": 0.0006244277120019502,
+   "formula_pct": 0.0003013615069484329
+  },
+  {
+   "limit": 64,
+   "loss_pct": 0.0,
+   "formula_pct": 2.0638883661782336e-05
+  }
+ ],
+ "robust": [
+  {
+   "case": "base",
+   "loss_pct": 12.865758532305142,
+   "dur_mean_s": 0.7991907595908202,
+   "formula_pct": 12.809767710993004
+  },
+  {
+   "case": "refield_267301",
+   "loss_pct": 12.80472678494799,
+   "dur_mean_s": 0.799091314690443,
+   "formula_pct": 12.803189136422139
+  },
+  {
+   "case": "refield_267302",
+   "loss_pct": 12.80750525016584,
+   "dur_mean_s": 0.7991654305865175,
+   "formula_pct": 12.808092085873518
+  },
+  {
+   "case": "refield_267303",
+   "loss_pct": 12.808798460324416,
+   "dur_mean_s": 0.7988993980937514,
+   "formula_pct": 12.790494375272052
+  },
+  {
+   "case": "no_warmup",
+   "loss_pct": 11.874060076640529,
+   "dur_mean_s": 0.7993756523800473,
+   "formula_pct": 12.821999936397138
+  },
+  {
+   "case": "dur_logsd_0.25",
+   "loss_pct": 12.91301522154945,
+   "dur_mean_s": 0.7998547453301021,
+   "formula_pct": 12.853702123172308
+  },
+  {
+   "case": "dur_logsd_1.0",
+   "loss_pct": 9.053502464990835,
+   "dur_mean_s": 0.7395879639929405,
+   "formula_pct": 8.979233686642896
+  },
+  {
+   "case": "dur_all_equal_mean",
+   "loss_pct": 12.859264484100322,
+   "dur_mean_s": 0.7991907595908202,
+   "formula_pct": 12.809767710993004
+  }
+ ]
+}
