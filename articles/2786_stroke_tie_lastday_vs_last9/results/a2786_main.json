@@ -1,0 +1,276 @@
+{
+ "field_check": {
+  "expected": {
+   "hole_dist": [
+    421,
+    431,
+    195,
+    520,
+    346,
+    431,
+    158,
+    351,
+    535,
+    354,
+    152,
+    364,
+    503,
+    399,
+    391,
+    156,
+    362,
+    541
+   ],
+   "skill_first3": [
+    -0.3707,
+    0.5158,
+    -1.2741
+   ],
+   "skill_mean": 0.2564,
+   "t1_d1_p01_strokes": [
+    5,
+    5,
+    3,
+    8,
+    4,
+    3,
+    4,
+    4,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5
+   ],
+   "t1_d1_p01_total": 80,
+   "mean_round": 76.7272,
+   "sd_round": 4.2288,
+   "mean_over_par_hole": 0.2626,
+   "share_under_par_pct": 14.2276,
+   "share_par_pct": 58.0642,
+   "share_over3_pct": 0.7018,
+   "max_hole_strokes": 15,
+   "mean_total4": 306.9087,
+   "mean_total4_capped": 306.2362,
+   "mean_winning_total": 283.336,
+   "share_tied_first_pct": 10.3,
+   "mean_rank_changed_by_cap": 35.766,
+   "winner_t1_to_t5_last9": [
+    "P32",
+    "P32",
+    "P41",
+    "P41",
+    "P46"
+   ]
+  },
+  "got": {
+   "hole_dist": [
+    421,
+    431,
+    195,
+    520,
+    346,
+    431,
+    158,
+    351,
+    535,
+    354,
+    152,
+    364,
+    503,
+    399,
+    391,
+    156,
+    362,
+    541
+   ],
+   "skill_first3": [
+    -0.3707,
+    0.5158,
+    -1.2741
+   ],
+   "skill_mean": 0.2564,
+   "t1_d1_p01_strokes": [
+    5,
+    5,
+    3,
+    8,
+    4,
+    3,
+    4,
+    4,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    4,
+    4,
+    5
+   ],
+   "t1_d1_p01_total": 80,
+   "mean_round": 76.7272,
+   "sd_round": 4.2288,
+   "mean_over_par_hole": 0.2626,
+   "share_under_par_pct": 14.2276,
+   "share_par_pct": 58.0642,
+   "share_over3_pct": 0.7018,
+   "max_hole_strokes": 15,
+   "mean_total4": 306.9087,
+   "mean_total4_capped": 306.2362,
+   "mean_winning_total": 283.336,
+   "share_tied_first_pct": 10.3,
+   "mean_rank_changed_by_cap": 35.766,
+   "winner_t1_to_t5_last9": [
+    "P32",
+    "P32",
+    "P41",
+    "P41",
+    "P46"
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "tied_tours": 103,
+  "tied_pct": 10.3,
+  "differ_tours": 32,
+  "differ_pct": 3.2,
+  "differ_among_tied_pct": 31.068,
+  "tours": 1000,
+  "tie_size_counts": {
+   "1": 897,
+   "2": 94,
+   "3": 8,
+   "4": 1
+  },
+  "differ_by_tie_size": {
+   "2": 28,
+   "3": 3,
+   "4": 1
+  },
+  "undecided_lastday_steps": [
+   103,
+   9,
+   1,
+   0,
+   0
+  ],
+  "undecided_last9_steps": [
+   103,
+   15,
+   7,
+   4,
+   2
+  ],
+  "se_points": 0.5566
+ },
+ "variants": [
+  {
+   "variant": "最後の日 と 最後の9つの穴（主な比べ）",
+   "tied_tours": 103,
+   "tied_pct": 10.3,
+   "differ_tours": 32,
+   "differ_pct": 3.2,
+   "differ_among_tied_pct": 31.068
+  },
+  {
+   "variant": "上限あり（基準＋3）の打数で",
+   "tied_tours": 96,
+   "tied_pct": 9.6,
+   "differ_tours": 33,
+   "differ_pct": 3.3,
+   "differ_among_tied_pct": 34.375
+  },
+  {
+   "variant": "最後の9つの穴で決まらなければすぐ記号の順",
+   "tied_tours": 103,
+   "tied_pct": 10.3,
+   "differ_tours": 33,
+   "differ_pct": 3.3,
+   "differ_among_tied_pct": 32.0388
+  },
+  {
+   "variant": "最後の日 と 最後の日の前の9つの穴",
+   "tied_tours": 103,
+   "tied_pct": 10.3,
+   "differ_tours": 27,
+   "differ_pct": 2.7,
+   "differ_among_tied_pct": 26.2136
+  },
+  {
+   "variant": "1日目から順 と 最後の9つの穴",
+   "tied_tours": 103,
+   "tied_pct": 10.3,
+   "differ_tours": 50,
+   "differ_pct": 5.0,
+   "differ_among_tied_pct": 48.5437
+  }
+ ],
+ "pairs": {
+  "tours": 94,
+  "opposite_sign": 20,
+  "same_sign": 52,
+  "either_zero": 22,
+  "differ_opposite": 20,
+  "differ_either_zero": 8,
+  "lastday_zero": 9,
+  "last9_zero": 14,
+  "corr": 0.6437
+ },
+ "rebuild": [
+  {
+   "seed": 278601,
+   "tied_tours": 122,
+   "tied_pct": 12.2,
+   "differ_tours": 44,
+   "differ_pct": 4.4,
+   "differ_among_tied_pct": 36.0656
+  },
+  {
+   "seed": 278602,
+   "tied_tours": 95,
+   "tied_pct": 9.5,
+   "differ_tours": 24,
+   "differ_pct": 2.4,
+   "differ_among_tied_pct": 25.2632
+  },
+  {
+   "seed": 278603,
+   "tied_tours": 136,
+   "tied_pct": 13.6,
+   "differ_tours": 46,
+   "differ_pct": 4.6,
+   "differ_among_tied_pct": 33.8235
+  },
+  {
+   "seed": 278604,
+   "tied_tours": 101,
+   "tied_pct": 10.1,
+   "differ_tours": 24,
+   "differ_pct": 2.4,
+   "differ_among_tied_pct": 23.7624
+  },
+  {
+   "seed": 278605,
+   "tied_tours": 103,
+   "tied_pct": 10.3,
+   "differ_tours": 31,
+   "differ_pct": 3.1,
+   "differ_among_tied_pct": 30.0971
+  }
+ ],
+ "rebuild_pooled": {
+  "tied_tours": 557,
+  "differ_tours": 169,
+  "differ_pct": 3.38,
+  "differ_among_tied_pct": 30.3411
+ }
+}
