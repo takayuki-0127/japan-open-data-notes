@@ -1,0 +1,196 @@
+{
+ "field_check": {
+  "expected": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "got": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "all_equal": true
+ },
+ "main": {
+  "n_tx": 1440659,
+  "X_mean": 0.9994383893994727,
+  "S_mean": 1.9983770446561226,
+  "hold_ratio": 1.5001250349988158,
+  "ES2_before_formula": 7.020218627841194,
+  "ES2_after_formula": 12.775273284801493,
+  "row": {
+   "before": {
+    "wait_mean": 0.011042130275646458,
+    "waited_pct": 0.6056256199419849,
+    "wait_mean_waited": 1.8232600986570258,
+    "wait_p999": 3.135008408688009,
+    "resp_mean": 2.0094191749318275
+   },
+   "after": {
+    "wait_mean": 0.020458253674089415,
+    "waited_pct": 0.9137484998184859,
+    "wait_mean_waited": 2.238937046479792,
+    "wait_p999": 4.607207514229231,
+    "resp_mean": 3.0182736877295704
+   },
+   "ratio": 1.8527451826220818,
+   "formula_before": 0.01112020427130591,
+   "formula_after": 0.020615018714073088,
+   "formula_ratio": 1.8538345349704757,
+   "waited_ratio": 1.5087679083094556,
+   "resp_ratio": 1.5020627479739113
+  },
+  "block": {
+   "before": {
+    "wait_mean": 0.024525357086268375,
+    "waited_pct": 1.3524366279598434,
+    "wait_mean_waited": 1.8134200582296403,
+    "wait_p999": 4.792617121012881,
+    "resp_mean": 2.0229024017424497
+   },
+   "after": {
+    "wait_mean": 0.04520472773432328,
+    "waited_pct": 2.043786905853502,
+    "wait_mean_waited": 2.2118121808518696,
+    "wait_p999": 6.27147716190666,
+    "resp_mean": 3.0430201617898045
+   },
+   "ratio": 1.8431832643787758,
+   "formula_before": 0.02458633169595593,
+   "formula_after": 0.045397619587416935,
+   "formula_ratio": 1.8464576232364154,
+   "waited_ratio": 1.5111886676247177,
+   "resp_ratio": 1.5042842201228614
+  }
+ },
+ "extra_mean": [
+  {
+   "extra_mean_ms": 0.5,
+   "hold_ratio": 1.2500625174994076,
+   "hold_ratio_formula": 1.25,
+   "wait_mean": 0.014995003637940265,
+   "wait_ratio": 1.3579810474625456,
+   "formula_ratio": 1.3598464184672732,
+   "waited_pct": 0.7584029253279229
+  },
+  {
+   "extra_mean_ms": 1.0,
+   "hold_ratio": 1.5001250349988158,
+   "hold_ratio_formula": 1.5,
+   "wait_mean": 0.020458253674089415,
+   "wait_ratio": 1.8527451826220818,
+   "formula_ratio": 1.8538345349704757,
+   "waited_pct": 0.9137484998184859
+  },
+  {
+   "extra_mean_ms": 2.0,
+   "hold_ratio": 2.000250069997631,
+   "hold_ratio_formula": 2.0,
+   "wait_mean": 0.03596371432957903,
+   "wait_ratio": 3.2569543586075422,
+   "formula_ratio": 3.2599920921271166,
+   "waited_pct": 1.2136112709530846
+  }
+ ],
+ "table_60s": {
+  "n_tx": 24262,
+  "busy_before_formula": 0.8,
+  "busy_after_formula": 1.2000000000000002,
+  "wait_last_before": 0.0,
+  "wait_last_after": 12916.541597014912,
+  "wait_mean_before": 8.172999238435564,
+  "wait_mean_after": 6515.193650849412,
+  "wait_mean_after_10s": 1071.9942998526017
+ }
+}

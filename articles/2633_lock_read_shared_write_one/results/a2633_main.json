@@ -1,0 +1,274 @@
+{
+ "field_check": {
+  "expected": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "got": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "all_equal": true
+ },
+ "main": {
+  "read_share_pct": 89.9801,
+  "excl": {
+   "waited_pct": 79.9861,
+   "wait_mean": 7.0565,
+   "read_waited_pct": 79.9758,
+   "write_waited_pct": 80.0786,
+   "read_wait_mean": 7.058,
+   "write_wait_mean": 7.0432,
+   "write_over_read_wait": 0.9979,
+   "read_wait_p99": 41.0511,
+   "write_wait_p99": 40.9377,
+   "write_wait_p999": 63.9476,
+   "write_wait_max": 115.1988
+  },
+  "reader": {
+   "waited_pct": 13.0635,
+   "wait_mean": 0.3409,
+   "read_waited_pct": 8.0505,
+   "write_waited_pct": 58.0809,
+   "read_wait_mean": 0.1415,
+   "write_wait_mean": 2.132,
+   "write_over_read_wait": 15.0707,
+   "read_wait_p99": 3.5169,
+   "write_wait_p99": 16.8923,
+   "write_wait_p999": 28.3073,
+   "write_wait_max": 54.9701
+  },
+  "fifo": {
+   "waited_pct": 17.1306,
+   "wait_mean": 0.4963,
+   "read_waited_pct": 12.5516,
+   "write_waited_pct": 58.2507,
+   "read_wait_mean": 0.3835,
+   "write_wait_mean": 1.5092,
+   "write_over_read_wait": 3.9351,
+   "read_wait_p99": 7.5891,
+   "write_wait_p99": 11.5397,
+   "write_wait_p999": 21.4141,
+   "write_wait_max": 53.9547
+  },
+  "n_tx": 1440659,
+  "n_read": 1296307,
+  "n_write": 144352,
+  "two_views": {
+   "write_wait_excl": 7.0432,
+   "write_wait_reader": 2.132,
+   "write_wait_reader_over_excl": 0.3027,
+   "read_wait_reader": 0.1415,
+   "write_over_read_reader": 15.0707,
+   "waited_pct_drop_points": 66.9226,
+   "waited_pct_ratio_reader_over_excl": 0.1633
+  }
+ },
+ "robust": {
+  "read50_table": {
+   "read_share_pct": 50.0248,
+   "excl": {
+    "waited_pct": 79.9861,
+    "wait_mean": 7.0565,
+    "read_waited_pct": 80.0138,
+    "write_waited_pct": 79.9584,
+    "read_wait_mean": 7.0601,
+    "write_wait_mean": 7.0528,
+    "write_over_read_wait": 0.999,
+    "read_wait_p99": 41.0622,
+    "write_wait_p99": 41.015,
+    "write_wait_p999": 63.2917,
+    "write_wait_max": 116.3528
+   },
+   "reader": {
+    "waited_pct": 55.2939,
+    "wait_mean": 2.602,
+    "read_waited_pct": 40.0099,
+    "write_waited_pct": 70.593,
+    "read_wait_mean": 0.7032,
+    "write_wait_mean": 4.5027,
+    "write_over_read_wait": 6.4036,
+    "read_wait_p99": 7.1462,
+    "write_wait_p99": 29.3663,
+    "write_wait_p999": 46.435,
+    "write_wait_max": 84.0607
+   },
+   "fifo": {
+    "waited_pct": 63.3496,
+    "wait_mean": 3.4149,
+    "read_waited_pct": 55.2523,
+    "write_waited_pct": 71.455,
+    "read_wait_mean": 3.0383,
+    "write_wait_mean": 3.7918,
+    "write_over_read_wait": 1.248,
+    "read_wait_p99": 23.1493,
+    "write_wait_p99": 24.2845,
+    "write_wait_p999": 38.9652,
+    "write_wait_max": 74.4298
+   }
+  },
+  "read99_table": {
+   "read_share_pct": 98.9963,
+   "excl": {
+    "waited_pct": 79.9861,
+    "wait_mean": 7.0565,
+    "read_waited_pct": 79.9847,
+    "write_waited_pct": 80.1245,
+    "read_wait_mean": 7.0567,
+    "write_wait_mean": 7.0391,
+    "write_over_read_wait": 0.9975,
+    "read_wait_p99": 41.0403,
+    "write_wait_p99": 41.1609,
+    "write_wait_p999": 63.0484,
+    "write_wait_max": 81.8844
+   },
+   "reader": {
+    "waited_pct": 1.3527,
+    "wait_mean": 0.0328,
+    "read_waited_pct": 0.8052,
+    "write_waited_pct": 55.3527,
+    "read_wait_mean": 0.0147,
+    "write_wait_mean": 1.8134,
+    "write_over_read_wait": 123.2217,
+    "read_wait_p99": 0.0,
+    "write_wait_p99": 14.3937,
+    "write_wait_p999": 27.8288,
+    "write_wait_max": 53.9547
+   },
+   "fifo": {
+    "waited_pct": 1.8404,
+    "wait_mean": 0.0487,
+    "read_waited_pct": 1.298,
+    "write_waited_pct": 55.3389,
+    "read_wait_mean": 0.0368,
+    "write_wait_mean": 1.2221,
+    "write_over_read_wait": 33.2471,
+    "read_wait_p99": 0.7756,
+    "write_wait_p99": 9.2794,
+    "write_wait_p999": 18.4191,
+    "write_wait_max": 53.9547
+   }
+  },
+  "read90_row": {
+   "read_share_pct": 89.9801,
+   "excl": {
+    "waited_pct": 0.6056,
+    "wait_mean": 0.011,
+    "read_waited_pct": 0.6063,
+    "write_waited_pct": 0.5999,
+    "read_wait_mean": 0.011,
+    "write_wait_mean": 0.0111,
+    "write_over_read_wait": 1.0057,
+    "read_wait_p99": 0.0,
+    "write_wait_p99": 0.0,
+    "write_wait_p999": 3.2033,
+    "write_wait_max": 18.3775
+   },
+   "reader": {
+    "waited_pct": 0.1127,
+    "wait_mean": 0.002,
+    "read_waited_pct": 0.0596,
+    "write_waited_pct": 0.5902,
+    "read_wait_mean": 0.001,
+    "write_wait_mean": 0.0108,
+    "write_over_read_wait": 10.5292,
+    "read_wait_p99": 0.0,
+    "write_wait_p99": 0.0,
+    "write_wait_p999": 3.0379,
+    "write_wait_max": 18.3775
+   }
+  }
+ }
+}

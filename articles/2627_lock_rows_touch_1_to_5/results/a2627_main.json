@@ -1,0 +1,336 @@
+{
+ "field_check": {
+  "expected": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "got": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "all_equal": true
+ },
+ "main": {
+  "K1": {
+   "K": 1,
+   "waited_pct": 0.6056256199419849,
+   "wait_mean": 0.011042130275640353,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.823260098656018,
+   "resp_mean": 2.0094191749318218,
+   "locks_mean": 1.0,
+   "single_queue_wait_max_abs_diff": 4.656612873077393e-10,
+   "single_queue_waited_pct": 0.6056256199419849,
+   "single_queue_end_max_abs_diff": 4.656612873077393e-10,
+   "ratio_waited_vs_K1": 1.0,
+   "naive_K_times_pct": 0.6056256199419849,
+   "ratio_wait_mean_vs_K1": 1.0
+  },
+  "K5": {
+   "K": 5,
+   "waited_pct": 7.50580116460592,
+   "wait_mean": 0.10460477518409896,
+   "wait_q99": 2.7510916441679,
+   "wait_mean_waited": 1.3936523615542786,
+   "resp_mean": 2.102981819839997,
+   "locks_mean": 4.926625245807648,
+   "ratio_waited_vs_K1": 12.393467048710601,
+   "naive_K_times_pct": 3.0281280997099245,
+   "ratio_wait_mean_vs_K1": 9.473242261492222
+  },
+  "ratio_waited_5_1": 12.393467048710601,
+  "ratio_waited_5_1_per_lock": 2.515609860777806,
+  "ratio_wait_mean_5_1": 9.473242261492222,
+  "ratio_resp_5_1": 1.0465620344801128,
+  "K5_by_lock_count": [
+   {
+    "locks": 1,
+    "tx_pct": 0.0001388253570067587,
+    "waited_pct": 0.0
+   },
+   {
+    "locks": 2,
+    "tx_pct": 0.009926013025983248,
+    "waited_pct": 6.993006993006993
+   },
+   {
+    "locks": 3,
+    "tx_pct": 0.3493540109075083,
+    "waited_pct": 12.25909000596066
+   },
+   {
+    "locks": 4,
+    "tx_pct": 6.608434056914232,
+    "waited_pct": 11.359697494879471
+   },
+   {
+    "locks": 5,
+    "tx_pct": 93.03214709379527,
+    "waited_pct": 7.214260346376418
+   }
+  ]
+ },
+ "by_K": [
+  {
+   "K": 1,
+   "waited_pct": 0.6056256199419849,
+   "wait_mean": 0.011042130275640353,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.823260098656018,
+   "resp_mean": 2.0094191749318218,
+   "locks_mean": 1.0,
+   "single_queue_wait_max_abs_diff": 4.656612873077393e-10,
+   "single_queue_waited_pct": 0.6056256199419849,
+   "single_queue_end_max_abs_diff": 4.656612873077393e-10,
+   "ratio_waited_vs_K1": 1.0,
+   "naive_K_times_pct": 0.6056256199419849,
+   "ratio_wait_mean_vs_K1": 1.0
+  },
+  {
+   "K": 2,
+   "waited_pct": 1.7526701322103286,
+   "wait_mean": 0.02758120921141098,
+   "wait_q99": 0.789268140681088,
+   "wait_mean_waited": 1.5736680111406784,
+   "resp_mean": 2.0259582538676937,
+   "locks_mean": 1.9923951469431698,
+   "ratio_waited_vs_K1": 2.893982808022922,
+   "naive_K_times_pct": 1.2112512398839699,
+   "ratio_wait_mean_vs_K1": 2.497815957873355
+  },
+  {
+   "K": 3,
+   "waited_pct": 3.33861101065554,
+   "wait_mean": 0.04830595223165428,
+   "wait_q99": 1.5760703517589718,
+   "wait_mean_waited": 1.4468877050210576,
+   "resp_mean": 2.04668299688729,
+   "locks_mean": 2.977574151829128,
+   "ratio_waited_vs_K1": 5.51266475644699,
+   "naive_K_times_pct": 1.8168768598259548,
+   "ratio_wait_mean_vs_K1": 4.3746950113621015
+  },
+  {
+   "K": 4,
+   "waited_pct": 5.26342458555425,
+   "wait_mean": 0.07424042651388263,
+   "wait_q99": 2.2155252549564466,
+   "wait_mean_waited": 1.410496632128813,
+   "resp_mean": 2.0726174711699494,
+   "locks_mean": 3.955466907852587,
+   "ratio_waited_vs_K1": 8.690888252148996,
+   "naive_K_times_pct": 2.4225024797679398,
+   "ratio_wait_mean_vs_K1": 6.723378973137255
+  },
+  {
+   "K": 5,
+   "waited_pct": 7.50580116460592,
+   "wait_mean": 0.10460477518409896,
+   "wait_q99": 2.7510916441679,
+   "wait_mean_waited": 1.3936523615542786,
+   "resp_mean": 2.102981819839997,
+   "locks_mean": 4.926625245807648,
+   "ratio_waited_vs_K1": 12.393467048710601,
+   "naive_K_times_pct": 3.0281280997099245,
+   "ratio_wait_mean_vs_K1": 9.473242261492222
+  }
+ ],
+ "robust": [
+  {
+   "variant": "1秒200件・1時間・番号の順",
+   "K": 1,
+   "waited_pct": 0.309177349567457,
+   "wait_mean": 0.005410599534473279,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.749998679412569,
+   "resp_mean": 2.0045973094020897,
+   "locks_mean": 1.0,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 1.0
+  },
+  {
+   "variant": "1秒200件・1時間・番号の順",
+   "K": 5,
+   "waited_pct": 3.7595299616164923,
+   "wait_mean": 0.04954642733315147,
+   "wait_q99": 1.5851262733340263,
+   "wait_mean_waited": 1.3178888807644427,
+   "resp_mean": 2.0487331372016095,
+   "locks_mean": 4.926349736755192,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 12.159784560143626
+  },
+  {
+   "variant": "1秒400件・最初の10分・番号の順",
+   "K": 1,
+   "waited_pct": 0.5966731205629463,
+   "wait_mean": 0.01078824503035781,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.8080662021743779,
+   "resp_mean": 2.0142727287231343,
+   "locks_mean": 1.0,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 1.0
+  },
+  {
+   "variant": "1秒400件・最初の10分・引いた順（互いに待ち合ったらやり直す）",
+   "K": 1,
+   "waited_pct": 0.5966731205629463,
+   "wait_mean": 0.01078824503035781,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.8080662021743779,
+   "resp_mean": 2.0142727287231343,
+   "locks_mean": 1.0,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 1.0
+  },
+  {
+   "variant": "1秒400件・最初の10分・全部を最初に取る（番号の順）",
+   "K": 1,
+   "waited_pct": 0.5966731205629463,
+   "wait_mean": 0.01078824503035781,
+   "wait_q99": 0.0,
+   "wait_mean_waited": 1.8080662021743779,
+   "resp_mean": 2.0142727287231343,
+   "locks_mean": 1.0,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 1.0
+  },
+  {
+   "variant": "1秒400件・最初の10分・番号の順",
+   "K": 5,
+   "waited_pct": 7.5194137363895655,
+   "wait_mean": 0.10567379070242461,
+   "wait_q99": 2.743432489805855,
+   "wait_mean_waited": 1.4053461400989982,
+   "resp_mean": 2.109158274395259,
+   "locks_mean": 4.926425582412092,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 12.602233077459875
+  },
+  {
+   "variant": "1秒400件・最初の10分・引いた順（互いに待ち合ったらやり直す）",
+   "K": 5,
+   "waited_pct": 7.813794682822227,
+   "wait_mean": 0.12033030548817157,
+   "wait_q99": 3.106216205167584,
+   "wait_mean_waited": 1.5399727068936762,
+   "resp_mean": 2.1267021927628096,
+   "locks_mean": 4.926425582412092,
+   "deadlocks": 338,
+   "aborts_tx_pct": 0.13740553369558428,
+   "ratio_waited_vs_K1": 13.095603628750874
+  },
+  {
+   "variant": "1秒400件・最初の10分・全部を最初に取る（番号の順）",
+   "K": 5,
+   "waited_pct": 12.469343992671705,
+   "wait_mean": 0.28211524642652763,
+   "wait_q99": 5.81174801295856,
+   "wait_mean_waited": 2.2624706367257823,
+   "resp_mean": 2.2855997301193045,
+   "locks_mean": 4.926425582412092,
+   "deadlocks": 0,
+   "aborts_tx_pct": 0.0,
+   "ratio_waited_vs_K1": 20.898115840893233
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "field_check": {
+  "expected": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "got": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "all_equal": true
+ },
+ "main": {
+  "n_tx": 3602159,
+  "drawn": {
+   "deadlocks": 177,
+   "aborts_tx": 175,
+   "aborts_tx_pct": 0.004858197542085177,
+   "waited_pct": 4.405802186966206,
+   "wait_mean": 0.07629223344967709,
+   "resp_mean": 2.075972378906381,
+   "lost_total_ms": 390.66559662727377,
+   "n_done": 3602159,
+   "two_locks_tx_pct": 99.23307105544202,
+   "aborted_both_top10_pct": 72.0,
+   "aborted_both_top100_pct": 95.42857142857143,
+   "aborted_tx_aborts_max": 2,
+   "drawn_reverse_pair_tx_pct": 49.605611523533526,
+   "aborted_rank_pairs_top5": [
+    {
+     "ranks": [
+      1,
+      2
+     ],
+     "count": 40
+    },
+    {
+     "ranks": [
+      1,
+      3
+     ],
+     "count": 18
+    },
+    {
+     "ranks": [
+      1,
+      5
+     ],
+     "count": 12
+    },
+    {
+     "ranks": [
+      1,
+      4
+     ],
+     "count": 8
+    },
+    {
+     "ranks": [
+      1,
+      6
+     ],
+     "count": 8
+    }
+   ]
+  },
+  "sorted": {
+   "deadlocks": 0,
+   "aborts_tx": 0,
+   "aborts_tx_pct": 0.0,
+   "waited_pct": 4.381705527157463,
+   "wait_mean": 0.07442754406190027,
+   "resp_mean": 2.074031048142512,
+   "lost_total_ms": 0.0,
+   "n_done": 3602159
+  },
+  "drawn_per_10min": [
+   31,
+   26,
+   27,
+   26,
+   43,
+   24
+  ],
+  "drawn_per_10min_min": 24,
+  "drawn_per_10min_max": 43,
+  "drawn_per_10min_mean": 29.5,
+  "drawn_per_1min_max": 8,
+  "drawn_per_1min_zero_minutes": 3,
+  "drawn_per_1min_mean": 2.95
+ },
+ "robust": [
+  {
+   "variant": "1秒400件・1時間・2件",
+   "order": "ばらばら",
+   "seconds": 3600,
+   "deadlocks": 26,
+   "aborts_tx": 26,
+   "aborts_tx_pct": 0.0018047296410878633,
+   "waited_pct": 1.7610690663092379,
+   "wait_mean": 0.027702319596380122,
+   "resp_mean": 2.026106128923807,
+   "lost_total_ms": 39.430988968902966,
+   "n_done": 1440659
+  },
+  {
+   "variant": "1秒400件・1時間・2件",
+   "order": "番号の順",
+   "seconds": 3600,
+   "deadlocks": 0,
+   "aborts_tx": 0,
+   "aborts_tx_pct": 0.0,
+   "waited_pct": 1.7526701322103286,
+   "wait_mean": 0.02758120921141098,
+   "resp_mean": 2.0259582538676937,
+   "lost_total_ms": 0.0,
+   "n_done": 1440659
+  },
+  {
+   "variant": "1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 31,
+   "aborts_tx": 30,
+   "aborts_tx_pct": 0.004995470773165663,
+   "waited_pct": 4.3936830606916395,
+   "wait_mean": 0.07745602596287453,
+   "resp_mean": 2.0771813387499463,
+   "lost_total_ms": 80.8242899249235,
+   "n_done": 600544
+  },
+  {
+   "variant": "1秒1,000件・最初の10分・2件",
+   "order": "番号の順",
+   "seconds": 600,
+   "deadlocks": 0,
+   "aborts_tx": 0,
+   "aborts_tx_pct": 0.0,
+   "waited_pct": 4.369371769595567,
+   "wait_mean": 0.07525735365681067,
+   "resp_mean": 2.0749097481733947,
+   "lost_total_ms": 0.0,
+   "n_done": 600544
+  },
+  {
+   "variant": "1秒1,000件・最初の10分・2件",
+   "order": "ばらばら・1ms あけてやり直す",
+   "seconds": 600,
+   "deadlocks": 31,
+   "aborts_tx": 30,
+   "aborts_tx_pct": 0.004995470773165663,
+   "waited_pct": 4.391684872382373,
+   "wait_mean": 0.07741662830805553,
+   "resp_mean": 2.0771935609597834,
+   "lost_total_ms": 80.70998776482156,
+   "n_done": 600544
+  },
+  {
+   "variant": "1秒1,000件・最初の10分・3件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 258,
+   "aborts_tx": 252,
+   "aborts_tx_pct": 0.04196195449459157,
+   "waited_pct": 8.520441466403794,
+   "wait_mean": 0.15155794641573359,
+   "resp_mean": 2.1519615034631645,
+   "lost_total_ms": 748.1168759708959,
+   "n_done": 600544
+  },
+  {
+   "variant": "1秒1,000件・最初の10分・3件",
+   "order": "番号の順",
+   "seconds": 600,
+   "deadlocks": 0,
+   "aborts_tx": 0,
+   "aborts_tx_pct": 0.0,
+   "waited_pct": 8.377237970906378,
+   "wait_mean": 0.14004402428795895,
+   "resp_mean": 2.1396964188043994,
+   "lost_total_ms": 0.0,
+   "n_done": 600544
+  },
+  {
+   "variant": "作り直し seed 262801・1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 28,
+   "aborts_tx": 28,
+   "aborts_tx_pct": 0.004669164669764991,
+   "waited_pct": 4.409025495306656,
+   "wait_mean": 0.07601493964040829,
+   "resp_mean": 2.069353829372707,
+   "lost_total_ms": 72.47056070606936,
+   "n_done": 599679
+  },
+  {
+   "variant": "作り直し seed 262802・1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 26,
+   "aborts_tx": 26,
+   "aborts_tx_pct": 0.004324446595579417,
+   "waited_pct": 4.449190247374977,
+   "wait_mean": 0.07708290361552066,
+   "resp_mean": 2.07723214095769,
+   "lost_total_ms": 82.42899060706259,
+   "n_done": 601233
+  },
+  {
+   "variant": "作り直し seed 262803・1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 29,
+   "aborts_tx": 29,
+   "aborts_tx_pct": 0.004828794266722614,
+   "waited_pct": 4.441491664502035,
+   "wait_mean": 0.07607504181338258,
+   "resp_mean": 2.0783566108138363,
+   "lost_total_ms": 53.96909729748586,
+   "n_done": 600564
+  },
+  {
+   "variant": "作り直し seed 262804・1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 32,
+   "aborts_tx": 32,
+   "aborts_tx_pct": 0.005338333572446191,
+   "waited_pct": 4.409630353764693,
+   "wait_mean": 0.07863084817942902,
+   "resp_mean": 2.0831062888198595,
+   "lost_total_ms": 95.443723475757,
+   "n_done": 599438
+  },
+  {
+   "variant": "作り直し seed 262805・1秒1,000件・最初の10分・2件",
+   "order": "ばらばら",
+   "seconds": 600,
+   "deadlocks": 32,
+   "aborts_tx": 32,
+   "aborts_tx_pct": 0.005330055349293518,
+   "waited_pct": 4.426777531817931,
+   "wait_mean": 0.0761503781458379,
+   "resp_mean": 2.076870645545838,
+   "lost_total_ms": 104.71807171504588,
+   "n_done": 600369
+  }
+ ],
+ "spread": {
+  "main_per_10min": [
+   31,
+   26,
+   27,
+   26,
+   43,
+   24
+  ],
+  "rebuild_10min": [
+   28,
+   26,
+   29,
+   32,
+   32
+  ],
+  "all_10min_min": 24,
+  "all_10min_max": 43,
+  "all_10min_mean": 29.454545454545453
+ }
+}

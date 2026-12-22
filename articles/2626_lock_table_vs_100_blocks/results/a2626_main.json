@@ -1,0 +1,276 @@
+{
+ "field_check": {
+  "expected": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "got": {
+   "n_tx": 1440659,
+   "t_first3": [
+    9.973,
+    10.5049,
+    11.4104
+   ],
+   "S_first3": [
+    2.1143,
+    2.324,
+    1.4271
+   ],
+   "item_first3": [
+    1366,
+    4727,
+    5029
+   ],
+   "rank_first3": [
+    357,
+    31,
+    1
+   ],
+   "item_row1": [
+    1366,
+    8885,
+    7800,
+    3407,
+    4872
+   ],
+   "top3_items": [
+    5372,
+    5029,
+    3290
+   ],
+   "top1_share_pct": 6.3739,
+   "top10_share_pct": 20.5314,
+   "top1pct_share_pct": 40.9636,
+   "S_mean": 1.9984,
+   "S_median": 1.507,
+   "busy_share_pct": 79.9717,
+   "top10_drawn_pct": 20.5511,
+   "table_wait_mean": 7.0565,
+   "table_waited_pct": 79.9861,
+   "block_waited_pct": 1.3524,
+   "row_waited_pct": 0.6056,
+   "row_wait_mean": 0.011,
+   "sim60_k5_waited_pct": 7.7405,
+   "sim60_k5_wait_mean": 0.1113,
+   "sim60_1000_k2_deadlocks": 1
+  },
+  "all_equal": true
+ },
+ "main": {
+  "table_waited_pct": 79.98610358176363,
+  "block_waited_pct": 1.3524366279598434,
+  "ratio": 59.14221925682611,
+  "formula_block_waited_pct": 1.3624257784032305,
+  "formula_ratio": 58.71879501117513,
+  "table_wait_mean": 7.056475454975691,
+  "block_wait_mean": 0.024525357086268375,
+  "top_block_share_pct": 6.95948402164614,
+  "n_blocks": 100,
+  "top_blocks": [
+   {
+    "block": 53,
+    "share_pct": 6.95948402164614,
+    "tx_pct": 6.962438717281466,
+    "waited_pct_in_block": 5.522157419869398,
+    "share_of_waited_pct": 28.428454116197905,
+    "best_rank_in_block": 1
+   },
+   {
+    "block": 50,
+    "share_pct": 4.16040178395674,
+    "tx_pct": 4.149698158967528,
+    "waited_pct_in_block": 3.263469548199321,
+    "share_of_waited_pct": 10.013344282488196,
+    "best_rank_in_block": 2
+   },
+   {
+    "block": 32,
+    "share_pct": 2.948039360389049,
+    "tx_pct": 2.980302764221096,
+    "waited_pct_in_block": 2.352338364076765,
+    "share_of_waited_pct": 5.183740505029768,
+    "best_rank_in_block": 3
+   },
+   {
+    "block": 38,
+    "share_pct": 2.7978915191764573,
+    "tx_pct": 2.791292040656394,
+    "waited_pct_in_block": 2.337552532763037,
+    "share_of_waited_pct": 4.824471361116814,
+    "best_rank_in_block": 5
+   },
+   {
+    "block": 17,
+    "share_pct": 2.781995572882007,
+    "tx_pct": 2.7887931842302724,
+    "waited_pct_in_block": 2.259999502202753,
+    "share_of_waited_pct": 4.660234038185178,
+    "best_rank_in_block": 4
+   }
+  ],
+  "waited_share_top3_blocks_pct": 43.62553890371587,
+  "tx_share_top3_blocks_pct": 14.067925165991928,
+  "sum_pb2": 0.01703032223004038,
+  "uniform_sum_pb2": 0.01,
+  "block_wait_q99": 0.5495567109901458,
+  "table_wait_q99": 41.04032686143182,
+  "wait_mean_ratio": 287.7216193083107,
+  "blocks_with_waits": 100
+ },
+ "robust": [
+  {
+   "variant": "共通の場（塊100個、s＝0.9）",
+   "n_blocks": 100,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 1.3524366279598434,
+   "ratio": 59.14221925682611,
+   "formula_block_waited_pct": 1.3624257784032305,
+   "formula_ratio": 58.71879501117513,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.024525357086268375,
+   "top_block_share_pct": 6.95948402164614
+  },
+  {
+   "variant": "塊10個",
+   "n_blocks": 10,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 8.880935738436369,
+   "ratio": 9.00649502907522,
+   "formula_block_waited_pct": 8.919867746935974,
+   "formula_ratio": 8.968742841224351,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.17338914261684527,
+   "top_block_share_pct": 18.39713567167208
+  },
+  {
+   "variant": "塊1,000個",
+   "n_blocks": 1000,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 0.6822572170097156,
+   "ratio": 117.23746057584698,
+   "formula_block_waited_pct": 0.6873183256944341,
+   "formula_ratio": 116.3943939937463,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.012421971553214546,
+   "top_block_share_pct": 6.47814230069133
+  },
+  {
+   "variant": "偏りなし（s＝0）",
+   "n_blocks": 100,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 0.7947751688636937,
+   "ratio": 100.63991266375545,
+   "formula_block_waited_pct": 0.7999999999999992,
+   "formula_ratio": 100.00000000000011,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.014073594491833003,
+   "top_block_share_pct": 0.9999999999999996
+  },
+  {
+   "variant": "偏りの強さ s＝0.7",
+   "n_blocks": 100,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 0.8754327012846205,
+   "ratio": 91.3675071360609,
+   "formula_block_waited_pct": 0.8824402011839418,
+   "formula_ratio": 90.65770110276772,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.015468533422798487,
+   "top_block_share_pct": 2.7835256681436946
+  },
+  {
+   "variant": "偏りの強さ s＝1.1",
+   "n_blocks": 100,
+   "table_waited_pct": 79.98610358176363,
+   "block_waited_pct": 3.3924752491741628,
+   "ratio": 23.577505422105823,
+   "formula_block_waited_pct": 3.3767512948048717,
+   "formula_ratio": 23.69141017968363,
+   "table_wait_mean": 7.056475454975691,
+   "block_wait_mean": 0.06548800162173565,
+   "top_block_share_pct": 15.495656094636157
+  },
+  {
+   "variant": "作り直し seed 262601",
+   "n_blocks": 100,
+   "table_waited_pct": 79.92356923599147,
+   "block_waited_pct": 1.5181815209777685,
+   "ratio": 52.64427746724091,
+   "formula_block_waited_pct": 1.5358968432702582,
+   "formula_ratio": 52.08683144999674,
+   "table_wait_mean": 6.95061237851814,
+   "block_wait_mean": 0.027583266614418383,
+   "top_block_share_pct": 8.111603148150555
+  },
+  {
+   "variant": "作り直し seed 262602",
+   "n_blocks": 100,
+   "table_waited_pct": 80.19812758545612,
+   "block_waited_pct": 1.4873783284172397,
+   "ratio": 53.919117989837304,
+   "formula_block_waited_pct": 1.4990546810093943,
+   "formula_ratio": 53.36696587087249,
+   "table_wait_mean": 7.077331998561012,
+   "block_wait_mean": 0.027111909746929227,
+   "top_block_share_pct": 6.9443280826764635
+  },
+  {
+   "variant": "作り直し seed 262603",
+   "n_blocks": 100,
+   "table_waited_pct": 80.01154719987342,
+   "block_waited_pct": 1.4213326190353923,
+   "ratio": 56.29333072942096,
+   "formula_block_waited_pct": 1.4271155582672952,
+   "formula_ratio": 56.0571283359355,
+   "table_wait_mean": 7.047898149238479,
+   "block_wait_mean": 0.02565767986630365,
+   "top_block_share_pct": 7.253151972547081
+  }
+ ]
+}
