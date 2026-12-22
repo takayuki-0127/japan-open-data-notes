@@ -1,0 +1,407 @@
+{
+ "no": 2747,
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "main": {
+  "finish_b8": {
+   "mean": 310.8821,
+   "sd": 25.7086,
+   "q10": 279.735,
+   "q50": 308.1307,
+   "q90": 344.5637
+  },
+  "finish_b16": {
+   "mean": 244.3377,
+   "sd": 26.1379,
+   "q10": 211.9201,
+   "q50": 242.022,
+   "q90": 279.4496
+  },
+  "diff": {
+   "mean": 66.5444,
+   "sd": 10.0817,
+   "q10": 52.0212,
+   "q50": 67.8201,
+   "q90": 78.0016
+  },
+  "ratio_of_means": 0.7859,
+  "shrink_pct": 21.405,
+  "ratio_per_tournament": {
+   "mean": 0.7849,
+   "sd": 0.0344,
+   "q10": 0.7442,
+   "q50": 0.7819,
+   "q90": 0.8281
+  },
+  "ratio_min": 0.7057,
+  "ratio_max": 0.9323,
+  "half_or_less": 0,
+  "not_shorter": 0,
+  "plan_b8": 250,
+  "plan_b16": 175,
+  "plan_ratio": 0.7,
+  "half_of_b8": 155.441,
+  "rounds_1_2_b8": 183.9756,
+  "rounds_1_2_b16": 117.4312,
+  "rounds_1_2_ratio": 0.6383,
+  "rounds_3_6_b8": 126.9065,
+  "rounds_3_6_b16": 126.9065,
+  "rounds_3_6_max_abs_diff": 0.0,
+  "rounds_3_6_share_b8_pct": 40.8214,
+  "rounds_3_6_share_b16_pct": 51.939,
+  "by_round": [
+   {
+    "round": 1,
+    "matches": 32,
+    "waves_b4": 8,
+    "waves_b8": 4,
+    "waves_b16": 2,
+    "waves_b32": 1,
+    "len_b4": 212.8146,
+    "len_b8": 117.4232,
+    "len_b16": 72.1166,
+    "len_b32": 52.1281,
+    "shrink_8_16": 45.3066,
+    "ratio_8_16": 0.6142
+   },
+   {
+    "round": 2,
+    "matches": 16,
+    "waves_b4": 4,
+    "waves_b8": 2,
+    "waves_b16": 1,
+    "waves_b32": 1,
+    "len_b4": 112.2827,
+    "len_b8": 66.5524,
+    "len_b16": 45.3146,
+    "len_b32": 45.3146,
+    "shrink_8_16": 21.2378,
+    "ratio_8_16": 0.6809
+   },
+   {
+    "round": 3,
+    "matches": 8,
+    "waves_b4": 2,
+    "waves_b8": 1,
+    "waves_b16": 1,
+    "waves_b32": 1,
+    "len_b4": 61.2259,
+    "len_b8": 39.0133,
+    "len_b16": 39.0133,
+    "len_b32": 39.0133,
+    "shrink_8_16": 0.0,
+    "ratio_8_16": 1.0
+   },
+   {
+    "round": 4,
+    "matches": 4,
+    "waves_b4": 1,
+    "waves_b8": 1,
+    "waves_b16": 1,
+    "waves_b32": 1,
+    "len_b4": 33.7402,
+    "len_b8": 33.7402,
+    "len_b16": 33.7402,
+    "len_b32": 33.7402,
+    "shrink_8_16": 0.0,
+    "ratio_8_16": 1.0
+   },
+   {
+    "round": 5,
+    "matches": 2,
+    "waves_b4": 1,
+    "waves_b8": 1,
+    "waves_b16": 1,
+    "waves_b32": 1,
+    "len_b4": 29.2453,
+    "len_b8": 29.2453,
+    "len_b16": 29.2453,
+    "len_b32": 29.2453,
+    "shrink_8_16": 0.0,
+    "ratio_8_16": 1.0
+   },
+   {
+    "round": 6,
+    "matches": 1,
+    "waves_b4": 1,
+    "waves_b8": 1,
+    "waves_b16": 1,
+    "waves_b32": 1,
+    "len_b4": 24.9077,
+    "len_b8": 24.9077,
+    "len_b16": 24.9077,
+    "len_b32": 24.9077,
+    "shrink_8_16": 0.0,
+    "ratio_8_16": 1.0
+   }
+  ],
+  "by_boards": [
+   {
+    "boards": 4,
+    "waves": 17,
+    "plan": 425,
+    "finish": 474.2163,
+    "delay": 49.2163,
+    "ratio_to_half_boards": "",
+    "plan_ratio_to_half_boards": ""
+   },
+   {
+    "boards": 8,
+    "waves": 10,
+    "plan": 250,
+    "finish": 310.8821,
+    "delay": 60.8821,
+    "ratio_to_half_boards": 0.6556,
+    "plan_ratio_to_half_boards": 0.5882
+   },
+   {
+    "boards": 16,
+    "waves": 7,
+    "plan": 175,
+    "finish": 244.3377,
+    "delay": 69.3377,
+    "ratio_to_half_boards": 0.7859,
+    "plan_ratio_to_half_boards": 0.7
+   },
+   {
+    "boards": 32,
+    "waves": 6,
+    "plan": 150,
+    "finish": 224.3492,
+    "delay": 74.3492,
+    "ratio_to_half_boards": 0.9182,
+    "plan_ratio_to_half_boards": 0.8571
+   }
+  ]
+ },
+ "recount_max_abs_diff": {
+  "b4": 0.0,
+  "b8": 0.0,
+  "b16": 0.0,
+  "b32": 0.0
+ },
+ "robust": [
+  {
+   "setting": "既定（回ごとにそろえる）",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 310.8821,
+   "finish_to": 244.3377,
+   "diff": 66.5444,
+   "ratio": 0.7859,
+   "shrink_pct": 21.405,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "台4→8",
+   "boards_from": 4,
+   "boards_to": 8,
+   "finish_from": 474.2163,
+   "finish_to": 310.8821,
+   "diff": 163.3343,
+   "ratio": 0.6556,
+   "shrink_pct": 34.443,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "台16→32",
+   "boards_from": 16,
+   "boards_to": 32,
+   "finish_from": 244.3377,
+   "finish_to": 224.3492,
+   "diff": 19.9885,
+   "ratio": 0.9182,
+   "shrink_pct": 8.1807,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "空いた台から始める進め方",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 276.1055,
+   "finish_to": 210.3075,
+   "diff": 65.798,
+   "ratio": 0.7617,
+   "shrink_pct": 23.8307,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "長引く試合なし",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 297.5869,
+   "finish_to": 224.9684,
+   "diff": 72.6185,
+   "ratio": 0.756,
+   "shrink_pct": 24.4024,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "ばらつきなし（全試合25分）",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 250.0,
+   "finish_to": 175.0,
+   "diff": 75.0,
+   "ratio": 0.7,
+   "shrink_pct": 30.0,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274701",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 310.0582,
+   "finish_to": 243.3377,
+   "diff": 66.7206,
+   "ratio": 0.7848,
+   "shrink_pct": 21.5187,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274702",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 309.9665,
+   "finish_to": 243.2059,
+   "diff": 66.7607,
+   "ratio": 0.7846,
+   "shrink_pct": 21.538,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274703",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 309.9934,
+   "finish_to": 243.6373,
+   "diff": 66.356,
+   "ratio": 0.7859,
+   "shrink_pct": 21.4056,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274704",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 308.3715,
+   "finish_to": 241.3625,
+   "diff": 67.0089,
+   "ratio": 0.7827,
+   "shrink_pct": 21.7299,
+   "half_or_less_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274705",
+   "boards_from": 8,
+   "boards_to": 16,
+   "finish_from": 311.3076,
+   "finish_to": 244.4397,
+   "diff": 66.8679,
+   "ratio": 0.7852,
+   "shrink_pct": 21.4797,
+   "half_or_less_pct": 0.0
+  }
+ ]
+}

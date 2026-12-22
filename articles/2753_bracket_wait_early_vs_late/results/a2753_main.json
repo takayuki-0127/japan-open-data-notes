@@ -1,0 +1,379 @@
+{
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "main": {
+  "round": {
+   "wait_all": 67.6533,
+   "early8": 93.0069,
+   "late8": 45.5451,
+   "diff": 47.4618,
+   "diff_by_tour": {
+    "mean": 47.4618,
+    "q10": 39.4203,
+    "q50": 47.3989,
+    "q90": 55.6621
+   },
+   "late_longer_tours": 0,
+   "first16": 81.5536,
+   "last16": 53.7529,
+   "half_diff": 27.8007,
+   "corr_end_wait": -0.7968,
+   "end_early8": 24.4163,
+   "end_late8": 100.2717,
+   "start2_early8": 117.4232,
+   "start2_late8": 145.8169,
+   "opp_early8": 4.925,
+   "opp_late8": 3.5779,
+   "after_early8": 88.0819,
+   "after_late8": 41.9672,
+   "end_gap": 75.8555,
+   "start2_gap": 28.3937,
+   "opp_share_all_pct": 6.6507,
+   "early8_from_match1_8_pct": 93.35
+  },
+  "free": {
+   "wait_all": 49.7736,
+   "early8": 68.868,
+   "late8": 30.1172,
+   "diff": 38.7508,
+   "diff_by_tour": {
+    "mean": 38.7508,
+    "q10": 31.2001,
+    "q50": 38.636,
+    "q90": 46.481
+   },
+   "late_longer_tours": 0,
+   "first16": 62.5563,
+   "last16": 36.991,
+   "half_diff": 25.5653,
+   "corr_end_wait": -0.912,
+   "end_early8": 24.4163,
+   "end_late8": 100.2717,
+   "start2_early8": 93.2843,
+   "start2_late8": 130.389,
+   "opp_early8": 4.925,
+   "opp_late8": 3.5779,
+   "after_early8": 63.943,
+   "after_late8": 26.5394,
+   "end_gap": 75.8555,
+   "start2_gap": 37.1047,
+   "opp_share_all_pct": 9.0398,
+   "early8_from_match1_8_pct": 93.35
+  },
+  "all25": {
+   "round": {
+    "wait_all": 50.0,
+    "early8": 75.0,
+    "late8": 25.0,
+    "diff": 50.0
+   },
+   "free": {
+    "wait_all": 50.0,
+    "early8": 75.0,
+    "late8": 25.0,
+    "diff": 50.0
+   }
+  }
+ },
+ "robust": [
+  {
+   "case": "主な置き方（台8つ）",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.6533,
+   "early8": 93.0069,
+   "late8": 45.5451,
+   "diff": 47.4618,
+   "corr_end_wait": -0.7968,
+   "opp_share_all_pct": 6.6507,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "主な置き方（台8つ）",
+   "mode": "空いた台から始める",
+   "wait_all": 49.7736,
+   "early8": 68.868,
+   "late8": 30.1172,
+   "diff": 38.7508,
+   "corr_end_wait": -0.912,
+   "opp_share_all_pct": 9.0398,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台4",
+   "mode": "回ごとにそろえる",
+   "wait_all": 137.8257,
+   "early8": 176.6511,
+   "late8": 99.2131,
+   "diff": 77.438,
+   "corr_end_wait": -0.8887,
+   "opp_share_all_pct": 3.8127,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台4",
+   "mode": "空いた台から始める",
+   "wait_all": 125.1361,
+   "early8": 162.7629,
+   "late8": 87.2292,
+   "diff": 75.5336,
+   "corr_end_wait": -0.925,
+   "opp_share_all_pct": 4.1994,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台16",
+   "mode": "回ごとにそろえる",
+   "wait_all": 34.922,
+   "early8": 52.5517,
+   "late8": 14.8846,
+   "diff": 37.6671,
+   "corr_end_wait": -0.7668,
+   "opp_share_all_pct": 12.3304,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台16",
+   "mode": "空いた台から始める",
+   "wait_all": 12.8168,
+   "early8": 22.2748,
+   "late8": 3.2479,
+   "diff": 19.0269,
+   "corr_end_wait": -0.7799,
+   "opp_share_all_pct": 33.5965,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台32",
+   "mode": "回ごとにそろえる",
+   "wait_all": 27.0601,
+   "early8": 34.9485,
+   "late8": 16.3774,
+   "diff": 18.5711,
+   "corr_end_wait": -0.5053,
+   "opp_share_all_pct": 15.7464,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "台32",
+   "mode": "空いた台から始める",
+   "wait_all": 4.261,
+   "early8": 8.4727,
+   "late8": 0.9619,
+   "diff": 7.5108,
+   "corr_end_wait": -0.3172,
+   "opp_share_all_pct": 100.0,
+   "late_longer_tours": 17
+  },
+  {
+   "case": "場の作り直し seed 275301",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.2574,
+   "early8": 92.6419,
+   "late8": 45.1105,
+   "diff": 47.5314,
+   "corr_end_wait": -0.8111,
+   "opp_share_all_pct": 6.6585,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275301",
+   "mode": "空いた台から始める",
+   "wait_all": 49.6933,
+   "early8": 68.7812,
+   "late8": 29.944,
+   "diff": 38.8373,
+   "corr_end_wait": -0.9166,
+   "opp_share_all_pct": 9.012,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275302",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.2507,
+   "early8": 92.5596,
+   "late8": 45.3804,
+   "diff": 47.1792,
+   "corr_end_wait": -0.7941,
+   "opp_share_all_pct": 6.6757,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275302",
+   "mode": "空いた台から始める",
+   "wait_all": 49.783,
+   "early8": 68.8846,
+   "late8": 30.2353,
+   "diff": 38.6494,
+   "corr_end_wait": -0.911,
+   "opp_share_all_pct": 9.018,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275303",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.2561,
+   "early8": 92.5052,
+   "late8": 45.3524,
+   "diff": 47.1528,
+   "corr_end_wait": -0.8144,
+   "opp_share_all_pct": 6.689,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275303",
+   "mode": "空いた台から始める",
+   "wait_all": 49.6382,
+   "early8": 68.6523,
+   "late8": 30.045,
+   "diff": 38.6072,
+   "corr_end_wait": -0.9131,
+   "opp_share_all_pct": 9.0631,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275304",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.2768,
+   "early8": 92.5576,
+   "late8": 45.2476,
+   "diff": 47.31,
+   "corr_end_wait": -0.7943,
+   "opp_share_all_pct": 6.5723,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275304",
+   "mode": "空いた台から始める",
+   "wait_all": 49.5894,
+   "early8": 68.6008,
+   "late8": 30.0373,
+   "diff": 38.5635,
+   "corr_end_wait": -0.9141,
+   "opp_share_all_pct": 8.9165,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275305",
+   "mode": "回ごとにそろえる",
+   "wait_all": 67.1811,
+   "early8": 92.4199,
+   "late8": 45.2186,
+   "diff": 47.2013,
+   "corr_end_wait": -0.809,
+   "opp_share_all_pct": 6.6181,
+   "late_longer_tours": 0
+  },
+  {
+   "case": "場の作り直し seed 275305",
+   "mode": "空いた台から始める",
+   "wait_all": 49.6796,
+   "early8": 68.7221,
+   "late8": 30.0911,
+   "diff": 38.631,
+   "corr_end_wait": -0.9164,
+   "opp_share_all_pct": 8.9496,
+   "late_longer_tours": 0
+  }
+ ]
+}

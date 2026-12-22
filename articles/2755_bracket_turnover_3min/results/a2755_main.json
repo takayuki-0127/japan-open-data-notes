@@ -1,0 +1,338 @@
+{
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "fast_check": [
+  {
+   "players": 64,
+   "boards": 8,
+   "mode": "round",
+   "turnover": 3,
+   "tours": 1000,
+   "same_board": true,
+   "max_abs_diff": 0.0
+  },
+  {
+   "players": 64,
+   "boards": 8,
+   "mode": "free",
+   "turnover": 3,
+   "tours": 1000,
+   "same_board": true,
+   "max_abs_diff": 0.0
+  }
+ ],
+ "main": {
+  "finish_without": 310.8821,
+  "finish_with": 342.1587,
+  "ext": {
+   "mean": 31.2766,
+   "q10": 29.6772,
+   "q50": 31.0368,
+   "q90": 33.3428,
+   "min": 24.3132,
+   "max": 37.1906
+  },
+  "naive_3x63": 189,
+  "waves_x3": 30,
+  "ratio_of_naive": 0.1655,
+  "one_over": 6.0429,
+  "one_over_by_waves": 6.3,
+  "ext_minus_waves": 1.2766,
+  "naive_div_boards": 23.625,
+  "ext_by_round": [
+   12.7912,
+   6.4854,
+   3.0,
+   3.0,
+   3.0,
+   3.0
+  ],
+  "waves_x3_by_round": [
+   12,
+   6,
+   3,
+   3,
+   3,
+   3
+  ],
+  "round3to6_max_abs_dev_from_3": 0.0,
+  "tours_equal_waves": 232,
+  "tours_under_waves": 113,
+  "tours_over_waves": 655,
+  "last_board_games": {
+   "round1": {
+    "mean_without": 4.23,
+    "mean_with": 4.284,
+    "tours_by_games_with": {
+     "2": 1,
+     "3": 75,
+     "4": 566,
+     "5": 355,
+     "6": 3
+    }
+   },
+   "round2": {
+    "mean_without": 2.164,
+    "mean_with": 2.169,
+    "tours_by_games_with": {
+     "1": 24,
+     "2": 783,
+     "3": 193
+    }
+   }
+  }
+ },
+ "robust": [
+  {
+   "case": "片付けと呼び出し1分",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 1,
+   "ext": 10.4137,
+   "naive": 63,
+   "one_over": 6.0497,
+   "waves_x_c": 10
+  },
+  {
+   "case": "片付けと呼び出し3分",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.2766,
+   "naive": 189,
+   "one_over": 6.0429,
+   "waves_x_c": 30
+  },
+  {
+   "case": "片付けと呼び出し5分",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 5,
+   "ext": 52.1977,
+   "naive": 315,
+   "one_over": 6.0347,
+   "waves_x_c": 50
+  },
+  {
+   "case": "片付けと呼び出し10分",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 10,
+   "ext": 104.5717,
+   "naive": 630,
+   "one_over": 6.0246,
+   "waves_x_c": 100
+  },
+  {
+   "case": "片付けと呼び出し1分",
+   "mode": "空いた台から始める",
+   "boards": 8,
+   "turnover": 1,
+   "ext": 10.1544,
+   "naive": 63,
+   "one_over": 6.2042,
+   "waves_x_c": 10
+  },
+  {
+   "case": "片付けと呼び出し3分",
+   "mode": "空いた台から始める",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 30.4615,
+   "naive": 189,
+   "one_over": 6.2045,
+   "waves_x_c": 30
+  },
+  {
+   "case": "片付けと呼び出し5分",
+   "mode": "空いた台から始める",
+   "boards": 8,
+   "turnover": 5,
+   "ext": 50.8991,
+   "naive": 315,
+   "one_over": 6.1887,
+   "waves_x_c": 50
+  },
+  {
+   "case": "片付けと呼び出し10分",
+   "mode": "空いた台から始める",
+   "boards": 8,
+   "turnover": 10,
+   "ext": 101.8834,
+   "naive": 630,
+   "one_over": 6.1835,
+   "waves_x_c": 100
+  },
+  {
+   "case": "台4",
+   "mode": "回ごとにそろえる",
+   "boards": 4,
+   "turnover": 3,
+   "ext": 53.0333,
+   "naive": 189,
+   "one_over": 3.5638,
+   "waves_x_c": 51
+  },
+  {
+   "case": "台16",
+   "mode": "回ごとにそろえる",
+   "boards": 16,
+   "turnover": 3,
+   "ext": 21.5191,
+   "naive": 189,
+   "one_over": 8.7829,
+   "waves_x_c": 21
+  },
+  {
+   "case": "場の作り直し seed 275501",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.212,
+   "naive": 189,
+   "one_over": 6.0554,
+   "waves_x_c": 30
+  },
+  {
+   "case": "場の作り直し seed 275502",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.2854,
+   "naive": 189,
+   "one_over": 6.0412,
+   "waves_x_c": 30
+  },
+  {
+   "case": "場の作り直し seed 275503",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.4011,
+   "naive": 189,
+   "one_over": 6.0189,
+   "waves_x_c": 30
+  },
+  {
+   "case": "場の作り直し seed 275504",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.3166,
+   "naive": 189,
+   "one_over": 6.0351,
+   "waves_x_c": 30
+  },
+  {
+   "case": "場の作り直し seed 275505",
+   "mode": "回ごとにそろえる",
+   "boards": 8,
+   "turnover": 3,
+   "ext": 31.4648,
+   "naive": 189,
+   "one_over": 6.0067,
+   "waves_x_c": 30
+  }
+ ]
+}

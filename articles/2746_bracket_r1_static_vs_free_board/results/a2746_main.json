@@ -1,0 +1,289 @@
+{
+ "no": 2746,
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "main": {
+  "free_board": {
+   "mean": 117.4232,
+   "sd": 12.3908,
+   "q10": 104.3819,
+   "q50": 115.4772,
+   "q90": 133.9693
+  },
+  "fixed": {
+   "mean": 128.3067,
+   "sd": 17.1724,
+   "q10": 108.8953,
+   "q50": 125.2363,
+   "q90": 151.825
+  },
+  "diff": {
+   "mean": 10.8836,
+   "sd": 13.0518,
+   "q10": -3.8836,
+   "q50": 9.1635,
+   "q90": 28.4643
+  },
+  "diff_min": -24.003,
+  "diff_max": 69.6223,
+  "fixed_later_pct": 81.9,
+  "fixed_earlier_pct": 18.1,
+  "same_pct": 0.0,
+  "lower_bound": 100.2808,
+  "free_minus_bound": 17.1424,
+  "fixed_minus_bound": 28.026,
+  "board_sum4_mean": 100.2717,
+  "board_sum4_sd": 17.2326,
+  "board_sum4_first_mean": 80.3541,
+  "board_sum4_last_mean": 128.3067,
+  "last_board_has_long_pct": 66.0,
+  "any_board_has_long_pct": 19.3,
+  "example_tournament": 963,
+  "tournament1": {
+   "free_board": 172.316,
+   "fixed": 156.0915,
+   "diff": -16.2245
+  },
+  "finish_free_board": 310.8821,
+  "finish_fixed": 321.7657,
+  "finish_diff": 10.8836,
+  "finish_diff_minus_r1_diff_max_abs": 0.0
+ },
+ "recount_max_abs_diff": {
+  "free_board": 0.0,
+  "fixed": 0.0
+ },
+ "robust": [
+  {
+   "setting": "既定（台8つ）",
+   "matches_per_board": 4,
+   "free_board": 117.4232,
+   "fixed": 128.3067,
+   "diff": 10.8836,
+   "q10": -3.8836,
+   "q90": 28.4643,
+   "fixed_later_pct": 81.9,
+   "fixed_earlier_pct": 18.1,
+   "same_pct": 0.0,
+   "finish_diff": 10.8836
+  },
+  {
+   "setting": "台4",
+   "matches_per_board": 8,
+   "free_board": 212.8146,
+   "fixed": 227.6177,
+   "diff": 14.8031,
+   "q10": -2.4921,
+   "q90": 34.7811,
+   "fixed_later_pct": 85.2,
+   "fixed_earlier_pct": 14.8,
+   "same_pct": 0.0,
+   "finish_diff": 14.8031
+  },
+  {
+   "setting": "台16",
+   "matches_per_board": 2,
+   "free_board": 72.1166,
+   "fixed": 77.7097,
+   "diff": 5.5932,
+   "q10": -5.7596,
+   "q90": 19.3992,
+   "fixed_later_pct": 67.5,
+   "fixed_earlier_pct": 29.7,
+   "same_pct": 2.8,
+   "finish_diff": 5.5932
+  },
+  {
+   "setting": "長引く試合なし（台8つ）",
+   "matches_per_board": 4,
+   "free_board": 113.876,
+   "fixed": 119.3701,
+   "diff": 5.4942,
+   "q10": -4.6111,
+   "q90": 16.2026,
+   "fixed_later_pct": 73.4,
+   "fixed_earlier_pct": 26.4,
+   "same_pct": 0.2,
+   "finish_diff": 5.4942
+  },
+  {
+   "setting": "ばらつきなし（全試合25分）",
+   "matches_per_board": 4,
+   "free_board": 100.0,
+   "fixed": 100.0,
+   "diff": 0.0,
+   "q10": 0.0,
+   "q90": 0.0,
+   "fixed_later_pct": 0.0,
+   "fixed_earlier_pct": 0.0,
+   "same_pct": 100.0,
+   "finish_diff": 0.0
+  },
+  {
+   "setting": "場の作り直し 274601",
+   "matches_per_board": 4,
+   "free_board": 117.2965,
+   "fixed": 127.7989,
+   "diff": 10.5024,
+   "q10": -4.0035,
+   "q90": 27.1148,
+   "fixed_later_pct": 80.0,
+   "fixed_earlier_pct": 19.8,
+   "same_pct": 0.2,
+   "finish_diff": 10.5024
+  },
+  {
+   "setting": "場の作り直し 274602",
+   "matches_per_board": 4,
+   "free_board": 117.0784,
+   "fixed": 126.1334,
+   "diff": 9.0551,
+   "q10": -5.3406,
+   "q90": 26.0616,
+   "fixed_later_pct": 77.5,
+   "fixed_earlier_pct": 22.4,
+   "same_pct": 0.1,
+   "finish_diff": 9.0551
+  },
+  {
+   "setting": "場の作り直し 274603",
+   "matches_per_board": 4,
+   "free_board": 117.0809,
+   "fixed": 126.3862,
+   "diff": 9.3053,
+   "q10": -4.9301,
+   "q90": 25.1479,
+   "fixed_later_pct": 78.4,
+   "fixed_earlier_pct": 21.4,
+   "same_pct": 0.2,
+   "finish_diff": 9.3053
+  },
+  {
+   "setting": "場の作り直し 274604",
+   "matches_per_board": 4,
+   "free_board": 116.7457,
+   "fixed": 126.1643,
+   "diff": 9.4187,
+   "q10": -5.8963,
+   "q90": 26.5017,
+   "fixed_later_pct": 75.6,
+   "fixed_earlier_pct": 24.4,
+   "same_pct": 0.0,
+   "finish_diff": 9.4187
+  },
+  {
+   "setting": "場の作り直し 274605",
+   "matches_per_board": 4,
+   "free_board": 116.902,
+   "fixed": 126.9031,
+   "diff": 10.0011,
+   "q10": -4.2388,
+   "q90": 25.8434,
+   "fixed_later_pct": 79.3,
+   "fixed_earlier_pct": 20.5,
+   "same_pct": 0.2,
+   "finish_diff": 10.0011
+  }
+ ]
+}

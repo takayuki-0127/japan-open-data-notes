@@ -1,0 +1,416 @@
+{
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "main": {
+  "free_rest0": {
+   "mean": 276.1055,
+   "sd": 19.9822,
+   "min": 230.5781,
+   "q10": 252.7502,
+   "q50": 273.6629,
+   "q90": 301.5226,
+   "max": 366.2662
+  },
+  "free_rest15": {
+   "mean": 334.8203,
+   "sd": 20.5952,
+   "min": 286.524,
+   "q10": 310.9621,
+   "q50": 331.9951,
+   "q90": 361.3361,
+   "max": 428.8181
+  },
+  "extension": {
+   "mean": 58.7148,
+   "sd": 4.3779,
+   "min": 45.0,
+   "q10": 52.8549,
+   "q50": 60.0,
+   "q90": 60.0,
+   "max": 75.0
+  },
+  "exact_60_tours": 598,
+  "exact_60_pct": 59.8,
+  "over_60_tours": 91,
+  "under_60_tours": 311,
+  "exact_45_tours": 21,
+  "exact_75_tours": 3,
+  "upper_guide_15x5": 75,
+  "by_rests_in_chain": [
+   {
+    "rests_in_chain": 3,
+    "same_chain_as_no_rest": true,
+    "tours": 21,
+    "ext_mean": 45.0,
+    "ext_min": 45.0,
+    "ext_max": 45.0,
+    "exact_60_tours": 0
+   },
+   {
+    "rests_in_chain": 4,
+    "same_chain_as_no_rest": true,
+    "tours": 598,
+    "ext_mean": 60.0,
+    "ext_min": 60.0,
+    "ext_max": 60.0,
+    "exact_60_tours": 598
+   },
+   {
+    "rests_in_chain": 4,
+    "same_chain_as_no_rest": false,
+    "tours": 278,
+    "ext_mean": 54.8335,
+    "ext_min": 45.0727,
+    "ext_max": 59.9712,
+    "exact_60_tours": 0
+   },
+   {
+    "rests_in_chain": 5,
+    "same_chain_as_no_rest": true,
+    "tours": 3,
+    "ext_mean": 75.0,
+    "ext_min": 75.0,
+    "ext_max": 75.0,
+    "exact_60_tours": 0
+   },
+   {
+    "rests_in_chain": 5,
+    "same_chain_as_no_rest": false,
+    "tours": 100,
+    "ext_mean": 64.2109,
+    "ext_min": 51.3003,
+    "ext_max": 74.9149,
+    "exact_60_tours": 0
+   }
+  ],
+  "rest_rounds_in_chain": [
+   {
+    "round": 2,
+    "tours_with_rest_in_chain": 103
+   },
+   {
+    "round": 3,
+    "tours_with_rest_in_chain": 979
+   },
+   {
+    "round": 4,
+    "tours_with_rest_in_chain": 1000
+   },
+   {
+    "round": 5,
+    "tours_with_rest_in_chain": 1000
+   },
+   {
+    "round": 6,
+    "tours_with_rest_in_chain": 1000
+   }
+  ],
+  "chain_identity_ok": true,
+  "ext_by_round_end": [
+   0.0,
+   0.7214,
+   14.4321,
+   28.8909,
+   43.7148,
+   58.7148
+  ],
+  "split_rest": [
+   {
+    "rest_at": "before_round2_only",
+    "extension": 2.2606,
+    "q10": 0.0,
+    "q90": 7.9864,
+    "max": 18.0871,
+    "zero_tours": 365,
+    "exact_60_tours": 0,
+    "shorter_tours": 92,
+    "over_60_tours": 0
+   },
+   {
+    "rest_at": "before_round3on_only",
+    "extension": 57.476,
+    "q10": 51.3058,
+    "q90": 60.0,
+    "max": 60.0,
+    "zero_tours": 0,
+    "exact_60_tours": 542,
+    "shorter_tours": 0,
+    "over_60_tours": 0
+   }
+  ],
+  "own_scheduler_equals_common": true
+ },
+ "robust": [
+  {
+   "case": "main",
+   "rest_min": 15,
+   "extension": 58.7148,
+   "q10": 52.8549,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 21,
+   "exact_4rests_tours": 598,
+   "exact_5rests_tours": 3,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 21,
+   "chain_4rests_tours": 876,
+   "chain_5rests_tours": 103,
+   "same_chain_tours": 622
+  },
+  {
+   "case": "rest10",
+   "rest_min": 10,
+   "extension": 38.5245,
+   "q10": 32.6982,
+   "q90": 40.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 57,
+   "exact_4rests_tours": 640,
+   "exact_5rests_tours": 3,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 57,
+   "chain_4rests_tours": 898,
+   "chain_5rests_tours": 45,
+   "same_chain_tours": 700
+  },
+  {
+   "case": "rest30",
+   "rest_min": 30,
+   "extension": 124.3028,
+   "q10": 115.2792,
+   "q90": 134.5615,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 0,
+   "exact_4rests_tours": 159,
+   "exact_5rests_tours": 3,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 0,
+   "chain_4rests_tours": 278,
+   "chain_5rests_tours": 722,
+   "same_chain_tours": 162
+  },
+  {
+   "case": "boards4",
+   "rest_min": 15,
+   "extension": 44.0887,
+   "q10": 38.9464,
+   "q90": 45.0,
+   "exact_2rests_tours": 11,
+   "exact_3rests_tours": 690,
+   "exact_4rests_tours": 2,
+   "exact_5rests_tours": 0,
+   "chain_2rests_tours": 12,
+   "chain_3rests_tours": 889,
+   "chain_4rests_tours": 99,
+   "chain_5rests_tours": 0,
+   "same_chain_tours": 703
+  },
+  {
+   "case": "boards16",
+   "rest_min": 15,
+   "extension": 72.3645,
+   "q10": 65.0572,
+   "q90": 75.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 0,
+   "exact_4rests_tours": 43,
+   "exact_5rests_tours": 577,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 0,
+   "chain_4rests_tours": 43,
+   "chain_5rests_tours": 957,
+   "same_chain_tours": 620
+  },
+  {
+   "case": "seed275001",
+   "rest_min": 15,
+   "extension": 58.608,
+   "q10": 51.5797,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 22,
+   "exact_4rests_tours": 611,
+   "exact_5rests_tours": 8,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 22,
+   "chain_4rests_tours": 881,
+   "chain_5rests_tours": 97,
+   "same_chain_tours": 641
+  },
+  {
+   "case": "seed275002",
+   "rest_min": 15,
+   "extension": 58.8126,
+   "q10": 53.3184,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 21,
+   "exact_4rests_tours": 615,
+   "exact_5rests_tours": 5,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 22,
+   "chain_4rests_tours": 879,
+   "chain_5rests_tours": 99,
+   "same_chain_tours": 641
+  },
+  {
+   "case": "seed275003",
+   "rest_min": 15,
+   "extension": 58.7251,
+   "q10": 52.7343,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 16,
+   "exact_4rests_tours": 612,
+   "exact_5rests_tours": 0,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 18,
+   "chain_4rests_tours": 868,
+   "chain_5rests_tours": 114,
+   "same_chain_tours": 628
+  },
+  {
+   "case": "seed275004",
+   "rest_min": 15,
+   "extension": 58.5741,
+   "q10": 52.0013,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 17,
+   "exact_4rests_tours": 586,
+   "exact_5rests_tours": 4,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 18,
+   "chain_4rests_tours": 872,
+   "chain_5rests_tours": 110,
+   "same_chain_tours": 607
+  },
+  {
+   "case": "seed275005",
+   "rest_min": 15,
+   "extension": 58.6248,
+   "q10": 52.144,
+   "q90": 60.0,
+   "exact_2rests_tours": 0,
+   "exact_3rests_tours": 23,
+   "exact_4rests_tours": 599,
+   "exact_5rests_tours": 3,
+   "chain_2rests_tours": 0,
+   "chain_3rests_tours": 24,
+   "chain_4rests_tours": 871,
+   "chain_5rests_tours": 105,
+   "same_chain_tours": 625
+  }
+ ],
+ "round_sync_rest15": {
+  "mean": 43.7034,
+  "sd": 8.3519,
+  "min": 15.0,
+  "q10": 32.3698,
+  "q50": 43.9293,
+  "q90": 54.4339,
+  "max": 70.2535,
+  "exact_60_tours": 12
+ }
+}

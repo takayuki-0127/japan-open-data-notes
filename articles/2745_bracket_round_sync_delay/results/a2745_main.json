@@ -1,0 +1,330 @@
+{
+ "no": 2745,
+ "field_check": {
+  "expected": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "got": {
+   "z_t1_first3": [
+    -0.2677,
+    -0.8583,
+    1.7933
+   ],
+   "u_t1_first3": [
+    0.6747,
+    0.624,
+    0.482
+   ],
+   "dur_t1_first5": [
+    21.5832,
+    18.6206,
+    36.1317,
+    26.0542,
+    16.1913
+   ],
+   "long_n_63x1000": 3302,
+   "dur_mean_63x1000": 25.0748,
+   "dur_sd_63x1000": 8.4732,
+   "dur_sd_formula": 8.305,
+   "dur_median_63x1000": 23.4798,
+   "dur_max_63x1000": 106.0383,
+   "t1_finish": 352.1691,
+   "t1_round_ends": [
+    172.316,
+    250.9389,
+    277.9255,
+    305.9783,
+    332.1114,
+    352.1691
+   ],
+   "finish_mean": 310.8821,
+   "finish_sd": 25.7086,
+   "finish_q10_q90": [
+    279.735,
+    344.5637
+   ],
+   "round_len_mean": [
+    117.4232,
+    66.5524,
+    39.0133,
+    33.7402,
+    29.2453,
+    24.9077
+   ],
+   "idle_share_mean_pct": 36.211,
+   "waves_64_8": 10
+  },
+  "all_equal": true
+ },
+ "main": {
+  "plan": 250,
+  "waves": 10,
+  "finish": {
+   "mean": 310.8821,
+   "sd": 25.7086,
+   "q10": 279.735,
+   "q50": 308.1307,
+   "q90": 344.5637
+  },
+  "delay": {
+   "mean": 60.8821,
+   "sd": 25.7086,
+   "q10": 29.735,
+   "q50": 58.1307,
+   "q90": 94.5637
+  },
+  "delay_min": 0.9618,
+  "delay_max": 157.3165,
+  "later_share_pct": 100.0,
+  "later_30_share_pct": 89.6,
+  "later_60_share_pct": 47.6,
+  "ratio_to_plan": 1.2435,
+  "delay_rounds_1_2": 33.9756,
+  "delay_rounds_1_2_share_pct": 55.8055,
+  "delay_rounds_3_6": 26.9065,
+  "by_round": [
+   {
+    "round": 1,
+    "matches": 32,
+    "waves": 4,
+    "plan_len": 100,
+    "mean_len": 117.4232,
+    "delay": 17.4232,
+    "delay_share_pct": 28.6179,
+    "plan_end": 100,
+    "mean_end": 117.4232,
+    "cum_delay": 17.4232
+   },
+   {
+    "round": 2,
+    "matches": 16,
+    "waves": 2,
+    "plan_len": 50,
+    "mean_len": 66.5524,
+    "delay": 16.5524,
+    "delay_share_pct": 27.1876,
+    "plan_end": 150,
+    "mean_end": 183.9756,
+    "cum_delay": 33.9756
+   },
+   {
+    "round": 3,
+    "matches": 8,
+    "waves": 1,
+    "plan_len": 25,
+    "mean_len": 39.0133,
+    "delay": 14.0133,
+    "delay_share_pct": 23.0172,
+    "plan_end": 175,
+    "mean_end": 222.9889,
+    "cum_delay": 47.9889
+   },
+   {
+    "round": 4,
+    "matches": 4,
+    "waves": 1,
+    "plan_len": 25,
+    "mean_len": 33.7402,
+    "delay": 8.7402,
+    "delay_share_pct": 14.356,
+    "plan_end": 200,
+    "mean_end": 256.7291,
+    "cum_delay": 56.7291
+   },
+   {
+    "round": 5,
+    "matches": 2,
+    "waves": 1,
+    "plan_len": 25,
+    "mean_len": 29.2453,
+    "delay": 4.2453,
+    "delay_share_pct": 6.973,
+    "plan_end": 225,
+    "mean_end": 285.9744,
+    "cum_delay": 60.9744
+   },
+   {
+    "round": 6,
+    "matches": 1,
+    "waves": 1,
+    "plan_len": 25,
+    "mean_len": 24.9077,
+    "delay": -0.0923,
+    "delay_share_pct": -0.1517,
+    "plan_end": 250,
+    "mean_end": 310.8821,
+    "cum_delay": 60.8821
+   }
+  ]
+ },
+ "recount_max_abs_diff": 0.0,
+ "robust": [
+  {
+   "setting": "既定（64人・台8つ）",
+   "plan": 250,
+   "finish": 310.8821,
+   "delay": 60.8821,
+   "delay_pct_of_plan": 24.3528,
+   "q10": 29.735,
+   "q90": 94.5637,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "台4",
+   "plan": 425,
+   "finish": 474.2163,
+   "delay": 49.2163,
+   "delay_pct_of_plan": 11.5803,
+   "q10": 15.2726,
+   "q90": 84.9988,
+   "later_share_pct": 98.0
+  },
+  {
+   "setting": "台16",
+   "plan": 175,
+   "finish": 244.3377,
+   "delay": 69.3377,
+   "delay_pct_of_plan": 39.6215,
+   "q10": 36.9201,
+   "q90": 104.4496,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "32人",
+   "plan": 150,
+   "finish": 193.9344,
+   "delay": 43.9344,
+   "delay_pct_of_plan": 29.2896,
+   "q10": 17.4525,
+   "q90": 76.0347,
+   "later_share_pct": 99.3
+  },
+  {
+   "setting": "128人",
+   "plan": 450,
+   "finish": 526.235,
+   "delay": 76.235,
+   "delay_pct_of_plan": 16.9411,
+   "q10": 43.8737,
+   "q90": 113.5533,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "長引く試合なし",
+   "plan": 250,
+   "finish": 297.5869,
+   "delay": 47.5869,
+   "delay_pct_of_plan": 19.0348,
+   "q10": 28.2117,
+   "q90": 67.0316,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "ばらつきなし（全試合25分）",
+   "plan": 250,
+   "finish": 250.0,
+   "delay": 0.0,
+   "delay_pct_of_plan": 0.0,
+   "q10": 0.0,
+   "q90": 0.0,
+   "later_share_pct": 0.0
+  },
+  {
+   "setting": "場の作り直し 274501",
+   "plan": 250,
+   "finish": 308.1725,
+   "delay": 58.1725,
+   "delay_pct_of_plan": 23.269,
+   "q10": 28.6596,
+   "q90": 91.0608,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "場の作り直し 274502",
+   "plan": 250,
+   "finish": 310.412,
+   "delay": 60.412,
+   "delay_pct_of_plan": 24.1648,
+   "q10": 32.6368,
+   "q90": 95.6849,
+   "later_share_pct": 99.8
+  },
+  {
+   "setting": "場の作り直し 274503",
+   "plan": 250,
+   "finish": 310.4583,
+   "delay": 60.4583,
+   "delay_pct_of_plan": 24.1833,
+   "q10": 31.521,
+   "q90": 94.2592,
+   "later_share_pct": 100.0
+  },
+  {
+   "setting": "場の作り直し 274504",
+   "plan": 250,
+   "finish": 308.6997,
+   "delay": 58.6997,
+   "delay_pct_of_plan": 23.4799,
+   "q10": 28.6245,
+   "q90": 92.5633,
+   "later_share_pct": 99.9
+  },
+  {
+   "setting": "場の作り直し 274505",
+   "plan": 250,
+   "finish": 310.6693,
+   "delay": 60.6693,
+   "delay_pct_of_plan": 24.2677,
+   "q10": 30.9953,
+   "q90": 92.9826,
+   "later_share_pct": 99.9
+  }
+ ]
+}
