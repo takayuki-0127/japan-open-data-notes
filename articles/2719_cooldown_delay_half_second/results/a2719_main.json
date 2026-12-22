@@ -1,0 +1,441 @@
+{
+ "no": 2719,
+ "field_check": {
+  "expected": {
+   "L_first5_ms": [
+    46700,
+    213200,
+    96800,
+    38600,
+    80000
+   ],
+   "L_mean_s": 117.1118,
+   "L_median_s": 94.6,
+   "L_min_max_s": [
+    30.0,
+    300.0
+   ],
+   "items_p1_pct": [
+    20,
+    20,
+    50,
+    40,
+    10,
+    20,
+    20,
+    40,
+    50,
+    20
+   ],
+   "items_mean_pct": 30.0722,
+   "alone_mean": [
+    39.5237,
+    15.1309,
+    6.3401,
+    2.4149
+   ],
+   "naive_mean": [
+    39.0373,
+    14.639,
+    5.8556,
+    1.9519
+   ],
+   "sim60_ready_counts": [
+    20,
+    7,
+    3,
+    1
+   ],
+   "sim60_ready_total": 1002,
+   "sim_ready_counts_mean": [
+    39.1863,
+    13.6129,
+    5.9515,
+    2.3703
+   ],
+   "sim_ready_total_mean": 2051.7409,
+   "sim_power_total_mean": 2071.7244,
+   "first4_add_mean_pct": 79.13,
+   "first4_mul_mean_pct": 74.0954,
+   "first4_add_at_cap_pct": 94.59
+  },
+  "got": {
+   "L_first5_ms": [
+    46700,
+    213200,
+    96800,
+    38600,
+    80000
+   ],
+   "L_mean_s": 117.1118,
+   "L_median_s": 94.6,
+   "L_min_max_s": [
+    30.0,
+    300.0
+   ],
+   "items_p1_pct": [
+    20,
+    20,
+    50,
+    40,
+    10,
+    20,
+    20,
+    40,
+    50,
+    20
+   ],
+   "items_mean_pct": 30.0722,
+   "alone_mean": [
+    39.5237,
+    15.1309,
+    6.3401,
+    2.4149
+   ],
+   "naive_mean": [
+    39.0373,
+    14.639,
+    5.8556,
+    1.9519
+   ],
+   "sim60_ready_counts": [
+    20,
+    7,
+    3,
+    1
+   ],
+   "sim60_ready_total": 1002,
+   "sim_ready_counts_mean": [
+    39.1863,
+    13.6129,
+    5.9515,
+    2.3703
+   ],
+   "sim_ready_total_mean": 2051.7409,
+   "sim_power_total_mean": 2071.7244,
+   "first4_add_mean_pct": 79.13,
+   "first4_mul_mean_pct": 74.0954,
+   "first4_add_at_cap_pct": 94.59
+  },
+  "all_equal": true
+ },
+ "main": {
+  "技1": {
+   "cd_ms": 3000,
+   "base_mean": 39.5237,
+   "delay_mean": 33.9619,
+   "drop_pct_of_means": 14.072,
+   "drop_pct_mean_per_battle": 13.9663,
+   "drop_uses_mean": 5.5618,
+   "drop_uses_max": 17,
+   "formula_rate_drop_pct": 14.2857,
+   "share_changed_pct": 99.985,
+   "delay_draw_mean_ms": 500.0691,
+   "drop_uses_share": {
+    "0": 0.015,
+    "1": 5.239,
+    "2": 19.087,
+    "3": 14.696,
+    "4": 11.068,
+    "5": 8.583,
+    "6": 7.202,
+    "7": 6.197,
+    "8": 5.435,
+    "9": 4.88,
+    "10": 4.363,
+    "11": 3.959,
+    "12": 3.637,
+    "13": 3.035,
+    "14": 1.892,
+    "15": 0.66,
+    "16": 0.051,
+    "17": 0.001
+   }
+  },
+  "技4": {
+   "cd_ms": 60000,
+   "base_mean": 2.4149,
+   "delay_mean": 2.4008,
+   "drop_pct_of_means": 0.5851,
+   "drop_pct_mean_per_battle": 0.444,
+   "drop_uses_mean": 0.0141,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 0.8264,
+   "share_changed_pct": 1.413,
+   "delay_draw_mean_ms": 499.858,
+   "changed_L_s_min_max": [
+    60.1,
+    243.1
+   ],
+   "changed_excess_ms_max": 3100
+  },
+  "drop_ratio_skill1_over_skill4": 24.0506
+ },
+ "robust": [
+  {
+   "skill": "技1",
+   "delay": "一様0〜1秒",
+   "cd_ms": 3000,
+   "base_mean": 39.5237,
+   "delay_mean": 33.9619,
+   "drop_pct_of_means": 14.072,
+   "drop_pct_mean_per_battle": 13.9663,
+   "drop_uses_mean": 5.5618,
+   "drop_uses_max": 17,
+   "formula_rate_drop_pct": 14.2857,
+   "share_changed_pct": 99.985
+  },
+  {
+   "skill": "技1",
+   "delay": "一定0.5秒",
+   "cd_ms": 3000,
+   "base_mean": 39.5237,
+   "delay_mean": 33.9453,
+   "drop_pct_of_means": 14.114,
+   "drop_pct_mean_per_battle": 14.0335,
+   "drop_uses_mean": 5.5784,
+   "drop_uses_max": 15,
+   "formula_rate_drop_pct": 14.2857,
+   "share_changed_pct": 100.0
+  },
+  {
+   "skill": "技1",
+   "delay": "一様0〜2秒",
+   "cd_ms": 3000,
+   "base_mean": 39.5237,
+   "delay_mean": 29.7912,
+   "drop_pct_of_means": 24.6243,
+   "drop_pct_mean_per_battle": 24.4409,
+   "drop_uses_mean": 9.7324,
+   "drop_uses_max": 29,
+   "formula_rate_drop_pct": 25.0,
+   "share_changed_pct": 100.0
+  },
+  {
+   "skill": "技2",
+   "delay": "一様0〜1秒",
+   "cd_ms": 8000,
+   "base_mean": 15.1309,
+   "delay_mean": 14.2738,
+   "drop_pct_of_means": 5.6646,
+   "drop_pct_mean_per_battle": 5.4768,
+   "drop_uses_mean": 0.8571,
+   "drop_uses_max": 3,
+   "formula_rate_drop_pct": 5.8824,
+   "share_changed_pct": 67.57
+  },
+  {
+   "skill": "技2",
+   "delay": "一定0.5秒",
+   "cd_ms": 8000,
+   "base_mean": 15.1309,
+   "delay_mean": 14.2659,
+   "drop_pct_of_means": 5.717,
+   "drop_pct_mean_per_battle": 5.5539,
+   "drop_uses_mean": 0.865,
+   "drop_uses_max": 3,
+   "formula_rate_drop_pct": 5.8824,
+   "share_changed_pct": 68.552
+  },
+  {
+   "skill": "技3",
+   "delay": "一様0〜1秒",
+   "cd_ms": 20000,
+   "base_mean": 6.3401,
+   "delay_mean": 6.2015,
+   "drop_pct_of_means": 2.1861,
+   "drop_pct_mean_per_battle": 1.9351,
+   "drop_uses_mean": 0.1386,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 2.439,
+   "share_changed_pct": 13.86
+  },
+  {
+   "skill": "技3",
+   "delay": "一定0.5秒",
+   "cd_ms": 20000,
+   "base_mean": 6.3401,
+   "delay_mean": 6.1996,
+   "drop_pct_of_means": 2.2156,
+   "drop_pct_mean_per_battle": 1.9664,
+   "drop_uses_mean": 0.1405,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 2.439,
+   "share_changed_pct": 14.047
+  },
+  {
+   "skill": "技4",
+   "delay": "一様0〜1秒",
+   "cd_ms": 60000,
+   "base_mean": 2.4149,
+   "delay_mean": 2.4008,
+   "drop_pct_of_means": 0.5851,
+   "drop_pct_mean_per_battle": 0.444,
+   "drop_uses_mean": 0.0141,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 0.8264,
+   "share_changed_pct": 1.413
+  },
+  {
+   "skill": "技4",
+   "delay": "一定0.5秒",
+   "cd_ms": 60000,
+   "base_mean": 2.4149,
+   "delay_mean": 2.4004,
+   "drop_pct_of_means": 0.6004,
+   "drop_pct_mean_per_battle": 0.4646,
+   "drop_uses_mean": 0.0145,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 0.8264,
+   "share_changed_pct": 1.45
+  },
+  {
+   "skill": "技4",
+   "delay": "一様0〜2秒",
+   "cd_ms": 60000,
+   "base_mean": 2.4149,
+   "delay_mean": 2.3861,
+   "drop_pct_of_means": 1.1909,
+   "drop_pct_mean_per_battle": 0.9251,
+   "drop_uses_mean": 0.0288,
+   "drop_uses_max": 1,
+   "formula_rate_drop_pct": 1.6393,
+   "share_changed_pct": 2.876
+  }
+ ],
+ "by_length_band": [
+  {
+   "L_from_s": 30,
+   "L_to_s": 45,
+   "n": 17617,
+   "s1_base_mean": 12.798,
+   "s1_delay_mean": 11.0491,
+   "s1_drop_pct": 13.6657,
+   "s1_share_changed_pct": 99.915,
+   "s4_base_mean": 1.0,
+   "s4_delay_mean": 1.0,
+   "s4_drop_pct": 0.0,
+   "s4_share_changed_pct": 0.0
+  },
+  {
+   "L_from_s": 45,
+   "L_to_s": 60,
+   "n": 12352,
+   "s1_base_mean": 17.8311,
+   "s1_delay_mean": 15.3696,
+   "s1_drop_pct": 13.8048,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 1.0,
+   "s4_delay_mean": 1.0,
+   "s4_drop_pct": 0.0,
+   "s4_share_changed_pct": 0.0
+  },
+  {
+   "L_from_s": 60,
+   "L_to_s": 90,
+   "n": 17830,
+   "s1_base_mean": 25.1338,
+   "s1_delay_mean": 21.6296,
+   "s1_drop_pct": 13.9422,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 1.9961,
+   "s4_delay_mean": 1.9786,
+   "s4_drop_pct": 0.8794,
+   "s4_share_changed_pct": 1.755
+  },
+  {
+   "L_from_s": 90,
+   "L_to_s": 120,
+   "n": 12465,
+   "s1_base_mean": 35.1923,
+   "s1_delay_mean": 30.2521,
+   "s1_drop_pct": 14.0378,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 2.0,
+   "s4_delay_mean": 2.0,
+   "s4_drop_pct": 0.0,
+   "s4_share_changed_pct": 0.0
+  },
+  {
+   "L_from_s": 120,
+   "L_to_s": 180,
+   "n": 17509,
+   "s1_base_mean": 49.791,
+   "s1_delay_mean": 42.7577,
+   "s1_drop_pct": 14.1256,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 2.9985,
+   "s4_delay_mean": 2.9776,
+   "s4_drop_pct": 0.6971,
+   "s4_share_changed_pct": 2.09
+  },
+  {
+   "L_from_s": 180,
+   "L_to_s": 240,
+   "n": 12596,
+   "s1_base_mean": 69.9604,
+   "s1_delay_mean": 60.0597,
+   "s1_drop_pct": 14.1518,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 3.998,
+   "s4_delay_mean": 3.9683,
+   "s4_drop_pct": 0.7427,
+   "s4_share_changed_pct": 2.969
+  },
+  {
+   "L_from_s": 240,
+   "L_to_s": 300,
+   "n": 9631,
+   "s1_base_mean": 90.0045,
+   "s1_delay_mean": 77.2283,
+   "s1_drop_pct": 14.195,
+   "s1_share_changed_pct": 100.0,
+   "s4_base_mean": 4.9983,
+   "s4_delay_mean": 4.961,
+   "s4_drop_pct": 0.7478,
+   "s4_share_changed_pct": 3.738
+  }
+ ],
+ "refield": [
+  {
+   "seed": 271901,
+   "L_mean_s": 117.3244,
+   "s1_drop_pct": 14.0719,
+   "s4_drop_pct": 0.5695,
+   "s1_share_changed_pct": 99.991,
+   "s4_share_changed_pct": 1.377
+  },
+  {
+   "seed": 271902,
+   "L_mean_s": 117.4563,
+   "s1_drop_pct": 14.0766,
+   "s4_drop_pct": 0.5481,
+   "s1_share_changed_pct": 99.989,
+   "s4_share_changed_pct": 1.326
+  },
+  {
+   "seed": 271903,
+   "L_mean_s": 117.5098,
+   "s1_drop_pct": 14.0674,
+   "s4_drop_pct": 0.5495,
+   "s1_share_changed_pct": 99.994,
+   "s4_share_changed_pct": 1.33
+  },
+  {
+   "seed": 271904,
+   "L_mean_s": 117.1343,
+   "s1_drop_pct": 14.0726,
+   "s4_drop_pct": 0.5535,
+   "s1_share_changed_pct": 99.991,
+   "s4_share_changed_pct": 1.335
+  },
+  {
+   "seed": 271905,
+   "L_mean_s": 117.3098,
+   "s1_drop_pct": 14.0724,
+   "s4_drop_pct": 0.5599,
+   "s1_share_changed_pct": 99.988,
+   "s4_share_changed_pct": 1.353
+  }
+ ]
+}
