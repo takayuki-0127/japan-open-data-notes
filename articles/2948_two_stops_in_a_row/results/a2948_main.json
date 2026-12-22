@@ -1,0 +1,500 @@
+{
+ "field_check": {
+  "expected": {
+   "first3_rate": [
+    6.6576,
+    8.9329,
+    8.0905
+   ],
+   "first10_apply": [
+    7,
+    8,
+    11,
+    8,
+    9,
+    9,
+    7,
+    9,
+    8,
+    5
+   ],
+   "first10_early": [
+    6,
+    5,
+    7,
+    5,
+    7,
+    5,
+    4,
+    5,
+    6,
+    4
+   ],
+   "first10_come": [
+    6,
+    8,
+    9,
+    7,
+    8,
+    8,
+    7,
+    8,
+    8,
+    5
+   ],
+   "term1_stopped": 58,
+   "stopped_total": 123232,
+   "apply_total": 4000230,
+   "rate_mean": 10.0025,
+   "apply_mean": 10.0006,
+   "apply_sd": 4.3598,
+   "early_mean": 6.49,
+   "come_mean_held": 10.7972,
+   "stop_pct": 30.808,
+   "stop_pct_formula": 30.7601,
+   "share_until_7_pct": 64.8974,
+   "full_pct": 2.7525
+  },
+  "got": {
+   "first3_rate": [
+    6.6576,
+    8.9329,
+    8.0905
+   ],
+   "first10_apply": [
+    7,
+    8,
+    11,
+    8,
+    9,
+    9,
+    7,
+    9,
+    8,
+    5
+   ],
+   "first10_early": [
+    6,
+    5,
+    7,
+    5,
+    7,
+    5,
+    4,
+    5,
+    6,
+    4
+   ],
+   "first10_come": [
+    6,
+    8,
+    9,
+    7,
+    8,
+    8,
+    7,
+    8,
+    8,
+    5
+   ],
+   "term1_stopped": 58,
+   "stopped_total": 123232,
+   "apply_total": 4000230,
+   "rate_mean": 10.0025,
+   "apply_mean": 10.0006,
+   "apply_sd": 4.3598,
+   "early_mean": 6.49,
+   "come_mean_held": 10.7972,
+   "stop_pct": 30.808,
+   "stop_pct_formula": 30.7601,
+   "share_until_7_pct": 64.8974,
+   "full_pct": 2.7525
+  },
+  "all_equal": true
+ },
+ "main": {
+  "mean": 10.0,
+  "minimum": 8,
+  "in_a_row": 2,
+  "rounds": 20,
+  "spread": 0.3,
+  "same_rate_in_course": "回ごとに別",
+  "dropped_pct": 78.855,
+  "dropped_lo": 78.2891,
+  "dropped_hi": 79.4209,
+  "formula_pct": 78.4637,
+  "stop_pct": 30.808,
+  "drop_round_median": 8,
+  "drop_round_q10": 2,
+  "drop_round_q90": 17,
+  "stops_in_20_mean": [
+   6.1616,
+   6.1329,
+   6.1903
+  ],
+  "stops_in_20_q10_q90": [
+   4,
+   9
+  ],
+  "stops_mean_dropped": 6.7176,
+  "stops_mean_kept": 4.088,
+  "both_of_two_formula_pct": 9.4619,
+  "pairs": 19,
+  "sum_of_pairs_pct": 179.7752,
+  "stop_formula_pct": 30.7601,
+  "people_mean_before_drop": [
+   8.8233,
+   8.7934,
+   8.8532
+  ]
+ },
+ "by_stops": [
+  {
+   "stops": 0,
+   "courses": 12,
+   "dropped_pct": 0.0
+  },
+  {
+   "stops": 1,
+   "courses": 114,
+   "dropped_pct": 0.0
+  },
+  {
+   "stops": 2,
+   "courses": 460,
+   "dropped_pct": 13.2609
+  },
+  {
+   "stops": 3,
+   "courses": 1293,
+   "dropped_pct": 28.925
+  },
+  {
+   "stops": 4,
+   "courses": 2468,
+   "dropped_pct": 51.8639
+  },
+  {
+   "stops": 5,
+   "courses": 3377,
+   "dropped_pct": 72.8457
+  },
+  {
+   "stops": 6,
+   "courses": 3771,
+   "dropped_pct": 86.5818
+  },
+  {
+   "stops": 7,
+   "courses": 3484,
+   "dropped_pct": 95.8094
+  },
+  {
+   "stops": 8,
+   "courses": 2433,
+   "dropped_pct": 98.8492
+  },
+  {
+   "stops": 9,
+   "courses": 1434,
+   "dropped_pct": 100.0
+  },
+  {
+   "stops": 10,
+   "courses": 693,
+   "dropped_pct": 100.0
+  },
+  {
+   "stops": 11,
+   "courses": 321,
+   "dropped_pct": 100.0
+  },
+  {
+   "stops": 12,
+   "courses": 109,
+   "dropped_pct": 100.0
+  }
+ ],
+ "plain_trace_2000_courses": {
+  "plain": 1568,
+  "here": 1568,
+  "equal": true
+ },
+ "variants": [
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 78.855,
+   "dropped_lo": 78.2891,
+   "dropped_hi": 79.4209,
+   "formula_pct": 78.4637,
+   "stop_pct": 30.808,
+   "drop_round_median": 8
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 3,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 32.72,
+   "dropped_lo": 32.0697,
+   "dropped_hi": 33.3703,
+   "formula_pct": 32.8499,
+   "stop_pct": 30.808,
+   "drop_round_median": 10
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 4,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 10.855,
+   "dropped_lo": 10.4239,
+   "dropped_hi": 11.2861,
+   "formula_pct": 10.4955,
+   "stop_pct": 30.808,
+   "drop_round_median": 12
+  },
+  {
+   "mean": 10.0,
+   "minimum": 5,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 11.63,
+   "dropped_lo": 11.1857,
+   "dropped_hi": 12.0743,
+   "formula_pct": 11.7275,
+   "stop_pct": 8.3883,
+   "drop_round_median": 11
+  },
+  {
+   "mean": 10.0,
+   "minimum": 6,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 29.84,
+   "dropped_lo": 29.2058,
+   "dropped_hi": 30.4742,
+   "formula_pct": 29.7656,
+   "stop_pct": 14.3633,
+   "drop_round_median": 10
+  },
+  {
+   "mean": 10.0,
+   "minimum": 7,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 55.375,
+   "dropped_lo": 54.686,
+   "dropped_hi": 56.064,
+   "formula_pct": 55.0686,
+   "stop_pct": 21.922,
+   "drop_round_median": 9
+  },
+  {
+   "mean": 10.0,
+   "minimum": 9,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 92.685,
+   "dropped_lo": 92.3241,
+   "dropped_hi": 93.0459,
+   "formula_pct": 92.6111,
+   "stop_pct": 40.2395,
+   "drop_round_median": 6
+  },
+  {
+   "mean": 10.0,
+   "minimum": 10,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 98.31,
+   "dropped_lo": 98.1314,
+   "dropped_hi": 98.4886,
+   "formula_pct": 98.2193,
+   "stop_pct": 49.7203,
+   "drop_round_median": 4
+  },
+  {
+   "mean": 6,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 99.98,
+   "dropped_lo": 99.9604,
+   "dropped_hi": 99.9996,
+   "formula_pct": 99.9926,
+   "stop_pct": 71.9398,
+   "drop_round_median": 2
+  },
+  {
+   "mean": 8,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 98.095,
+   "dropped_lo": 97.9055,
+   "dropped_hi": 98.2845,
+   "formula_pct": 97.9936,
+   "stop_pct": 49.0835,
+   "drop_round_median": 5
+  },
+  {
+   "mean": 12,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 43.785,
+   "dropped_lo": 43.0974,
+   "dropped_hi": 44.4726,
+   "formula_pct": 43.8933,
+   "stop_pct": 18.6093,
+   "drop_round_median": 10
+  },
+  {
+   "mean": 15,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 11.785,
+   "dropped_lo": 11.3381,
+   "dropped_hi": 12.2319,
+   "formula_pct": 11.9123,
+   "stop_pct": 8.436,
+   "drop_round_median": 11
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 10,
+   "spread": 0.3,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 52.525,
+   "dropped_lo": 51.8329,
+   "dropped_hi": 53.2171,
+   "formula_pct": 52.0716,
+   "stop_pct": 30.806,
+   "drop_round_median": 5
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.1,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 60.195,
+   "dropped_lo": 59.5166,
+   "dropped_hi": 60.8734,
+   "formula_pct": 59.2557,
+   "stop_pct": 23.4798,
+   "drop_round_median": 9
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.5,
+   "same_rate_in_course": "回ごとに別",
+   "dropped_pct": 91.245,
+   "dropped_lo": 90.8533,
+   "dropped_hi": 91.6367,
+   "formula_pct": 91.2303,
+   "stop_pct": 38.8338,
+   "drop_round_median": 6
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 2,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "同じ",
+   "dropped_pct": 56.205,
+   "dropped_lo": 55.5174,
+   "dropped_hi": 56.8926,
+   "formula_pct": null,
+   "stop_pct": 30.601,
+   "drop_round_median": 5
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 3,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "同じ",
+   "dropped_pct": 36.115,
+   "dropped_lo": 35.4493,
+   "dropped_hi": 36.7807,
+   "formula_pct": null,
+   "stop_pct": 30.601,
+   "drop_round_median": 6
+  },
+  {
+   "mean": 10.0,
+   "minimum": 8,
+   "in_a_row": 4,
+   "rounds": 20,
+   "spread": 0.3,
+   "same_rate_in_course": "同じ",
+   "dropped_pct": 24.465,
+   "dropped_lo": 23.8692,
+   "dropped_hi": 25.0608,
+   "formula_pct": null,
+   "stop_pct": 30.601,
+   "drop_round_median": 8
+  }
+ ],
+ "remade_fields": [
+  {
+   "seed": 293701,
+   "dropped_pct": 78.505,
+   "dropped_lo": 77.9357,
+   "dropped_hi": 79.0743,
+   "stop_pct": 30.7645
+  },
+  {
+   "seed": 293702,
+   "dropped_pct": 78.835,
+   "dropped_lo": 78.2689,
+   "dropped_hi": 79.4011,
+   "stop_pct": 30.764
+  },
+  {
+   "seed": 293703,
+   "dropped_pct": 78.07,
+   "dropped_lo": 77.4965,
+   "dropped_hi": 78.6435,
+   "stop_pct": 30.6768
+  }
+ ]
+}
