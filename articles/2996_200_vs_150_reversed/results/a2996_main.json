@@ -1,0 +1,774 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_first5_n_small": [
+    3,
+    6,
+    3,
+    5,
+    6
+   ],
+   "run1_first3_n_large": [
+    14,
+    13,
+    11
+   ],
+   "run1_vessel1_area": [
+    0.1821,
+    0.4174,
+    0.4005
+   ],
+   "run1_vessel1_rim": [
+    0.0,
+    0.5103,
+    0.4897
+   ],
+   "run1_vessel1_u": [
+    0.9668,
+    0.2755,
+    0.2785
+   ],
+   "run1_pieces_all": 1375,
+   "mean_n": 6.9033,
+   "mean_n_by_kind": [
+    4.5045,
+    7.5005,
+    12.0041
+   ],
+   "mean_rim_pieces": 3.5914,
+   "p10_pieces": 137.9625,
+   "p10_linked": 98.055,
+   "p10_base": 19.901,
+   "p10_rim": 20.0125,
+   "run1_p30": [
+    447,
+    177,
+    62
+   ],
+   "run1_p30_rim": 67.0486,
+   "p30_pieces": 414.3725,
+   "p30_linked": 172.544,
+   "p30_base": 59.84,
+   "p30_rim": 60.02,
+   "p60_pieces": 828.513,
+   "p60_linked": 197.2585,
+   "p60_base": 120.01,
+   "p60_rim": 120.0304,
+   "run1_vessel1_piece1_xy": [
+    22.5461,
+    32.0797
+   ]
+  },
+  "got": {
+   "run1_first5_n_small": [
+    3,
+    6,
+    3,
+    5,
+    6
+   ],
+   "run1_first3_n_large": [
+    14,
+    13,
+    11
+   ],
+   "run1_vessel1_area": [
+    0.1821,
+    0.4174,
+    0.4005
+   ],
+   "run1_vessel1_rim": [
+    0.0,
+    0.5103,
+    0.4897
+   ],
+   "run1_vessel1_u": [
+    0.9668,
+    0.2755,
+    0.2785
+   ],
+   "run1_pieces_all": 1375,
+   "mean_n": 6.9033,
+   "mean_n_by_kind": [
+    4.5045,
+    7.5005,
+    12.0041
+   ],
+   "mean_rim_pieces": 3.5914,
+   "p10_pieces": 137.9625,
+   "p10_linked": 98.055,
+   "p10_base": 19.901,
+   "p10_rim": 20.0125,
+   "run1_p30": [
+    447,
+    177,
+    62
+   ],
+   "run1_p30_rim": 67.0486,
+   "p30_pieces": 414.3725,
+   "p30_linked": 172.544,
+   "p30_base": 59.84,
+   "p30_rim": 60.02,
+   "p60_pieces": 828.513,
+   "p60_linked": 197.2585,
+   "p60_base": 120.01,
+   "p60_rim": 120.0304,
+   "run1_vessel1_piece1_xy": [
+    22.5461,
+    32.0797
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "底の数": {
+   "reversed_pct": [
+    16.24,
+    15.728832447816451,
+    16.751167552183546
+   ],
+   "same_pct": [
+    4.805,
+    4.5085812331139135,
+    5.101418766886086
+   ],
+   "reversed_pairs": 3248,
+   "pairs": 20000,
+   "mean_a": 20.0198,
+   "mean_b": 14.98815,
+   "diff_swing": [
+    -2.0,
+    12.0
+   ]
+  },
+  "つないだ数": {
+   "reversed_pct": [
+    0.23,
+    0.16360798720502484,
+    0.2963920127949752
+   ],
+   "same_pct": [
+    0.12,
+    0.07201761611322158,
+    0.1679823838867784
+   ],
+   "reversed_pairs": 46,
+   "pairs": 20000,
+   "mean_a": 98.08415,
+   "mean_b": 73.5904,
+   "diff_swing": [
+    13.0,
+    36.0
+   ]
+  },
+  "ふちの長さの合計": {
+   "reversed_pct": [
+    8.005,
+    7.628890146726936,
+    8.381109853273065
+   ],
+   "same_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reversed_pairs": 1601,
+   "pairs": 20000,
+   "mean_a": 19.97862020273344,
+   "mean_b": 14.995205822884614,
+   "diff_swing": [
+    0.4442671946222081,
+    9.584371169536794
+   ]
+  },
+  "かけらの数": {
+   "reversed_pct": [
+    1.065,
+    0.9227338056827896,
+    1.2072661943172103
+   ],
+   "same_pct": [
+    0.235,
+    0.16789189648874103,
+    0.30210810351125894
+   ],
+   "reversed_pairs": 213,
+   "pairs": 20000,
+   "mean_a": 138.05025,
+   "mean_b": 103.5021,
+   "diff_swing": [
+    15.0,
+    54.0
+   ]
+  }
+ },
+ "formula_base": {
+  "reversed_pct": 16.29608484484447,
+  "same_pct": 4.808958012410244
+ },
+ "formula_even": {
+  "base_keep_pct_b": 13.333333333333334,
+  "linked_keep_pct_b": 15.891032960238466,
+  "linked_mean_a": 98.10665774529623,
+  "linked_mean_b": 73.57999330897218,
+  "linked_mean_b_fine": 107.64349929738951
+ },
+ "settings": [
+  {
+   "name": "主な場（どちらも残る10%・同じ割れ方）",
+   "changed": "主",
+   "pairs": 20000,
+   "base_reversed_pct": [
+    16.24,
+    15.728832447816451,
+    16.751167552183546
+   ],
+   "base_same_pct": 4.805,
+   "base_reversed_pairs": 3248,
+   "base_mean_a": 20.0198,
+   "base_mean_b": 14.98815,
+   "linked_reversed_pct": [
+    0.23,
+    0.16360798720502484,
+    0.2963920127949752
+   ],
+   "linked_same_pct": 0.12,
+   "linked_reversed_pairs": 46,
+   "linked_mean_a": 98.08415,
+   "linked_mean_b": 73.5904,
+   "rim_reversed_pct": [
+    8.005,
+    7.628890146726936,
+    8.381109853273065
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 1601,
+   "rim_mean_a": 19.97862020273344,
+   "rim_mean_b": 14.995205822884614,
+   "pieces_reversed_pct": [
+    1.065,
+    0.9227338056827896,
+    1.2072661943172103
+   ],
+   "pieces_same_pct": 0.235,
+   "pieces_reversed_pairs": 213,
+   "pieces_mean_a": 138.05025,
+   "pieces_mean_b": 103.5021
+  },
+  {
+   "name": "場所Bだけ片の数2倍",
+   "changed": "割れ方",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    15.99,
+    15.27159803527392,
+    16.70840196472608
+   ],
+   "base_same_pct": 4.97,
+   "base_reversed_pairs": 1599,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 14.9994,
+   "linked_reversed_pct": [
+    85.49,
+    84.79965028177209,
+    86.1803497182279
+   ],
+   "linked_same_pct": 2.41,
+   "linked_reversed_pairs": 8549,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 107.6086,
+   "rim_reversed_pct": [
+    5.77,
+    5.312953603365186,
+    6.2270463966348135
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 577,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 14.99420633150187,
+   "pieces_reversed_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 10000,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 206.8739
+  },
+  {
+   "name": "どちらも片の数2倍",
+   "changed": "割れ方",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    16.55,
+    15.821566422281542,
+    17.27843357771846
+   ],
+   "base_same_pct": 5.05,
+   "base_reversed_pairs": 1655,
+   "base_mean_a": 19.9626,
+   "base_mean_b": 14.9994,
+   "linked_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linked_same_pct": 0.0,
+   "linked_reversed_pairs": 0,
+   "linked_mean_a": 143.4359,
+   "linked_mean_b": 107.6086,
+   "rim_reversed_pct": [
+    2.56,
+    2.250424625147168,
+    2.869575374852832
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 256,
+   "rim_mean_a": 19.981441791528777,
+   "rim_mean_b": 14.99420633150187,
+   "pieces_reversed_pct": [
+    0.1,
+    0.03804725821869203,
+    0.16195274178130797
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 10,
+   "pieces_mean_a": 275.7167,
+   "pieces_mean_b": 206.8739
+  },
+  {
+   "name": "場所Bだけ大が多い（30・45・75個）",
+   "changed": "割れ方",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    16.29,
+    15.5661859644772,
+    17.0138140355228
+   ],
+   "base_same_pct": 5.15,
+   "base_reversed_pairs": 1629,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 14.9794,
+   "linked_reversed_pct": [
+    13.43,
+    12.761656848413311,
+    14.098343151586688
+   ],
+   "linked_same_pct": 2.48,
+   "linked_reversed_pairs": 1343,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 88.7326,
+   "rim_reversed_pct": [
+    6.82,
+    6.3258812574398995,
+    7.314118742560101
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 682,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 14.984201358648273,
+   "pieces_reversed_pct": [
+    46.88,
+    45.901860895114176,
+    47.85813910488583
+   ],
+   "pieces_same_pct": 2.18,
+   "pieces_reversed_pairs": 4688,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 137.2234
+  },
+  {
+   "name": "場所Bだけ残る11%",
+   "changed": "残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    24.81,
+    23.963413747659303,
+    25.656586252340695
+   ],
+   "base_same_pct": 5.78,
+   "base_reversed_pairs": 2481,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 16.4984,
+   "linked_reversed_pct": [
+    1.17,
+    0.9592269326868575,
+    1.3807730673131424
+   ],
+   "linked_same_pct": 0.35,
+   "linked_reversed_pairs": 117,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 78.4478,
+   "rim_reversed_pct": [
+    16.65,
+    15.919806927866157,
+    17.380193072133842
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 1665,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 16.48539455874818,
+   "pieces_reversed_pct": [
+    5.41,
+    4.96659658620762,
+    5.85340341379238
+   ],
+   "pieces_same_pct": 0.88,
+   "pieces_reversed_pairs": 541,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 113.8758
+  },
+  {
+   "name": "場所Bだけ残る12%",
+   "changed": "残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    33.94,
+    33.01188243737929,
+    34.868117562620704
+   ],
+   "base_same_pct": 6.36,
+   "base_reversed_pairs": 3394,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 17.9871,
+   "linked_reversed_pct": [
+    4.06,
+    3.67315172821565,
+    4.44684827178435
+   ],
+   "linked_same_pct": 1.18,
+   "linked_reversed_pairs": 406,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 82.9948,
+   "rim_reversed_pct": [
+    29.47,
+    28.57637605569715,
+    30.363623944302848
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 2947,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 17.985287311374154,
+   "pieces_reversed_pct": [
+    17.8,
+    17.050237530963308,
+    18.549762469036693
+   ],
+   "pieces_same_pct": 1.64,
+   "pieces_reversed_pairs": 1780,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 124.2598
+  },
+  {
+   "name": "場所Bだけ残る15%",
+   "changed": "残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    62.7,
+    61.752092469452506,
+    63.6479075305475
+   ],
+   "base_same_pct": 6.16,
+   "base_reversed_pairs": 6270,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 22.4841,
+   "linked_reversed_pct": [
+    34.09,
+    33.16089040820399,
+    35.01910959179602
+   ],
+   "linked_same_pct": 4.01,
+   "linked_reversed_pairs": 3409,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 94.9691,
+   "rim_reversed_pct": [
+    74.19,
+    73.33228209729302,
+    75.04771790270698
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 7419,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 22.4720226527033,
+   "pieces_reversed_pct": [
+    85.11,
+    84.41222495841076,
+    85.80777504158924
+   ],
+   "pieces_same_pct": 1.28,
+   "pieces_reversed_pairs": 8511,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 155.3017
+  },
+  {
+   "name": "場所Bだけ残る20%",
+   "changed": "残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    92.72,
+    92.21075099596483,
+    93.22924900403517
+   ],
+   "base_same_pct": 1.98,
+   "base_reversed_pairs": 9272,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 29.9752,
+   "linked_reversed_pct": [
+    91.4,
+    90.85045898612334,
+    91.94954101387667
+   ],
+   "linked_same_pct": 1.64,
+   "linked_reversed_pairs": 9140,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 110.326,
+   "rim_reversed_pct": [
+    99.23,
+    99.05866556947097,
+    99.40133443052903
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 9923,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 29.956110597570042,
+   "pieces_reversed_pct": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 10000,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 207.0137
+  },
+  {
+   "name": "どちらも残る5%",
+   "changed": "両方の残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    22.91,
+    22.086261518919674,
+    23.733738481080326
+   ],
+   "base_same_pct": 8.16,
+   "base_reversed_pairs": 2291,
+   "base_mean_a": 9.9979,
+   "base_mean_b": 7.496,
+   "linked_reversed_pct": [
+    3.17,
+    2.8265904375403053,
+    3.5134095624596946
+   ],
+   "linked_same_pct": 0.97,
+   "linked_reversed_pairs": 317,
+   "linked_mean_a": 57.7527,
+   "linked_mean_b": 43.1968,
+   "rim_reversed_pct": [
+    16.57,
+    15.841213761824433,
+    17.29878623817557
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 1657,
+   "rim_mean_a": 9.985205696683986,
+   "rim_mean_b": 7.458276547989618,
+   "pieces_reversed_pct": [
+    4.65,
+    4.237271354406446,
+    5.0627286455935545
+   ],
+   "pieces_same_pct": 1.12,
+   "pieces_reversed_pairs": 465,
+   "pieces_mean_a": 69.0061,
+   "pieces_mean_b": 51.6536
+  },
+  {
+   "name": "どちらも残る20%",
+   "changed": "両方の残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    7.91,
+    7.380979787775085,
+    8.439020212224916
+   ],
+   "base_same_pct": 2.25,
+   "base_reversed_pairs": 791,
+   "base_mean_a": 39.9676,
+   "base_mean_b": 29.9752,
+   "linked_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linked_same_pct": 0.0,
+   "linked_reversed_pairs": 0,
+   "linked_mean_a": 147.1261,
+   "linked_mean_b": 110.326,
+   "rim_reversed_pct": [
+    1.76,
+    1.502262092685444,
+    2.017737907314556
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 176,
+   "rim_mean_a": 40.006617940814046,
+   "rim_mean_b": 29.956110597570042,
+   "pieces_reversed_pct": [
+    0.05,
+    0.006181834780991609,
+    0.0938181652190084
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 5,
+   "pieces_mean_a": 276.1802,
+   "pieces_mean_b": 207.0137
+  },
+  {
+   "name": "どちらも残る30%",
+   "changed": "両方の残る割合",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    3.5,
+    3.1397736596226893,
+    3.8602263403773107
+   ],
+   "base_same_pct": 0.99,
+   "base_reversed_pairs": 350,
+   "base_mean_a": 59.9497,
+   "base_mean_b": 45.003,
+   "linked_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linked_same_pct": 0.0,
+   "linked_reversed_pairs": 0,
+   "linked_mean_a": 172.6182,
+   "linked_mean_b": 129.457,
+   "rim_reversed_pct": [
+    0.27,
+    0.1682879099077839,
+    0.3717120900922162
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 27,
+   "rim_mean_a": 59.97469646841947,
+   "rim_mean_b": 44.951717013884725,
+   "pieces_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 0,
+   "pieces_mean_a": 414.1396,
+   "pieces_mean_b": 310.5188
+  },
+  {
+   "name": "場所Bが180個",
+   "changed": "器の数",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    33.16,
+    32.23720917310854,
+    34.082790826891454
+   ],
+   "base_same_pct": 6.57,
+   "base_reversed_pairs": 3316,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 17.9596,
+   "linked_reversed_pct": [
+    13.35,
+    12.683342601024513,
+    14.016657398975486
+   ],
+   "linked_same_pct": 2.47,
+   "linked_reversed_pairs": 1335,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 88.306,
+   "rim_reversed_pct": [
+    29.71,
+    28.81427254764025,
+    30.60572745235975
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 2971,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 17.98515843055351,
+   "pieces_reversed_pct": [
+    18.2,
+    17.443706908980417,
+    18.95629309101958
+   ],
+   "pieces_same_pct": 1.64,
+   "pieces_reversed_pairs": 1820,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 124.1911
+  },
+  {
+   "name": "場所Bが100個",
+   "changed": "器の数",
+   "pairs": 10000,
+   "base_reversed_pct": [
+    2.13,
+    1.8469961243810227,
+    2.413003875618977
+   ],
+   "base_same_pct": 1.16,
+   "base_reversed_pairs": 213,
+   "base_mean_a": 19.9808,
+   "base_mean_b": 10.0035,
+   "linked_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linked_same_pct": 0.0,
+   "linked_reversed_pairs": 0,
+   "linked_mean_a": 98.1194,
+   "linked_mean_b": 48.9996,
+   "rim_reversed_pct": [
+    0.13,
+    0.05937361325502723,
+    0.2006263867449728
+   ],
+   "rim_same_pct": 0.0,
+   "rim_reversed_pairs": 13,
+   "rim_mean_a": 19.992232844893927,
+   "rim_mean_b": 9.97980586874964,
+   "pieces_reversed_pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "pieces_same_pct": 0.0,
+   "pieces_reversed_pairs": 0,
+   "pieces_mean_a": 138.0591,
+   "pieces_mean_b": 68.9247
+  }
+ ],
+ "remake": [
+  {
+   "seed_head": 29960100,
+   "base": 16.73,
+   "linked": 0.2,
+   "base_b_fine": 16.009999999999998,
+   "linked_b_fine": 85.33
+  },
+  {
+   "seed_head": 29960200,
+   "base": 16.400000000000002,
+   "linked": 0.3,
+   "base_b_fine": 15.78,
+   "linked_b_fine": 85.46000000000001
+  },
+  {
+   "seed_head": 29960300,
+   "base": 16.43,
+   "linked": 0.29,
+   "base_b_fine": 16.07,
+   "linked_b_fine": 85.66
+  }
+ ]
+}

@@ -1,0 +1,1280 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_first5_n_small": [
+    3,
+    6,
+    3,
+    5,
+    6
+   ],
+   "run1_first3_n_large": [
+    14,
+    13,
+    11
+   ],
+   "run1_vessel1_area": [
+    0.1821,
+    0.4174,
+    0.4005
+   ],
+   "run1_vessel1_rim": [
+    0.0,
+    0.5103,
+    0.4897
+   ],
+   "run1_vessel1_u": [
+    0.9668,
+    0.2755,
+    0.2785
+   ],
+   "run1_pieces_all": 1375,
+   "mean_n": 6.9033,
+   "mean_n_by_kind": [
+    4.5045,
+    7.5005,
+    12.0041
+   ],
+   "mean_rim_pieces": 3.5914,
+   "p10_pieces": 137.9625,
+   "p10_linked": 98.055,
+   "p10_base": 19.901,
+   "p10_rim": 20.0125,
+   "run1_p30": [
+    447,
+    177,
+    62
+   ],
+   "run1_p30_rim": 67.0486,
+   "p30_pieces": 414.3725,
+   "p30_linked": 172.544,
+   "p30_base": 59.84,
+   "p30_rim": 60.02,
+   "p60_pieces": 828.513,
+   "p60_linked": 197.2585,
+   "p60_base": 120.01,
+   "p60_rim": 120.0304,
+   "run1_vessel1_piece1_xy": [
+    22.5461,
+    32.0797
+   ]
+  },
+  "got": {
+   "run1_first5_n_small": [
+    3,
+    6,
+    3,
+    5,
+    6
+   ],
+   "run1_first3_n_large": [
+    14,
+    13,
+    11
+   ],
+   "run1_vessel1_area": [
+    0.1821,
+    0.4174,
+    0.4005
+   ],
+   "run1_vessel1_rim": [
+    0.0,
+    0.5103,
+    0.4897
+   ],
+   "run1_vessel1_u": [
+    0.9668,
+    0.2755,
+    0.2785
+   ],
+   "run1_pieces_all": 1375,
+   "mean_n": 6.9033,
+   "mean_n_by_kind": [
+    4.5045,
+    7.5005,
+    12.0041
+   ],
+   "mean_rim_pieces": 3.5914,
+   "p10_pieces": 137.9625,
+   "p10_linked": 98.055,
+   "p10_base": 19.901,
+   "p10_rim": 20.0125,
+   "run1_p30": [
+    447,
+    177,
+    62
+   ],
+   "run1_p30_rim": 67.0486,
+   "p30_pieces": 414.3725,
+   "p30_linked": 172.544,
+   "p30_base": 59.84,
+   "p30_rim": 60.02,
+   "p60_pieces": 828.513,
+   "p60_linked": 197.2585,
+   "p60_base": 120.01,
+   "p60_rim": 120.0304,
+   "run1_vessel1_piece1_xy": [
+    22.5461,
+    32.0797
+   ]
+  },
+  "all_equal": true
+ },
+ "parts_check": [
+  {
+   "setting": {},
+   "runs": 200,
+   "same": true
+  },
+  {
+   "setting": {
+    "split": 2
+   },
+   "runs": 200,
+   "same": true
+  },
+  {
+   "setting": {
+    "split": 3
+   },
+   "runs": 200,
+   "same": true
+  },
+  {
+   "setting": {
+    "shape": 1.0
+   },
+   "runs": 200,
+   "same": true
+  },
+  {
+   "setting": {
+    "shape": 10.0,
+    "split": 2
+   },
+   "runs": 200,
+   "same": true
+  },
+  {
+   "setting": {
+    "rim_share": 0.3
+   },
+   "runs": 200,
+   "same": true
+  }
+ ],
+ "main": {
+  "usual": {
+   "less_pct": {
+    "mean": 3.700430840831992,
+    "lo": 3.669121002052607,
+    "hi": 3.7313999422054294
+   },
+   "estimate_all": {
+    "mean": 200.06652868680757,
+    "lo": 199.46476552783741,
+    "hi": 200.66829184577773,
+    "q10": 182.92393017622393,
+    "q90": 218.05439613669375
+   },
+   "estimate_cut": {
+    "mean": 192.66320515709893,
+    "lo": 192.0634717764896,
+    "hi": 193.26293853770827,
+    "q10": 175.75357443715785,
+    "q90": 210.44580322172916
+   },
+   "less_each_run": {
+    "mean": 3.71409225531808,
+    "lo": 3.683405146310851,
+    "hi": 3.744779364325309,
+    "q10": 2.847955019447612,
+    "q90": 4.647958784153472
+   },
+   "short_piece_share_pct": {
+    "mean": 15.184004132061693,
+    "lo": 15.1262738908334,
+    "hi": 15.238254248007616
+   },
+   "short_piece_share_kept_pct": {
+    "mean": 15.162605682670016,
+    "lo": 15.051725606250528,
+    "hi": 15.27050705837304
+   },
+   "short_length_share_before_pct": {
+    "mean": 3.7084754533892776,
+    "lo": 3.692083113202259,
+    "hi": 3.723625355340555
+   },
+   "rim_pieces_per_vessel": 3.5914275
+  },
+  "fine": {
+   "less_pct": {
+    "mean": 22.12414659583608,
+    "lo": 22.04324398732758,
+    "hi": 22.199549966968455
+   },
+   "estimate_all": {
+    "mean": 200.44811938647078,
+    "lo": 200.01242324691313,
+    "hi": 200.88381552602843,
+    "q10": 187.77178559196037,
+    "q90": 213.5119427763824
+   },
+   "estimate_cut": {
+    "mean": 156.10068360481148,
+    "lo": 155.67053770771764,
+    "hi": 156.53082950190532,
+    "q10": 143.65726993090377,
+    "q90": 168.6440611174696
+   },
+   "less_each_run": {
+    "mean": 22.162655675869754,
+    "lo": 22.085222409760053,
+    "hi": 22.240088941979455,
+    "q10": 19.903884111812374,
+    "q90": 24.501526777126138
+   },
+   "short_piece_share_pct": {
+    "mean": 49.154808647182215,
+    "lo": 49.09957793204797,
+    "hi": 49.20964889073167
+   },
+   "short_piece_share_kept_pct": {
+    "mean": 49.115690233337226,
+    "lo": 49.009394268200204,
+    "hi": 49.217456901809086
+   },
+   "short_length_share_before_pct": {
+    "mean": 22.15756649454608,
+    "lo": 22.118548212589634,
+    "hi": 22.195543248465306
+   },
+   "rim_pieces_per_vessel": 7.62283
+  },
+  "fine3": {
+   "less_pct": {
+    "mean": 42.66870889501987,
+    "lo": 42.57131607112331,
+    "hi": 42.764910104039316
+   },
+   "estimate_all": {
+    "mean": 199.8781643875129,
+    "lo": 199.52490763102148,
+    "hi": 200.23142114400432,
+    "q10": 189.5893450315469,
+    "q90": 210.22567999079502
+   },
+   "estimate_cut": {
+    "mean": 114.59273228029575,
+    "lo": 114.2597877151298,
+    "hi": 114.9256768454617,
+    "q10": 104.85658579599043,
+    "q90": 124.27339545810298
+   },
+   "less_each_run": {
+    "mean": 42.70645268287092,
+    "lo": 42.61060695995784,
+    "hi": 42.80229840578399,
+    "q10": 40.03421093547787,
+    "q90": 45.56663845797668
+   },
+   "short_piece_share_pct": {
+    "mean": 70.60896962140151,
+    "lo": 70.56647269745316,
+    "hi": 70.65096491465553
+   },
+   "short_piece_share_kept_pct": {
+    "mean": 70.5606766702116,
+    "lo": 70.48290494698836,
+    "hi": 70.63815630231227
+   },
+   "short_length_share_before_pct": {
+    "mean": 42.739458119082975,
+    "lo": 42.68991391009396,
+    "hi": 42.79033062419107
+   },
+   "rim_pieces_per_vessel": 11.805515
+  }
+ },
+ "fine_over_usual": 5.978802887412366,
+ "by_setting": [
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 0.42667218996733647,
+   "less_pct_lo": 0.41371297709177496,
+   "less_pct_hi": 0.4399791580492393,
+   "estimate_all_mean": 200.12523870533124,
+   "estimate_all_lo": 198.938272865079,
+   "estimate_all_hi": 201.31220454558348,
+   "estimate_cut_mean": 199.27135996666993,
+   "estimate_cut_lo": 198.0848465439932,
+   "estimate_cut_hi": 200.45787338934667
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 3.716262607053211,
+   "less_pct_lo": 3.6586780235637675,
+   "less_pct_hi": 3.772210798137932,
+   "estimate_all_mean": 200.12523870533124,
+   "estimate_all_lo": 198.938272865079,
+   "estimate_all_hi": 201.31220454558348,
+   "estimate_cut_mean": 192.68805929204908,
+   "estimate_cut_lo": 191.50297123840198,
+   "estimate_cut_hi": 193.87314734569617
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 10.346521168439061,
+   "less_pct_lo": 10.233475899109111,
+   "less_pct_hi": 10.455063696366414,
+   "estimate_all_mean": 200.12523870533124,
+   "estimate_all_lo": 198.938272865079,
+   "estimate_all_hi": 201.31220454558348,
+   "estimate_cut_mean": 179.419238519295,
+   "estimate_cut_lo": 178.24397465323895,
+   "estimate_cut_hi": 180.59450238535103
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 0.43218055614888673,
+   "less_pct_lo": 0.4240986537493008,
+   "less_pct_hi": 0.43942589807752813,
+   "estimate_all_mean": 200.06652868680757,
+   "estimate_all_lo": 199.46476552783741,
+   "estimate_all_hi": 200.66829184577773,
+   "estimate_cut_mean": 199.20188005046117,
+   "estimate_cut_lo": 198.60076176599682,
+   "estimate_cut_hi": 199.80299833492552
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 3.700430840831992,
+   "less_pct_lo": 3.669121002052607,
+   "less_pct_hi": 3.7313999422054294,
+   "estimate_all_mean": 200.06652868680757,
+   "estimate_all_lo": 199.46476552783741,
+   "estimate_all_hi": 200.66829184577773,
+   "estimate_cut_mean": 192.66320515709893,
+   "estimate_cut_lo": 192.0634717764896,
+   "estimate_cut_hi": 193.26293853770827
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 10.382981493136413,
+   "less_pct_lo": 10.317886192469219,
+   "less_pct_hi": 10.441954495566165,
+   "estimate_all_mean": 200.06652868680757,
+   "estimate_all_lo": 199.46476552783741,
+   "estimate_all_hi": 200.66829184577773,
+   "estimate_cut_mean": 179.29365803929588,
+   "estimate_cut_lo": 178.69719002127994,
+   "estimate_cut_hi": 179.89012605731182
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 0.4352061114028638,
+   "less_pct_lo": 0.4297872610405698,
+   "less_pct_hi": 0.44041304846341334,
+   "estimate_all_mean": 200.0507280710779,
+   "estimate_all_lo": 199.72792708864884,
+   "estimate_all_hi": 200.37352905350699,
+   "estimate_cut_mean": 199.18009507660668,
+   "estimate_cut_lo": 198.85725437653227,
+   "estimate_cut_hi": 199.50293577668108
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 3.703725187111029,
+   "less_pct_lo": 3.682583388282879,
+   "less_pct_hi": 3.725107725300718,
+   "estimate_all_mean": 200.0507280710779,
+   "estimate_all_lo": 199.72792708864884,
+   "estimate_all_hi": 200.37352905350699,
+   "estimate_cut_mean": 192.64139886851038,
+   "estimate_cut_lo": 192.31757843559657,
+   "estimate_cut_hi": 192.96521930142418
+  },
+  {
+   "setting": "もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 10.392794317254372,
+   "less_pct_lo": 10.349508552957927,
+   "less_pct_hi": 10.433453573143534,
+   "estimate_all_mean": 200.0507280710779,
+   "estimate_all_lo": 199.72792708864884,
+   "estimate_all_hi": 200.37352905350699,
+   "estimate_cut_mean": 179.25986737248093,
+   "estimate_cut_lo": 178.93671476795743,
+   "estimate_cut_hi": 179.58301997700443
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 4.650547290693718,
+   "less_pct_lo": 4.609362223612399,
+   "less_pct_hi": 4.691723063788442,
+   "estimate_all_mean": 199.57833727964575,
+   "estimate_all_lo": 198.74661455759903,
+   "estimate_all_hi": 200.41006000169247,
+   "estimate_cut_mean": 190.2968523224756,
+   "estimate_cut_lo": 189.4706463455364,
+   "estimate_cut_hi": 191.12305829941477
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 22.19241287658803,
+   "less_pct_lo": 22.05911337073903,
+   "less_pct_hi": 22.323632757444276,
+   "estimate_all_mean": 199.57833727964575,
+   "estimate_all_lo": 198.74661455759903,
+   "estimate_all_hi": 200.41006000169247,
+   "estimate_cut_mean": 155.28708865831737,
+   "estimate_cut_lo": 154.4770568463334,
+   "estimate_cut_hi": 156.09712047030135
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 41.23720466239893,
+   "less_pct_lo": 41.03970340770821,
+   "less_pct_hi": 41.431301724417956,
+   "estimate_all_mean": 199.57833727964575,
+   "estimate_all_lo": 198.74661455759903,
+   "estimate_all_hi": 200.41006000169247,
+   "estimate_cut_mean": 117.27780987382543,
+   "estimate_cut_lo": 116.51106475949342,
+   "estimate_cut_hi": 118.04455498815744
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 4.633645939334552,
+   "less_pct_lo": 4.607723778378884,
+   "less_pct_hi": 4.658378614453364,
+   "estimate_all_mean": 200.44811938647078,
+   "estimate_all_lo": 200.01242324691313,
+   "estimate_all_hi": 200.88381552602843,
+   "estimate_cut_mean": 191.1600632420471,
+   "estimate_cut_lo": 190.72651857377988,
+   "estimate_cut_hi": 191.59360791031432
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 22.12414659583608,
+   "less_pct_lo": 22.04324398732758,
+   "less_pct_hi": 22.199549966968455,
+   "estimate_all_mean": 200.44811938647078,
+   "estimate_all_lo": 200.01242324691313,
+   "estimate_all_hi": 200.88381552602843,
+   "estimate_cut_mean": 156.10068360481148,
+   "estimate_cut_lo": 155.67053770771764,
+   "estimate_cut_hi": 156.53082950190532
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 41.179810038347085,
+   "less_pct_lo": 41.06322407779335,
+   "less_pct_hi": 41.2926752225463,
+   "estimate_all_mean": 200.44811938647078,
+   "estimate_all_lo": 200.01242324691313,
+   "estimate_all_hi": 200.88381552602843,
+   "estimate_cut_mean": 117.90396459768296,
+   "estimate_cut_lo": 117.4941786183487,
+   "estimate_cut_hi": 118.31375057701722
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 4.639637242560002,
+   "less_pct_lo": 4.621542827752185,
+   "less_pct_hi": 4.657869598717735,
+   "estimate_all_mean": 200.26826027012862,
+   "estimate_all_lo": 200.02909451054344,
+   "estimate_all_hi": 200.5074260297138,
+   "estimate_cut_mean": 190.97653948160868,
+   "estimate_cut_lo": 190.736378031631,
+   "estimate_cut_hi": 191.21670093158636
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 22.140031390553528,
+   "less_pct_lo": 22.088392214902115,
+   "less_pct_hi": 22.191018386955406,
+   "estimate_all_mean": 200.26826027012862,
+   "estimate_all_lo": 200.02909451054344,
+   "estimate_all_hi": 200.5074260297138,
+   "estimate_cut_mean": 155.92880458100663,
+   "estimate_cut_lo": 155.68275008079726,
+   "estimate_cut_hi": 156.174859081216
+  },
+  {
+   "setting": "片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 41.2348138286324,
+   "less_pct_lo": 41.15578162591396,
+   "less_pct_hi": 41.31372815450618,
+   "estimate_all_mean": 200.26826027012862,
+   "estimate_all_lo": 200.02909451054344,
+   "estimate_all_hi": 200.5074260297138,
+   "estimate_cut_mean": 117.68801598990005,
+   "estimate_cut_lo": 117.44021094272546,
+   "estimate_cut_hi": 117.93582103707465
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 13.210362696709465,
+   "less_pct_lo": 13.136267126111068,
+   "less_pct_hi": 13.28492196498538,
+   "estimate_all_mean": 199.68325459444554,
+   "estimate_all_lo": 199.00386938656146,
+   "estimate_all_hi": 200.36263980232962,
+   "estimate_cut_mean": 173.30437241792552,
+   "estimate_cut_lo": 172.63433471009807,
+   "estimate_cut_hi": 173.97441012575297
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 42.66036861580095,
+   "less_pct_lo": 42.501013199580974,
+   "less_pct_hi": 42.82631831504182,
+   "estimate_all_mean": 199.68325459444554,
+   "estimate_all_lo": 199.00386938656146,
+   "estimate_all_hi": 200.36263980232962,
+   "estimate_cut_mean": 114.49764212042682,
+   "estimate_cut_lo": 113.87799776793337,
+   "estimate_cut_hi": 115.11728647292027
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 65.16186715168475,
+   "less_pct_lo": 64.97720816554808,
+   "less_pct_hi": 65.34951832827366,
+   "estimate_all_mean": 199.68325459444554,
+   "estimate_all_lo": 199.00386938656146,
+   "estimate_all_hi": 200.36263980232962,
+   "estimate_cut_mean": 69.5659175114525,
+   "estimate_cut_lo": 69.0353100174348,
+   "estimate_cut_hi": 70.0965250054702
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 13.239148240632858,
+   "less_pct_lo": 13.193847018260257,
+   "less_pct_hi": 13.282617727278442,
+   "estimate_all_mean": 199.8781643875129,
+   "estimate_all_lo": 199.52490763102148,
+   "estimate_all_hi": 200.23142114400432,
+   "estimate_cut_mean": 173.41599790359425,
+   "estimate_cut_lo": 173.0632578567361,
+   "estimate_cut_hi": 173.7687379504524
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 42.66870889501987,
+   "less_pct_lo": 42.57131607112331,
+   "less_pct_hi": 42.764910104039316,
+   "estimate_all_mean": 199.8781643875129,
+   "estimate_all_lo": 199.52490763102148,
+   "estimate_all_hi": 200.23142114400432,
+   "estimate_cut_mean": 114.59273228029575,
+   "estimate_cut_lo": 114.2597877151298,
+   "estimate_cut_hi": 114.9256768454617
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 65.21699978975322,
+   "less_pct_lo": 65.10162766026708,
+   "less_pct_hi": 65.32723466320871,
+   "estimate_all_mean": 199.8781643875129,
+   "estimate_all_lo": 199.52490763102148,
+   "estimate_all_hi": 200.23142114400432,
+   "estimate_cut_mean": 69.52362233914604,
+   "estimate_cut_lo": 69.23050817683045,
+   "estimate_cut_hi": 69.81673650146163
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 13.243869749923022,
+   "less_pct_lo": 13.210910312459124,
+   "less_pct_hi": 13.275075406211604,
+   "estimate_all_mean": 199.9288817473927,
+   "estimate_all_lo": 199.73967474324948,
+   "estimate_all_hi": 200.1180887515359,
+   "estimate_cut_mean": 173.45056105629035,
+   "estimate_cut_lo": 173.25745505579076,
+   "estimate_cut_hi": 173.64366705678995
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 42.735594793693465,
+   "less_pct_lo": 42.66542162084327,
+   "less_pct_hi": 42.80206484397863,
+   "estimate_all_mean": 199.9288817473927,
+   "estimate_all_lo": 199.73967474324948,
+   "estimate_all_hi": 200.1180887515359,
+   "estimate_cut_mean": 114.48808496826436,
+   "estimate_cut_lo": 114.29213692638098,
+   "estimate_cut_hi": 114.68403301014774
+  },
+  {
+   "setting": "片の数が3倍",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 65.29761086225258,
+   "less_pct_lo": 65.21942353308518,
+   "less_pct_hi": 65.37802046557698,
+   "estimate_all_mean": 199.9288817473927,
+   "estimate_all_lo": 199.73967474324948,
+   "estimate_all_hi": 200.1180887515359,
+   "estimate_cut_mean": 69.38009854272705,
+   "estimate_cut_lo": 69.19457527682775,
+   "estimate_cut_hi": 69.56562180862636
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 1.4035479952941743,
+   "less_pct_lo": 1.3802208240357172,
+   "less_pct_hi": 1.4278982435839103,
+   "estimate_all_mean": 199.99852030213816,
+   "estimate_all_lo": 198.69001684350937,
+   "estimate_all_hi": 201.30702376076695,
+   "estimate_cut_mean": 197.1914450798195,
+   "estimate_cut_lo": 195.88265373672647,
+   "estimate_cut_hi": 198.5002364229125
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 4.953859901980451,
+   "less_pct_lo": 4.897088030505277,
+   "less_pct_hi": 5.012972684497833,
+   "estimate_all_mean": 199.99852030213816,
+   "estimate_all_lo": 198.69001684350937,
+   "estimate_all_hi": 201.30702376076695,
+   "estimate_cut_mean": 190.09087380033625,
+   "estimate_cut_lo": 188.78659409968077,
+   "estimate_cut_hi": 191.39515350099174
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 9.879772903496264,
+   "less_pct_lo": 9.777680710822882,
+   "less_pct_hi": 9.983979035293777,
+   "estimate_all_mean": 199.99852030213816,
+   "estimate_all_lo": 198.69001684350937,
+   "estimate_all_hi": 201.30702376076695,
+   "estimate_cut_mean": 180.23912068593404,
+   "estimate_cut_lo": 178.94257937988897,
+   "estimate_cut_hi": 181.5356619919791
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 1.4005053060852424,
+   "less_pct_lo": 1.388602897313353,
+   "less_pct_hi": 1.4133991200666804,
+   "estimate_all_mean": 199.99488958839802,
+   "estimate_all_lo": 199.33268584223515,
+   "estimate_all_hi": 200.6570933345609,
+   "estimate_cut_mean": 197.1939505478132,
+   "estimate_cut_lo": 196.53270992823627,
+   "estimate_cut_hi": 197.8551911673901
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 4.966801921155817,
+   "less_pct_lo": 4.9336131175338265,
+   "less_pct_hi": 4.999954201989936,
+   "estimate_all_mean": 199.99488958839802,
+   "estimate_all_lo": 199.33268584223515,
+   "estimate_all_hi": 200.6570933345609,
+   "estimate_cut_mean": 190.061539570108,
+   "estimate_cut_lo": 189.40220303456965,
+   "estimate_cut_hi": 190.72087610564637
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 9.9104713248223,
+   "less_pct_lo": 9.85293922574455,
+   "less_pct_hi": 9.965124923046897,
+   "estimate_all_mean": 199.99488958839802,
+   "estimate_all_lo": 199.33268584223515,
+   "estimate_all_hi": 200.6570933345609,
+   "estimate_cut_mean": 180.1744534046298,
+   "estimate_cut_lo": 179.51867544087636,
+   "estimate_cut_hi": 180.8302313683832
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 1.3991115754523054,
+   "less_pct_lo": 1.390581843810614,
+   "less_pct_hi": 1.4075844280930472,
+   "estimate_all_mean": 200.0561270519538,
+   "estimate_all_lo": 199.7004742175133,
+   "estimate_all_hi": 200.41177988639433,
+   "estimate_cut_mean": 197.25711862096836,
+   "estimate_cut_lo": 196.90128680433847,
+   "estimate_cut_hi": 197.61295043759824
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 4.956726602541117,
+   "less_pct_lo": 4.9324786117944,
+   "less_pct_hi": 4.979532155214683,
+   "estimate_all_mean": 200.0561270519538,
+   "estimate_all_lo": 199.7004742175133,
+   "estimate_all_hi": 200.41177988639433,
+   "estimate_cut_mean": 190.13989178235613,
+   "estimate_cut_lo": 189.78360855713382,
+   "estimate_cut_hi": 190.49617500757844
+  },
+  {
+   "setting": "ばらつき大・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 9.89855800722349,
+   "less_pct_lo": 9.8588579740876,
+   "less_pct_hi": 9.936409841086514,
+   "estimate_all_mean": 200.0561270519538,
+   "estimate_all_lo": 199.7004742175133,
+   "estimate_all_hi": 200.41177988639433,
+   "estimate_cut_mean": 180.25345526871143,
+   "estimate_cut_lo": 179.89839374638814,
+   "estimate_cut_hi": 180.60851679103473
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 6.005896450355596,
+   "less_pct_lo": 5.955618573894767,
+   "less_pct_hi": 6.055460275231489,
+   "estimate_all_mean": 199.70692223400636,
+   "estimate_all_lo": 198.72772266104676,
+   "estimate_all_hi": 200.68612180696596,
+   "estimate_cut_mean": 187.7127312804397,
+   "estimate_cut_lo": 186.73180147177817,
+   "estimate_cut_hi": 188.69366108910123
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 18.026243640519755,
+   "less_pct_lo": 17.908741597006326,
+   "less_pct_hi": 18.14518951467104,
+   "estimate_all_mean": 199.70692223400636,
+   "estimate_all_lo": 198.72772266104676,
+   "estimate_all_hi": 200.68612180696596,
+   "estimate_cut_mean": 163.70726586512103,
+   "estimate_cut_lo": 162.744854517504,
+   "estimate_cut_hi": 164.66967721273807
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 30.969010486947425,
+   "less_pct_lo": 30.789763491773634,
+   "less_pct_hi": 31.149658175539283,
+   "estimate_all_mean": 199.70692223400636,
+   "estimate_all_lo": 198.72772266104676,
+   "estimate_all_hi": 200.68612180696596,
+   "estimate_cut_mean": 137.85966454419693,
+   "estimate_cut_lo": 136.92621746264302,
+   "estimate_cut_hi": 138.79311162575084
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 6.022612695321317,
+   "less_pct_lo": 5.995362217926878,
+   "less_pct_hi": 6.048475376906984,
+   "estimate_all_mean": 200.18590092895332,
+   "estimate_all_lo": 199.66371746963287,
+   "estimate_all_hi": 200.70808438827376,
+   "estimate_cut_mean": 188.12947944536282,
+   "estimate_cut_lo": 187.60804595109514,
+   "estimate_cut_hi": 188.6509129396305
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 18.024430901714016,
+   "less_pct_lo": 17.954329768990757,
+   "less_pct_hi": 18.09107365636994,
+   "estimate_all_mean": 200.18590092895332,
+   "estimate_all_lo": 199.66371746963287,
+   "estimate_all_hi": 200.70808438827376,
+   "estimate_cut_mean": 164.10353154104047,
+   "estimate_cut_lo": 163.5864840670593,
+   "estimate_cut_hi": 164.62057901502163
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 30.9839709865959,
+   "less_pct_lo": 30.876128213956488,
+   "less_pct_hi": 31.08513481043808,
+   "estimate_all_mean": 200.18590092895332,
+   "estimate_all_lo": 199.66371746963287,
+   "estimate_all_hi": 200.70808438827376,
+   "estimate_cut_mean": 138.16035946587084,
+   "estimate_cut_lo": 137.6585154720483,
+   "estimate_cut_hi": 138.6622034596934
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 6.016444063184023,
+   "less_pct_lo": 5.998788643348731,
+   "less_pct_hi": 6.035023356163599,
+   "estimate_all_mean": 200.1749967930244,
+   "estimate_all_lo": 199.9024702380041,
+   "estimate_all_hi": 200.4475233480447,
+   "estimate_cut_mean": 188.13158008249167,
+   "estimate_cut_lo": 187.85913264354295,
+   "estimate_cut_hi": 188.40402752144038
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 18.01392658913611,
+   "less_pct_lo": 17.970001379555637,
+   "less_pct_hi": 18.05804575035692,
+   "estimate_all_mean": 200.1749967930244,
+   "estimate_all_lo": 199.9024702380041,
+   "estimate_all_hi": 200.4475233480447,
+   "estimate_cut_mean": 164.11561982092343,
+   "estimate_cut_lo": 163.84098489277338,
+   "estimate_cut_hi": 164.39025474907348
+  },
+  {
+   "setting": "ばらつき大・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 30.99352307402653,
+   "less_pct_lo": 30.92354697279573,
+   "less_pct_hi": 31.06414446206398,
+   "estimate_all_mean": 200.1749967930244,
+   "estimate_all_lo": 199.9024702380041,
+   "estimate_all_hi": 200.4475233480447,
+   "estimate_cut_mean": 138.13371297354652,
+   "estimate_cut_lo": 137.85735374119596,
+   "estimate_cut_hi": 138.41007220589708
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 0.015599484180750522,
+   "less_pct_lo": 0.013004874141978318,
+   "less_pct_hi": 0.018138018794076335,
+   "estimate_all_mean": 200.0426433282885,
+   "estimate_all_lo": 198.94281565824366,
+   "estimate_all_hi": 201.14247099833335,
+   "estimate_cut_mean": 200.01143770778774,
+   "estimate_cut_lo": 198.9115053807894,
+   "estimate_cut_hi": 201.11137003478606
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 1.7072734299752756,
+   "less_pct_lo": 1.6687897269972447,
+   "less_pct_hi": 1.7458829823960413,
+   "estimate_all_mean": 200.0426433282885,
+   "estimate_all_lo": 198.94281565824366,
+   "estimate_all_hi": 201.14247099833335,
+   "estimate_cut_mean": 196.62736843012442,
+   "estimate_cut_lo": 195.5301553937426,
+   "estimate_cut_hi": 197.72458146650624
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 9.656430803177606,
+   "less_pct_lo": 9.542212390979543,
+   "less_pct_hi": 9.76823406370127,
+   "estimate_all_mean": 200.0426433282885,
+   "estimate_all_lo": 198.94281565824366,
+   "estimate_all_hi": 201.14247099833335,
+   "estimate_cut_mean": 180.7256638984449,
+   "estimate_cut_lo": 179.64227073077285,
+   "estimate_cut_hi": 181.80905706611696
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 0.01588147936107953,
+   "less_pct_lo": 0.0144450271366095,
+   "less_pct_hi": 0.01737297148775796,
+   "estimate_all_mean": 199.99760578459706,
+   "estimate_all_lo": 199.42703083222332,
+   "estimate_all_hi": 200.5681807369708,
+   "estimate_cut_mean": 199.96584320611174,
+   "estimate_cut_lo": 199.39526497387536,
+   "estimate_cut_hi": 200.53642143834813
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 1.7430595035652363,
+   "less_pct_lo": 1.7214191115376163,
+   "less_pct_hi": 1.7638919535729283,
+   "estimate_all_mean": 199.99760578459706,
+   "estimate_all_lo": 199.42703083222332,
+   "estimate_all_hi": 200.5681807369708,
+   "estimate_cut_mean": 196.5115285100657,
+   "estimate_cut_lo": 195.94211654381826,
+   "estimate_cut_hi": 197.08094047631312
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 9.64640837608981,
+   "less_pct_lo": 9.57940032286486,
+   "less_pct_hi": 9.708359507830679,
+   "estimate_all_mean": 199.99760578459706,
+   "estimate_all_lo": 199.42703083222332,
+   "estimate_all_hi": 200.5681807369708,
+   "estimate_cut_mean": 180.70501998821257,
+   "estimate_cut_lo": 180.13797668646802,
+   "estimate_cut_hi": 181.27206328995712
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 0.016080242249527643,
+   "less_pct_lo": 0.015076054995390997,
+   "less_pct_hi": 0.017151057600575947,
+   "estimate_all_mean": 199.9625779736121,
+   "estimate_all_lo": 199.65640774872952,
+   "estimate_all_hi": 200.26874819849468,
+   "estimate_cut_mean": 199.93042350666548,
+   "estimate_cut_lo": 199.6242280575919,
+   "estimate_cut_hi": 200.23661895573906
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 1.7532057422321223,
+   "less_pct_lo": 1.7370744850017068,
+   "less_pct_hi": 1.7686514826933974,
+   "estimate_all_mean": 199.9625779736121,
+   "estimate_all_lo": 199.65640774872952,
+   "estimate_all_hi": 200.26874819849468,
+   "estimate_cut_mean": 196.45682257426333,
+   "estimate_cut_lo": 196.15063453574973,
+   "estimate_cut_hi": 196.76301061277692
+  },
+  {
+   "setting": "そろう・もとの割れ方",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 9.662210495714241,
+   "less_pct_lo": 9.614306685669895,
+   "less_pct_hi": 9.7073685364653,
+   "estimate_all_mean": 199.9625779736121,
+   "estimate_all_lo": 199.65640774872952,
+   "estimate_all_hi": 200.26874819849468,
+   "estimate_cut_mean": 180.64177277714498,
+   "estimate_cut_lo": 180.3299953771923,
+   "estimate_cut_hi": 180.95355017709767
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 5,
+   "less_pct_mean": 2.3093794265091616,
+   "less_pct_lo": 2.276943462400836,
+   "less_pct_hi": 2.3421238108874376,
+   "estimate_all_mean": 199.56090051798313,
+   "estimate_all_lo": 198.7896068440257,
+   "estimate_all_hi": 200.33219419194054,
+   "estimate_cut_mean": 194.95228213806445,
+   "estimate_cut_lo": 194.18210907982504,
+   "estimate_cut_hi": 195.72245519630386
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 10,
+   "less_pct_mean": 24.14427860149314,
+   "less_pct_lo": 24.002333230302284,
+   "less_pct_hi": 24.28264534521515,
+   "estimate_all_mean": 199.56090051798313,
+   "estimate_all_lo": 198.7896068440257,
+   "estimate_all_hi": 200.33219419194054,
+   "estimate_cut_mean": 151.37836071727273,
+   "estimate_cut_lo": 150.63366614370838,
+   "estimate_cut_hi": 152.12305529083707
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 10,
+   "cut_pct": 15,
+   "less_pct_mean": 47.247068832869175,
+   "less_pct_lo": 47.03906236974163,
+   "less_pct_hi": 47.45173953496151,
+   "estimate_all_mean": 199.56090051798313,
+   "estimate_all_lo": 198.7896068440257,
+   "estimate_all_hi": 200.33219419194054,
+   "estimate_cut_mean": 105.27422448675806,
+   "estimate_cut_lo": 104.59392784226284,
+   "estimate_cut_hi": 105.95452113125327
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 5,
+   "less_pct_mean": 2.3116307314198115,
+   "less_pct_lo": 2.2919369422695146,
+   "less_pct_hi": 2.331122928339636,
+   "estimate_all_mean": 200.27462621544717,
+   "estimate_all_lo": 199.87090642610823,
+   "estimate_all_hi": 200.6783460047861,
+   "estimate_cut_mean": 195.64501640861477,
+   "estimate_cut_lo": 195.24078604534967,
+   "estimate_cut_hi": 196.04924677187987
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 10,
+   "less_pct_mean": 24.12118509513673,
+   "less_pct_lo": 24.04233238017044,
+   "less_pct_hi": 24.200517990677945,
+   "estimate_all_mean": 200.27462621544717,
+   "estimate_all_lo": 199.87090642610823,
+   "estimate_all_hi": 200.6783460047861,
+   "estimate_cut_mean": 151.96601292742596,
+   "estimate_cut_lo": 151.57332724934662,
+   "estimate_cut_hi": 152.3586986055053
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 30,
+   "cut_pct": 15,
+   "less_pct_mean": 47.21931550883679,
+   "less_pct_lo": 47.09949313318297,
+   "less_pct_hi": 47.337262084273874,
+   "estimate_all_mean": 200.27462621544717,
+   "estimate_all_lo": 199.87090642610823,
+   "estimate_all_hi": 200.6783460047861,
+   "estimate_cut_mean": 105.70631857863164,
+   "estimate_cut_lo": 105.33004767405205,
+   "estimate_cut_hi": 106.08258948321122
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 5,
+   "less_pct_mean": 2.3165543626701313,
+   "less_pct_lo": 2.301567361390631,
+   "less_pct_hi": 2.331663579792967,
+   "estimate_all_mean": 200.1925066702442,
+   "estimate_all_lo": 199.97382711164647,
+   "estimate_all_hi": 200.41118622884193,
+   "estimate_cut_mean": 195.554938423236,
+   "estimate_cut_lo": 195.3344653830742,
+   "estimate_cut_hi": 195.7754114633978
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 10,
+   "less_pct_mean": 24.132604913491406,
+   "less_pct_lo": 24.074599081102942,
+   "less_pct_hi": 24.191667602266683,
+   "estimate_all_mean": 200.1925066702442,
+   "estimate_all_lo": 199.97382711164647,
+   "estimate_all_hi": 200.41118622884193,
+   "estimate_cut_mean": 151.88083996909927,
+   "estimate_cut_lo": 151.65035929866468,
+   "estimate_cut_hi": 152.11132063953386
+  },
+  {
+   "setting": "そろう・片の数が2倍",
+   "keep_pct": 60,
+   "cut_pct": 15,
+   "less_pct_mean": 47.24766453787554,
+   "less_pct_lo": 47.15709831753805,
+   "less_pct_hi": 47.33493478032901,
+   "estimate_all_mean": 200.1925066702442,
+   "estimate_all_lo": 199.97382711164647,
+   "estimate_all_hi": 200.41118622884193,
+   "estimate_cut_mean": 105.60622268872311,
+   "estimate_cut_lo": 105.36505788232726,
+   "estimate_cut_hi": 105.84738749511895
+  }
+ ],
+ "by_size": [
+  {
+   "setting": "もとの割れ方",
+   "kind": "小",
+   "rim_pieces_per_vessel": 2.2528,
+   "less_pct_mean": 0.29944735116708143,
+   "less_pct_lo": 0.2882885349181802,
+   "less_pct_hi": 0.3122255536657026,
+   "before_pct_mean": 0.3021076532882437,
+   "before_pct_lo": 0.29518171259327197,
+   "before_pct_hi": 0.3088162039217392
+  },
+  {
+   "setting": "もとの割れ方",
+   "kind": "中",
+   "rim_pieces_per_vessel": 3.834616666666667,
+   "less_pct_mean": 2.8839221612888544,
+   "less_pct_lo": 2.832055076204242,
+   "less_pct_hi": 2.931615924787096,
+   "before_pct_mean": 2.8781789005486345,
+   "before_pct_lo": 2.85233826844587,
+   "before_pct_hi": 2.905025748782403
+  },
+  {
+   "setting": "もとの割れ方",
+   "kind": "大",
+   "rim_pieces_per_vessel": 6.5732124999999995,
+   "less_pct_mean": 13.44624945261328,
+   "less_pct_lo": 13.319510213844152,
+   "less_pct_hi": 13.580396546694534,
+   "before_pct_mean": 13.46983978290283,
+   "before_pct_lo": 13.403766274919233,
+   "before_pct_hi": 13.531510411494986
+  },
+  {
+   "setting": "片の数が2倍",
+   "kind": "小",
+   "rim_pieces_per_vessel": 4.757345,
+   "less_pct_mean": 6.018508942342793,
+   "less_pct_lo": 5.962443440725907,
+   "less_pct_hi": 6.076290414005724,
+   "before_pct_mean": 6.064400145763029,
+   "before_pct_lo": 6.031981157085151,
+   "before_pct_hi": 6.098487703244405
+  },
+  {
+   "setting": "片の数が2倍",
+   "kind": "中",
+   "rim_pieces_per_vessel": 8.334583333333333,
+   "less_pct_mean": 24.658234854023455,
+   "less_pct_lo": 24.507191429877313,
+   "less_pct_hi": 24.796322493072694,
+   "before_pct_mean": 24.665289205110085,
+   "before_pct_lo": 24.577225125630882,
+   "before_pct_hi": 24.750411228759745
+  },
+  {
+   "setting": "片の数が2倍",
+   "kind": "大",
+   "rim_pieces_per_vessel": 13.718912499999998,
+   "less_pct_mean": 58.606963416228,
+   "less_pct_lo": 58.39095556619433,
+   "less_pct_hi": 58.812368210408444,
+   "before_pct_mean": 58.628898300657696,
+   "before_pct_lo": 58.50986567588503,
+   "before_pct_hi": 58.74731787820484
+  }
+ ],
+ "remade_fields": [
+  {
+   "seed": 299201,
+   "less_pct_usual": 3.7276682376532255,
+   "less_pct_fine": 22.133083123134657
+  },
+  {
+   "seed": 299202,
+   "less_pct_usual": 3.7087530994641127,
+   "less_pct_fine": 22.15320415865316
+  },
+  {
+   "seed": 299203,
+   "less_pct_usual": 3.710256616004859,
+   "less_pct_fine": 22.189608993706933
+  },
+  {
+   "seed": 299204,
+   "less_pct_usual": 3.7161159544784605,
+   "less_pct_fine": 22.15974312482628
+  },
+  {
+   "seed": 299205,
+   "less_pct_usual": 3.7244600229853986,
+   "less_pct_fine": 22.16274911264515
+  }
+ ]
+}
