@@ -1,0 +1,465 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_n": 60233,
+   "run1_first3_ms": [
+    9.1866,
+    15.6928,
+    88.1164
+   ],
+   "run1_first3_dev": [
+    387,
+    346,
+    336
+   ],
+   "run1_cmin_first3": [
+    2426.0348,
+    -75.4097,
+    284.4577
+   ],
+   "run1_cslot_first3": [
+    1.1883,
+    1.0264,
+    3.9599
+   ],
+   "n_total": 1199080,
+   "n_mean": 59954.0,
+   "use_pct_mean": 16.6539,
+   "lost_pure_pct": 28.3663,
+   "lost_slot_pct": 15.3857,
+   "lost_pure_run_mean": 28.366,
+   "clusters_total": 155866,
+   "lost_in_clusters": 340135
+  },
+  "got": {
+   "run1_n": 60233,
+   "run1_first3_ms": [
+    9.1866,
+    15.6928,
+    88.1164
+   ],
+   "run1_first3_dev": [
+    387,
+    346,
+    336
+   ],
+   "run1_cmin_first3": [
+    2426.0348,
+    -75.4097,
+    284.4577
+   ],
+   "run1_cslot_first3": [
+    1.1883,
+    1.0264,
+    3.9599
+   ],
+   "n_total": 1199080,
+   "n_mean": 59954.0,
+   "use_pct_mean": 16.6539,
+   "lost_pure_pct": 28.3663,
+   "lost_slot_pct": 15.3857,
+   "lost_pure_run_mean": 28.366,
+   "clusters_total": 155866,
+   "lost_in_clusters": 340135
+  },
+  "all_equal": true
+ },
+ "setting": {
+  "devices": 750,
+  "hours_main": 5,
+  "hours_check": 2,
+  "max_retry": 15,
+  "rand_ms": 100.0,
+  "double_first_ms": 10.0,
+  "double_cap_ms": 1280.0,
+  "seed": 2701
+ },
+ "main": {
+  "rand": {
+   "devices": 750,
+   "hours": 5,
+   "n_msg": 224585,
+   "n_sends": 840105,
+   "deliv_pct": 88.558,
+   "lost_pct": 11.442,
+   "first_ok_pct": 57.991,
+   "ok_per_send_pct": 23.674,
+   "sends_per_msg": 3.741,
+   "use_set_pct": 12.477,
+   "use_with_retry_pct": 46.673,
+   "delay_mean_ms": 79.813,
+   "delay_med_ms": 10.0,
+   "delay_q90_ms": 231.409,
+   "delay_q99_ms": 808.937,
+   "delay_max_ms": 1244.156,
+   "deliv_hour_min_pct": 87.349,
+   "deliv_hour_max_pct": 89.551
+  },
+  "double": {
+   "devices": 750,
+   "hours": 5,
+   "n_msg": 224585,
+   "n_sends": 665448,
+   "deliv_pct": 99.54,
+   "lost_pct": 0.46,
+   "first_ok_pct": 58.623,
+   "ok_per_send_pct": 33.594,
+   "sends_per_msg": 2.963,
+   "use_set_pct": 12.477,
+   "use_with_retry_pct": 36.969,
+   "delay_mean_ms": 208.541,
+   "delay_med_ms": 10.0,
+   "delay_q90_ms": 471.729,
+   "delay_q99_ms": 3320.376,
+   "delay_max_ms": 8339.116,
+   "deliv_hour_min_pct": 99.381,
+   "deliv_hour_max_pct": 99.752
+  },
+  "no_retry_deliv_pct": 77.908,
+  "q99_ratio_double_over_rand": 4.105,
+  "mean_ratio_double_over_rand": 2.613,
+  "deliv_diff_pt": 10.982,
+  "delay_bins": {
+   "rand": [
+    65.484,
+    13.042,
+    21.32,
+    0.153
+   ],
+   "double": [
+    58.894,
+    16.572,
+    18.949,
+    5.584
+   ]
+  }
+ },
+ "by_devices": [
+  {
+   "devices": 500,
+   "no_retry_deliv_pct": 84.891,
+   "rand_deliv_pct": 99.685,
+   "rand_sends_per_msg": 1.441,
+   "rand_use_set_pct": 8.339,
+   "rand_use_with_retry_pct": 12.018,
+   "rand_delay_mean_ms": 33.727,
+   "rand_delay_q99_ms": 365.359,
+   "double_deliv_pct": 100.0,
+   "double_sends_per_msg": 1.812,
+   "double_use_set_pct": 8.339,
+   "double_use_with_retry_pct": 15.112,
+   "double_delay_mean_ms": 51.347,
+   "double_delay_q99_ms": 768.798
+  },
+  {
+   "devices": 625,
+   "no_retry_deliv_pct": 81.344,
+   "rand_deliv_pct": 97.784,
+   "rand_sends_per_msg": 2.01,
+   "rand_use_set_pct": 10.41,
+   "rand_use_with_retry_pct": 20.922,
+   "rand_delay_mean_ms": 51.647,
+   "rand_delay_q99_ms": 620.995,
+   "double_deliv_pct": 100.0,
+   "double_sends_per_msg": 2.209,
+   "double_use_set_pct": 10.41,
+   "double_use_with_retry_pct": 22.995,
+   "double_delay_mean_ms": 91.183,
+   "double_delay_q99_ms": 1580.304
+  },
+  {
+   "devices": 750,
+   "no_retry_deliv_pct": 77.954,
+   "rand_deliv_pct": 88.282,
+   "rand_sends_per_msg": 3.821,
+   "rand_use_set_pct": 12.485,
+   "rand_use_with_retry_pct": 47.708,
+   "rand_delay_mean_ms": 82.657,
+   "rand_delay_q99_ms": 814.562,
+   "double_deliv_pct": 99.567,
+   "double_sends_per_msg": 2.972,
+   "double_use_set_pct": 12.485,
+   "double_use_with_retry_pct": 37.111,
+   "double_delay_mean_ms": 211.072,
+   "double_delay_q99_ms": 3317.391
+  },
+  {
+   "devices": 875,
+   "no_retry_deliv_pct": 74.562,
+   "rand_deliv_pct": 60.036,
+   "rand_sends_per_msg": 8.24,
+   "rand_use_set_pct": 14.587,
+   "rand_use_with_retry_pct": 120.2,
+   "rand_delay_mean_ms": 135.349,
+   "rand_delay_q99_ms": 920.572,
+   "double_deliv_pct": 48.374,
+   "double_sends_per_msg": 11.137,
+   "double_use_set_pct": 14.587,
+   "double_use_with_retry_pct": 162.455,
+   "double_delay_mean_ms": 1085.13,
+   "double_delay_q99_ms": 6631.658
+  },
+  {
+   "devices": 1000,
+   "no_retry_deliv_pct": 71.487,
+   "rand_deliv_pct": 25.974,
+   "rand_sends_per_msg": 12.974,
+   "rand_use_set_pct": 16.67,
+   "rand_use_with_retry_pct": 216.277,
+   "rand_delay_mean_ms": 212.72,
+   "rand_delay_q99_ms": 987.473,
+   "double_deliv_pct": 12.683,
+   "double_sends_per_msg": 15.024,
+   "double_use_set_pct": 16.67,
+   "double_use_with_retry_pct": 250.449,
+   "double_delay_mean_ms": 1855.654,
+   "double_delay_q99_ms": 7137.399
+  }
+ ],
+ "by_width": [
+  {
+   "devices": 750,
+   "rule": "rand",
+   "setting": "でたらめ 0〜50ms",
+   "deliv_pct": 74.678,
+   "sends_per_msg": 5.889,
+   "use_with_retry_pct": 73.522,
+   "delay_mean_ms": 61.661,
+   "delay_q90_ms": 198.898,
+   "delay_q99_ms": 520.217
+  },
+  {
+   "devices": 750,
+   "rule": "rand",
+   "setting": "でたらめ 0〜100ms（主）",
+   "deliv_pct": 88.282,
+   "sends_per_msg": 3.821,
+   "use_with_retry_pct": 47.708,
+   "delay_mean_ms": 82.657,
+   "delay_q90_ms": 246.544,
+   "delay_q99_ms": 814.562
+  },
+  {
+   "devices": 750,
+   "rule": "rand",
+   "setting": "でたらめ 0〜200ms",
+   "deliv_pct": 97.281,
+   "sends_per_msg": 2.173,
+   "use_with_retry_pct": 27.126,
+   "delay_mean_ms": 96.676,
+   "delay_q90_ms": 279.292,
+   "delay_q99_ms": 1068.775
+  },
+  {
+   "devices": 750,
+   "rule": "rand",
+   "setting": "でたらめ 0〜400ms",
+   "deliv_pct": 99.978,
+   "sends_per_msg": 1.523,
+   "use_with_retry_pct": 19.018,
+   "delay_mean_ms": 119.028,
+   "delay_q90_ms": 392.21,
+   "delay_q99_ms": 1049.758
+  },
+  {
+   "devices": 750,
+   "rule": "double",
+   "setting": "2倍 最初5ms・上限640ms",
+   "deliv_pct": 96.395,
+   "sends_per_msg": 4.114,
+   "use_with_retry_pct": 51.365,
+   "delay_mean_ms": 230.863,
+   "delay_q90_ms": 768.567,
+   "delay_q99_ms": 2648.747
+  },
+  {
+   "devices": 750,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限1,280ms（主）",
+   "deliv_pct": 99.567,
+   "sends_per_msg": 2.972,
+   "use_with_retry_pct": 37.111,
+   "delay_mean_ms": 211.072,
+   "delay_q90_ms": 478.59,
+   "delay_q99_ms": 3317.391
+  },
+  {
+   "devices": 750,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限640ms",
+   "deliv_pct": 97.419,
+   "sends_per_msg": 3.359,
+   "use_with_retry_pct": 41.938,
+   "delay_mean_ms": 189.052,
+   "delay_q90_ms": 522.25,
+   "delay_q99_ms": 2537.731
+  },
+  {
+   "devices": 750,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限2,560ms",
+   "deliv_pct": 99.952,
+   "sends_per_msg": 2.863,
+   "use_with_retry_pct": 35.749,
+   "delay_mean_ms": 228.515,
+   "delay_q90_ms": 459.9,
+   "delay_q99_ms": 4146.055
+  },
+  {
+   "devices": 750,
+   "rule": "double",
+   "setting": "2倍 最初20ms・上限2,560ms",
+   "deliv_pct": 99.998,
+   "sends_per_msg": 2.282,
+   "use_with_retry_pct": 28.492,
+   "delay_mean_ms": 158.94,
+   "delay_q90_ms": 282.17,
+   "delay_q99_ms": 3197.088
+  },
+  {
+   "devices": 1000,
+   "rule": "rand",
+   "setting": "でたらめ 0〜50ms",
+   "deliv_pct": 28.513,
+   "sends_per_msg": 12.482,
+   "use_with_retry_pct": 208.079,
+   "delay_mean_ms": 104.225,
+   "delay_q90_ms": 359.435,
+   "delay_q99_ms": 559.26
+  },
+  {
+   "devices": 1000,
+   "rule": "rand",
+   "setting": "でたらめ 0〜100ms（主）",
+   "deliv_pct": 25.974,
+   "sends_per_msg": 12.974,
+   "use_with_retry_pct": 216.277,
+   "delay_mean_ms": 212.72,
+   "delay_q90_ms": 674.057,
+   "delay_q99_ms": 987.473
+  },
+  {
+   "devices": 1000,
+   "rule": "rand",
+   "setting": "でたらめ 0〜200ms",
+   "deliv_pct": 19.012,
+   "sends_per_msg": 14.022,
+   "use_with_retry_pct": 233.74,
+   "delay_mean_ms": 516.476,
+   "delay_q90_ms": 1370.484,
+   "delay_q99_ms": 1847.626
+  },
+  {
+   "devices": 1000,
+   "rule": "rand",
+   "setting": "でたらめ 0〜400ms",
+   "deliv_pct": 11.14,
+   "sends_per_msg": 15.104,
+   "use_with_retry_pct": 251.772,
+   "delay_mean_ms": 1473.646,
+   "delay_q90_ms": 2926.388,
+   "delay_q99_ms": 3703.897
+  },
+  {
+   "devices": 1000,
+   "rule": "double",
+   "setting": "2倍 最初5ms・上限640ms",
+   "deliv_pct": 17.092,
+   "sends_per_msg": 14.632,
+   "use_with_retry_pct": 243.913,
+   "delay_mean_ms": 916.187,
+   "delay_q90_ms": 2584.692,
+   "delay_q99_ms": 3621.263
+  },
+  {
+   "devices": 1000,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限1,280ms（主）",
+   "deliv_pct": 12.683,
+   "sends_per_msg": 15.024,
+   "use_with_retry_pct": 250.449,
+   "delay_mean_ms": 1855.654,
+   "delay_q90_ms": 5159.603,
+   "delay_q99_ms": 7137.399
+  },
+  {
+   "devices": 1000,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限640ms",
+   "deliv_pct": 13.58,
+   "sends_per_msg": 14.936,
+   "use_with_retry_pct": 248.977,
+   "delay_mean_ms": 1129.874,
+   "delay_q90_ms": 2946.433,
+   "delay_q99_ms": 3997.411
+  },
+  {
+   "devices": 1000,
+   "rule": "double",
+   "setting": "2倍 最初10ms・上限2,560ms",
+   "deliv_pct": 12.307,
+   "sends_per_msg": 15.065,
+   "use_with_retry_pct": 251.13,
+   "delay_mean_ms": 2978.646,
+   "delay_q90_ms": 8870.654,
+   "delay_q99_ms": 12458.886
+  },
+  {
+   "devices": 1000,
+   "rule": "double",
+   "setting": "2倍 最初20ms・上限2,560ms",
+   "deliv_pct": 11.31,
+   "sends_per_msg": 15.133,
+   "use_with_retry_pct": 252.266,
+   "delay_mean_ms": 3655.087,
+   "delay_q90_ms": 10251.97,
+   "delay_q99_ms": 14169.739
+  }
+ ],
+ "by_limit": [
+  {
+   "max_retry": 3,
+   "rand_deliv_pct": 94.55,
+   "rand_sends_per_msg": 1.545,
+   "rand_delay_mean_ms": 34.548,
+   "rand_delay_q99_ms": 227.335,
+   "double_deliv_pct": 83.578,
+   "double_sends_per_msg": 1.794,
+   "double_delay_mean_ms": 17.56,
+   "double_delay_q99_ms": 93.034
+  },
+  {
+   "max_retry": 7,
+   "rand_deliv_pct": 95.754,
+   "rand_sends_per_msg": 1.958,
+   "rand_delay_mean_ms": 51.729,
+   "rand_delay_q99_ms": 408.287,
+   "double_deliv_pct": 95.658,
+   "double_sends_per_msg": 2.629,
+   "double_delay_mean_ms": 80.02,
+   "double_delay_q99_ms": 865.768
+  },
+  {
+   "max_retry": 15,
+   "rand_deliv_pct": 88.282,
+   "rand_sends_per_msg": 3.821,
+   "rand_delay_mean_ms": 82.657,
+   "rand_delay_q99_ms": 814.562,
+   "double_deliv_pct": 99.567,
+   "double_sends_per_msg": 2.972,
+   "double_delay_mean_ms": 211.072,
+   "double_delay_q99_ms": 3317.391
+  },
+  {
+   "max_retry": 31,
+   "rand_deliv_pct": 4.082,
+   "rand_sends_per_msg": 30.982,
+   "rand_delay_mean_ms": 374.037,
+   "rand_delay_q99_ms": 1912.441,
+   "double_deliv_pct": 65.15,
+   "double_sends_per_msg": 13.149,
+   "double_delay_mean_ms": 292.159,
+   "double_delay_q99_ms": 4871.403
+  }
+ ]
+}
