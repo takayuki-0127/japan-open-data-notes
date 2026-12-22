@@ -1,0 +1,318 @@
+{
+ "field_check": {
+  "expected": {
+   "col_first10": "いたかのんんいんとん",
+   "table_top5": "かいんしう",
+   "table_top3_pct": [
+    7.6066,
+    6.6836,
+    6.2796
+   ],
+   "pair_info_bits": 1.05,
+   "text_first10": "をまいんわりてこきく",
+   "rank_token_pct_50": 8.272,
+   "kinds_50": 23.861,
+   "rank_token_pct_100": 9.733,
+   "kinds_100": 31.297,
+   "rank_token_pct_300": 12.809,
+   "kinds_300": 40.548,
+   "rank_token_pct_1000": 16.3168,
+   "kinds_1000": 45.066,
+   "rank_token_pct_2000": 18.1504,
+   "kinds_2000": 45.779,
+   "pair_token_pct_100problems_1000": 73.342,
+   "pair_full_100problems_1000": 22
+  },
+  "got": {
+   "col_first10": "いたかのんんいんとん",
+   "table_top5": "かいんしう",
+   "table_top3_pct": [
+    7.6066,
+    6.6836,
+    6.2796
+   ],
+   "pair_info_bits": 1.05,
+   "text_first10": "をまいんわりてこきく",
+   "rank_token_pct_50": 8.272,
+   "kinds_50": 23.861,
+   "rank_token_pct_100": 9.733,
+   "kinds_100": 31.297,
+   "rank_token_pct_300": 12.809,
+   "kinds_300": 40.548,
+   "rank_token_pct_1000": 16.3168,
+   "kinds_1000": 45.066,
+   "rank_token_pct_2000": 18.1504,
+   "kinds_2000": 45.779,
+   "pair_token_pct_100problems_1000": 73.342,
+   "pair_full_100problems_1000": 22
+  },
+  "all_equal": true
+ },
+ "naive_check_problems": 200,
+ "example": {
+  "problem": 7,
+  "two": "しと",
+  "ring": "なはく",
+  "to_unseen": "ゆもえひ"
+ },
+ "by_length": [
+  {
+   "length": 300,
+   "wrong_kinds_mean": 37.311,
+   "right_kinds_mean": 3.3226,
+   "unseen_kinds_mean": 5.3664,
+   "two_%": 6.0936,
+   "two_low": 5.9543,
+   "two_high": 6.249,
+   "ring_%": 44.4057,
+   "ring_low": 43.7799,
+   "ring_high": 45.1094,
+   "to_unseen_%": 49.5007,
+   "to_unseen_low": 48.7965,
+   "to_unseen_high": 50.1558,
+   "two_of_closed_%": 12.0668,
+   "two_of_closed_low": 11.7566,
+   "two_of_closed_high": 12.3833,
+   "two_by_letters_%": 9.4677,
+   "ring_by_letters_%": 60.4519,
+   "to_unseen_by_letters_%": 30.0804,
+   "next_rank_%": 15.7846,
+   "within_3_ranks_%": 42.7343,
+   "rank_gap_median": 4,
+   "longest_ring_median": 9,
+   "longest_ring_q90": 18,
+   "problems_with_two_%": 67.36,
+   "problems_only_two_%": 0.0
+  },
+  {
+   "length": 1000,
+   "wrong_kinds_mean": 39.692,
+   "right_kinds_mean": 5.3694,
+   "unseen_kinds_mean": 0.9386,
+   "two_%": 9.5707,
+   "two_low": 9.3781,
+   "two_high": 9.7546,
+   "ring_%": 83.0706,
+   "ring_low": 82.5924,
+   "ring_high": 83.503,
+   "to_unseen_%": 7.3587,
+   "to_unseen_low": 6.937,
+   "to_unseen_high": 7.8117,
+   "two_of_closed_%": 10.3309,
+   "two_of_closed_low": 10.1174,
+   "two_of_closed_high": 10.5373,
+   "two_by_letters_%": 13.0517,
+   "ring_by_letters_%": 84.4077,
+   "to_unseen_by_letters_%": 2.5406,
+   "next_rank_%": 23.447,
+   "within_3_ranks_%": 58.8945,
+   "rank_gap_median": 3,
+   "longest_ring_median": 14,
+   "longest_ring_q90": 24,
+   "problems_with_two_%": 84.5,
+   "problems_only_two_%": 0.0
+  },
+  {
+   "length": 2000,
+   "wrong_kinds_mean": 39.023,
+   "right_kinds_mean": 6.7314,
+   "unseen_kinds_mean": 0.2456,
+   "two_%": 12.1703,
+   "two_low": 11.9472,
+   "two_high": 12.4103,
+   "ring_%": 87.3013,
+   "ring_low": 87.0398,
+   "ring_high": 87.5318,
+   "to_unseen_%": 0.5284,
+   "to_unseen_low": 0.4286,
+   "to_unseen_high": 0.6362,
+   "two_of_closed_%": 12.2349,
+   "two_of_closed_low": 12.017,
+   "two_of_closed_high": 12.4772,
+   "two_by_letters_%": 15.0736,
+   "ring_by_letters_%": 84.8158,
+   "to_unseen_by_letters_%": 0.1106,
+   "next_rank_%": 28.5175,
+   "within_3_ranks_%": 67.1712,
+   "rank_gap_median": 2,
+   "longest_ring_median": 13,
+   "longest_ring_q90": 21,
+   "problems_with_two_%": 90.74,
+   "problems_only_two_%": 0.0
+  }
+ ],
+ "ring_sizes": [
+  {
+   "length": 300,
+   "ring_from": 2,
+   "ring_to": 2,
+   "share_of_wrong_%": 6.0936
+  },
+  {
+   "length": 300,
+   "ring_from": 3,
+   "ring_to": 5,
+   "share_of_wrong_%": 12.882
+  },
+  {
+   "length": 300,
+   "ring_from": 6,
+   "ring_to": 10,
+   "share_of_wrong_%": 14.043
+  },
+  {
+   "length": 300,
+   "ring_from": 11,
+   "ring_to": 20,
+   "share_of_wrong_%": 12.9002
+  },
+  {
+   "length": 300,
+   "ring_from": 21,
+   "ring_to": 46,
+   "share_of_wrong_%": 4.5804
+  },
+  {
+   "length": 300,
+   "ring_from": -1,
+   "ring_to": -1,
+   "share_of_wrong_%": 49.5007
+  },
+  {
+   "length": 1000,
+   "ring_from": 2,
+   "ring_to": 2,
+   "share_of_wrong_%": 9.5707
+  },
+  {
+   "length": 1000,
+   "ring_from": 3,
+   "ring_to": 5,
+   "share_of_wrong_%": 21.0712
+  },
+  {
+   "length": 1000,
+   "ring_from": 6,
+   "ring_to": 10,
+   "share_of_wrong_%": 23.9953
+  },
+  {
+   "length": 1000,
+   "ring_from": 11,
+   "ring_to": 20,
+   "share_of_wrong_%": 26.2285
+  },
+  {
+   "length": 1000,
+   "ring_from": 21,
+   "ring_to": 46,
+   "share_of_wrong_%": 11.7757
+  },
+  {
+   "length": 1000,
+   "ring_from": -1,
+   "ring_to": -1,
+   "share_of_wrong_%": 7.3587
+  },
+  {
+   "length": 2000,
+   "ring_from": 2,
+   "ring_to": 2,
+   "share_of_wrong_%": 12.1703
+  },
+  {
+   "length": 2000,
+   "ring_from": 3,
+   "ring_to": 5,
+   "share_of_wrong_%": 26.8278
+  },
+  {
+   "length": 2000,
+   "ring_from": 6,
+   "ring_to": 10,
+   "share_of_wrong_%": 27.9225
+  },
+  {
+   "length": 2000,
+   "ring_from": 11,
+   "ring_to": 20,
+   "share_of_wrong_%": 25.8473
+  },
+  {
+   "length": 2000,
+   "ring_from": 21,
+   "ring_to": 46,
+   "share_of_wrong_%": 6.7037
+  },
+  {
+   "length": 2000,
+   "ring_from": -1,
+   "ring_to": -1,
+   "share_of_wrong_%": 0.5284
+  }
+ ],
+ "random_match": {
+  "two_of_closed_%": [
+   2.2754,
+   2.1852,
+   2.3657
+  ],
+  "formula_%": 2.2222
+ },
+ "pair_check": {
+  "problems": 500,
+  "length": 2000,
+  "kicks": 30,
+  "restored_%": [
+   83.1212,
+   80.0556,
+   86.1868
+  ],
+  "wrong_kinds_mean": 7.682,
+  "all": {
+   "two_%": [
+    12.6009,
+    10.6703,
+    14.7923
+   ],
+   "ring_%": [
+    86.0453,
+    83.5811,
+    88.1251
+   ],
+   "to_unseen_%": [
+    1.3538,
+    0.4595,
+    2.6381
+   ]
+  },
+  "rank_same_problems": {
+   "two_%": [
+    12.3853,
+    11.6997,
+    13.0962
+   ],
+   "ring_%": [
+    87.1636,
+    86.4028,
+    87.8939
+   ],
+   "to_unseen_%": [
+    0.4511,
+    0.2248,
+    0.7271
+   ]
+  },
+  "near_solved": {
+   "problems": 46,
+   "wrong_kinds": 105,
+   "two_%": 57.1429,
+   "ring_%": 31.4286,
+   "to_unseen_%": 11.4286,
+   "two_band_%": [
+    41.7287,
+    71.8485
+   ]
+  }
+ }
+}
