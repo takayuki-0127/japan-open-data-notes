@@ -1,0 +1,257 @@
+{
+ "field_check": {
+  "expected": {
+   "K": 117,
+   "m1_y1_first3_start": [
+    20291,
+    35083,
+    75711
+   ],
+   "m1_y1_first3_len": [
+    198,
+    180,
+    77
+   ],
+   "m1_y1_stops": 46,
+   "down_frac_m1_m3_pct": [
+    1.0008,
+    1.0014,
+    1.0012
+   ],
+   "down_frac_all9_pct": 1.0007,
+   "stops_per_year_mean": 43.8102,
+   "sys3_minutes_mean": 156.3361,
+   "sys3_frac_pct": 0.029744,
+   "sys3_formula_pct": 0.0298,
+   "sys3_count_mean": 2.6063,
+   "sys3_ep_len_mean": 59.9839,
+   "sys3_zero_years_pct": 7.61,
+   "sys3_year1_5_minutes": [
+    231,
+    166,
+    49,
+    13,
+    65
+   ],
+   "sys5_minutes_mean": 5.4061
+  },
+  "got": {
+   "K": 117,
+   "m1_y1_first3_start": [
+    20291,
+    35083,
+    75711
+   ],
+   "m1_y1_first3_len": [
+    198,
+    180,
+    77
+   ],
+   "m1_y1_stops": 46,
+   "down_frac_m1_m3_pct": [
+    1.0008,
+    1.0014,
+    1.0012
+   ],
+   "down_frac_all9_pct": 1.0007,
+   "stops_per_year_mean": 43.8102,
+   "sys3_minutes_mean": 156.3361,
+   "sys3_frac_pct": 0.029744,
+   "sys3_formula_pct": 0.0298,
+   "sys3_count_mean": 2.6063,
+   "sys3_ep_len_mean": 59.9839,
+   "sys3_zero_years_pct": 7.61,
+   "sys3_year1_5_minutes": [
+    231,
+    166,
+    49,
+    13,
+    65
+   ],
+   "sys5_minutes_mean": 5.4061
+  },
+  "all_equal": true
+ },
+ "main": {
+  "one": {
+   "frac_pct": 1.000777,
+   "min_mean": 5260.0838,
+   "count_mean": 43.7834,
+   "ep_len_mean": 120.1388,
+   "ep_len_median": 85.0,
+   "ep_len_p90": 247.0,
+   "zero_years_pct": 0.0,
+   "min_p10": 3888.0,
+   "min_median": 5198.0,
+   "min_p90": 6717.0,
+   "min_p99": 8105.0,
+   "min_max": 11357.0
+  },
+  "three": {
+   "frac_pct": 0.029744,
+   "min_mean": 156.3361,
+   "count_mean": 2.6063,
+   "ep_len_mean": 59.9839,
+   "ep_len_median": 46.0,
+   "ep_len_p90": 125.0,
+   "zero_years_pct": 7.61,
+   "min_p10": 12.0,
+   "min_median": 128.0,
+   "min_p90": 333.0,
+   "min_p99": 591.0,
+   "min_max": 1090.0
+  },
+  "one_machine_down_frac_pct_m1_m3": [
+   1.0008,
+   1.0014,
+   1.0012
+  ],
+  "formula_one_pct": 1.0,
+  "formula_three_pct": 0.0298,
+  "formula_one_min": 5256.0,
+  "formula_three_min": 156.6288,
+  "ratio_formula": 33.557,
+  "ratio_sim": 33.646,
+  "three_sim_over_formula": 0.9981,
+  "three_years_over_formula_min_pct": 40.96
+ },
+ "checks": [
+  {
+   "label": "共通の場",
+   "seed": 2661,
+   "p_pct": 1.0,
+   "one_frac_pct": 1.000777,
+   "three_frac_pct": 0.029744,
+   "three_min_mean": 156.3361,
+   "ratio_sim": 33.646,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.6063,
+   "three_ep_len_mean": 59.9839
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266101,
+   "p_pct": 1.0,
+   "one_frac_pct": 1.000122,
+   "three_frac_pct": 0.029557,
+   "three_min_mean": 155.3505,
+   "ratio_sim": 33.8373,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.5754,
+   "three_ep_len_mean": 60.3209
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266102,
+   "p_pct": 1.0,
+   "one_frac_pct": 1.002512,
+   "three_frac_pct": 0.030018,
+   "three_min_mean": 157.7769,
+   "ratio_sim": 33.3966,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.587,
+   "three_ep_len_mean": 60.9884
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266103,
+   "p_pct": 1.0,
+   "one_frac_pct": 1.00336,
+   "three_frac_pct": 0.030099,
+   "three_min_mean": 158.1984,
+   "ratio_sim": 33.3357,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.6018,
+   "three_ep_len_mean": 60.8034
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266104,
+   "p_pct": 1.0,
+   "one_frac_pct": 0.999998,
+   "three_frac_pct": 0.029513,
+   "three_min_mean": 155.1193,
+   "ratio_sim": 33.8835,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.5846,
+   "three_ep_len_mean": 60.0168
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266105,
+   "p_pct": 1.0,
+   "one_frac_pct": 0.998334,
+   "three_frac_pct": 0.029917,
+   "three_min_mean": 157.2434,
+   "ratio_sim": 33.3702,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.6026,
+   "three_ep_len_mean": 60.4178
+  },
+  {
+   "label": "割合0.5%",
+   "seed": 2661,
+   "p_pct": 0.5,
+   "one_frac_pct": 0.498491,
+   "three_frac_pct": 0.007418,
+   "three_min_mean": 38.9882,
+   "ratio_sim": 67.2016,
+   "formula_three_pct": 0.007475,
+   "formula_three_min": 39.2886,
+   "ratio_formula": 66.8896,
+   "three_count_mean": 0.6441,
+   "three_ep_len_mean": 60.5313
+  },
+  {
+   "label": "割合2%",
+   "seed": 2661,
+   "p_pct": 2.0,
+   "one_frac_pct": 1.997734,
+   "three_frac_pct": 0.118045,
+   "three_min_mean": 620.4448,
+   "ratio_sim": 16.9235,
+   "formula_three_pct": 0.1184,
+   "formula_three_min": 622.3104,
+   "ratio_formula": 16.8919,
+   "three_count_mean": 10.2316,
+   "three_ep_len_mean": 60.6401
+  },
+  {
+   "label": "直す時間いつも120分",
+   "seed": 2661,
+   "p_pct": 1.0,
+   "one_frac_pct": 1.000696,
+   "three_frac_pct": 0.029659,
+   "three_min_mean": 155.8898,
+   "ratio_sim": 33.7396,
+   "formula_three_pct": 0.0298,
+   "formula_three_min": 156.6288,
+   "ratio_formula": 33.557,
+   "three_count_mean": 2.5748,
+   "three_ep_len_mean": 60.5444,
+   "three_ep_len_median": 60.0
+  }
+ ],
+ "refield_range": {
+  "ratio_sim": [
+   33.3357,
+   33.8835
+  ],
+  "three_min_mean": [
+   155.1193,
+   158.1984
+  ]
+ }
+}

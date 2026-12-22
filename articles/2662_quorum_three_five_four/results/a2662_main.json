@@ -1,0 +1,385 @@
+{
+ "field_check": {
+  "expected": {
+   "K": 117,
+   "m1_y1_first3_start": [
+    20291,
+    35083,
+    75711
+   ],
+   "m1_y1_first3_len": [
+    198,
+    180,
+    77
+   ],
+   "m1_y1_stops": 46,
+   "down_frac_m1_m3_pct": [
+    1.0008,
+    1.0014,
+    1.0012
+   ],
+   "down_frac_all9_pct": 1.0007,
+   "stops_per_year_mean": 43.8102,
+   "sys3_minutes_mean": 156.3361,
+   "sys3_frac_pct": 0.029744,
+   "sys3_formula_pct": 0.0298,
+   "sys3_count_mean": 2.6063,
+   "sys3_ep_len_mean": 59.9839,
+   "sys3_zero_years_pct": 7.61,
+   "sys3_year1_5_minutes": [
+    231,
+    166,
+    49,
+    13,
+    65
+   ],
+   "sys5_minutes_mean": 5.4061
+  },
+  "got": {
+   "K": 117,
+   "m1_y1_first3_start": [
+    20291,
+    35083,
+    75711
+   ],
+   "m1_y1_first3_len": [
+    198,
+    180,
+    77
+   ],
+   "m1_y1_stops": 46,
+   "down_frac_m1_m3_pct": [
+    1.0008,
+    1.0014,
+    1.0012
+   ],
+   "down_frac_all9_pct": 1.0007,
+   "stops_per_year_mean": 43.8102,
+   "sys3_minutes_mean": 156.3361,
+   "sys3_frac_pct": 0.029744,
+   "sys3_formula_pct": 0.0298,
+   "sys3_count_mean": 2.6063,
+   "sys3_ep_len_mean": 59.9839,
+   "sys3_zero_years_pct": 7.61,
+   "sys3_year1_5_minutes": [
+    231,
+    166,
+    49,
+    13,
+    65
+   ],
+   "sys5_minutes_mean": 5.4061
+  },
+  "all_equal": true
+ },
+ "main": {
+  "p_pct": 1.0,
+  "min3": 156.3361,
+  "min4": 310.2605,
+  "min5": 5.4061,
+  "ratio_3_over_5_sim": 28.9185,
+  "ratio_4_over_3_sim": 1.9846,
+  "formula_min3": 156.6288,
+  "formula_min4": 311.171,
+  "formula_min5": 5.1775,
+  "ratio_3_over_5_formula": 30.252,
+  "ratio_4_over_3_formula": 1.987,
+  "zero_years5_pct": 87.47,
+  "formula_frac3_pct": 0.0298,
+  "formula_frac4_pct": 0.059203,
+  "formula_frac5_pct": 0.00098506,
+  "sim_frac3_pct": 0.029744,
+  "sim_frac4_pct": 0.05903,
+  "sim_frac5_pct": 0.00102856,
+  "five_sim_over_formula": 1.0442,
+  "five_zero_years_pct": 87.47,
+  "count3_mean": 2.6063,
+  "count4_mean": 5.144,
+  "count5_mean": 0.1342,
+  "ep_len3_mean": 59.9839,
+  "ep_len4_mean": 60.315,
+  "ep_len5_mean": 40.2839,
+  "five_min_p90": 12.0,
+  "five_min_p99": 96.0,
+  "five_years_positive": 1253,
+  "four_over_three_by_formula_terms": {
+   "three_formula": "3p^2-2p^3",
+   "four_formula": "6p^2(1-p)^2+4p^3(1-p)+p^4"
+  }
+ },
+ "by_machines": [
+  {
+   "machines": 1,
+   "need_alive": 1,
+   "down_thr": 1,
+   "formula_frac_pct": 1.0,
+   "formula_min_per_year": 5256.0,
+   "sim_frac_pct": 1.000777,
+   "sim_min_mean": 5260.0838,
+   "sim_over_formula": 1.0008,
+   "sim_count_mean": 43.7834,
+   "sim_total_episodes": 437834,
+   "sim_zero_years_pct": 0.0
+  },
+  {
+   "machines": 2,
+   "need_alive": 2,
+   "down_thr": 1,
+   "formula_frac_pct": 1.99,
+   "formula_min_per_year": 10459.44,
+   "sim_frac_pct": 1.992065,
+   "sim_min_mean": 10470.296,
+   "sim_over_formula": 1.001,
+   "sim_count_mean": 86.7559,
+   "sim_total_episodes": 867559,
+   "sim_zero_years_pct": 0.0
+  },
+  {
+   "machines": 3,
+   "need_alive": 2,
+   "down_thr": 2,
+   "formula_frac_pct": 0.0298,
+   "formula_min_per_year": 156.6288,
+   "sim_frac_pct": 0.029744,
+   "sim_min_mean": 156.3361,
+   "sim_over_formula": 0.9981,
+   "sim_count_mean": 2.6063,
+   "sim_total_episodes": 26063,
+   "sim_zero_years_pct": 7.61
+  },
+  {
+   "machines": 4,
+   "need_alive": 3,
+   "down_thr": 2,
+   "formula_frac_pct": 0.059203,
+   "formula_min_per_year": 311.170968,
+   "sim_frac_pct": 0.05903,
+   "sim_min_mean": 310.2605,
+   "sim_over_formula": 0.9971,
+   "sim_count_mean": 5.144,
+   "sim_total_episodes": 51440,
+   "sim_zero_years_pct": 0.68
+  },
+  {
+   "machines": 5,
+   "need_alive": 3,
+   "down_thr": 3,
+   "formula_frac_pct": 0.00098506,
+   "formula_min_per_year": 5.177475,
+   "sim_frac_pct": 0.001029,
+   "sim_min_mean": 5.4061,
+   "sim_over_formula": 1.0442,
+   "sim_count_mean": 0.1342,
+   "sim_total_episodes": 1342,
+   "sim_zero_years_pct": 87.47
+  },
+  {
+   "machines": 6,
+   "need_alive": 4,
+   "down_thr": 3,
+   "formula_frac_pct": 0.001955359,
+   "formula_min_per_year": 10.277367,
+   "sim_frac_pct": 0.002047,
+   "sim_min_mean": 10.7613,
+   "sim_over_formula": 1.0471,
+   "sim_count_mean": 0.2646,
+   "sim_total_episodes": 2646,
+   "sim_zero_years_pct": 76.86
+  },
+  {
+   "machines": 7,
+   "need_alive": 4,
+   "down_thr": 4,
+   "formula_frac_pct": 3.4167e-05,
+   "formula_min_per_year": 0.179582,
+   "sim_frac_pct": null,
+   "sim_min_mean": null,
+   "sim_over_formula": null,
+   "sim_count_mean": null,
+   "sim_total_episodes": null,
+   "sim_zero_years_pct": null
+  },
+  {
+   "machines": 8,
+   "need_alive": 5,
+   "down_thr": 4,
+   "formula_frac_pct": 6.77878e-05,
+   "formula_min_per_year": 0.356293,
+   "sim_frac_pct": null,
+   "sim_min_mean": null,
+   "sim_over_formula": null,
+   "sim_count_mean": null,
+   "sim_total_episodes": null,
+   "sim_zero_years_pct": null
+  },
+  {
+   "machines": 9,
+   "need_alive": 5,
+   "down_thr": 5,
+   "formula_frac_pct": 1.2185e-06,
+   "formula_min_per_year": 0.006405,
+   "sim_frac_pct": null,
+   "sim_min_mean": null,
+   "sim_over_formula": null,
+   "sim_count_mean": null,
+   "sim_total_episodes": null,
+   "sim_zero_years_pct": null
+  }
+ ],
+ "checks": [
+  {
+   "label": "共通の場",
+   "seed": 2661,
+   "p_pct": 1.0,
+   "min3": 156.3361,
+   "min4": 310.2605,
+   "min5": 5.4061,
+   "ratio_3_over_5_sim": 28.9185,
+   "ratio_4_over_3_sim": 1.9846,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 87.47
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266201,
+   "p_pct": 1.0,
+   "min3": 157.0452,
+   "min4": 313.1377,
+   "min5": 5.3215,
+   "ratio_3_over_5_sim": 29.5115,
+   "ratio_4_over_3_sim": 1.9939,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 87.72
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266202,
+   "p_pct": 1.0,
+   "min3": 154.7762,
+   "min4": 307.9236,
+   "min5": 5.127,
+   "ratio_3_over_5_sim": 30.1885,
+   "ratio_4_over_3_sim": 1.9895,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 88.35
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266203,
+   "p_pct": 1.0,
+   "min3": 157.8463,
+   "min4": 314.1622,
+   "min5": 5.0234,
+   "ratio_3_over_5_sim": 31.4222,
+   "ratio_4_over_3_sim": 1.9903,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 88.56
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266204,
+   "p_pct": 1.0,
+   "min3": 156.5668,
+   "min4": 310.2731,
+   "min5": 5.2259,
+   "ratio_3_over_5_sim": 29.9598,
+   "ratio_4_over_3_sim": 1.9817,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 87.95
+  },
+  {
+   "label": "場の作り直し",
+   "seed": 266205,
+   "p_pct": 1.0,
+   "min3": 157.0914,
+   "min4": 309.959,
+   "min5": 5.1184,
+   "ratio_3_over_5_sim": 30.6915,
+   "ratio_4_over_3_sim": 1.9731,
+   "formula_min3": 156.6288,
+   "formula_min4": 311.171,
+   "formula_min5": 5.1775,
+   "ratio_3_over_5_formula": 30.252,
+   "ratio_4_over_3_formula": 1.9867,
+   "zero_years5_pct": 88.25
+  },
+  {
+   "label": "割合0.5%",
+   "seed": 2662,
+   "p_pct": 0.5,
+   "min3": 39.501,
+   "min4": 78.6528,
+   "min5": 0.7263,
+   "ratio_3_over_5_sim": 54.3866,
+   "ratio_4_over_3_sim": 1.9912,
+   "formula_min3": 39.2886,
+   "formula_min4": 78.3154,
+   "formula_min5": 0.6521,
+   "ratio_3_over_5_formula": 60.251,
+   "ratio_4_over_3_formula": 1.9933,
+   "zero_years5_pct": 98.24
+  },
+  {
+   "label": "割合2%",
+   "seed": 2662,
+   "p_pct": 2.0,
+   "min3": 618.175,
+   "min4": 1223.781,
+   "min5": 41.6976,
+   "ratio_3_over_5_sim": 14.8252,
+   "ratio_4_over_3_sim": 1.9797,
+   "formula_min3": 622.3104,
+   "formula_min4": 1228.0539,
+   "formula_min5": 40.7967,
+   "ratio_3_over_5_formula": 15.254,
+   "ratio_4_over_3_formula": 1.9734,
+   "zero_years5_pct": 37.32
+  }
+ ],
+ "refield_range": {
+  "min3": [
+   154.7762,
+   157.8463
+  ],
+  "min4": [
+   307.9236,
+   314.1622
+  ],
+  "min5": [
+   5.0234,
+   5.3215
+  ],
+  "ratio_3_over_5_sim": [
+   29.5115,
+   31.4222
+  ],
+  "ratio_4_over_3_sim": [
+   1.9731,
+   1.9939
+  ],
+  "zero_years5_pct": [
+   87.72,
+   88.56
+  ]
+ }
+}
