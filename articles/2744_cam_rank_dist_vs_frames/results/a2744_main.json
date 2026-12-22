@@ -1,0 +1,1079 @@
+{
+ "field_check": {
+  "expected": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "got": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "methods": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.2674,
+    "rank_dist": 8,
+    "start_delay_frames": 7.902,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6359,
+    "rank_dist": 6,
+    "start_delay_frames": 5.902,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2925,
+    "rank_dist": 4,
+    "start_delay_frames": 4.451,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1726,
+    "rank_dist": 2,
+    "start_delay_frames": 3.902,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0746,
+    "rank_dist": 1,
+    "start_delay_frames": 3.451,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7798,
+    "rank_dist": 7,
+    "start_delay_frames": 7.902,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.4001,
+    "rank_dist": 5,
+    "start_delay_frames": 6.902,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.5486,
+    "rank_dist": 9,
+    "start_delay_frames": 11.373,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.4147,
+    "rank_dist": 10,
+    "start_delay_frames": 24.02,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2578,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 51
+   }
+  ],
+  "rank_corr": 0.9394,
+  "same_rank": 3,
+  "order_dist": [
+   "毎コマ50%",
+   "毎コマ30%",
+   "毎コマ10%＋先回り1",
+   "毎コマ20%",
+   "ばね 強さ10・止まり0.5",
+   "毎コマ10%",
+   "ばね 強さ10・止まり1.0",
+   "毎コマ5%",
+   "ばね 強さ5・止まり1.0",
+   "枠4＋毎コマ10%"
+  ],
+  "order_delay": [
+   "毎コマ10%＋先回り1",
+   "毎コマ50%",
+   "毎コマ30%",
+   "毎コマ20%",
+   "毎コマ10%",
+   "ばね 強さ10・止まり0.5",
+   "毎コマ5%",
+   "ばね 強さ10・止まり1.0",
+   "ばね 強さ5・止まり1.0",
+   "枠4＋毎コマ10%"
+  ],
+  "tie_check": {
+   "methods": [
+    "毎コマ5%",
+    "ばね 強さ10・止まり1.0"
+   ],
+   "rounded": [
+    7.902,
+    7.902
+   ],
+   "raw": [
+    7.901960784313726,
+    7.901960784313726
+   ],
+   "raw_diff": 0.0,
+   "same_count_per_event": 48,
+   "n": 51,
+   "sum_frames": [
+    403.0,
+    403.0
+   ],
+   "rank_given": [
+    7,
+    8
+   ],
+   "if_reversed": {
+    "rank_delay": [
+     8,
+     7
+    ],
+    "same_rank": 5,
+    "rank_corr": 0.9515
+   },
+   "if_average_rank": {
+    "rank_delay": [
+     7.5,
+     7.5
+    ],
+    "same_rank": 3,
+    "rank_corr": 0.9483
+   }
+  }
+ },
+ "robust": [
+  {
+   "case": "主な置き方（seed 2733・0.1単位・1秒60コマ）",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "毎コマ5%=ばね 強さ10・止まり1.0",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "記録を作り直す seed 274401",
+   "rank_corr": 0.9515,
+   "same_rank": 5,
+   "delay_ties": "なし",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "記録を作り直す seed 274402",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "なし",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "記録を作り直す seed 274403",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "なし",
+   "nan_total": 1,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "記録を作り直す seed 274404",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "毎コマ5%=ばね 強さ10・止まり1.0",
+   "nan_total": 1,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "記録を作り直す seed 274405",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "なし",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "動いたとする距離 0.05単位",
+   "rank_corr": 0.9394,
+   "same_rank": 3,
+   "delay_ties": "なし",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "動いたとする距離 0.2単位",
+   "rank_corr": 0.9515,
+   "same_rank": 5,
+   "delay_ties": "なし",
+   "nan_total": 0,
+   "lead_rank_dist": 3,
+   "lead_rank_delay": 1
+  },
+  {
+   "case": "1秒30コマ（コマの数で）",
+   "rank_corr": 0.8303,
+   "same_rank": 5,
+   "delay_ties": "毎コマ20%=ばね 強さ10・止まり0.5",
+   "nan_total": 0,
+   "lead_rank_dist": 5,
+   "lead_rank_delay": 1
+  }
+ ],
+ "robust_detail": {
+  "seed274401": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.2223,
+    "rank_dist": 8,
+    "start_delay_frames": 7.982,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6144,
+    "rank_dist": 6,
+    "start_delay_frames": 5.945,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2828,
+    "rank_dist": 4,
+    "start_delay_frames": 4.473,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1669,
+    "rank_dist": 2,
+    "start_delay_frames": 3.945,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0722,
+    "rank_dist": 1,
+    "start_delay_frames": 3.473,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7535,
+    "rank_dist": 7,
+    "start_delay_frames": 7.945,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.3863,
+    "rank_dist": 5,
+    "start_delay_frames": 6.945,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.4944,
+    "rank_dist": 9,
+    "start_delay_frames": 11.473,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.3388,
+    "rank_dist": 10,
+    "start_delay_frames": 26.4,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 55
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2565,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 55
+   }
+  ],
+  "seed274402": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.256,
+    "rank_dist": 8,
+    "start_delay_frames": 7.712,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6288,
+    "rank_dist": 6,
+    "start_delay_frames": 5.746,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2889,
+    "rank_dist": 4,
+    "start_delay_frames": 4.373,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1704,
+    "rank_dist": 2,
+    "start_delay_frames": 3.746,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0737,
+    "rank_dist": 1,
+    "start_delay_frames": 3.373,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.771,
+    "rank_dist": 7,
+    "start_delay_frames": 7.746,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.3935,
+    "rank_dist": 5,
+    "start_delay_frames": 6.746,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.5339,
+    "rank_dist": 9,
+    "start_delay_frames": 11.068,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.3592,
+    "rank_dist": 10,
+    "start_delay_frames": 22.78,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 59
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2429,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 59
+   }
+  ],
+  "seed274403": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.2934,
+    "rank_dist": 8,
+    "start_delay_frames": 7.673,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6504,
+    "rank_dist": 6,
+    "start_delay_frames": 5.735,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2996,
+    "rank_dist": 4,
+    "start_delay_frames": 4.367,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1769,
+    "rank_dist": 2,
+    "start_delay_frames": 3.735,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0765,
+    "rank_dist": 1,
+    "start_delay_frames": 3.367,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7978,
+    "rank_dist": 7,
+    "start_delay_frames": 7.735,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.4103,
+    "rank_dist": 5,
+    "start_delay_frames": 6.735,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.581,
+    "rank_dist": 9,
+    "start_delay_frames": 11.143,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 49
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.4143,
+    "rank_dist": 10,
+    "start_delay_frames": 20.021,
+    "rank_delay": 10,
+    "nan": 1,
+    "n": 49
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2813,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 49
+   }
+  ],
+  "seed274404": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.3578,
+    "rank_dist": 8,
+    "start_delay_frames": 7.76,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6771,
+    "rank_dist": 6,
+    "start_delay_frames": 5.76,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.3103,
+    "rank_dist": 4,
+    "start_delay_frames": 4.38,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1829,
+    "rank_dist": 2,
+    "start_delay_frames": 3.76,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.079,
+    "rank_dist": 1,
+    "start_delay_frames": 3.38,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.8301,
+    "rank_dist": 7,
+    "start_delay_frames": 7.76,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.4191,
+    "rank_dist": 5,
+    "start_delay_frames": 6.76,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.6578,
+    "rank_dist": 9,
+    "start_delay_frames": 11.2,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 50
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.4495,
+    "rank_dist": 10,
+    "start_delay_frames": 28.694,
+    "rank_delay": 10,
+    "nan": 1,
+    "n": 50
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2644,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 50
+   }
+  ],
+  "seed274405": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.148,
+    "rank_dist": 8,
+    "start_delay_frames": 7.732,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.5763,
+    "rank_dist": 6,
+    "start_delay_frames": 5.786,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2652,
+    "rank_dist": 4,
+    "start_delay_frames": 4.393,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1565,
+    "rank_dist": 2,
+    "start_delay_frames": 3.786,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0677,
+    "rank_dist": 1,
+    "start_delay_frames": 3.393,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7068,
+    "rank_dist": 7,
+    "start_delay_frames": 7.786,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.3644,
+    "rank_dist": 5,
+    "start_delay_frames": 6.786,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.4027,
+    "rank_dist": 9,
+    "start_delay_frames": 11.125,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.3505,
+    "rank_dist": 10,
+    "start_delay_frames": 26.643,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 56
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2388,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 56
+   }
+  ],
+  "dist0.05": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.2674,
+    "rank_dist": 8,
+    "start_delay_frames": 5.882,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6359,
+    "rank_dist": 6,
+    "start_delay_frames": 4.451,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2925,
+    "rank_dist": 4,
+    "start_delay_frames": 3.451,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1726,
+    "rank_dist": 2,
+    "start_delay_frames": 3.0,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0746,
+    "rank_dist": 1,
+    "start_delay_frames": 2.451,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7798,
+    "rank_dist": 7,
+    "start_delay_frames": 5.902,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.4001,
+    "rank_dist": 5,
+    "start_delay_frames": 5.451,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.5486,
+    "rank_dist": 9,
+    "start_delay_frames": 8.922,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.4147,
+    "rank_dist": 10,
+    "start_delay_frames": 22.569,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2578,
+    "rank_dist": 3,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 51
+   }
+  ],
+  "dist0.2": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 1.2674,
+    "rank_dist": 8,
+    "start_delay_frames": 10.824,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 0.6359,
+    "rank_dist": 6,
+    "start_delay_frames": 8.353,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.2925,
+    "rank_dist": 4,
+    "start_delay_frames": 5.902,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.1726,
+    "rank_dist": 2,
+    "start_delay_frames": 5.451,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.0746,
+    "rank_dist": 1,
+    "start_delay_frames": 4.451,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7798,
+    "rank_dist": 7,
+    "start_delay_frames": 10.353,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.4001,
+    "rank_dist": 5,
+    "start_delay_frames": 9.353,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.5486,
+    "rank_dist": 9,
+    "start_delay_frames": 14.824,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.4147,
+    "rank_dist": 10,
+    "start_delay_frames": 26.471,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.2578,
+    "rank_dist": 3,
+    "start_delay_frames": 3.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 51
+   }
+  ],
+  "fps30": [
+   {
+    "method": "毎コマ5%",
+    "mean_lag": 2.3362,
+    "rank_dist": 9,
+    "start_delay_frames": 5.784,
+    "rank_delay": 8,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_lag": 1.2037,
+    "rank_dist": 7,
+    "start_delay_frames": 4.471,
+    "rank_delay": 7,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_lag": 0.5672,
+    "rank_dist": 4,
+    "start_delay_frames": 3.451,
+    "rank_delay": 4,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_lag": 0.3386,
+    "rank_dist": 3,
+    "start_delay_frames": 3.0,
+    "rank_delay": 3,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_lag": 0.1479,
+    "rank_dist": 1,
+    "start_delay_frames": 2.451,
+    "rank_delay": 2,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_lag": 0.7057,
+    "rank_dist": 6,
+    "start_delay_frames": 4.451,
+    "rank_delay": 6,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_lag": 0.321,
+    "rank_dist": 2,
+    "start_delay_frames": 3.451,
+    "rank_delay": 5,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_lag": 1.4773,
+    "rank_dist": 8,
+    "start_delay_frames": 5.922,
+    "rank_delay": 9,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_lag": 2.9105,
+    "rank_dist": 10,
+    "start_delay_frames": 13.412,
+    "rank_delay": 10,
+    "nan": 0,
+    "n": 51
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_lag": 0.6392,
+    "rank_dist": 5,
+    "start_delay_frames": 2.0,
+    "rank_delay": 1,
+    "nan": 0,
+    "n": 51
+   }
+  ]
+ }
+}

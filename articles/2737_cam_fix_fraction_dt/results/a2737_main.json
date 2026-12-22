@@ -1,0 +1,279 @@
+{
+ "field_check": {
+  "expected": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "got": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "a30_fix": 0.18999999999999995,
+  "lag60_nofix": 1.2000000000001145,
+  "lag30_nofix": 2.3999999980101214,
+  "lag60_fix": 1.1999999999999853,
+  "lag30_fix": 1.1368421052631532,
+  "gap_pct_nofix": 99.99999983415769,
+  "gap_pct_fix": 5.2631578947360715,
+  "formula_lag60": 1.2,
+  "formula_lag30_nofix": 2.4,
+  "formula_lag30_fix": 1.136842105263158,
+  "formula_gap_pct_fix": 5.263157894736839,
+  "limit_lag_dt0": 1.2654962108039873,
+  "lag_sd_after5_fix60": 6.6394733711632906e-15,
+  "lag_sd_after5_fix30": 5.71509610605948e-15,
+  "sec60_fix": 0.14999999999999816,
+  "sec30_fix": 0.14210526315789415,
+  "sec30_nofix": 0.2999999997512652,
+  "limit_sec_dt0": 0.15818702635049842
+ },
+ "jitter": {
+  "nofix": {
+   "mean": 1.2241386356828068,
+   "per_rep_q10": 1.2213050048265908,
+   "per_rep_q90": 1.2268945339729267,
+   "frame_min": 1.0982749596809498,
+   "frame_max": 1.3433713791894775
+  },
+  "fix": {
+   "mean": 1.1980747358598591,
+   "per_rep_q10": 1.197929786552287,
+   "per_rep_q90": 1.198229328298768,
+   "frame_min": 1.1917391922877982,
+   "frame_max": 1.2048646525927609
+  },
+  "gap_pct_nofix": 2.011552973557496,
+  "gap_pct_fix": 0.1604386783438495
+ },
+ "robust": [
+  {
+   "case": "run",
+   "label": "まっすぐ走る印（1秒8単位、主な比べ）",
+   "lag60_nofix": 1.2000000000001145,
+   "lag_other_nofix": 2.3999999980101214,
+   "gap_pct_nofix": 99.99999983415769,
+   "lag60_fix": 1.1999999999999853,
+   "lag_other_fix": 1.1368421052631532,
+   "gap_pct_fix": 5.2631578947360715
+  },
+  {
+   "case": "walk",
+   "label": "まっすぐ歩く印（1秒4単位）",
+   "lag60_nofix": 0.6000000000000573,
+   "lag_other_nofix": 1.1999999990050607,
+   "gap_pct_nofix": 99.99999983415769,
+   "lag60_fix": 0.5999999999999927,
+   "lag_other_fix": 0.5684210526315766,
+   "gap_pct_fix": 5.2631578947360715
+  },
+  {
+   "case": "records",
+   "label": "10通りの記録（60秒の遅れの平均）",
+   "lag60_nofix": 0.6358553303057022,
+   "lag_other_nofix": 1.203707035766713,
+   "gap_pct_nofix": 89.30517342490515,
+   "lag60_fix": 0.6358553303057021,
+   "lag_other_fix": 0.6023536438970617,
+   "gap_pct_fix": 5.2687592305837345
+  },
+  {
+   "case": "jitter",
+   "label": "揺れるコマの時間14〜20ms（200回）と1秒60コマ",
+   "lag60_nofix": 1.2000000000001145,
+   "lag_other_nofix": 1.2241386356828068,
+   "gap_pct_nofix": 2.011552973557496,
+   "lag60_fix": 1.1999999999999853,
+   "lag_other_fix": 1.1980747358598591,
+   "gap_pct_fix": 0.1604386783438495
+  }
+ ],
+ "fps_sweep": [
+  {
+   "fps": 15,
+   "lag_nofix": 4.799921418374861,
+   "formula_nofix": 4.8,
+   "lag_fix": 1.0175050886885693,
+   "formula_fix": 1.0175050886885724,
+   "gap_vs60_pct_nofix": 299.99345153120026,
+   "gap_vs60_pct_fix": -15.207909275951522
+  },
+  {
+   "fps": 20,
+   "lag_nofix": 3.5999968232213813,
+   "formula_nofix": 3.6,
+   "lag_fix": 1.0760147601476029,
+   "formula_fix": 1.076014760147602,
+   "gap_vs60_pct_nofix": 199.99973526841984,
+   "gap_vs60_pct_fix": -10.332103321031996
+  },
+  {
+   "fps": 24,
+   "lag_nofix": 2.999999731641601,
+   "formula_nofix": 2.9999999999999996,
+   "lag_fix": 1.106137799989341,
+   "formula_fix": 1.1061377999893502,
+   "gap_vs60_pct_nofix": 149.9999776367762,
+   "gap_vs60_pct_fix": -7.821850000887127
+  },
+  {
+   "fps": 30,
+   "lag_nofix": 2.399999992715315,
+   "formula_nofix": 2.4,
+   "lag_fix": 1.1368421052631454,
+   "formula_fix": 1.136842105263158,
+   "gap_vs60_pct_nofix": 99.99999939292383,
+   "gap_vs60_pct_fix": -5.26315789473672
+  },
+  {
+   "fps": 40,
+   "lag_nofix": 1.7999999999788592,
+   "formula_nofix": 1.8,
+   "lag_fix": 1.1681291278564159,
+   "formula_fix": 1.16812912785643,
+   "gap_vs60_pct_nofix": 49.99999999822395,
+   "gap_vs60_pct_fix": -2.6559060119641513
+  },
+  {
+   "fps": 48,
+   "lag_nofix": 1.499999999999783,
+   "formula_nofix": 1.4999999999999998,
+   "lag_fix": 1.1839915245219734,
+   "formula_fix": 1.183991524521988,
+   "gap_vs60_pct_nofix": 24.99999999996999,
+   "gap_vs60_pct_fix": -1.3340396231676726
+  },
+  {
+   "fps": 60,
+   "lag_nofix": 1.2000000000000175,
+   "formula_nofix": 1.2,
+   "lag_fix": 1.1999999999999766,
+   "formula_fix": 1.2000000000000002,
+   "gap_vs60_pct_nofix": -8.086124362685784e-12,
+   "gap_vs60_pct_fix": -7.216449660063606e-13
+  },
+  {
+   "fps": 90,
+   "lag_nofix": 0.8000000000000318,
+   "formula_nofix": 0.7999999999999999,
+   "lag_fix": 1.2215720224239135,
+   "formula_fix": 1.2215720224239652,
+   "gap_vs60_pct_nofix": -33.333333333337045,
+   "gap_vs60_pct_fix": 1.7976685353273716
+  },
+  {
+   "fps": 120,
+   "lag_nofix": 0.6000000000000418,
+   "formula_nofix": 0.6,
+   "lag_fix": 1.2324555320336115,
+   "formula_fix": 1.232455532033675,
+   "gap_vs60_pct_nofix": -50.000000000001286,
+   "gap_vs60_pct_fix": 2.7046276694688802
+  },
+  {
+   "fps": 144,
+   "lag_nofix": 0.4999999999999777,
+   "formula_nofix": 0.49999999999999994,
+   "lag_fix": 1.2379216682336662,
+   "formula_fix": 1.237921668233739,
+   "gap_vs60_pct_nofix": -58.33333333333917,
+   "gap_vs60_pct_fix": 3.160139019473449
+  },
+  {
+   "fps": 240,
+   "lag_nofix": 0.3000000000000541,
+   "formula_nofix": 0.3,
+   "lag_fix": 1.2489027103159067,
+   "formula_fix": 1.2489027103160384,
+   "gap_vs60_pct_nofix": -74.99999999999788,
+   "gap_vs60_pct_fix": 4.075225859660168
+  }
+ ],
+ "fps_sweep_max_abs_sim_minus_formula": 7.858162513851852e-05
+}

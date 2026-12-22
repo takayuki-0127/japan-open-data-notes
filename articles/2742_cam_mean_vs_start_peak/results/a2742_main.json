@@ -1,0 +1,398 @@
+{
+ "field_check": {
+  "expected": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "got": {
+   "segments_total": 246,
+   "rec1_first5_dur": [
+    3.7,
+    1.1,
+    3.6,
+    2.1,
+    1.9
+   ],
+   "rec1_first5_kind": [
+    0,
+    1,
+    0,
+    0,
+    2
+   ],
+   "rec1_first5_dir": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "jumps_total": 84,
+   "time_share_kind_pct": [
+    34.85,
+    28.8,
+    36.35
+   ],
+   "starts_from_stop": 51,
+   "stops_from_run": 30,
+   "rec1_x_at_10s": -4.4,
+   "rec1_y_max": 3.0,
+   "lerp10_mean_lag": 0.6359,
+   "lerp10_max_lag": 1.8283,
+   "lerp10_shake_x": 2.338,
+   "lerp10_shake_y": 4.6249,
+   "spring_mean_lag": 0.7798,
+   "window_mean_lag": 2.4147,
+   "lerp10_frames": 3601,
+   "jitter2733_first3_dt_ms": [
+    19.4711,
+    16.3503,
+    19.9481
+   ]
+  },
+  "all_equal": true
+ },
+ "main": {
+  "methods": [
+   {
+    "method": "毎コマ5%",
+    "mean_60s": 1.2674,
+    "peak_mean": 2.5007,
+    "n_run_start": 28,
+    "peak_min": 1.7936,
+    "peak_max": 2.9182,
+    "ratio_mean_over_peak": 0.5068,
+    "under_pct": 49.3166
+   },
+   {
+    "method": "毎コマ10%",
+    "mean_60s": 0.6359,
+    "peak_mean": 1.3233,
+    "n_run_start": 28,
+    "peak_min": 1.1043,
+    "peak_max": 1.8233,
+    "ratio_mean_over_peak": 0.4805,
+    "under_pct": 51.9485
+   },
+   {
+    "method": "毎コマ20%",
+    "mean_60s": 0.2925,
+    "peak_mean": 0.6241,
+    "n_run_start": 28,
+    "peak_min": 0.5308,
+    "peak_max": 0.9719,
+    "ratio_mean_over_peak": 0.4687,
+    "under_pct": 53.13
+   },
+   {
+    "method": "毎コマ30%",
+    "mean_60s": 0.1726,
+    "peak_mean": 0.3732,
+    "n_run_start": 28,
+    "peak_min": 0.3111,
+    "peak_max": 0.6012,
+    "ratio_mean_over_peak": 0.4625,
+    "under_pct": 53.7467
+   },
+   {
+    "method": "毎コマ50%",
+    "mean_60s": 0.0746,
+    "peak_mean": 0.1639,
+    "n_run_start": 28,
+    "peak_min": 0.1333,
+    "peak_max": 0.2696,
+    "ratio_mean_over_peak": 0.4553,
+    "under_pct": 54.4657
+   },
+   {
+    "method": "ばね 強さ10・止まり1.0",
+    "mean_60s": 0.7798,
+    "peak_mean": 1.623,
+    "n_run_start": 28,
+    "peak_min": 1.3659,
+    "peak_max": 2.2394,
+    "ratio_mean_over_peak": 0.4805,
+    "under_pct": 51.9523
+   },
+   {
+    "method": "ばね 強さ10・止まり0.5",
+    "mean_60s": 0.4001,
+    "peak_mean": 1.003,
+    "n_run_start": 28,
+    "peak_min": 0.876,
+    "peak_max": 1.4614,
+    "ratio_mean_over_peak": 0.3989,
+    "under_pct": 60.1096
+   },
+   {
+    "method": "ばね 強さ5・止まり1.0",
+    "mean_60s": 1.5486,
+    "peak_mean": 3.0862,
+    "n_run_start": 28,
+    "peak_min": 2.2282,
+    "peak_max": 3.5904,
+    "ratio_mean_over_peak": 0.5018,
+    "under_pct": 49.8219
+   },
+   {
+    "method": "枠4＋毎コマ10%",
+    "mean_60s": 2.4147,
+    "peak_mean": 3.2333,
+    "n_run_start": 28,
+    "peak_min": 3.1043,
+    "peak_max": 3.4776,
+    "ratio_mean_over_peak": 0.7468,
+    "under_pct": 25.3188
+   },
+   {
+    "method": "毎コマ10%＋先回り1",
+    "mean_60s": 0.2578,
+    "peak_mean": 0.4608,
+    "n_run_start": 28,
+    "peak_min": 0.184,
+    "peak_max": 1.3936,
+    "ratio_mean_over_peak": 0.5595,
+    "under_pct": 44.0454
+   }
+  ],
+  "ratio_min": {
+   "method": "ばね 強さ10・止まり0.5",
+   "ratio": 0.3989
+  },
+  "ratio_max": {
+   "method": "枠4＋毎コマ10%",
+   "ratio": 0.7468
+  },
+  "rank_mean": [
+   8,
+   6,
+   4,
+   2,
+   1,
+   7,
+   5,
+   9,
+   10,
+   3
+  ],
+  "rank_peak": [
+   8,
+   6,
+   4,
+   2,
+   1,
+   7,
+   5,
+   9,
+   10,
+   3
+  ],
+  "same_rank": 10
+ },
+ "robust": [
+  {
+   "method": "毎コマ5%",
+   "ratio_win0.5": 0.6216,
+   "peak_mean_win0.5": 2.039,
+   "ratio_win2.0": 0.4703,
+   "peak_mean_win2.0": 2.695,
+   "n_start": 51,
+   "peak_mean_start": 2.0322,
+   "ratio_start": 0.6237,
+   "mean_60s_fps30": 2.3362,
+   "peak_mean_fps30": 3.9899,
+   "ratio_fps30": 0.5855
+  },
+  {
+   "method": "毎コマ10%",
+   "ratio_win0.5": 0.5295,
+   "peak_mean_win0.5": 1.2009,
+   "ratio_win2.0": 0.4368,
+   "peak_mean_win2.0": 1.4557,
+   "n_start": 51,
+   "peak_mean_start": 1.1118,
+   "ratio_start": 0.5719,
+   "mean_60s_fps30": 1.2037,
+   "peak_mean_fps30": 2.3831,
+   "ratio_fps30": 0.5051
+  },
+  {
+   "method": "毎コマ20%",
+   "ratio_win0.5": 0.505,
+   "peak_mean_win0.5": 0.5793,
+   "ratio_win2.0": 0.4089,
+   "peak_mean_win2.0": 0.7155,
+   "n_start": 51,
+   "peak_mean_start": 0.5397,
+   "ratio_start": 0.542,
+   "mean_60s_fps30": 0.5672,
+   "peak_mean_fps30": 1.1828,
+   "ratio_fps30": 0.4795
+  },
+  {
+   "method": "毎コマ30%",
+   "ratio_win0.5": 0.497,
+   "peak_mean_win0.5": 0.3473,
+   "ratio_win2.0": 0.398,
+   "peak_mean_win2.0": 0.4337,
+   "n_start": 51,
+   "peak_mean_start": 0.3263,
+   "ratio_start": 0.5291,
+   "mean_60s_fps30": 0.3386,
+   "peak_mean_fps30": 0.7173,
+   "ratio_fps30": 0.472
+  },
+  {
+   "method": "毎コマ50%",
+   "ratio_win0.5": 0.4875,
+   "peak_mean_win0.5": 0.1531,
+   "ratio_win2.0": 0.3879,
+   "peak_mean_win2.0": 0.1924,
+   "n_start": 51,
+   "peak_mean_start": 0.1449,
+   "ratio_start": 0.5152,
+   "mean_60s_fps30": 0.1479,
+   "peak_mean_fps30": 0.3192,
+   "ratio_fps30": 0.4633
+  },
+  {
+   "method": "ばね 強さ10・止まり1.0",
+   "ratio_win0.5": 0.5265,
+   "peak_mean_win0.5": 1.4811,
+   "ratio_win2.0": 0.4367,
+   "peak_mean_win2.0": 1.7856,
+   "n_start": 51,
+   "peak_mean_start": 1.3649,
+   "ratio_start": 0.5713,
+   "mean_60s_fps30": 0.7057,
+   "peak_mean_fps30": 1.4664,
+   "ratio_fps30": 0.4812
+  },
+  {
+   "method": "ばね 強さ10・止まり0.5",
+   "ratio_win0.5": 0.4219,
+   "peak_mean_win0.5": 0.9483,
+   "ratio_win2.0": 0.3568,
+   "peak_mean_win2.0": 1.1213,
+   "n_start": 51,
+   "peak_mean_start": 0.8745,
+   "ratio_start": 0.4575,
+   "mean_60s_fps30": 0.321,
+   "peak_mean_fps30": 0.8211,
+   "ratio_fps30": 0.3909
+  },
+  {
+   "method": "ばね 強さ5・止まり1.0",
+   "ratio_win0.5": 0.6087,
+   "peak_mean_win0.5": 2.5442,
+   "ratio_win2.0": 0.4715,
+   "peak_mean_win2.0": 3.2845,
+   "n_start": 51,
+   "peak_mean_start": 2.5074,
+   "ratio_start": 0.6176,
+   "mean_60s_fps30": 1.4773,
+   "peak_mean_fps30": 2.9351,
+   "ratio_fps30": 0.5033
+  },
+  {
+   "method": "枠4＋毎コマ10%",
+   "ratio_win0.5": 0.8715,
+   "peak_mean_win0.5": 2.7707,
+   "ratio_win2.0": 0.7292,
+   "peak_mean_win2.0": 3.3113,
+   "n_start": 51,
+   "peak_mean_start": 2.8761,
+   "ratio_start": 0.8396,
+   "mean_60s_fps30": 2.9105,
+   "peak_mean_fps30": 4.1971,
+   "ratio_fps30": 0.6935
+  },
+  {
+   "method": "毎コマ10%＋先回り1",
+   "ratio_win0.5": 0.7768,
+   "peak_mean_win0.5": 0.3319,
+   "ratio_win2.0": 0.3597,
+   "peak_mean_win2.0": 0.7168,
+   "n_start": 51,
+   "peak_mean_start": 0.568,
+   "ratio_start": 0.454,
+   "mean_60s_fps30": 0.6392,
+   "peak_mean_fps30": 1.5027,
+   "ratio_fps30": 0.4254
+  }
+ ],
+ "robust_range": {
+  "ratio_win0.5": {
+   "min": 0.4219,
+   "max": 0.8715,
+   "lerp10": 0.5295
+  },
+  "ratio_win2.0": {
+   "min": 0.3568,
+   "max": 0.7292,
+   "lerp10": 0.4368
+  },
+  "ratio_start": {
+   "min": 0.454,
+   "max": 0.8396,
+   "lerp10": 0.5719
+  },
+  "ratio_fps30": {
+   "min": 0.3909,
+   "max": 0.6935,
+   "lerp10": 0.5051
+  }
+ },
+ "trace": {
+  "record": 1,
+  "run_starts": [
+   10.5,
+   15.2,
+   47.3,
+   54.3
+  ],
+  "record_mean": 0.5407
+ }
+}
