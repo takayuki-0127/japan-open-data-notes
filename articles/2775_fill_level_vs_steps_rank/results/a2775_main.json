@@ -1,0 +1,517 @@
+{
+ "field_check": {
+  "expected": {
+   "boards": 1000,
+   "board1_row1": [
+    9,
+    2,
+    4,
+    1,
+    7,
+    5,
+    8,
+    6,
+    3
+   ],
+   "board1_row9": [
+    1,
+    9,
+    2,
+    3,
+    5,
+    7,
+    4,
+    8,
+    6
+   ],
+   "board1_order_first10": [
+    39,
+    33,
+    46,
+    9,
+    27,
+    21,
+    12,
+    68,
+    63,
+    6
+   ],
+   "board1_sym_first5": [
+    33,
+    17,
+    6,
+    36,
+    3
+   ],
+   "board1_empty_box_missing": [
+    5,
+    [
+     2,
+     3
+    ]
+   ],
+   "digit_sum_cell0_all": 4948,
+   "unique_random30_pct": 1.2,
+   "unique_random40_pct": 35.8,
+   "unique_sym40_pct": 35.0,
+   "nodes_random30_first100_mean": 101.37,
+   "ladder_min_first20": [
+    24,
+    25,
+    24,
+    23,
+    23,
+    23,
+    26,
+    24,
+    24,
+    22,
+    24,
+    23,
+    24,
+    24,
+    26,
+    23,
+    24,
+    22,
+    24,
+    23
+   ],
+   "ladder_min_first20_mean": 23.75,
+   "level30_first20": [
+    4,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    4,
+    3,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "steps30_first20_mean": 51.55
+  },
+  "got": {
+   "boards": 1000,
+   "board1_row1": [
+    9,
+    2,
+    4,
+    1,
+    7,
+    5,
+    8,
+    6,
+    3
+   ],
+   "board1_row9": [
+    1,
+    9,
+    2,
+    3,
+    5,
+    7,
+    4,
+    8,
+    6
+   ],
+   "board1_order_first10": [
+    39,
+    33,
+    46,
+    9,
+    27,
+    21,
+    12,
+    68,
+    63,
+    6
+   ],
+   "board1_sym_first5": [
+    33,
+    17,
+    6,
+    36,
+    3
+   ],
+   "board1_empty_box_missing": [
+    5,
+    [
+     2,
+     3
+    ]
+   ],
+   "digit_sum_cell0_all": 4948,
+   "unique_random30_pct": 1.2,
+   "unique_random40_pct": 35.8,
+   "unique_sym40_pct": 35.0,
+   "nodes_random30_first100_mean": 101.37,
+   "ladder_min_first20": [
+    24,
+    25,
+    24,
+    23,
+    23,
+    23,
+    26,
+    24,
+    24,
+    22,
+    24,
+    23,
+    24,
+    24,
+    26,
+    23,
+    24,
+    22,
+    24,
+    23
+   ],
+   "ladder_min_first20_mean": 23.75,
+   "level30_first20": [
+    4,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    4,
+    3,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "steps30_first20_mean": 51.55
+  },
+  "all_equal": true
+ },
+ "main": {
+  "case": "場（消せるだけ消した1,000枚）",
+  "n": 1000,
+  "level1": 7,
+  "level2": 429,
+  "level3": 80,
+  "level4": 484,
+  "moved": 247,
+  "moved_pct": 24.7,
+  "pairs_diff_level": 287627,
+  "pairs_reversed": 23657,
+  "reversed_pct": 8.2249,
+  "pairs_tied": 17863,
+  "tied_pct": 6.2105,
+  "rank_corr": 0.7233,
+  "moved_up": 136,
+  "moved_down": 111,
+  "moved_by_1": 149,
+  "moved_by_2": 97,
+  "moved_by_3": 1,
+  "by_level": [
+   {
+    "level": "段1 1つしか入らないマス",
+    "n": 7,
+    "steps_mean": 56.1429,
+    "steps_min": 54,
+    "steps_max": 58,
+    "empty_mean": 56.1429,
+    "over_empty_mean": 0.0,
+    "over_empty_min": 0,
+    "over_empty_max": 0,
+    "steps_eq_empty": 7
+   },
+   {
+    "level": "段2 1つの列にしか入らない数",
+    "n": 429,
+    "steps_mean": 56.669,
+    "steps_min": 53,
+    "steps_max": 59,
+    "empty_mean": 56.669,
+    "over_empty_mean": 0.0,
+    "over_empty_min": 0,
+    "over_empty_max": 0,
+    "steps_eq_empty": 429
+   },
+   {
+    "level": "段3 2つの組",
+    "n": 80,
+    "steps_mean": 58.3875,
+    "steps_min": 55,
+    "steps_max": 63,
+    "empty_mean": 56.5625,
+    "over_empty_mean": 1.825,
+    "over_empty_min": 1,
+    "over_empty_max": 5,
+    "steps_eq_empty": 0
+   },
+   {
+    "level": "段4 仮に置いて確かめる",
+    "n": 484,
+    "steps_mean": 82.8388,
+    "steps_min": 54,
+    "steps_max": 343,
+    "empty_mean": 56.5537,
+    "over_empty_mean": 26.2851,
+    "over_empty_min": 0,
+    "over_empty_max": 286,
+    "steps_eq_empty": 51
+   }
+  ],
+  "level_by_group": [
+   {
+    "level": "段1 1つしか入らないマス",
+    "group1": 1,
+    "group2": 5,
+    "group3": 1,
+    "group4": 0
+   },
+   {
+    "level": "段2 1つの列にしか入らない数",
+    "group1": 5,
+    "group2": 338,
+    "group3": 50,
+    "group4": 36
+   },
+   {
+    "level": "段3 2つの組",
+    "group1": 0,
+    "group2": 26,
+    "group3": 10,
+    "group4": 44
+   },
+   {
+    "level": "段4 仮に置いて確かめる",
+    "group1": 1,
+    "group2": 60,
+    "group3": 19,
+    "group4": 404
+   }
+  ],
+  "borders": [
+   {
+    "border": "上から484枚目と485枚目",
+    "steps_above": 58,
+    "steps_below": 58,
+    "boards_same_steps": 110
+   },
+   {
+    "border": "上から564枚目と565枚目",
+    "steps_above": 57,
+    "steps_below": 57,
+    "boards_same_steps": 218
+   },
+   {
+    "border": "上から993枚目と994枚目",
+    "steps_above": 54,
+    "steps_below": 54,
+    "boards_same_steps": 14
+   }
+  ],
+  "corr_steps_empty_level1to3": 0.8248,
+  "corr_steps_empty_level4": -0.0073,
+  "n_level1to3": 516,
+  "over_empty_le1_level1to3": 474,
+  "corr_level_empty": -0.0417,
+  "level4_steps_le_max_of_level1to3": 159
+ },
+ "clues28": {
+  "empty": [
+   53
+  ],
+  "steps_by_level": [
+   {
+    "level": "段1 1つしか入らないマス",
+    "n": 95,
+    "mean": 53.0,
+    "min": 53,
+    "max": 53
+   },
+   {
+    "level": "段2 1つの列にしか入らない数",
+    "n": 645,
+    "mean": 53.0,
+    "min": 53,
+    "max": 53
+   },
+   {
+    "level": "段3 2つの組",
+    "n": 39,
+    "mean": 54.8974,
+    "min": 54,
+    "max": 59
+   },
+   {
+    "level": "段4 仮に置いて確かめる",
+    "n": 221,
+    "mean": 69.0452,
+    "min": 53,
+    "max": 185
+   }
+  ]
+ },
+ "cases": [
+  {
+   "case": "場（消せるだけ消した1,000枚）",
+   "n": 1000,
+   "level1": 7,
+   "level2": 429,
+   "level3": 80,
+   "level4": 484,
+   "moved": 247,
+   "moved_pct": 24.7,
+   "pairs_diff_level": 287627,
+   "pairs_reversed": 23657,
+   "reversed_pct": 8.2249,
+   "pairs_tied": 17863,
+   "tied_pct": 6.2105,
+   "rank_corr": 0.7233
+  },
+  {
+   "case": "同じ手順の数は盤の番号の大きい方を上",
+   "n": 1000,
+   "level1": 7,
+   "level2": 429,
+   "level3": 80,
+   "level4": 484,
+   "moved": 248,
+   "moved_pct": 24.8,
+   "pairs_diff_level": 287627,
+   "pairs_reversed": 23657,
+   "reversed_pct": 8.2249,
+   "pairs_tied": 17863,
+   "tied_pct": 6.2105,
+   "rank_corr": 0.7233
+  },
+  {
+   "case": "手順の数−空きマスの数で並べる",
+   "n": 1000,
+   "level1": 7,
+   "level2": 429,
+   "level3": 80,
+   "level4": 484,
+   "moved": 188,
+   "moved_pct": 18.8,
+   "pairs_diff_level": 287627,
+   "pairs_reversed": 6386,
+   "reversed_pct": 2.2202,
+   "pairs_tied": 27643,
+   "tied_pct": 9.6107,
+   "rank_corr": 0.8353
+  },
+  {
+   "case": "手がかり28個の途中の盤1,000枚",
+   "n": 1000,
+   "level1": 95,
+   "level2": 645,
+   "level3": 39,
+   "level4": 221,
+   "moved": 261,
+   "moved_pct": 26.1,
+   "pairs_diff_level": 262294,
+   "pairs_reversed": 1878,
+   "reversed_pct": 0.716,
+   "pairs_tied": 86325,
+   "tied_pct": 32.9115,
+   "rank_corr": 0.8104
+  },
+  {
+   "case": "作り直し（seed 277501）",
+   "n": 500,
+   "level1": 2,
+   "level2": 186,
+   "level3": 50,
+   "level4": 262,
+   "moved": 144,
+   "moved_pct": 28.8,
+   "pairs_diff_level": 72128,
+   "pairs_reversed": 6717,
+   "reversed_pct": 9.3126,
+   "pairs_tied": 4992,
+   "tied_pct": 6.921,
+   "rank_corr": 0.6962
+  },
+  {
+   "case": "作り直し（seed 277502）",
+   "n": 500,
+   "level1": 5,
+   "level2": 194,
+   "level3": 58,
+   "level4": 243,
+   "moved": 149,
+   "moved_pct": 29.8,
+   "pairs_diff_level": 74963,
+   "pairs_reversed": 7823,
+   "reversed_pct": 10.4358,
+   "pairs_tied": 5323,
+   "tied_pct": 7.1008,
+   "rank_corr": 0.6888
+  },
+  {
+   "case": "作り直し（seed 277503）",
+   "n": 500,
+   "level1": 8,
+   "level2": 196,
+   "level3": 43,
+   "level4": 253,
+   "moved": 137,
+   "moved_pct": 27.4,
+   "pairs_diff_level": 72831,
+   "pairs_reversed": 5454,
+   "reversed_pct": 7.4886,
+   "pairs_tied": 4454,
+   "tied_pct": 6.1155,
+   "rank_corr": 0.7438
+  },
+  {
+   "case": "作り直し（seed 277504）",
+   "n": 500,
+   "level1": 4,
+   "level2": 189,
+   "level3": 38,
+   "level4": 269,
+   "moved": 138,
+   "moved_pct": 27.6,
+   "pairs_diff_level": 70229,
+   "pairs_reversed": 5997,
+   "reversed_pct": 8.5392,
+   "pairs_tied": 4612,
+   "tied_pct": 6.5671,
+   "rank_corr": 0.7008
+  },
+  {
+   "case": "作り直し（seed 277505）",
+   "n": 500,
+   "level1": 7,
+   "level2": 197,
+   "level3": 51,
+   "level4": 245,
+   "moved": 149,
+   "moved_pct": 29.8,
+   "pairs_diff_level": 74258,
+   "pairs_reversed": 6273,
+   "reversed_pct": 8.4476,
+   "pairs_tied": 5114,
+   "tied_pct": 6.8868,
+   "rank_corr": 0.7199
+  }
+ ]
+}
