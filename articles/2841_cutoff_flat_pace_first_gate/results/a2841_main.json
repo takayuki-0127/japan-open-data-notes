@@ -1,0 +1,457 @@
+{
+ "field_check": {
+  "expected": {
+   "e1_pace_first3_min": [
+    7.7372,
+    5.539,
+    9.4789
+   ],
+   "e1_gate1_first3_s": [
+    3073,
+    2290,
+    3763
+   ],
+   "e1_goal_first3_s": [
+    18622,
+    15066,
+    22479
+   ],
+   "e1_counts": [
+    366,
+    18,
+    7,
+    42,
+    42,
+    61,
+    4464
+   ],
+   "gate_km": [
+    6.6667,
+    13.3333,
+    20.0,
+    26.6667,
+    33.3333,
+    40.0
+   ],
+   "close_s": [
+    3600,
+    7200,
+    10800,
+    14400,
+    18000,
+    21600
+   ],
+   "mean_pace_min": 7.0001,
+   "slow_share_pct": 19.9955,
+   "mean_goal_all_min": 286.1114,
+   "mean_counts": [
+    347.06,
+    17.215,
+    13.44,
+    27.105,
+    50.175,
+    62.525,
+    4482.48
+   ],
+   "stopped_mid": 454.995,
+   "late_goal": 62.525,
+   "finish_pct": 89.6496
+  },
+  "got": {
+   "e1_pace_first3_min": [
+    7.7372,
+    5.539,
+    9.4789
+   ],
+   "e1_gate1_first3_s": [
+    3073,
+    2290,
+    3763
+   ],
+   "e1_goal_first3_s": [
+    18622,
+    15066,
+    22479
+   ],
+   "e1_counts": [
+    366,
+    18,
+    7,
+    42,
+    42,
+    61,
+    4464
+   ],
+   "gate_km": [
+    6.6667,
+    13.3333,
+    20.0,
+    26.6667,
+    33.3333,
+    40.0
+   ],
+   "close_s": [
+    3600,
+    7200,
+    10800,
+    14400,
+    18000,
+    21600
+   ],
+   "mean_pace_min": 7.0001,
+   "slow_share_pct": 19.9955,
+   "mean_goal_all_min": 286.1114,
+   "mean_counts": [
+    347.06,
+    17.215,
+    13.44,
+    27.105,
+    50.175,
+    62.525,
+    4482.48
+   ],
+   "stopped_mid": 454.995,
+   "late_goal": 62.525,
+   "finish_pct": 89.6496
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "slower_than_9min": 343.0713,
+  "slower_than_9min_pct": 6.8614,
+  "slower_than_8.25min": 789.8998,
+  "slower_than_9.75min": 133.7469
+ },
+ "main": {
+  "stopped": {
+   "mean": 454.995,
+   "se": 1.3054,
+   "q10": 431.0,
+   "q90": 478.0
+  },
+  "stopped_pct_of_all": {
+   "pct": 9.0999,
+   "se": 0.0261,
+   "q10": 8.62,
+   "q90": 9.56
+  },
+  "by_gate": [
+   {
+    "mean": 347.06,
+    "se": 1.1211,
+    "q10": 328.0,
+    "q90": 368.0
+   },
+   {
+    "mean": 17.215,
+    "se": 0.2955,
+    "q10": 11.0,
+    "q90": 22.0
+   },
+   {
+    "mean": 13.44,
+    "se": 0.2702,
+    "q10": 8.0,
+    "q90": 18.0
+   },
+   {
+    "mean": 27.105,
+    "se": 0.3447,
+    "q10": 21.0,
+    "q90": 34.0
+   },
+   {
+    "mean": 50.175,
+    "se": 0.4952,
+    "q10": 42.0,
+    "q90": 59.0
+   }
+  ],
+  "share_by_gate_pct": [
+   {
+    "pct": 76.2778,
+    "se": 0.1332,
+    "q10": 73.8938,
+    "q90": 78.6848
+   },
+   {
+    "pct": 3.7836,
+    "se": 0.0647,
+    "q10": 2.5424,
+    "q90": 4.9887
+   },
+   {
+    "pct": 2.9539,
+    "se": 0.0583,
+    "q10": 1.8141,
+    "q90": 3.9387
+   },
+   {
+    "pct": 5.9572,
+    "se": 0.0726,
+    "q10": 4.661,
+    "q90": 7.3276
+   },
+   {
+    "pct": 11.0276,
+    "se": 0.1022,
+    "q10": 9.2807,
+    "q90": 12.959
+   }
+  ],
+  "late_goal": {
+   "mean": 62.525,
+   "se": 0.5498,
+   "q10": 52.0,
+   "q90": 72.0
+  },
+  "finish": {
+   "mean": 4482.48,
+   "se": 1.4196,
+   "q10": 4457.0,
+   "q90": 4508.0
+  },
+  "events_gate1_is_max": 200,
+  "gate1_minus_formula": {
+   "mean": 3.9887,
+   "se": 1.1211,
+   "q10": -15.0713,
+   "q90": 24.9287
+  },
+  "stopped_minus_formula": {
+   "mean": 111.9237,
+   "se": 1.3054,
+   "q10": 87.9287,
+   "q90": 134.9287
+  }
+ },
+ "split": {
+  "slower9_counted": {
+   "mean": 343.645,
+   "se": 1.1881,
+   "q10": 324.0,
+   "q90": 365.0
+  },
+  "slower9_at_gate1": {
+   "mean": 321.215,
+   "se": 1.107,
+   "q10": 301.0,
+   "q90": 341.0
+  },
+  "slower9_at_gate2to5": {
+   "mean": 9.04,
+   "se": 0.2144,
+   "q10": 5.0,
+   "q90": 13.0
+  },
+  "slower9_not_stopped": {
+   "mean": 13.39,
+   "se": 0.2724,
+   "q10": 8.0,
+   "q90": 18.0
+  },
+  "slower9_gate1_pct": {
+   "pct": 93.4729,
+   "se": 0.0923,
+   "q10": 91.8033,
+   "q90": 95.1977
+  },
+  "within9_at_gate1": {
+   "mean": 25.845,
+   "se": 0.362,
+   "q10": 20.0,
+   "q90": 33.0
+  },
+  "within9_at_gate2to5": {
+   "mean": 98.895,
+   "se": 0.6682,
+   "q10": 87.0,
+   "q90": 111.0
+  },
+  "within9_slowed_stopped": {
+   "mean": 67.93,
+   "se": 0.6001,
+   "q10": 56.0,
+   "q90": 79.0
+  },
+  "within9_notslowed_stopped": {
+   "mean": 56.81,
+   "se": 0.5263,
+   "q10": 47.0,
+   "q90": 67.0
+  },
+  "slower9_share_of_stopped_pct": {
+   "pct": 72.5843,
+   "se": 0.1487,
+   "q10": 69.697,
+   "q90": 75.378
+  }
+ },
+ "robust": [
+  {
+   "variant": "共通の場のまま（主な値）",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 454.995,
+   "stopped_se": 1.3054,
+   "gate1": 347.06,
+   "gate1_share_pct": 76.2778,
+   "gate1_share_se": 0.1332,
+   "gate2": 17.215,
+   "gate3": 13.44,
+   "gate4": 27.105,
+   "gate5": 50.175
+  },
+  {
+   "variant": "遅くなる人0",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 399.73,
+   "stopped_se": 1.2261,
+   "gate1": 347.06,
+   "gate1_share_pct": 86.8236,
+   "gate1_share_se": 0.1191,
+   "gate2": 17.215,
+   "gate3": 13.44,
+   "gate4": 11.815,
+   "gate5": 10.2
+  },
+  {
+   "variant": "遅くなる人4割",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 519.515,
+   "stopped_se": 1.3955,
+   "gate1": 347.06,
+   "gate1_share_pct": 66.8046,
+   "gate1_share_se": 0.1345,
+   "gate2": 17.215,
+   "gate3": 13.44,
+   "gate4": 46.125,
+   "gate5": 95.675
+  },
+  {
+   "variant": "1kmごとの上下0",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 402.265,
+   "stopped_se": 1.2533,
+   "gate1": 343.125,
+   "gate1_share_pct": 85.2982,
+   "gate1_share_se": 0.1285,
+   "gate2": 0.225,
+   "gate3": 0.065,
+   "gate4": 17.05,
+   "gate5": 41.8
+  },
+  {
+   "variant": "1kmごとの上下2%",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 538.15,
+   "stopped_se": 1.493,
+   "gate1": 359.945,
+   "gate1_share_pct": 66.8856,
+   "gate1_share_se": 0.1389,
+   "gate2": 40.175,
+   "gate3": 31.715,
+   "gate4": 42.73,
+   "gate5": 63.585
+  },
+  {
+   "variant": "遅くなる人0・上下0",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 343.0713,
+   "stopped": 343.515,
+   "stopped_se": 1.1871,
+   "gate1": 343.125,
+   "gate1_share_pct": 99.8865,
+   "gate1_share_se": 0.0135,
+   "gate2": 0.225,
+   "gate3": 0.065,
+   "gate4": 0.055,
+   "gate5": 0.045
+  },
+  {
+   "variant": "制限時間5.5時間",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 789.8998,
+   "stopped": 965.355,
+   "stopped_se": 1.9632,
+   "gate1": 794.735,
+   "gate1_share_pct": 82.3257,
+   "gate1_share_se": 0.0918,
+   "gate2": 30.24,
+   "gate3": 22.77,
+   "gate4": 42.725,
+   "gate5": 74.885
+  },
+  {
+   "variant": "制限時間6.5時間",
+   "seed": 2841,
+   "events": 200,
+   "formula_slower": 133.7469,
+   "stopped": 195.205,
+   "stopped_se": 0.9294,
+   "gate1": 137.73,
+   "gate1_share_pct": 70.5566,
+   "gate1_share_se": 0.2159,
+   "gate2": 8.63,
+   "gate3": 6.455,
+   "gate4": 13.96,
+   "gate5": 28.43
+  },
+  {
+   "variant": "作り直し1",
+   "seed": 284101,
+   "events": 100,
+   "formula_slower": 343.0713,
+   "stopped": 454.89,
+   "stopped_se": 1.9598,
+   "gate1": 348.94,
+   "gate1_share_pct": 76.7087,
+   "gate1_share_se": 0.2022,
+   "gate2": 17.37,
+   "gate3": 13.44,
+   "gate4": 26.75,
+   "gate5": 48.39
+  },
+  {
+   "variant": "作り直し2",
+   "seed": 284102,
+   "events": 100,
+   "formula_slower": 343.0713,
+   "stopped": 458.43,
+   "stopped_se": 2.2603,
+   "gate1": 350.79,
+   "gate1_share_pct": 76.5199,
+   "gate1_share_se": 0.209,
+   "gate2": 17.22,
+   "gate3": 13.08,
+   "gate4": 26.51,
+   "gate5": 50.83
+  },
+  {
+   "variant": "作り直し3",
+   "seed": 284103,
+   "events": 100,
+   "formula_slower": 343.0713,
+   "stopped": 459.37,
+   "stopped_se": 2.0917,
+   "gate1": 349.75,
+   "gate1_share_pct": 76.1369,
+   "gate1_share_se": 0.2163,
+   "gate2": 17.53,
+   "gate3": 13.51,
+   "gate4": 27.14,
+   "gate5": 51.44
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "field_check": {
+  "expected": {
+   "e1_pace_first3_min": [
+    7.7372,
+    5.539,
+    9.4789
+   ],
+   "e1_gate1_first3_s": [
+    3073,
+    2290,
+    3763
+   ],
+   "e1_goal_first3_s": [
+    18622,
+    15066,
+    22479
+   ],
+   "e1_counts": [
+    366,
+    18,
+    7,
+    42,
+    42,
+    61,
+    4464
+   ],
+   "gate_km": [
+    6.6667,
+    13.3333,
+    20.0,
+    26.6667,
+    33.3333,
+    40.0
+   ],
+   "close_s": [
+    3600,
+    7200,
+    10800,
+    14400,
+    18000,
+    21600
+   ],
+   "mean_pace_min": 7.0001,
+   "slow_share_pct": 19.9955,
+   "mean_goal_all_min": 286.1114,
+   "mean_counts": [
+    347.06,
+    17.215,
+    13.44,
+    27.105,
+    50.175,
+    62.525,
+    4482.48
+   ],
+   "stopped_mid": 454.995,
+   "late_goal": 62.525,
+   "finish_pct": 89.6496
+  },
+  "got": {
+   "e1_pace_first3_min": [
+    7.7372,
+    5.539,
+    9.4789
+   ],
+   "e1_gate1_first3_s": [
+    3073,
+    2290,
+    3763
+   ],
+   "e1_goal_first3_s": [
+    18622,
+    15066,
+    22479
+   ],
+   "e1_counts": [
+    366,
+    18,
+    7,
+    42,
+    42,
+    61,
+    4464
+   ],
+   "gate_km": [
+    6.6667,
+    13.3333,
+    20.0,
+    26.6667,
+    33.3333,
+    40.0
+   ],
+   "close_s": [
+    3600,
+    7200,
+    10800,
+    14400,
+    18000,
+    21600
+   ],
+   "mean_pace_min": 7.0001,
+   "slow_share_pct": 19.9955,
+   "mean_goal_all_min": 286.1114,
+   "mean_counts": [
+    347.06,
+    17.215,
+    13.44,
+    27.105,
+    50.175,
+    62.525,
+    4482.48
+   ],
+   "stopped_mid": 454.995,
+   "late_goal": 62.525,
+   "finish_pct": 89.6496
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "slower_than_9min": 343.0713,
+  "slower_than_9.75min": 133.7469,
+  "between_9_and_9.75min": 209.3244,
+  "gate_close_min": [
+   65,
+   130,
+   195,
+   260,
+   325
+  ],
+  "gate_close_pace_min": 9.75
+ },
+ "same_people": {
+  "stopped_flat": {
+   "mean": 454.995,
+   "se": 1.3054,
+   "q10": 431.0,
+   "q90": 478.0
+  },
+  "still_stopped": {
+   "mean": 195.205,
+   "se": 0.9294,
+   "q10": 177.0,
+   "q90": 211.0
+  },
+  "to_late_goal": {
+   "mean": 225.0,
+   "se": 0.9669,
+   "q10": 207.0,
+   "q90": 241.0
+  },
+  "to_finish": {
+   "mean": 34.79,
+   "se": 0.3933,
+   "q10": 28.0,
+   "q90": 42.0
+  },
+  "to_late_goal_pct": {
+   "pct": 86.6084,
+   "se": 0.1382,
+   "q10": 83.7638,
+   "q90": 89.0511
+  },
+  "not_stopped_changed": 0,
+  "to_late_from_gate1": {
+   "mean": 137.445,
+   "se": 0.7705,
+   "q10": 122.0,
+   "q90": 152.0
+  },
+  "to_late_slower9": {
+   "mean": 127.145,
+   "se": 0.7701,
+   "q10": 112.0,
+   "q90": 141.0
+  },
+  "could_finish_if_no_gates": {
+   "mean": 34.82,
+   "se": 0.3938,
+   "q10": 28.0,
+   "q90": 42.0
+  },
+  "between_9_and_9.75_counted": {
+   "mean": 208.755,
+   "se": 1.03,
+   "q10": 191.0,
+   "q90": 229.0
+  },
+  "to_late_between_9_and_9.75": {
+   "mean": 121.275,
+   "se": 0.7622,
+   "q10": 106.0,
+   "q90": 136.0
+  }
+ },
+ "robust": [
+  {
+   "variant": "余裕なし",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 454.995,
+   "late_goal": 62.525,
+   "finish": 4482.48,
+   "stopped_drop": 0.0,
+   "stopped_drop_se": 0.0,
+   "stopped_drop_pct": 0.0,
+   "stopped_drop_pct_se": 0.0,
+   "stopped_drop_pct_q10": 0.0,
+   "stopped_drop_pct_q90": 0.0,
+   "late_up": 0.0,
+   "late_up_se": 0.0,
+   "late_up_q10": 0.0,
+   "late_up_q90": 0.0,
+   "finish_up": 0.0,
+   "finish_up_se": 0.0,
+   "gate1": 347.06,
+   "gate2": 17.215,
+   "gate3": 13.44,
+   "gate4": 27.105,
+   "gate5": 50.175
+  },
+  {
+   "variant": "2×k分",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 327.025,
+   "late_goal": 159.795,
+   "finish": 4513.18,
+   "stopped_drop": 127.97,
+   "stopped_drop_se": 0.7436,
+   "stopped_drop_pct": 28.1256,
+   "stopped_drop_pct_se": 0.1425,
+   "stopped_drop_pct_q10": 25.6356,
+   "stopped_drop_pct_q90": 30.8176,
+   "late_up": 97.27,
+   "late_up_se": 0.647,
+   "late_up_q10": 86.0,
+   "late_up_q90": 107.0,
+   "finish_up": 30.7,
+   "finish_up_se": 0.3757,
+   "gate1": 242.365,
+   "gate2": 12.945,
+   "gate3": 10.215,
+   "gate4": 20.85,
+   "gate5": 40.65
+  },
+  {
+   "variant": "5×k分（主な値）",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 195.205,
+   "late_goal": 287.525,
+   "finish": 4517.27,
+   "stopped_drop": 259.79,
+   "stopped_drop_se": 1.0593,
+   "stopped_drop_pct": 57.0973,
+   "stopped_drop_pct_se": 0.1641,
+   "stopped_drop_pct_q10": 54.0909,
+   "stopped_drop_pct_q90": 60.1831,
+   "late_up": 225.0,
+   "late_up_se": 0.9669,
+   "late_up_q10": 207.0,
+   "late_up_q90": 241.0,
+   "finish_up": 34.79,
+   "finish_up_se": 0.3933,
+   "gate1": 137.73,
+   "gate2": 8.63,
+   "gate3": 6.455,
+   "gate4": 13.96,
+   "gate5": 28.43
+  },
+  {
+   "variant": "8×k分",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 113.21,
+   "late_goal": 369.49,
+   "finish": 4517.3,
+   "stopped_drop": 341.785,
+   "stopped_drop_se": 1.1633,
+   "stopped_drop_pct": 75.1184,
+   "stopped_drop_pct_se": 0.1464,
+   "stopped_drop_pct_q10": 72.8261,
+   "stopped_drop_pct_q90": 77.8523,
+   "late_up": 306.965,
+   "late_up_se": 1.0999,
+   "late_up_q10": 289.0,
+   "late_up_q90": 326.0,
+   "finish_up": 34.82,
+   "finish_up_se": 0.3938,
+   "gate1": 75.225,
+   "gate2": 5.2,
+   "gate3": 4.01,
+   "gate4": 9.335,
+   "gate5": 19.44
+  },
+  {
+   "variant": "どの関門も15分",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 255.855,
+   "late_goal": 226.845,
+   "finish": 4517.3,
+   "stopped_drop": 199.14,
+   "stopped_drop_se": 0.8837,
+   "stopped_drop_pct": 43.7675,
+   "stopped_drop_pct_se": 0.1481,
+   "stopped_drop_pct_q10": 40.9292,
+   "stopped_drop_pct_q90": 46.3801,
+   "late_up": 164.32,
+   "late_up_se": 0.7993,
+   "late_up_q10": 149.0,
+   "late_up_q90": 178.0,
+   "finish_up": 34.82,
+   "finish_up_se": 0.3938,
+   "gate1": 16.655,
+   "gate2": 68.495,
+   "gate3": 57.325,
+   "gate4": 51.045,
+   "gate5": 62.335
+  },
+  {
+   "variant": "余裕なし・遅くなる人4割",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 519.515,
+   "late_goal": 118.305,
+   "finish": 4362.18,
+   "stopped_drop": 0.0,
+   "stopped_drop_se": 0.0,
+   "stopped_drop_pct": 0.0,
+   "stopped_drop_pct_se": 0.0,
+   "stopped_drop_pct_q10": 0.0,
+   "stopped_drop_pct_q90": 0.0,
+   "late_up": 0.0,
+   "late_up_se": 0.0,
+   "late_up_q10": 0.0,
+   "late_up_q90": 0.0,
+   "finish_up": 0.0,
+   "finish_up_se": 0.0,
+   "gate1": 347.06,
+   "gate2": 17.215,
+   "gate3": 13.44,
+   "gate4": 46.125,
+   "gate5": 95.675
+  },
+  {
+   "variant": "5×k分・遅くなる人4割",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 231.605,
+   "late_goal": 379.13,
+   "finish": 4389.265,
+   "stopped_drop": 287.91,
+   "stopped_drop_se": 1.1064,
+   "stopped_drop_pct": 55.419,
+   "stopped_drop_pct_se": 0.1479,
+   "stopped_drop_pct_q10": 52.8302,
+   "stopped_drop_pct_q90": 57.9457,
+   "late_up": 260.825,
+   "late_up_se": 1.0557,
+   "late_up_q10": 242.0,
+   "late_up_q90": 280.0,
+   "finish_up": 27.085,
+   "finish_up_se": 0.3848,
+   "gate1": 137.73,
+   "gate2": 8.63,
+   "gate3": 6.455,
+   "gate4": 23.62,
+   "gate5": 55.17
+  },
+  {
+   "variant": "余裕なし・遅くなる人0・上下0",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 343.515,
+   "late_goal": 0.03,
+   "finish": 4656.455,
+   "stopped_drop": 0.0,
+   "stopped_drop_se": 0.0,
+   "stopped_drop_pct": 0.0,
+   "stopped_drop_pct_se": 0.0,
+   "stopped_drop_pct_q10": 0.0,
+   "stopped_drop_pct_q90": 0.0,
+   "late_up": 0.0,
+   "late_up_se": 0.0,
+   "late_up_q10": 0.0,
+   "late_up_q90": 0.0,
+   "finish_up": 0.0,
+   "finish_up_se": 0.0,
+   "gate1": 343.125,
+   "gate2": 0.225,
+   "gate3": 0.065,
+   "gate4": 0.055,
+   "gate5": 0.045
+  },
+  {
+   "variant": "5×k分・遅くなる人0・上下0",
+   "seed": 2841,
+   "events": 200,
+   "stopped": 134.845,
+   "late_goal": 208.7,
+   "finish": 4656.455,
+   "stopped_drop": 208.67,
+   "stopped_drop_se": 1.0317,
+   "stopped_drop_pct": 60.7455,
+   "stopped_drop_pct_se": 0.1934,
+   "stopped_drop_pct_q10": 56.9061,
+   "stopped_drop_pct_q90": 64.0449,
+   "late_up": 208.67,
+   "late_up_se": 1.0317,
+   "late_up_q10": 191.0,
+   "late_up_q90": 229.0,
+   "finish_up": 0.0,
+   "finish_up_se": 0.0,
+   "gate1": 134.695,
+   "gate2": 0.075,
+   "gate3": 0.04,
+   "gate4": 0.025,
+   "gate5": 0.01
+  },
+  {
+   "variant": "作り直し1（5×k分）",
+   "seed": 284301,
+   "events": 100,
+   "stopped": 193.36,
+   "late_goal": 288.01,
+   "finish": 4518.63,
+   "stopped_drop": 260.94,
+   "stopped_drop_se": 1.7061,
+   "stopped_drop_pct": 57.4378,
+   "stopped_drop_pct_se": 0.232,
+   "stopped_drop_pct_q10": 54.3981,
+   "stopped_drop_pct_q90": 60.5201,
+   "late_up": 226.09,
+   "late_up_se": 1.4994,
+   "late_up_q10": 209.0,
+   "late_up_q90": 246.0,
+   "finish_up": 34.85,
+   "finish_up_se": 0.5693,
+   "gate1": 135.66,
+   "gate2": 9.31,
+   "gate3": 6.41,
+   "gate4": 13.69,
+   "gate5": 28.29
+  },
+  {
+   "variant": "作り直し2（5×k分）",
+   "seed": 284302,
+   "events": 100,
+   "stopped": 193.7,
+   "late_goal": 286.95,
+   "finish": 4519.35,
+   "stopped_drop": 258.83,
+   "stopped_drop_se": 1.5622,
+   "stopped_drop_pct": 57.1962,
+   "stopped_drop_pct_se": 0.2318,
+   "stopped_drop_pct_q10": 54.1756,
+   "stopped_drop_pct_q90": 60.0823,
+   "late_up": 223.33,
+   "late_up_se": 1.5116,
+   "late_up_q10": 206.0,
+   "late_up_q90": 243.0,
+   "finish_up": 35.5,
+   "finish_up_se": 0.5332,
+   "gate1": 135.62,
+   "gate2": 8.88,
+   "gate3": 6.5,
+   "gate4": 13.96,
+   "gate5": 28.74
+  },
+  {
+   "variant": "作り直し3（5×k分）",
+   "seed": 284303,
+   "events": 100,
+   "stopped": 193.15,
+   "late_goal": 286.91,
+   "finish": 4519.94,
+   "stopped_drop": 261.09,
+   "stopped_drop_se": 1.5898,
+   "stopped_drop_pct": 57.4784,
+   "stopped_drop_pct_se": 0.2434,
+   "stopped_drop_pct_q10": 53.7946,
+   "stopped_drop_pct_q90": 60.3175,
+   "late_up": 225.13,
+   "late_up_se": 1.4693,
+   "late_up_q10": 204.0,
+   "late_up_q90": 244.0,
+   "finish_up": 35.96,
+   "finish_up_se": 0.5951,
+   "gate1": 137.16,
+   "gate2": 8.62,
+   "gate3": 5.96,
+   "gate4": 13.62,
+   "gate5": 27.79
+  }
+ ],
+ "main": {
+  "flat": {
+   "stopped": {
+    "mean": 454.995,
+    "se": 1.3054,
+    "q10": 431.0,
+    "q90": 478.0
+   },
+   "late_goal": {
+    "mean": 62.525,
+    "se": 0.5498,
+    "q10": 52.0,
+    "q90": 72.0
+   },
+   "finish": {
+    "mean": 4482.48,
+    "se": 1.4196,
+    "q10": 4457.0,
+    "q90": 4508.0
+   }
+  },
+  "slack": {
+   "stopped": {
+    "mean": 195.205,
+    "se": 0.9294,
+    "q10": 177.0,
+    "q90": 211.0
+   },
+   "late_goal": {
+    "mean": 287.525,
+    "se": 1.0791,
+    "q10": 268.0,
+    "q90": 308.0
+   },
+   "finish": {
+    "mean": 4517.27,
+    "se": 1.3858,
+    "q10": 4492.0,
+    "q90": 4542.0
+   }
+  },
+  "stopped_drop": {
+   "mean": 259.79,
+   "se": 1.0593,
+   "q10": 242.0,
+   "q90": 280.0
+  },
+  "stopped_drop_pct": {
+   "pct": 57.0973,
+   "se": 0.1641,
+   "q10": 54.0909,
+   "q90": 60.1831
+  },
+  "late_up": {
+   "mean": 225.0,
+   "se": 0.9669,
+   "q10": 207.0,
+   "q90": 241.0
+  },
+  "finish_up": {
+   "mean": 34.79,
+   "se": 0.3933,
+   "q10": 28.0,
+   "q90": 42.0
+  },
+  "not_finish_down": {
+   "mean": 34.79,
+   "se": 0.3933,
+   "q10": 28.0,
+   "q90": 42.0
+  },
+  "gate1_drop": {
+   "mean": 209.33,
+   "se": 0.9281,
+   "q10": 193.0,
+   "q90": 229.0
+  },
+  "gate1_share_of_drop_pct": {
+   "pct": 80.5766,
+   "se": 0.2623,
+   "q10": 75.4098,
+   "q90": 85.0806
+  },
+  "gates_same_as_limit_6.5h": true
+ }
+}
