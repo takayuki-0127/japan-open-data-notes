@@ -1,0 +1,310 @@
+{
+ "field_check": {
+  "expected": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "got": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "all_equal": true
+ },
+ "main": {
+  "messages": 2159914,
+  "lanes": 16,
+  "wait_lane": 4.4668,
+  "wait_perkey": 2.1181,
+  "ratio": 2.1089,
+  "ratio_formula": 2.1243,
+  "hot_lane": 14.8054,
+  "hot_perkey": 10.1775,
+  "hot_ratio": 1.4547,
+  "light_lane": 1.8837,
+  "light_perkey": 0.1044,
+  "light_ratio": 18.0373,
+  "formula_lane": 4.5066,
+  "formula_perkey": 2.1215
+ },
+ "by_group": [
+  {
+   "group": "全件",
+   "messages": 2159914,
+   "messages_pct": 100.0,
+   "wait_lane": 4.4668,
+   "wait_perkey": 2.1181,
+   "ratio": 2.1089,
+   "diff_ms": 2.3487,
+   "waited_lane_pct": 28.6833,
+   "waited_perkey_pct": 13.1389,
+   "blocked_by_other_key_pct": 54.1737,
+   "extra_total_pct": 100.0
+  },
+  {
+   "group": "いちばん多い相手",
+   "messages": 431771,
+   "messages_pct": 19.9902,
+   "wait_lane": 14.8054,
+   "wait_perkey": 10.1775,
+   "ratio": 1.4547,
+   "diff_ms": 4.6279,
+   "waited_lane_pct": 68.7142,
+   "waited_perkey_pct": 59.9443,
+   "blocked_by_other_key_pct": 12.7316,
+   "extra_total_pct": 39.3884
+  },
+  {
+   "group": "ほかの999の相手",
+   "messages": 1728143,
+   "messages_pct": 80.0098,
+   "wait_lane": 1.8837,
+   "wait_perkey": 0.1044,
+   "ratio": 18.0373,
+   "diff_ms": 1.7793,
+   "waited_lane_pct": 18.6817,
+   "waited_perkey_pct": 1.4448,
+   "blocked_by_other_key_pct": 92.2579,
+   "extra_total_pct": 60.6116
+  },
+  {
+   "group": "うち列14の56の相手",
+   "messages": 63182,
+   "messages_pct": 2.9252,
+   "wait_lane": 14.5967,
+   "wait_perkey": 0.0253,
+   "ratio": 577.7824,
+   "diff_ms": 14.5714,
+   "waited_lane_pct": 68.6556,
+   "waited_perkey_pct": 0.3197,
+   "blocked_by_other_key_pct": 99.5459,
+   "extra_total_pct": 18.148
+  },
+  {
+   "group": "うちほかの15列の943の相手",
+   "messages": 1664961,
+   "messages_pct": 77.0846,
+   "wait_lane": 1.4013,
+   "wait_perkey": 0.1074,
+   "ratio": 13.0426,
+   "diff_ms": 1.2938,
+   "waited_lane_pct": 16.7853,
+   "waited_perkey_pct": 1.4875,
+   "blocked_by_other_key_pct": 91.1267,
+   "extra_total_pct": 42.4637
+  }
+ ],
+ "shorter_in_lane_n": 0,
+ "pool16": {
+  "wait_mean": 2.118069,
+  "busy_max": 15,
+  "max_abs_diff_ms": 0.0
+ },
+ "by_lanes": [
+  {
+   "lanes": 8,
+   "wait_lane": 10.2208,
+   "wait_perkey": 2.1181,
+   "ratio": 4.8255,
+   "ratio_formula": 4.8545,
+   "hot_lane": 29.1139,
+   "hot_perkey": 10.1775,
+   "hot_ratio": 2.8606,
+   "light_lane": 5.5004,
+   "light_perkey": 0.1044,
+   "light_ratio": 52.6685
+  },
+  {
+   "lanes": 16,
+   "wait_lane": 4.4668,
+   "wait_perkey": 2.1181,
+   "ratio": 2.1089,
+   "ratio_formula": 2.1243,
+   "hot_lane": 14.8054,
+   "hot_perkey": 10.1775,
+   "hot_ratio": 1.4547,
+   "light_lane": 1.8837,
+   "light_perkey": 0.1044,
+   "light_ratio": 18.0373
+  },
+  {
+   "lanes": 32,
+   "wait_lane": 2.9707,
+   "wait_perkey": 2.1181,
+   "ratio": 1.4026,
+   "ratio_formula": 1.4076,
+   "hot_lane": 11.5006,
+   "hot_perkey": 10.1775,
+   "hot_ratio": 1.13,
+   "light_lane": 0.8396,
+   "light_perkey": 0.1044,
+   "light_ratio": 8.0393
+  },
+  {
+   "lanes": 64,
+   "wait_lane": 2.5654,
+   "wait_perkey": 2.1181,
+   "ratio": 1.2112,
+   "ratio_formula": 1.2128,
+   "hot_lane": 10.9141,
+   "hot_perkey": 10.1775,
+   "hot_ratio": 1.0724,
+   "light_lane": 0.4795,
+   "light_perkey": 0.1044,
+   "light_ratio": 4.5912
+  }
+ ],
+ "refield": [
+  {
+   "variant": "作り直し1",
+   "lanes": 16,
+   "wait_lane": 5.1029,
+   "wait_perkey": 2.0933,
+   "ratio": 2.4378,
+   "ratio_formula": 2.4227,
+   "hot_lane": 17.0588,
+   "hot_perkey": 10.0309,
+   "hot_ratio": 1.7006,
+   "light_lane": 2.1052,
+   "light_perkey": 0.1031,
+   "light_ratio": 20.4215
+  },
+  {
+   "variant": "作り直し2",
+   "lanes": 16,
+   "wait_lane": 7.7842,
+   "wait_perkey": 2.1466,
+   "ratio": 3.6262,
+   "ratio_formula": 3.5851,
+   "hot_lane": 25.8464,
+   "hot_perkey": 10.3217,
+   "hot_ratio": 2.5041,
+   "light_lane": 3.2655,
+   "light_perkey": 0.1014,
+   "light_ratio": 32.1915
+  },
+  {
+   "variant": "作り直し3",
+   "lanes": 16,
+   "wait_lane": 5.0123,
+   "wait_perkey": 2.1814,
+   "ratio": 2.2977,
+   "ratio_formula": 2.2943,
+   "hot_lane": 16.8324,
+   "hot_perkey": 10.484,
+   "hot_ratio": 1.6055,
+   "light_lane": 2.0546,
+   "light_perkey": 0.1039,
+   "light_ratio": 19.7696
+  },
+  {
+   "variant": "作り直し4",
+   "lanes": 16,
+   "wait_lane": 7.3935,
+   "wait_perkey": 2.1362,
+   "ratio": 3.4611,
+   "ratio_formula": 3.4661,
+   "hot_lane": 24.7329,
+   "hot_perkey": 10.2914,
+   "hot_ratio": 2.4033,
+   "light_lane": 3.0686,
+   "light_perkey": 0.102,
+   "light_ratio": 30.0703
+  },
+  {
+   "variant": "作り直し5",
+   "lanes": 16,
+   "wait_lane": 6.0605,
+   "wait_perkey": 2.081,
+   "ratio": 2.9123,
+   "ratio_formula": 2.8945,
+   "hot_lane": 19.8854,
+   "hot_perkey": 9.9924,
+   "hot_ratio": 1.9901,
+   "light_lane": 2.6054,
+   "light_perkey": 0.1038,
+   "light_ratio": 25.0937
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "field_check": {
+  "expected": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "got": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "all_equal": true
+ },
+ "main": {
+  "long_gt20": 149968,
+  "even_gt20": 22741,
+  "ratio_gt20": 6.5946,
+  "long_gt50": 41153,
+  "even_gt50": 349,
+  "ratio_gt50": 117.9169,
+  "long_gt100": 7420,
+  "even_gt100": 0,
+  "ratio_gt100": null,
+  "long_mean_ms": 4.4668,
+  "even_mean_ms": 1.6522,
+  "ratio_mean": 2.7036,
+  "long_gt20_pct": 6.9432,
+  "even_gt20_pct": 1.0529,
+  "long_gt50_pct": 1.9053,
+  "even_gt50_pct": 0.0162,
+  "long_gt100_pct": 0.3435,
+  "even_gt100_pct": 0.0,
+  "n": 2159914,
+  "hot_lane": 14,
+  "long_gt50_hot_lane_pct": 89.1745,
+  "even_gt50_hot_lane_pct": 100.0,
+  "long_p99_ms": 67.5306,
+  "even_p99_ms": 20.3553,
+  "long_max_ms": 379.4697,
+  "even_max_ms": 88.546,
+  "long_waited_pct": 28.6833,
+  "even_waited_pct": 28.6627,
+  "S_gt50_n": 5526,
+  "S_gt50_pct": 0.2558,
+  "S_mean_ms": 5.0024,
+  "util_hot_long": 0.6876,
+  "util_hot_even": 0.6874,
+  "long_gt50_episodes_hot": 2637,
+  "even_gt50_episodes_hot": 58
+ },
+ "by_lane": [
+  {
+   "lane": 0,
+   "n_msgs": 121194,
+   "long_gt50": 301,
+   "even_gt50": 0,
+   "long_mean_ms": 1.3925,
+   "even_mean_ms": 0.5102
+  },
+  {
+   "lane": 1,
+   "n_msgs": 196670,
+   "long_gt50": 1117,
+   "even_gt50": 0,
+   "long_mean_ms": 2.5511,
+   "even_mean_ms": 0.9276
+  },
+  {
+   "lane": 2,
+   "n_msgs": 112550,
+   "long_gt50": 282,
+   "even_gt50": 0,
+   "long_mean_ms": 1.2874,
+   "even_mean_ms": 0.4654
+  },
+  {
+   "lane": 3,
+   "n_msgs": 102851,
+   "long_gt50": 201,
+   "even_gt50": 0,
+   "long_mean_ms": 1.1162,
+   "even_mean_ms": 0.4146
+  },
+  {
+   "lane": 4,
+   "n_msgs": 84558,
+   "long_gt50": 102,
+   "even_gt50": 0,
+   "long_mean_ms": 0.8961,
+   "even_mean_ms": 0.337
+  },
+  {
+   "lane": 5,
+   "n_msgs": 69293,
+   "long_gt50": 75,
+   "even_gt50": 0,
+   "long_mean_ms": 0.6959,
+   "even_mean_ms": 0.2684
+  },
+  {
+   "lane": 6,
+   "n_msgs": 89627,
+   "long_gt50": 129,
+   "even_gt50": 0,
+   "long_mean_ms": 0.9425,
+   "even_mean_ms": 0.363
+  },
+  {
+   "lane": 7,
+   "n_msgs": 141077,
+   "long_gt50": 445,
+   "even_gt50": 0,
+   "long_mean_ms": 1.6342,
+   "even_mean_ms": 0.608
+  },
+  {
+   "lane": 8,
+   "n_msgs": 81634,
+   "long_gt50": 97,
+   "even_gt50": 0,
+   "long_mean_ms": 0.8479,
+   "even_mean_ms": 0.3187
+  },
+  {
+   "lane": 9,
+   "n_msgs": 91678,
+   "long_gt50": 163,
+   "even_gt50": 0,
+   "long_mean_ms": 0.9751,
+   "even_mean_ms": 0.3653
+  },
+  {
+   "lane": 10,
+   "n_msgs": 104931,
+   "long_gt50": 235,
+   "even_gt50": 0,
+   "long_mean_ms": 1.2119,
+   "even_mean_ms": 0.4233
+  },
+  {
+   "lane": 11,
+   "n_msgs": 86165,
+   "long_gt50": 153,
+   "even_gt50": 0,
+   "long_mean_ms": 0.9503,
+   "even_mean_ms": 0.3339
+  },
+  {
+   "lane": 12,
+   "n_msgs": 160918,
+   "long_gt50": 571,
+   "even_gt50": 0,
+   "long_mean_ms": 1.8981,
+   "even_mean_ms": 0.7122
+  },
+  {
+   "lane": 13,
+   "n_msgs": 132031,
+   "long_gt50": 392,
+   "even_gt50": 0,
+   "long_mean_ms": 1.5268,
+   "even_mean_ms": 0.5501
+  },
+  {
+   "lane": 14,
+   "n_msgs": 494953,
+   "long_gt50": 36698,
+   "even_gt50": 349,
+   "long_mean_ms": 14.7788,
+   "even_mean_ms": 5.4783
+  },
+  {
+   "lane": 15,
+   "n_msgs": 89784,
+   "long_gt50": 192,
+   "even_gt50": 0,
+   "long_mean_ms": 0.9934,
+   "even_mean_ms": 0.3604
+  }
+ ],
+ "robust": [
+  {
+   "variant": "16列（主な値）",
+   "long_gt20": 149968,
+   "even_gt20": 22741,
+   "ratio_gt20": 6.5946,
+   "long_gt50": 41153,
+   "even_gt50": 349,
+   "ratio_gt50": 117.9169,
+   "long_gt100": 7420,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 4.4668,
+   "even_mean_ms": 1.6522,
+   "ratio_mean": 2.7036,
+   "hot_lane_count_pct": 22.9154
+  },
+  {
+   "variant": "山の幅0.5（平均は5msのまま）",
+   "long_gt20": 46152,
+   "even_gt20": 22741,
+   "ratio_gt20": 2.0295,
+   "long_gt50": 2040,
+   "even_gt50": 349,
+   "ratio_gt50": 5.8453,
+   "long_gt100": 6,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 2.1075,
+   "even_mean_ms": 1.6522,
+   "ratio_mean": 1.2756,
+   "hot_lane_count_pct": 22.9154
+  },
+  {
+   "variant": "山の幅1.5（平均は5msのまま）",
+   "long_gt20": 283795,
+   "even_gt20": 22741,
+   "ratio_gt20": 12.4794,
+   "long_gt50": 165440,
+   "even_gt50": 349,
+   "ratio_gt50": 474.0401,
+   "long_gt100": 89718,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 15.6139,
+   "even_mean_ms": 1.6522,
+   "ratio_mean": 9.4506,
+   "hot_lane_count_pct": 22.9154
+  },
+  {
+   "variant": "8列",
+   "long_gt20": 319906,
+   "even_gt20": 102514,
+   "ratio_gt20": 3.1206,
+   "long_gt50": 127313,
+   "even_gt50": 9289,
+   "ratio_gt50": 13.7058,
+   "long_gt100": 36304,
+   "even_gt100": 301,
+   "ratio_gt100": 120.6113,
+   "long_mean_ms": 10.2208,
+   "even_mean_ms": 3.7914,
+   "ratio_mean": 2.6958,
+   "hot_lane_count_pct": 27.065
+  },
+  {
+   "variant": "32列",
+   "long_gt20": 99683,
+   "even_gt20": 10516,
+   "ratio_gt20": 9.4792,
+   "long_gt50": 24856,
+   "even_gt50": 66,
+   "ratio_gt50": 376.6061,
+   "long_gt100": 4262,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 2.9707,
+   "even_mean_ms": 1.0932,
+   "ratio_mean": 2.7174,
+   "hot_lane_count_pct": 20.99
+  },
+  {
+   "variant": "場を作り直す（種280301）",
+   "long_gt20": 220935,
+   "even_gt20": 61532,
+   "ratio_gt20": 3.5906,
+   "long_gt50": 78996,
+   "even_gt50": 2713,
+   "ratio_gt50": 29.1176,
+   "long_gt100": 19132,
+   "even_gt100": 21,
+   "ratio_gt100": 911.0476,
+   "long_mean_ms": 6.671,
+   "even_mean_ms": 2.4849,
+   "ratio_mean": 2.6847,
+   "hot_lane_count_pct": 25.5798
+  },
+  {
+   "variant": "場を作り直す（種280302）",
+   "long_gt20": 238372,
+   "even_gt20": 72890,
+   "ratio_gt20": 3.2703,
+   "long_gt50": 92709,
+   "even_gt50": 4124,
+   "ratio_gt50": 22.4804,
+   "long_gt100": 23198,
+   "even_gt100": 33,
+   "ratio_gt100": 702.9697,
+   "long_mean_ms": 7.3148,
+   "even_mean_ms": 2.709,
+   "ratio_mean": 2.7002,
+   "hot_lane_count_pct": 26.0739
+  },
+  {
+   "variant": "場を作り直す（種280303）",
+   "long_gt20": 146901,
+   "even_gt20": 21972,
+   "ratio_gt20": 6.6858,
+   "long_gt50": 41033,
+   "even_gt50": 247,
+   "ratio_gt50": 166.1255,
+   "long_gt100": 7774,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 4.4145,
+   "even_mean_ms": 1.611,
+   "ratio_mean": 2.7402,
+   "hot_lane_count_pct": 22.7398
+  },
+  {
+   "variant": "場を作り直す（種280304）",
+   "long_gt20": 186256,
+   "even_gt20": 39451,
+   "ratio_gt20": 4.7212,
+   "long_gt50": 60951,
+   "even_gt50": 957,
+   "ratio_gt50": 63.6897,
+   "long_gt100": 12494,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 5.5834,
+   "even_mean_ms": 2.0229,
+   "ratio_mean": 2.7601,
+   "hot_lane_count_pct": 24.3622
+  },
+  {
+   "variant": "場を作り直す（種280305）",
+   "long_gt20": 178734,
+   "even_gt20": 36005,
+   "ratio_gt20": 4.9641,
+   "long_gt50": 56935,
+   "even_gt50": 1059,
+   "ratio_gt50": 53.763,
+   "long_gt100": 12226,
+   "even_gt100": 0,
+   "ratio_gt100": null,
+   "long_mean_ms": 5.3556,
+   "even_mean_ms": 1.9823,
+   "ratio_mean": 2.7017,
+   "hot_lane_count_pct": 24.0533
+  }
+ ]
+}

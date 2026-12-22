@@ -1,0 +1,367 @@
+{
+ "field_check": {
+  "expected": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "got": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "all_equal": true
+ },
+ "main": {
+  "all_mean": 4.4668,
+  "key_mean_mean": 2.044,
+  "ratio": 2.1853,
+  "key_mean_median": 1.1983,
+  "n_keys_seen": 1000,
+  "top_key_lane_count_pct": 22.9154,
+  "hot_lane": 14,
+  "n_keys_hot_lane": 57,
+  "count_share_hot_lane_pct": 22.9154,
+  "key_share_hot_lane_pct": 5.7,
+  "msg_mean_hot_lane": 14.7788,
+  "msg_mean_other_lanes": 1.4013,
+  "key_mean_hot_lane": 14.6035,
+  "key_mean_other_lanes": 1.2849,
+  "msg_mean_top_key": 14.8054,
+  "all_mean_without_top_key": 1.8837,
+  "key_mean_without_top_key": 2.0313,
+  "ratio_without_top_key": 0.9274,
+  "keys_mean_above_all_mean": 57,
+  "keys_above_all_mean_in_hot_lane": 57,
+  "key_mean_min": 0.432,
+  "key_mean_max": 16.5381,
+  "min_count_of_key": 440
+ },
+ "by_lane": [
+  {
+   "lane": 0,
+   "n_msgs": 121194,
+   "msg_share_pct": 5.6111,
+   "n_keys": 64,
+   "key_share_pct": 6.4,
+   "msg_wait_mean_ms": 1.3925,
+   "key_wait_mean_mean_ms": 1.3824
+  },
+  {
+   "lane": 1,
+   "n_msgs": 196670,
+   "msg_share_pct": 9.1055,
+   "n_keys": 70,
+   "key_share_pct": 7.0,
+   "msg_wait_mean_ms": 2.5511,
+   "key_wait_mean_mean_ms": 2.5382
+  },
+  {
+   "lane": 2,
+   "n_msgs": 112550,
+   "msg_share_pct": 5.2109,
+   "n_keys": 76,
+   "key_share_pct": 7.6,
+   "msg_wait_mean_ms": 1.2874,
+   "key_wait_mean_mean_ms": 1.2882
+  },
+  {
+   "lane": 3,
+   "n_msgs": 102851,
+   "msg_share_pct": 4.7618,
+   "n_keys": 67,
+   "key_share_pct": 6.7,
+   "msg_wait_mean_ms": 1.1162,
+   "key_wait_mean_mean_ms": 1.1015
+  },
+  {
+   "lane": 4,
+   "n_msgs": 84558,
+   "msg_share_pct": 3.9149,
+   "n_keys": 52,
+   "key_share_pct": 5.2,
+   "msg_wait_mean_ms": 0.8961,
+   "key_wait_mean_mean_ms": 0.8821
+  },
+  {
+   "lane": 5,
+   "n_msgs": 69293,
+   "msg_share_pct": 3.2081,
+   "n_keys": 59,
+   "key_share_pct": 5.9,
+   "msg_wait_mean_ms": 0.6959,
+   "key_wait_mean_mean_ms": 0.6903
+  },
+  {
+   "lane": 6,
+   "n_msgs": 89627,
+   "msg_share_pct": 4.1496,
+   "n_keys": 62,
+   "key_share_pct": 6.2,
+   "msg_wait_mean_ms": 0.9425,
+   "key_wait_mean_mean_ms": 0.9379
+  },
+  {
+   "lane": 7,
+   "n_msgs": 141077,
+   "msg_share_pct": 6.5316,
+   "n_keys": 73,
+   "key_share_pct": 7.3,
+   "msg_wait_mean_ms": 1.6342,
+   "key_wait_mean_mean_ms": 1.6553
+  },
+  {
+   "lane": 8,
+   "n_msgs": 81634,
+   "msg_share_pct": 3.7795,
+   "n_keys": 47,
+   "key_share_pct": 4.7,
+   "msg_wait_mean_ms": 0.8479,
+   "key_wait_mean_mean_ms": 0.8331
+  },
+  {
+   "lane": 9,
+   "n_msgs": 91678,
+   "msg_share_pct": 4.2445,
+   "n_keys": 49,
+   "key_share_pct": 4.9,
+   "msg_wait_mean_ms": 0.9751,
+   "key_wait_mean_mean_ms": 0.9883
+  },
+  {
+   "lane": 10,
+   "n_msgs": 104931,
+   "msg_share_pct": 4.8581,
+   "n_keys": 69,
+   "key_share_pct": 6.9,
+   "msg_wait_mean_ms": 1.2119,
+   "key_wait_mean_mean_ms": 1.2086
+  },
+  {
+   "lane": 11,
+   "n_msgs": 86165,
+   "msg_share_pct": 3.9893,
+   "n_keys": 62,
+   "key_share_pct": 6.2,
+   "msg_wait_mean_ms": 0.9503,
+   "key_wait_mean_mean_ms": 0.9575
+  },
+  {
+   "lane": 12,
+   "n_msgs": 160918,
+   "msg_share_pct": 7.4502,
+   "n_keys": 64,
+   "key_share_pct": 6.4,
+   "msg_wait_mean_ms": 1.8981,
+   "key_wait_mean_mean_ms": 1.8758
+  },
+  {
+   "lane": 13,
+   "n_msgs": 132031,
+   "msg_share_pct": 6.1128,
+   "n_keys": 57,
+   "key_share_pct": 5.7,
+   "msg_wait_mean_ms": 1.5268,
+   "key_wait_mean_mean_ms": 1.5095
+  },
+  {
+   "lane": 14,
+   "n_msgs": 494953,
+   "msg_share_pct": 22.9154,
+   "n_keys": 57,
+   "key_share_pct": 5.7,
+   "msg_wait_mean_ms": 14.7788,
+   "key_wait_mean_mean_ms": 14.6035
+  },
+  {
+   "lane": 15,
+   "n_msgs": 89784,
+   "msg_share_pct": 4.1568,
+   "n_keys": 72,
+   "key_share_pct": 7.2,
+   "msg_wait_mean_ms": 0.9934,
+   "key_wait_mean_mean_ms": 0.997
+  }
+ ],
+ "robust": [
+  {
+   "variant": "16列（主な値）",
+   "all_mean": 4.4668,
+   "key_mean_mean": 2.044,
+   "ratio": 2.1853,
+   "key_mean_median": 1.1983,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 22.9154
+  },
+  {
+   "variant": "相手ごとに1列",
+   "all_mean": 2.1181,
+   "key_mean_mean": 0.0274,
+   "ratio": 77.3804,
+   "key_mean_median": 0.0049,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 19.9902
+  },
+  {
+   "variant": "8列",
+   "all_mean": 10.2208,
+   "key_mean_mean": 6.186,
+   "ratio": 1.6522,
+   "key_mean_median": 3.0926,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 27.065
+  },
+  {
+   "variant": "32列",
+   "all_mean": 2.9707,
+   "key_mean_mean": 0.8855,
+   "ratio": 3.3549,
+   "key_mean_median": 0.5577,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 20.99
+  },
+  {
+   "variant": "相手100,000",
+   "all_mean": 5.4832,
+   "key_mean_mean": 2.319,
+   "ratio": 2.3644,
+   "key_mean_median": 0.5947,
+   "n_keys_seen": 99559,
+   "top_key_lane_count_pct": 24.3165
+  },
+  {
+   "variant": "件数の偏りなし（どの相手も同じ割合）",
+   "all_mean": 1.6152,
+   "key_mean_mean": 1.6151,
+   "ratio": 1.0001,
+   "key_mean_median": 1.6421,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 5.68
+  },
+  {
+   "variant": "場を作り直す（種280101）",
+   "all_mean": 6.6857,
+   "key_mean_mean": 2.7305,
+   "ratio": 2.4485,
+   "key_mean_median": 1.3411,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 25.5622
+  },
+  {
+   "variant": "場を作り直す（種280102）",
+   "all_mean": 5.869,
+   "key_mean_mean": 2.4214,
+   "ratio": 2.4237,
+   "key_mean_median": 1.247,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 24.8606
+  },
+  {
+   "variant": "場を作り直す（種280103）",
+   "all_mean": 5.8539,
+   "key_mean_mean": 2.3611,
+   "ratio": 2.4793,
+   "key_mean_median": 1.1326,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 24.723
+  },
+  {
+   "variant": "場を作り直す（種280104）",
+   "all_mean": 10.3846,
+   "key_mean_mean": 3.5386,
+   "ratio": 2.9346,
+   "key_mean_median": 1.1472,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 27.759
+  },
+  {
+   "variant": "場を作り直す（種280105）",
+   "all_mean": 5.276,
+   "key_mean_mean": 2.2539,
+   "ratio": 2.3408,
+   "key_mean_median": 1.2258,
+   "n_keys_seen": 1000,
+   "top_key_lane_count_pct": 23.97
+  }
+ ]
+}

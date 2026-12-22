@@ -1,0 +1,272 @@
+{
+ "field_check": {
+  "expected": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "got": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "all_equal": true
+ },
+ "main": {
+  "workers": 16,
+  "n_field": 2159914,
+  "n_pair_msgs": 200000,
+  "by_gap": [
+   {
+    "gap_ms": 1,
+    "n_pairs": 20000,
+    "n_reversed": 7722,
+    "reversed_pct": 38.61,
+    "se_pct_point": 0.3443,
+    "nowait_1M_pct": 38.87,
+    "S1_minus_S2_gt_gap_pct": 38.61,
+    "pairs_waited_msgs": 0,
+    "S1_mean_in_reversed_ms": 9.082,
+    "S2_mean_in_reversed_ms": 2.4249,
+    "S1_gt_gap_pct": 86.93
+   },
+   {
+    "gap_ms": 5,
+    "n_pairs": 20000,
+    "n_reversed": 3190,
+    "reversed_pct": 15.95,
+    "se_pct_point": 0.2589,
+    "nowait_1M_pct": 15.8982,
+    "S1_minus_S2_gt_gap_pct": 15.95,
+    "pairs_waited_msgs": 0,
+    "S1_mean_in_reversed_ms": 15.2342,
+    "S2_mean_in_reversed_ms": 2.7033,
+    "S1_gt_gap_pct": 31.28
+   },
+   {
+    "gap_ms": 10,
+    "n_pairs": 20000,
+    "n_reversed": 1392,
+    "reversed_pct": 6.96,
+    "se_pct_point": 0.1799,
+    "nowait_1M_pct": 6.8202,
+    "S1_minus_S2_gt_gap_pct": 6.96,
+    "pairs_waited_msgs": 0,
+    "S1_mean_in_reversed_ms": 21.9806,
+    "S2_mean_in_reversed_ms": 2.8844,
+    "S1_gt_gap_pct": 11.88
+   },
+   {
+    "gap_ms": 20,
+    "n_pairs": 20000,
+    "n_reversed": 372,
+    "reversed_pct": 1.86,
+    "se_pct_point": 0.0955,
+    "nowait_1M_pct": 1.981,
+    "S1_minus_S2_gt_gap_pct": 1.86,
+    "pairs_waited_msgs": 0,
+    "S1_mean_in_reversed_ms": 35.7367,
+    "S2_mean_in_reversed_ms": 3.3444,
+    "S1_gt_gap_pct": 2.91
+   },
+   {
+    "gap_ms": 50,
+    "n_pairs": 20000,
+    "n_reversed": 47,
+    "reversed_pct": 0.235,
+    "se_pct_point": 0.0342,
+    "nowait_1M_pct": 0.1928,
+    "S1_minus_S2_gt_gap_pct": 0.235,
+    "pairs_waited_msgs": 0,
+    "S1_mean_in_reversed_ms": 73.6151,
+    "S2_mean_in_reversed_ms": 3.3756,
+    "S1_gt_gap_pct": 0.285
+   }
+  ],
+  "field_waited_n": 0,
+  "utilization": 0.205,
+  "fig2_outside_n": 62
+ },
+ "robust": [
+  {
+   "variant": "流し手16本（主な値）",
+   "rev_pct_gap1": 38.61,
+   "rev_pct_gap5": 15.95,
+   "rev_pct_gap10": 6.96,
+   "rev_pct_gap20": 1.86,
+   "rev_pct_gap50": 0.235,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  },
+  {
+   "variant": "流し手8本",
+   "rev_pct_gap1": 38.3,
+   "rev_pct_gap5": 15.825,
+   "rev_pct_gap10": 6.91,
+   "rev_pct_gap20": 1.855,
+   "rev_pct_gap50": 0.235,
+   "field_wait_mean_ms": 0.0251,
+   "field_waited_pct": 2.2401
+  },
+  {
+   "variant": "流し手4本",
+   "rev_pct_gap1": 30.505,
+   "rev_pct_gap5": 13.545,
+   "rev_pct_gap10": 5.855,
+   "rev_pct_gap20": 1.555,
+   "rev_pct_gap50": 0.175,
+   "field_wait_mean_ms": 5.8925,
+   "field_waited_pct": 64.004
+  },
+  {
+   "variant": "1件の時間を5msにそろえる（16本）",
+   "rev_pct_gap1": 0.0,
+   "rev_pct_gap5": 0.0,
+   "rev_pct_gap10": 0.0,
+   "rev_pct_gap20": 0.0,
+   "rev_pct_gap50": 0.0,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  },
+  {
+   "variant": "相手ごとの順番を守る（16本）",
+   "rev_pct_gap1": 0.0,
+   "rev_pct_gap5": 0.0,
+   "rev_pct_gap10": 0.0,
+   "rev_pct_gap20": 0.0,
+   "rev_pct_gap50": 0.0,
+   "field_wait_mean_ms": 2.1181,
+   "field_waited_pct": 13.1389
+  },
+  {
+   "variant": "場と組を作り直す（種280201）",
+   "rev_pct_gap1": 38.485,
+   "rev_pct_gap5": 15.485,
+   "rev_pct_gap10": 6.985,
+   "rev_pct_gap20": 1.945,
+   "rev_pct_gap50": 0.215,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  },
+  {
+   "variant": "場と組を作り直す（種280202）",
+   "rev_pct_gap1": 38.53,
+   "rev_pct_gap5": 15.645,
+   "rev_pct_gap10": 6.775,
+   "rev_pct_gap20": 1.905,
+   "rev_pct_gap50": 0.19,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  },
+  {
+   "variant": "場と組を作り直す（種280203）",
+   "rev_pct_gap1": 38.465,
+   "rev_pct_gap5": 16.055,
+   "rev_pct_gap10": 6.585,
+   "rev_pct_gap20": 2.09,
+   "rev_pct_gap50": 0.185,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  },
+  {
+   "variant": "場と組を作り直す（種280204）",
+   "rev_pct_gap1": 38.47,
+   "rev_pct_gap5": 16.015,
+   "rev_pct_gap10": 6.92,
+   "rev_pct_gap20": 2.22,
+   "rev_pct_gap50": 0.165,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0001
+  },
+  {
+   "variant": "場と組を作り直す（種280205）",
+   "rev_pct_gap1": 39.235,
+   "rev_pct_gap5": 16.14,
+   "rev_pct_gap10": 6.55,
+   "rev_pct_gap20": 1.965,
+   "rev_pct_gap50": 0.24,
+   "field_wait_mean_ms": 0.0,
+   "field_waited_pct": 0.0
+  }
+ ]
+}

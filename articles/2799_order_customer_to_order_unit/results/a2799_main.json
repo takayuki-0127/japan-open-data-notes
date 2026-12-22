@@ -1,0 +1,283 @@
+{
+ "field_check": {
+  "expected": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "got": {
+   "n": 2159914,
+   "t_first3": [
+    0.1895,
+    1.8349,
+    2.0916
+   ],
+   "S_first3": [
+    0.7948,
+    0.9972,
+    3.7763
+   ],
+   "rank_first3": [
+    305,
+    493,
+    9
+   ],
+   "key_first3": [
+    579208,
+    706075,
+    869828
+   ],
+   "ids_top3": [
+    887438,
+    879153,
+    485629
+   ],
+   "hot_lane": 14,
+   "top_share_pct": 19.9902,
+   "S_mean": 5.0024,
+   "S_median": 3.0334,
+   "hot_lane_share_pct": 22.9154,
+   "keys_in_hot_lane": 57,
+   "lane16_wait_mean": 4.4668,
+   "lane16_wait_hot_lane": 14.7788,
+   "lane16_wait_gt0_pct": 28.6833,
+   "lane16_wait_p99": 67.5306,
+   "perkey_wait_mean": 2.1181,
+   "order_first3": [
+    1367375269,
+    533825958,
+    2007997757
+   ],
+   "fail_n": 21730
+  },
+  "all_equal": true
+ },
+ "main": {
+  "max_lane_customer": 494953,
+  "max_lane_order": 136574,
+  "mean_lane": 134994.625,
+  "max_lane_cut_pct": 72.4067,
+  "min_lane_order": 133887,
+  "max_lane_share_customer_pct": 22.9154,
+  "max_lane_share_order_pct": 6.3231,
+  "wait_customer_ms": 4.4668,
+  "wait_order_ms": 2.5214,
+  "wait_ratio": 1.7716,
+  "wait_cut_pct": 43.5523,
+  "wait_even_formula_ms": 1.5682,
+  "orders": 432337,
+  "top_customer_wait_customer_ms": 14.8054,
+  "top_customer_wait_order_ms": 5.1181,
+  "others_wait_customer_ms": 1.8837,
+  "others_wait_order_ms": 1.8726,
+  "out_lane14_wait_customer_ms": 1.4013,
+  "out_lane14_items_pct": 77.0846,
+  "inversions_same_customer": 156763,
+  "inversions_same_order": 0,
+  "inversions_customer_unit": 0,
+  "inversions_top_customer": 152279
+ },
+ "why_prev": {
+  "items_prev_same_order_unfinished": 200948,
+  "pct": 9.3035,
+  "wait_ms": 11.1052,
+  "wait_others_ms": 1.6409,
+  "share_of_total_wait_pct": 40.9763,
+  "of_top_customer_pct": 87.1668
+ },
+ "units": [
+  {
+   "unit": "1件ずつ",
+   "max_lane": 135677,
+   "wait_ms": 1.5631,
+   "wait_top_ms": 1.5662,
+   "wait_others_ms": 1.5623,
+   "minus_formula_ms": -0.0052,
+   "inversions": 191151
+  },
+  {
+   "unit": "2件ずつ",
+   "max_lane": 135720,
+   "wait_ms": 1.8917,
+   "wait_top_ms": 2.7056,
+   "wait_others_ms": 1.6883,
+   "minus_formula_ms": 0.3234,
+   "inversions": 176084
+  },
+  {
+   "unit": "5件ずつ（主な置き方）",
+   "max_lane": 136574,
+   "wait_ms": 2.5214,
+   "wait_top_ms": 5.1181,
+   "wait_others_ms": 1.8726,
+   "minus_formula_ms": 0.9532,
+   "inversions": 156763
+  },
+  {
+   "unit": "10件ずつ",
+   "max_lane": 136994,
+   "wait_ms": 3.1175,
+   "wait_top_ms": 7.591,
+   "wait_others_ms": 1.9998,
+   "minus_formula_ms": 1.5492,
+   "inversions": 136650
+  },
+  {
+   "unit": "客ごと",
+   "max_lane": 494953,
+   "wait_ms": 4.4668,
+   "wait_top_ms": 14.8054,
+   "wait_others_ms": 1.8837,
+   "minus_formula_ms": 2.8985,
+   "inversions": 0
+  },
+  {
+   "unit": "いちばん多い相手だけ1件ずつ・ほかは5件ずつ",
+   "max_lane": 136175,
+   "wait_ms": 1.6781,
+   "wait_top_ms": 1.5844,
+   "wait_others_ms": 1.7015,
+   "minus_formula_ms": 0.1099,
+   "inversions": 179596
+  },
+  {
+   "unit": "いちばん多い相手だけ5件ずつ・ほかは1件ずつ",
+   "max_lane": 136244,
+   "wait_ms": 2.397,
+   "wait_top_ms": 5.0771,
+   "wait_others_ms": 1.7274,
+   "minus_formula_ms": 0.8287,
+   "inversions": 168677
+  }
+ ],
+ "robust": [
+  {
+   "variant": "主な置き方",
+   "lanes": 16,
+   "max_lane_customer": 494953,
+   "max_lane_order": 136574,
+   "max_lane_cut_pct": 72.4067,
+   "wait_customer_ms": 4.4668,
+   "wait_order_ms": 2.5214,
+   "wait_ratio": 1.7716,
+   "wait_even_formula_ms": 1.5682
+  },
+  {
+   "variant": "8列",
+   "lanes": 8,
+   "max_lane_customer": 584580,
+   "max_lane_order": 271120,
+   "max_lane_cut_pct": 53.6214,
+   "wait_customer_ms": 10.2208,
+   "wait_order_ms": 5.6213,
+   "wait_ratio": 1.8182,
+   "wait_even_formula_ms": 4.0774
+  },
+  {
+   "variant": "32列",
+   "lanes": 32,
+   "max_lane_customer": 453367,
+   "max_lane_order": 68920,
+   "max_lane_cut_pct": 84.7982,
+   "wait_customer_ms": 2.9707,
+   "wait_order_ms": 1.4802,
+   "wait_ratio": 2.0069,
+   "wait_even_formula_ms": 0.703
+  },
+  {
+   "variant": "場を作り直す 1",
+   "lanes": 16,
+   "max_lane_customer": 527082,
+   "max_lane_order": 136786,
+   "max_lane_cut_pct": 74.0484,
+   "wait_customer_ms": 5.515,
+   "wait_order_ms": 2.501,
+   "wait_ratio": 2.2051,
+   "wait_even_formula_ms": 1.5682
+  },
+  {
+   "variant": "場を作り直す 2",
+   "lanes": 16,
+   "max_lane_customer": 506053,
+   "max_lane_order": 135874,
+   "max_lane_cut_pct": 73.1502,
+   "wait_customer_ms": 4.7953,
+   "wait_order_ms": 2.5351,
+   "wait_ratio": 1.8915,
+   "wait_even_formula_ms": 1.5682
+  },
+  {
+   "variant": "場を作り直す 3",
+   "lanes": 16,
+   "max_lane_customer": 513080,
+   "max_lane_order": 135949,
+   "max_lane_cut_pct": 73.5034,
+   "wait_customer_ms": 5.2236,
+   "wait_order_ms": 2.5369,
+   "wait_ratio": 2.059,
+   "wait_even_formula_ms": 1.5682
+  },
+  {
+   "variant": "場を作り直す 4",
+   "lanes": 16,
+   "max_lane_customer": 570506,
+   "max_lane_order": 136584,
+   "max_lane_cut_pct": 76.0591,
+   "wait_customer_ms": 7.9781,
+   "wait_order_ms": 2.5318,
+   "wait_ratio": 3.1511,
+   "wait_even_formula_ms": 1.5682
+  },
+  {
+   "variant": "場を作り直す 5",
+   "lanes": 16,
+   "max_lane_customer": 533810,
+   "max_lane_order": 136875,
+   "max_lane_cut_pct": 74.3589,
+   "wait_customer_ms": 5.9689,
+   "wait_order_ms": 2.539,
+   "wait_ratio": 2.3509,
+   "wait_even_formula_ms": 1.5682
+  }
+ ]
+}
