@@ -55,7 +55,7 @@ def main():
                          "d_small_cm": float(dl[0]), "d_two_ends_mean_cm": float((d0[0] + dl[0]) / 2),
                          "gap_two_ends_pct": float(g["two_ends"][0]), "v_true_m3": float(v[0])},
     }
-    # 細い方の端を膨らみなしの値（D0−t×L）で置いた場合（KBRIEF の見込みの作り）
+    # 細い方の端を膨らみなしの値（D0−t×L）で置いた場合（企画の詳しい決まり の見込みの作り）
     e_two = cyl_m3((d0 + ds0) / 2.0, L); e_sm = cyl_m3(ds0, L)
     out["variant_small_end_without_flare"] = {"two_ends": summ((e_two / v - 1) * 100), "small_end": summ((e_sm / v - 1) * 100)}
 

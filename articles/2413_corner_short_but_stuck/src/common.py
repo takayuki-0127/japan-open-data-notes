@@ -44,7 +44,7 @@ C_OUT2 = 0.9                   # 2つめの角の先の通路の幅（場面10�
 ERR = 0.01                     # 測り違い・許容差の幅（±1cm）
 STEP_DEG, FINE_DEG = 0.1, 0.001   # 向きを変える刻み（粗く0.1°、いちばん狭い向きの前後±0.1°を0.001°）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_135.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "first3_L": [1.32, 3.0, 2.41], "first3_w": [0.32, 0.91, 0.36], "first3_t": [0.07, 0.62, 0.7],
     "mean_L": 2.491, "mean_w": 0.65, "mean_t": 0.418,
     "stick_base_grid": 3.378297, "stick_base_formula": 3.378297,

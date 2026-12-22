@@ -44,7 +44,7 @@ FINE_DH = 1e-4                 # 細かく刻んだ足し算の刻み 0.1mm（�
 USE_MEAN, USE_SD = 200.0, 40.0
 RUNS, DAYS = 1000, 120
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_137.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "full_L": 18849.556, "frac_h05_pct": 19.55, "frac_h05_fine_pct": 19.55,
     "per_cm_bottom_L": 11.297, "per_cm_middle_L": 119.999, "cone_full_L": 544.543,
     "dome_full_L": 9910.154, "run1_use_first3": [156.6, 186.348, 204.927], "use_mean": 199.829,

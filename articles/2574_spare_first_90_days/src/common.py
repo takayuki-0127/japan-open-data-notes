@@ -41,7 +41,7 @@ REVIEW = (0,)                  # 頼む曜日（日 mod 7）。週2回は (0, 3)
 TARGET = 0.02                  # 足りない日の割合の上限
 SITES = [f"S{i:02d}" for i in range(1, N_SITES + 1)]
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_148.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "dem_y1_d0_S01_S08": [0, 1, 1, 2, 2, 1, 1, 0], "dem_y1_S01_first10": [0, 1, 0, 0, 0, 0, 2, 2, 1, 1],
     "dem_y1_total": 5754, "dem_mean": 1.0003, "protect": [8, 9, 10, 11, 12, 6, 7],
     "S_site": 17, "S_sep_total": 272, "S_pool": 208, "ratio_sep_pool": 1.3077,

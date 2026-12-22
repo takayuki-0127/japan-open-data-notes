@@ -42,7 +42,7 @@ RAND_WAIT_MS = 100.0           # でたらめに待つ：一様0〜100ms（場�
 DOUBLE_FIRST_MS = 10.0         # 2倍にする決まり：k回目の失敗のあと一様0〜min(10×2^(k−1), 1280)ms
 DOUBLE_CAP_MS = 1280.0
 
-FIELD_EXPECTED = {            # field_check() の値（KBRIEF_159.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {            # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "run1_n": 60233, "run1_first3_ms": [9.1866, 15.6928, 88.1164], "run1_first3_dev": [387, 346, 336],
     "run1_cmin_first3": [2426.0348, -75.4097, 284.4577], "run1_cslot_first3": [1.1883, 1.0264, 3.9599],
     "n_total": 1199080, "n_mean": 59954.0, "use_pct_mean": 16.6539, "lost_pure_pct": 28.3663, "lost_slot_pct": 15.3857,

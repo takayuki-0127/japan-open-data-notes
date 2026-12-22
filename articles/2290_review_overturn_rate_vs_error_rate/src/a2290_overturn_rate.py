@@ -91,7 +91,7 @@ def main():
         seeds.append({"seed": sd, "seasons": 200, **summary(a)})
         print("seed", sd, round(time.time() - t0, 1))
     out["seeds"] = seeds
-    # 参考：KBRIEF の見込みの幅（60.06〜60.43%）は 2289 と同じ種 228901〜228905 の値と合うので、その種でも数える
+    # 参考：企画の詳しい決まり の見込みの幅（60.06〜60.43%）は 2289 と同じ種 228901〜228905 の値と合うので、その種でも数える
     seeds_ref = []
     for k in range(1, 6):
         sd = 2289 * 100 + k

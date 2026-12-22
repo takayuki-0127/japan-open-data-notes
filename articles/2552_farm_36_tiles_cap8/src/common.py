@@ -41,7 +41,7 @@ REGROW = np.array([0, 0, 0, 0, 0, 0, 3])      # 0＝1回取ったら終わり。
 N_BASE = 6                                    # 共通の場で使う作物は A〜F の6種（G は場面3だけ）
 BASE_PLAN = np.repeat(np.arange(6), 4)        # 基本の畑：マス1〜4 が A、5〜8 が B、…、21〜24 が F（早く育つ順）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_146.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "base_total": 484, "base_daily_first10": [0, 0, 4, 8, 4, 16, 12, 20, 4, 24],
     "base_by_crop": [56, 72, 112, 80, 84, 80], "base_plantings": 180, "base_lost": 24,
     "type_first10": [1, 1, 0, 1, 1, 0, 1, 1, 1, 1], "offset_first10": [0, 1, 1, 0, 0, 0, 1, 0, 1, 1],

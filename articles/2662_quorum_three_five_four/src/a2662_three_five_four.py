@@ -76,7 +76,7 @@ def main():
 
     checks = [dict(label="共通の場", seed=2661, **main_short(main))]
     for k in range(1, 6):
-        Fk = make_field(seed=NO * 100 + k, n=5)   # 5台だけを作る（KBRIEF の作り直しの見込みと同じ作り方）
+        Fk = make_field(seed=NO * 100 + k, n=5)   # 5台だけを作る（企画の詳しい決まり の作り直しの見込みと同じ作り方）
         c = three_four_five(Fk, p); del Fk
         checks.append(dict(label="場の作り直し", seed=NO * 100 + k, **c))
     for pp in (0.005, 0.02):

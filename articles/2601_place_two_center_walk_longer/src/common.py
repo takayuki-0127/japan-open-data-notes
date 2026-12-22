@@ -38,7 +38,7 @@ SKEW_EDGE = STREET / 3         # 左3分の1の境（333.33…m）
 SQUARE = 100.0                 # 四角い会場の1辺（m）
 SQ_SPOTS = np.arange(0, 101, dtype=float)  # 四角い会場の売り場の座標（1mおき）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_151.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "x_first3": [219.47, 461.474, 552.728], "skew_first3": [264.662, 818.122, 503.989], "skew_left_n": 6028,
     "x_mean": 501.607, "x_median": 503.119, "skew_mean": 367.219, "skew_median": 278.112, "sq_first": [33.047, 76.226],
     "share_quarter": [49.55, 50.45], "dist_quarter": 125.541, "dist_center": 249.174, "br_250": [251.0, 75.41],

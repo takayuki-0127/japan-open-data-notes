@@ -166,7 +166,7 @@ def main():
     main_["one_room_down_left"] = left
     out["main"] = main_
 
-    # 確かめ：部屋の止まり 0.01%・0.5%（seed は KBRIEF の見込みと同じ 266501・266502）
+    # 確かめ：部屋の止まり 0.01%・0.5%（seed は 企画の詳しい決まり の見込みと同じ 266501・266502）
     robust = []
     for q, sd in ((0.0001, 266501), (0.001, NO), (0.005, 266502)):
         Rq = Rm if sd == NO else make_field(seed=sd, n=3, p=q)

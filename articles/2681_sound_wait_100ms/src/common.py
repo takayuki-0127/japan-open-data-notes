@@ -46,7 +46,7 @@ P_FAR = 0.40                   # 遠い音の割合
 POLICIES = {"drop": "新しい音を鳴らさない", "oldest": "いちばん古い音を止める",
             "shortest": "残りの鳴る時間がいちばん短い音を止める", "prio": "大事な音のときだけ小さい音を止める"}
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_157.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "scene1_first3_t": [-2.997767, -2.978832, -2.859673], "scene1_first3_dur": [1.094828, 0.44232, 0.352496],
     "scene1_n": 375, "mean_n": 400.3666, "dur_mean": 0.799191, "imp_share": 0.100011, "far_share": 0.400023,
     "vol_mean": 0.500053, "scene1_lost": 34, "loss_pct": 12.8658, "loss_scene_mean_pct": 12.7366,

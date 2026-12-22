@@ -39,7 +39,7 @@ P_DOWN = 0.01                  # 1台が止まっている割合 1%
 REPAIR_MEAN = 120.0            # 直すまでの時間の平均（分）
 REPAIR_CV = 1.0                # 直すまでの時間のばらつき係数（標準偏差÷平均）。0 なら全部120分ちょうど
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_156.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "K": 117, "m1_y1_first3_start": [20291, 35083, 75711], "m1_y1_first3_len": [198, 180, 77], "m1_y1_stops": 46,
     "down_frac_m1_m3_pct": [1.0008, 1.0014, 1.0012], "down_frac_all9_pct": 1.0007, "stops_per_year_mean": 43.8102,
     "sys3_minutes_mean": 156.3361, "sys3_frac_pct": 0.029744, "sys3_formula_pct": 0.0298, "sys3_count_mean": 2.6063,

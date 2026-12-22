@@ -41,7 +41,7 @@ TRIPS_PER_H = 20               # 1時間の往復の数（行き20台・帰り20
 BAYS = ()                      # すれ違える場所の位置（m）。共通の場はなし
 RULE = "fcfs"                  # 先に待ち始めた方が先（同じ秒なら行きが先）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_141.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "day1_go_E_first3": [1.0646, 3.1537, 0.2014], "day1_back_E_first3": [0.474, 1.3515, 0.2616], "day1_go_arr_first5": [192, 759, 796, 930, 994], "day1_back_arr_first5": [85, 329, 376, 484, 486], "n_go": 4725, "n_back": 4850, "day1_n_go": 143, "day1_n_back": 172, "mean_wait": 24.4749, "mean_wait_go": 22.1638, "mean_wait_back": 26.7264, "share_wait0": 0.5862, "max_wait": 391, "wait_day_min": 130.1928, "day1_wait_first5": [0, 0, 0, 11, 0],
 }
 

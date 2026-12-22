@@ -23,7 +23,7 @@ def save(fig, name, source, y=-0.02):
     plt.close(fig)
 
 
-# ---- 企画76「組み合わせテストの落とし穴」の共通の場（KBRIEF_ALL.md「追加：企画74〜76」のとおり） ----
+# ---- 企画76「組み合わせテストの落とし穴」の共通の場（企画の詳しい決まり「追加：企画74〜76」のとおり） ----
 import itertools
 import numpy as np
 
@@ -104,7 +104,7 @@ def _has_forbid(d):
 
 
 def make_faults(rng, levels=LEVELS):
-    """場の手順1〜3：1つの値の不具合10件 → 2項目20件 → 3項目5件（引き直しの決まりは KBRIEF のとおり）"""
+    """場の手順1〜3：1つの値の不具合10件 → 2項目20件 → 3項目5件（引き直しの決まりは 企画の詳しい決まり のとおり）"""
     k = len(levels)
     singles = []
     while len(singles) < 10:

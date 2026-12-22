@@ -41,7 +41,7 @@ NARROW_GAP = 0.5               # 狭い区間の出口を続けて出る間は0.
 GRID_S = 10                    # 位置は10秒ごと（合図から0,10,20,…秒）
 BASE = dict(groups=3, interval_min=5.0, fast_first=True, split="count")   # 基本の置き方
 
-FIELD_EXPECTED = {   # field_check_rounded() の値（KBRIEF_130.md の「共通の場の確かめの値」と同じ）
+FIELD_EXPECTED = {   # field_check_rounded() の値（企画の詳しい決まり の「共通の場の確かめの値」と同じ）
     "ev1_pace_first3": [4.732386, 6.082127, 5.962143], "ev1_decl_first3": [4.646705, 5.899781, 5.870846], "ev1_u_first3": [0.785045, 0.725284, 0.451884],
     "ev1_pace_mean": 6.006, "ev1_one_overtakes": 1737833, "ev1_one_peak": 1512,
     "ev1_one_delay_min": 10210.018, "ev1_one_last_finish_min": 107.858, "ev1_base_overtakes": 831593,

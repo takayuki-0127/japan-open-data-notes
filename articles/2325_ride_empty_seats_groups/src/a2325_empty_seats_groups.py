@@ -102,7 +102,7 @@ def main():
                            for key, _, _ in VARIANTS for q in ("empty_per_car", "riders_per_hour")}
     print("repeat", round(time.time() - t0, 1))
 
-    # ---- KBRIEF の見込みとの照らし合わせ ----
+    # ---- 企画の詳しい決まり の見込みとの照らし合わせ ----
     est = {"skip10": (0.7848148148148149, 216.45555555555555), "skip0": (1.478888888888889, 195.63333333333333),
            "skip2": (0.9275308641975308, 212.17407407407407), "seat_only": (0.2887037037037037, 231.3388888888889)}
     out["kbrief_estimate_equal"] = {k: (abs(main_rows[k]["empty_per_car"] - v[0]) < 1e-12 and abs(main_rows[k]["riders_per_hour"] - v[1]) < 1e-9)

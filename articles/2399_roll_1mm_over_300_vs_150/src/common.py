@@ -45,7 +45,7 @@ READ_STEP = 1.0                     # 外の直径の読みの刻み（mm。四�
 STD_CORE, STD_OUTER, STD_T, STD_AIR = 76.0, 300.0, 0.1, 0.02
 STD_W = 1200                        # 決まった巻きの巻きごとの乱数の数（0.1mm で約1,100巻き）
 
-FIELD_EXPECTED = {                  # field_check() の値（KBRIEF_134.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {                  # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "core_first3": [67.0, 75.0, 79.0], "outer_target_first3": [245.062, 520.817, 570.523],
     "t_first3": [0.7285, 0.5558, 0.9042], "air_first3": [0.0251, 0.0383, 0.0092],
     "z_R0001_first3": [-0.5133, -0.0927, 1.3134], "N_first3": [120, 386, 269],

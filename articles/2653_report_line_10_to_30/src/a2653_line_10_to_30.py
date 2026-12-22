@@ -70,7 +70,7 @@ def main():
     out["robust_refield_range"] = {
         "false_hide_div": [min(r["false_hide_div"] for r in rob[:5]), max(r["false_hide_div"] for r in rob[:5])],
         "miss_mul": [min(r["miss_mul"] for r in rob[:5]), max(r["miss_mul"] for r in rob[:5])]}
-    # KBRIEF に書かれた作り直しの例（264901〜264905）と照らす
+    # 企画の詳しい決まり に書かれた作り直しの例（264901〜264905）と照らす
     kb = [pair(make_field(seed=2649 * 100 + k), 10, 30) for k in range(1, 6)]
     out["refield_kbrief_seeds_264901_5"] = {
         "false_hide_div": [min(r["false_hide_div"] for r in kb), max(r["false_hide_div"] for r in kb)],

@@ -42,7 +42,7 @@ KIND_NAMES = ("止まる", "歩く", "走る")
 MOVE_EPS = 0.001                # 「画面が動いた」とする1コマの動きの下限（単位）
 NEAR = 0.1                      # 「戻った」とする距離（単位）
 
-FIELD_EXPECTED = {              # field_check() の値（KBRIEF_162.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {              # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "segments_total": 246, "rec1_first5_dur": [3.7, 1.1, 3.6, 2.1, 1.9], "rec1_first5_kind": [0, 1, 0, 0, 2],
     "rec1_first5_dir": [-1, -1, -1, -1, -1], "jumps_total": 84, "time_share_kind_pct": [34.85, 28.8, 36.35],
     "starts_from_stop": 51, "stops_from_run": 30, "rec1_x_at_10s": -4.4, "rec1_y_max": 3.0,

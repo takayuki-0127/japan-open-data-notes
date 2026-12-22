@@ -65,7 +65,7 @@ def main():
                    "ratio": r4(b["views_sum"] / a["views_sum"]), "miss_line3": a["unhidden_bad"], "miss_line30": b["unhidden_bad"]})
     out["p_bad"] = pb
 
-    # 場を作り直す（266001〜266005）と、KBRIEF に書かれた例（264901〜264905）
+    # 場を作り直す（266001〜266005）と、企画の詳しい決まり に書かれた例（264901〜264905）
     ref = []
     for k in range(1, 6):
         Fk = make_field(seed=NO * 100 + k)

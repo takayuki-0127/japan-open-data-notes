@@ -39,7 +39,7 @@ P_BAD, P_GOOD = 0.005, 0.0001  # 1回見られたときに通報される割合�
 TAU = 1.0                      # 見られ方：出してからの見られる速さは平均1日で減る形（指数の形、30日で打ち切り）
 THRESHOLDS = (3, 10, 30)       # 隠す線（通報の件数）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_155.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "V_first5": [1702, 13386, 6359, 392, 1336], "s_first3": [25.9028, 11.6391, 22.898], "bad_count": 1008, "first_bad_index": 120,
     "V_mean": 5248.4316, "V_median": 989.0, "V_sum": 524843160, "V_over_100k": 599,
     "V_under_100": 10537, "reports_total": 77772, "reports_bad": 25548, "reports_good": 52224,

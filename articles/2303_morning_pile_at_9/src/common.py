@@ -47,7 +47,7 @@ CUTOFF = 840                   # 締め時刻 14:00（分）
 TRUCK = 1020                   # トラック 17:00（分）
 MIN_DAY = 1440
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_126.md の 3. の表の値。2026-12-16 レビューで古い値から直した）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の 3. の表の値。2026-12-16 レビューで古い値から直した）
     "day1_first3_tod_s": [105, 131, 181], "day1_first3_items": [2, 1, 2], "day1_first3_proc_s": [167, 124, 152],
     "n_day1to7": [4379, 3233, 2853, 2665, 3215, 2298, 2784], "n_total90": 270396,
     "items_mean": 1.802, "proc_mean_min": 3.001, "pre_share_pct": 47.295,

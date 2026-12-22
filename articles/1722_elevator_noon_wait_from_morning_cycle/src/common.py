@@ -1,4 +1,4 @@
-"""共通：フォント・保存先と、企画77「エレベーターの待ちの落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり）"""
+"""共通：フォント・保存先と、企画77「エレベーターの待ちの落とし穴」の共通の場（企画の詳しい決まり の決まりどおり）"""
 from pathlib import Path
 import logging, warnings
 import matplotlib.pyplot as plt

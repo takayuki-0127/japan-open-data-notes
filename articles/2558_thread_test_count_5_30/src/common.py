@@ -38,7 +38,7 @@ WEAK_MULT = (0.3, 0.7)         # 弱い所の強さ＝ふだんの強さ×一様
 TEST_LENGTHS = (10, 50, 100)   # 試験の長さ（cm）：10cm・50cm・1m
 USE_LENGTH = 1000              # 使う長さ（cm）：10m
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_147.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "S_first5": [97.696, 109.724, 93.038, 99.982, 99.059],
     "weak_count": 49659, "weak_first3": [[0, 21], [0, 223], [0, 325]],
     "cell_mean": 99.753, "mean_10cm": 90.245, "mean_50cm": 80.036, "mean_1m": 72.125, "mean_10m": 37.873,

@@ -44,7 +44,7 @@ N_ENEMY_SETS = 1000            # 敵の置き方の組の数
 N_ENEMIES = 20                 # 1組の敵の数
 ENEMY_R = 15                   # 敵を置くのは、自分のマス（0,0）からまっすぐの距離15以内のマス（自分のマスを除く）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_139.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "board1_u_first3": [0.238269, 0.314088, 0.159511], "board1_perm_first5": [2583, 218, 1539, 2274, 2237],
     "board1_blocked_n": 703, "blocked_share_all": 0.200244, "board1_starts": [2583, 218, 1539, 2274, 3290],
     "set1_enemy_first3": [[-12, 5], [-13, -2], [-10, -7]], "n_enemy_candidates": 708,

@@ -100,7 +100,7 @@ def main():
                     **{f"single{n}_total": Sk[n]["total"] for n in LINES}, "min_single_n": mn, "min_single_total": Sk[mn]["total"],
                     "less_than_min": Sk[mn]["total"] - tk["total"]})
     out["refield"] = ref
-    # KBRIEF に書かれた作り直しの例（264901〜264905）と照らす
+    # 企画の詳しい決まり に書かれた作り直しの例（264901〜264905）と照らす
     kb = []
     for k in range(1, 6):
         Fk = make_field(seed=2649 * 100 + k)

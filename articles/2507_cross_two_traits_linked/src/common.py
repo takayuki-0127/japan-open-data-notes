@@ -40,7 +40,7 @@ K_MAX = 300                    # 打ち切りの代の数
 RULES = ("look", "infer", "random")   # 見た目で選ぶ／子の出方から見抜いて選ぶ／でたらめに組む
 RULE_JP = {"look": "見た目で選ぶ", "infer": "見抜いて選ぶ", "random": "でたらめに組む"}
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_143.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "pool_run1_first3": [[[0, 0], [1, 0], [0, 0], [0, 0]], [[1, 0], [1, 1], [1, 0], [0, 0]], [[0, 0], [1, 0], [1, 0], [1, 0]]],
     "weak_share": 0.25022, "rare_share_by_trait": [0.06243, 0.06296, 0.06263, 0.06297], "start_rare_count_run1": [2, 5, 1, 0],
     "look": {"first5": [5, 2, 5, 0, 4], "reached": 0.9256, "never": 0.0744, "capped": 0.0, "median_all": 5.0, "mean_reached": 5.603, "q90_reached": 8.0},

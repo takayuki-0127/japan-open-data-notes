@@ -2,7 +2,7 @@
 
 企画155の共通の場（場の種2649）。通報 n 件に届いたらすぐ隠す。隠した投稿のうち外れる投稿の割合を、線1〜30件で数える。
 この場面は場面の乱数を使わない。場を作り直す確かめは seed 265001〜265005（決まりどおり記事番号2650×100＋k）。
-詳しい決まり（KBRIEF）の例の seed 264901〜264905 でも流し、KBRIEF の幅と照らす。
+企画の詳しい決まりの例の seed 264901〜264905 でも流し、企画の詳しい決まり の幅と照らす。
 """
 import json
 import time
@@ -46,7 +46,7 @@ def main():
     out["reseed_range"] = {f"n{n}": [min(x[f"prec_n{n}"] for x in own), max(x[f"prec_n{n}"] for x in own)] for n in TABLE_N}
     out["reseed_n30_all_below_field"] = all(x["prec_n30"] < all_rows[29]["prec_pct"] for x in own)
     out["reseed_n_lines_field_above_all"] = [n for n in range(1, 31) if all(x[f"prec_n{n}"] < all_rows[n - 1]["prec_pct"] for x in own)]
-    # KBRIEF の例の種（264901〜264905）での幅
+    # 企画の詳しい決まり の例の種（264901〜264905）での幅
     kb = []
     for sd in [2649 * 100 + k for k in range(1, 6)]:
         rr = by_line(make_field(seed=sd), MAIN_N)

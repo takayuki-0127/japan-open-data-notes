@@ -6,7 +6,7 @@
 数える量：連鎖が起きる回の割合、連鎖のうち95%の台が最初に止まった回の割合、最初に止まった台ごとの連鎖の割合、
 何回り目に止まったか（95%の台が2番目に止まるか）。
 確かめ：ほかの台の平均80〜90%（1ポイント刻み）、95%の台を2台（台0・台1）、場を作り直す（seed 2729×100＋1〜5。
-KBRIEF の見込みと照らすため seed 2721×100＋1〜5 も）。
+企画の詳しい決まり の見込みと照らすため seed 2721×100＋1〜5 も）。
 場面の乱数は使っていない（場の乱数に置き方を当てるだけ）。
 """
 import json
@@ -130,7 +130,7 @@ def main():
                     "hot_first_pct_of_runs": g["hot_first_pct_of_runs"], "hot_start_cascade_pct": g["hot_start_cascade_pct"],
                     "other_start_cascade_pct": g["other_start_cascade_pct"], "no_hot_cascade_pct": g["no_hot_cascade_pct"]})
     out["refield"] = ref
-    # KBRIEF の見込み（4.096〜4.556%）は seed 2721×100＋k で作り直した値。照らすために同じ種でも数える
+    # 企画の詳しい決まり の見込み（4.096〜4.556%）は seed 2721×100＋k で作り直した値。照らすために同じ種でも数える
     out["refield_seed2721x100"] = [{"seed": 2721 * 100 + k, "from_hot_pct_of_cascades":
                                     summary(make_field(seed=2721 * 100 + k), 0.85)[0]["from_hot_pct_of_cascades"]} for k in range(1, 6)]
     print("checks", round(time.time() - t0, 1))

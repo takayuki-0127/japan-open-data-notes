@@ -45,7 +45,7 @@ TRIES_PER_HEIGHT = 3           # 1つの高さで試せる回数
 OUT_CONSEC = 3                 # 続けてこの回数失敗で終わり
 H_MAX = 300                    # 高さの並びの上限（届く人はいない）
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_132.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "b_first3": [198.358, 198.502, 204.066], "b_mean": 199.015,
     "meet1_d_first3": [1.695, 2.009, 0.696], "meet1_e_J01_first3": [0.163, 5.14, 2.577],
     "meet1_rec_first5": [201.0, 198.0, 204.0, 198.0, 189.0], "meet1_att_first5": [13, 12, 12, 11, 10],

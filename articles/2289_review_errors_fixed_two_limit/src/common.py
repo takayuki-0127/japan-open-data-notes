@@ -46,7 +46,7 @@ HOME = np.array([h for h in range(N_TEAMS) for a in range(N_TEAMS) if h != a])  
 AWAY = np.array([a for h in range(N_TEAMS) for a in range(N_TEAMS) if h != a])
 N_GAMES = len(HOME)            # 90
 
-FIELD_EXPECTED = {             # KBRIEF_125.md の「共通の場の確かめの値」（field_check の返り値と同じ形）
+FIELD_EXPECTED = {             # 企画の詳しい決まり の「共通の場の確かめの値」（field_check の返り値と同じ形）
     "s1g1_first3_t": [0.00903, 0.025446, 0.026899], "s1g1_first3_c": [0.468984, 0.790232, 0.695561],
     "s1g1_first3_q": [0.097585, 0.051897, 0.650184], "s1_err": 452, "s1_chal": 327, "s1_over": 186, "s1_w": 2656,
     "mean_err": 4.7987, "mean_chal": 3.5527, "mean_over": 2.1355, "mean_fixed": 2.0467, "mean_bad": 0.0888,

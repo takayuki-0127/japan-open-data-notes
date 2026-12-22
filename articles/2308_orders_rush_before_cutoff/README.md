@@ -71,7 +71,7 @@ cd src && python a2308_orders_rush_before_cutoff.py
 
 ## 確かめたこと
 - 空のフォルダ（/tmp に `src` と `requirements.txt` だけを写したもの）で流し直し、results・figures・data の8ファイルがバイト単位で一致した（cmp）
-- 共通の場の確かめの値16項目が、`src/common.py` の `FIELD_EXPECTED`（KBRIEF の 3. の表の値）と一致した。`python common.py` を流しても「一致」と出る
+- 共通の場の確かめの値16項目が、`src/common.py` の `FIELD_EXPECTED`（企画の詳しい決まりの 3. の表の値）と一致した。`python common.py` を流しても「一致」と出る
 - 置きかえた注文の割合が9.994%で1割に近いこと、移った注文（5.245%）が目安の式（5.271%）に近いことを確かめた
 - 図3枚を開き、日本語・重なり・軸を確かめた（図2の中の当日の割合（締めまで）は縦軸を90%から始めている。そのことを出典の行に書いた）
 
@@ -94,7 +94,7 @@ cd src && python a2308_orders_rush_before_cutoff.py
 
 | # | 指摘 | 直し方 |
 |---|---|---|
-| 1 | 12本の `src/common.py` の `FIELD_EXPECTED` が古い値（当日の割合（締めまで）95.14%、7割未満の日5日など）のままで、`python common.py` が「不一致」と出ていた。記事はスクリプトの中に KBRIEF の値を写して照らしていた | `kdetail_126/common.py` の `FIELD_EXPECTED` を KBRIEF の 3. の表の値に直し、12本の `src/common.py` を同じファイルに置きかえた。スクリプトの写しの照らし合わせをやめ、`common.py` の `FIELD_EXPECTED` を使う形にそろえた。流し直して16項目の一致と、`python common.py` が「一致」と出ることを確かめ、「確かめたこと」の文を直した（数えた値は変わらない） |
+| 1 | 12本の `src/common.py` の `FIELD_EXPECTED` が古い値（当日の割合（締めまで）95.14%、7割未満の日5日など）のままで、`python common.py` が「不一致」と出ていた。記事はスクリプトの中に企画の詳しい決まりの値を写して照らしていた | 共通の場のコードの `FIELD_EXPECTED` を企画の詳しい決まりの 3. の表の値に直し、12本の `src/common.py` を同じファイルに置きかえた。スクリプトの写しの照らし合わせをやめ、`common.py` の `FIELD_EXPECTED` を使う形にそろえた。流し直して16項目の一致と、`python common.py` が「一致」と出ることを確かめ、「確かめたこと」の文を直した（数えた値は変わらない） |
 | 2 | 同じ企画の記事が並行して作られたため、同じ企画のほかの記事への触れ方が片方向だった（または README と note で違った） | 12本そろったので、触れている記事どうしを両方向にそろえ、README と note の両方で同じ記事に触れる形にした（note に 2303 を足した（README にはあった）） |
 
 ## 出典

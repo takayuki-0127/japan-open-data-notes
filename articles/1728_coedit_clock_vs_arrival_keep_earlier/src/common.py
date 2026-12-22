@@ -24,7 +24,7 @@ def save(fig, name, source, y=-0.02):
 
 
 
-# ---- 企画78「同時編集の落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり） ----
+# ---- 企画78「同時編集の落とし穴」の共通の場（企画の詳しい決まり の決まりどおり） ----
 import numpy as np
 import pandas as pd
 from scipy.sparse import coo_matrix

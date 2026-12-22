@@ -22,7 +22,7 @@ def save(fig, name, source, y=-0.02):
     fig.savefig(FIG / name)
 
 
-# ---- 企画76「組み合わせテストの落とし穴」の共通の場（KBRIEF_ALL.md の「追加：企画74〜76」のとおり） ----
+# ---- 企画76「組み合わせテストの落とし穴」の共通の場（企画の詳しい決まり の「追加：企画74〜76」のとおり） ----
 import itertools
 import numpy as np
 import pandas as pd

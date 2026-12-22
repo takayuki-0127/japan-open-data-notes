@@ -72,7 +72,7 @@ cd src && python a2307_second_truck_20.py
 
 ## 確かめたこと
 - 空のフォルダ（/tmp に `src` と `requirements.txt` だけを写したもの）で流し直し、results・figures・data の7ファイルがバイト単位で一致した（cmp）
-- 共通の場の確かめの値16項目が、`src/common.py` の `FIELD_EXPECTED`（KBRIEF の 3. の表の値）と一致した。`python common.py` を流しても「一致」と出る
+- 共通の場の確かめの値16項目が、`src/common.py` の `FIELD_EXPECTED`（企画の詳しい決まりの 3. の表の値）と一致した。`python common.py` を流しても「一致」と出る
 - 上がりの内わけ（+8.282 と+1.980）の合計が全体の上がり（+10.263）と合うこと（丸めの差を除く）、14:00〜18:00 の注文の分が目安の8.282%と同じになることを確かめた
 - 図3枚を開き、日本語・重なり・軸（棒グラフは0から）を確かめた
 
@@ -94,7 +94,7 @@ cd src && python a2307_second_truck_20.py
 
 | # | 指摘 | 直し方 |
 |---|---|---|
-| 1 | 12本の `src/common.py` の `FIELD_EXPECTED` が古い値（当日の割合（締めまで）95.14%、7割未満の日5日など）のままで、`python common.py` が「不一致」と出ていた。記事はスクリプトの中に KBRIEF の値を写して照らしていた | `kdetail_126/common.py` の `FIELD_EXPECTED` を KBRIEF の 3. の表の値に直し、12本の `src/common.py` を同じファイルに置きかえた。スクリプトの写しの照らし合わせをやめ、`common.py` の `FIELD_EXPECTED` を使う形にそろえた。流し直して16項目の一致と、`python common.py` が「一致」と出ることを確かめ、「確かめたこと」の文を直した（数えた値は変わらない） |
+| 1 | 12本の `src/common.py` の `FIELD_EXPECTED` が古い値（当日の割合（締めまで）95.14%、7割未満の日5日など）のままで、`python common.py` が「不一致」と出ていた。記事はスクリプトの中に企画の詳しい決まりの値を写して照らしていた | 共通の場のコードの `FIELD_EXPECTED` を企画の詳しい決まりの 3. の表の値に直し、12本の `src/common.py` を同じファイルに置きかえた。スクリプトの写しの照らし合わせをやめ、`common.py` の `FIELD_EXPECTED` を使う形にそろえた。流し直して16項目の一致と、`python common.py` が「一致」と出ることを確かめ、「確かめたこと」の文を直した（数えた値は変わらない） |
 
 ## 出典
 架空の通販の倉庫（作成者が置いた値。場の乱数 seed 2301）

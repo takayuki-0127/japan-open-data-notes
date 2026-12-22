@@ -25,7 +25,7 @@ def save(fig, name, source, y=-0.02):
     plt.close(fig)
 
 
-# ---- 企画79「伸びの頭打ちの落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり） ----
+# ---- 企画79「伸びの頭打ちの落とし穴」の共通の場（企画の詳しい決まり の決まりどおり） ----
 import numpy as np
 
 FIELD_SEED = 1737      # 共通の場の種（企画の最初の記事番号）
@@ -142,7 +142,7 @@ def peak_index(new):
 
 
 def field_check():
-    """共通の場の確かめの値（KBRIEF_ALL.md）が出るかを確かめる。合わなければ止める"""
+    """共通の場の確かめの値（企画の詳しい決まり）が出るかを確かめる。合わなければ止める"""
     ex = expected_path()
     f = make_field()
     pk = peak_index(ex["new"])

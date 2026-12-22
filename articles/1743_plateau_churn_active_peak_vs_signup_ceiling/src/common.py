@@ -25,7 +25,7 @@ def save(fig, name, source, y=-0.02):
 
 
 
-# ---- 企画79「伸びの頭打ちの落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり） ----
+# ---- 企画79「伸びの頭打ちの落とし穴」の共通の場（企画の詳しい決まり の決まりどおり） ----
 import math
 import numpy as np
 from scipy.optimize import curve_fit
@@ -124,7 +124,7 @@ def qpt(x, q):
 
 
 def field_check():
-    """共通の場の確かめの値（KBRIEF_ALL.md）。合わなければ止まる"""
+    """共通の場の確かめの値（企画の詳しい決まり）。合わなければ止まる"""
     e = expected_path()
     pk = int(np.argmax(e["new"]))
     first = lambda p: int(np.argmax(e["cum"] >= p * CEIL)) + 1

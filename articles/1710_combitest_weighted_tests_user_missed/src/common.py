@@ -23,7 +23,7 @@ def save(fig, name, source, y=-0.02):
     plt.close(fig)
 
 
-# ---- 企画76「組み合わせテストの落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり） ----
+# ---- 企画76「組み合わせテストの落とし穴」の共通の場（企画の詳しい決まり の決まりどおり） ----
 import itertools
 import numpy as np
 
@@ -152,7 +152,7 @@ def fault_name(f):
 
 
 def field_check(f):
-    """共通の場の確かめの値（KBRIEF_ALL.md に書かれた値と比べる）"""
+    """共通の場の確かめの値（企画の詳しい決まり に書かれた値と比べる）"""
     allc = all_combos()
     bad = np.zeros(len(allc), bool)
     for a, b in FORBID:

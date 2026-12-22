@@ -49,7 +49,7 @@ PREP_SLOTS = 2_400             # 番号札の順の置き方で用意する場�
 DAY_P_RANGE = (0.2, 0.4)       # 場面8 の日ごとの預ける割合（一様）
 WAIT_EPS = 0.0                 # 「待った」＝窓口に着くまでの待ちが0秒より長い
 
-FIELD_EXPECTED = {             # field_check() の値（KBRIEF_158.md の「共通の場の確かめの値」）
+FIELD_EXPECTED = {             # field_check() の値（企画の詳しい決まり の「共通の場の確かめの値」）
     "day1_u_dep_first3": [0.800283, 0.94171, 0.059379], "day1_u_in_first3": [0.421441, 0.353883, 0.315385], "day1_r_day": 0.376391,
     "day1_n_dep": 1459, "day1_dep_wait_mean_s": 2.4836, "day1_ret_wait_mean_min": 48.5673,
     "day1_clear_min": 120.3094, "n_dep_mean": 1504.9, "dep_wait_mean_s": 3.4531,

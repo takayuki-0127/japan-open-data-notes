@@ -23,7 +23,7 @@ def save(fig, name, source, y=-0.02):
     plt.close(fig)
 
 
-# ---- 企画80「メモリの使用量の落とし穴」の共通の場（KBRIEF_ALL.md の決まりどおり） ----
+# ---- 企画80「メモリの使用量の落とし穴」の共通の場（企画の詳しい決まり の決まりどおり） ----
 import numpy as np
 
 FIELD_SEED = 1749          # 共通の場の種（企画の最初の記事番号）
@@ -92,7 +92,7 @@ def r_half_up(x, k):
     return float(np.floor(x * 10 ** k + 0.5) / 10 ** k)
 
 
-# 共通の場の確かめの値（KBRIEF_ALL.md に書かれた値）
+# 共通の場の確かめの値（企画の詳しい決まり に書かれた値）
 FIELD_EXPECTED = {
     "hour1_n": 71723, "hour1_first_t_ms": 75, "hour1_first_size_mb": 69, "hour1_first_dur_ms": 1054,
     "n_total": 14395948, "size_mean_mb_3dp": 28.055, "size_max_mb": 1326, "size_q99_mb": 129,
