@@ -1,0 +1,673 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "got": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "up_if_both_sold_out_%": 15.1515,
+  "with_end_A": [
+   53.1108,
+   60.9256,
+   14.7142
+  ],
+  "with_end_B_stock200": [
+   105.7424,
+   121.5317,
+   14.9319
+  ],
+  "with_end_H_stock1200": [
+   632.0582,
+   727.5923,
+   15.1148
+  ]
+ },
+ "main": {
+  "A_up_%": [
+   14.597,
+   14.1035,
+   15.0966
+  ],
+  "J_up_%": [
+   7.7304,
+   7.4497,
+   8.0241
+  ],
+  "A_minus_J_point": [
+   6.8666,
+   6.3073,
+   7.4092
+  ],
+  "A_soldout_runs_%_limit5_3": [
+   100.0,
+   100.0
+  ],
+  "J_soldout_runs_%_limit5_3": [
+   99.6,
+   0.2
+  ],
+  "A_buyers_limit5": [
+   53.326,
+   52.8786,
+   53.7734
+  ],
+  "A_buyers_limit3": [
+   61.11,
+   60.7661,
+   61.4539
+  ],
+  "J_buyers_limit5": [
+   1053.762,
+   1051.8145,
+   1055.7095
+  ],
+  "J_buyers_limit3": [
+   1135.222,
+   1132.8099,
+   1137.6341
+  ],
+  "A_more_people": [
+   7.784,
+   7.563,
+   8.005
+  ],
+  "J_more_people": [
+   81.46,
+   78.4701,
+   84.4499
+  ],
+  "J_wanting": [
+   1135.222,
+   1132.8099,
+   1137.6341
+  ],
+  "J_left_limit3": [
+   127.002,
+   122.5609,
+   131.4431
+  ],
+  "J_left_limit3_spread": [
+   60.0,
+   191.0
+  ],
+  "A_up_per_run_spread_%": [
+   8.0,
+   22.9167
+  ],
+  "J_up_per_run_spread_%": [
+   3.3676,
+   12.0272
+  ]
+ },
+ "by_item": [
+  {
+   "item": "品A",
+   "stock": 100,
+   "wanting_mean": 399.146,
+   "buyers_limit5": 53.326,
+   "buyers_limit3": 61.11,
+   "up_%": 14.597,
+   "up_low_%": 14.1035,
+   "up_high_%": 15.0966,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品B",
+   "stock": 200,
+   "wanting_mean": 472.13,
+   "buyers_limit5": 105.69,
+   "buyers_limit3": 121.47,
+   "up_%": 14.9305,
+   "up_low_%": 14.5588,
+   "up_high_%": 15.3169,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品C",
+   "stock": 300,
+   "wanting_mean": 541.872,
+   "buyers_limit5": 158.13,
+   "buyers_limit3": 182.166,
+   "up_%": 15.2002,
+   "up_low_%": 14.9004,
+   "up_high_%": 15.49,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品D",
+   "stock": 400,
+   "wanting_mean": 612.818,
+   "buyers_limit5": 211.2,
+   "buyers_limit3": 242.784,
+   "up_%": 14.9545,
+   "up_low_%": 14.699,
+   "up_high_%": 15.2,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品E",
+   "stock": 500,
+   "wanting_mean": 677.816,
+   "buyers_limit5": 263.664,
+   "buyers_limit3": 303.63,
+   "up_%": 15.1579,
+   "up_low_%": 14.9306,
+   "up_high_%": 15.385,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品F",
+   "stock": 700,
+   "wanting_mean": 745.814,
+   "buyers_limit5": 369.014,
+   "buyers_limit3": 424.722,
+   "up_%": 15.0964,
+   "up_low_%": 14.9088,
+   "up_high_%": 15.2854,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品G",
+   "stock": 900,
+   "wanting_mean": 804.208,
+   "buyers_limit5": 473.964,
+   "buyers_limit3": 545.888,
+   "up_%": 15.175,
+   "up_low_%": 15.0031,
+   "up_high_%": 15.3533,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品H",
+   "stock": 1200,
+   "wanting_mean": 924.384,
+   "buyers_limit5": 633.342,
+   "buyers_limit3": 728.54,
+   "up_%": 15.0311,
+   "up_low_%": 14.8819,
+   "up_high_%": 15.1797,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 100.0
+  },
+  {
+   "item": "品I",
+   "stock": 1600,
+   "wanting_mean": 979.346,
+   "buyers_limit5": 842.45,
+   "buyers_limit3": 962.566,
+   "up_%": 14.2579,
+   "up_low_%": 14.0325,
+   "up_high_%": 14.4543,
+   "soldout_runs_limit5_%": 100.0,
+   "soldout_runs_limit3_%": 61.8
+  },
+  {
+   "item": "品J",
+   "stock": 2000,
+   "wanting_mean": 1135.222,
+   "buyers_limit5": 1053.762,
+   "buyers_limit3": 1135.222,
+   "up_%": 7.7304,
+   "up_low_%": 7.4497,
+   "up_high_%": 8.0241,
+   "soldout_runs_limit5_%": 99.6,
+   "soldout_runs_limit3_%": 0.2
+  }
+ ],
+ "by_line_length": {
+  "300": {
+   "people": 300,
+   "A_up_%": 0.3292,
+   "A_low_%": 0.1609,
+   "A_high_%": 0.5399,
+   "A_soldout_limit5_%": 4.6,
+   "A_soldout_limit3_%": 0.2,
+   "J_up_%": 0.0,
+   "J_low_%": 0.0,
+   "J_high_%": 0.0,
+   "J_soldout_limit5_%": 0.0,
+   "J_soldout_limit3_%": 0.0,
+   "gap_point": 0.3292,
+   "gap_low": 0.1609,
+   "gap_high": 0.5399
+  },
+  "2500": {
+   "people": 2500,
+   "A_up_%": 14.597,
+   "A_low_%": 14.1035,
+   "A_high_%": 15.0966,
+   "A_soldout_limit5_%": 100.0,
+   "A_soldout_limit3_%": 100.0,
+   "J_up_%": 0.0,
+   "J_low_%": 0.0,
+   "J_high_%": 0.0,
+   "J_soldout_limit5_%": 0.0,
+   "J_soldout_limit3_%": 0.0,
+   "gap_point": 14.597,
+   "gap_low": 14.1035,
+   "gap_high": 15.0966
+  },
+  "3000": {
+   "people": 3000,
+   "A_up_%": 14.597,
+   "A_low_%": 14.1035,
+   "A_high_%": 15.0966,
+   "A_soldout_limit5_%": 100.0,
+   "A_soldout_limit3_%": 100.0,
+   "J_up_%": 7.7304,
+   "J_low_%": 7.4497,
+   "J_high_%": 8.0241,
+   "J_soldout_limit5_%": 99.6,
+   "J_soldout_limit3_%": 0.2,
+   "gap_point": 6.8666,
+   "gap_low": 6.3073,
+   "gap_high": 7.4092
+  },
+  "4000": {
+   "people": 4000,
+   "A_up_%": 14.597,
+   "A_low_%": 14.1035,
+   "A_high_%": 15.0966,
+   "A_soldout_limit5_%": 100.0,
+   "A_soldout_limit3_%": 100.0,
+   "J_up_%": 15.0688,
+   "J_low_%": 14.9543,
+   "J_high_%": 15.1862,
+   "J_soldout_limit5_%": 100.0,
+   "J_soldout_limit3_%": 100.0,
+   "gap_point": -0.4717,
+   "gap_low": -0.9762,
+   "gap_high": 0.0316
+  }
+ },
+ "variants_200_runs": {
+  "多く欲しい人5%": {
+   "A_up_%": [
+    9.3658,
+    8.6832,
+    10.0708
+   ],
+   "J_up_%": [
+    0.5061,
+    0.3486,
+    0.6772
+   ],
+   "A_minus_J_point": [
+    8.8598,
+    8.1708,
+    9.5597
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    27.5,
+    0.0
+   ]
+  },
+  "多く欲しい人20%": {
+   "A_up_%": [
+    23.3021,
+    22.2416,
+    24.3854
+   ],
+   "J_up_%": [
+    24.0993,
+    23.7777,
+    24.3939
+   ],
+   "A_minus_J_point": [
+    -0.7972,
+    -1.9077,
+    0.3432
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    100.0,
+    77.0
+   ]
+  },
+  "多く欲しい人が5個": {
+   "A_up_%": [
+    14.4971,
+    13.6925,
+    15.319
+   ],
+   "J_up_%": [
+    7.8797,
+    7.4167,
+    8.3307
+   ],
+   "A_minus_J_point": [
+    6.6174,
+    5.6674,
+    7.5655
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    99.5,
+    0.5
+   ]
+  },
+  "多く欲しい人が12個": {
+   "A_up_%": [
+    14.4971,
+    13.6925,
+    15.319
+   ],
+   "J_up_%": [
+    7.8797,
+    7.4167,
+    8.3307
+   ],
+   "A_minus_J_point": [
+    6.6174,
+    5.6674,
+    7.5655
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    99.5,
+    0.5
+   ]
+  }
+ },
+ "remade_fields": {
+  "290101": {
+   "A_up_%": [
+    14.5424,
+    14.0343,
+    15.0462
+   ],
+   "J_up_%": [
+    8.0295,
+    7.7215,
+    8.3325
+   ],
+   "A_minus_J_point": [
+    6.5129,
+    5.935,
+    7.0926
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    99.6,
+    1.4
+   ]
+  },
+  "290102": {
+   "A_up_%": [
+    14.572,
+    14.0792,
+    15.1018
+   ],
+   "J_up_%": [
+    7.7837,
+    7.4758,
+    8.0823
+   ],
+   "A_minus_J_point": [
+    6.7883,
+    6.2463,
+    7.3877
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    98.8,
+    1.2
+   ]
+  },
+  "290103": {
+   "A_up_%": [
+    14.5442,
+    14.0384,
+    15.037
+   ],
+   "J_up_%": [
+    7.7005,
+    7.4045,
+    8.0009
+   ],
+   "A_minus_J_point": [
+    6.8436,
+    6.2776,
+    7.4135
+   ],
+   "A_soldout_runs_%_limit5_3": [
+    100.0,
+    100.0
+   ],
+   "J_soldout_runs_%_limit5_3": [
+    99.2,
+    0.4
+   ]
+  }
+ }
+}

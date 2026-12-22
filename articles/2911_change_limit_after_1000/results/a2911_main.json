@@ -1,0 +1,1437 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "got": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "all_equal": true
+ },
+ "checks": {
+  "walk_one_by_one_same_3_runs": true
+ },
+ "formula": {
+  "later_by_change_at_500": 236.8421,
+  "later_by_change_at_1000": 473.6842,
+  "later_by_change_at_2000": 947.3684,
+  "A_later": 356.0233
+ },
+ "limit5": {
+  "buyers": [
+   2221.0,
+   2217.5201,
+   2224.4799
+  ],
+  "got_all": [
+   1119.074,
+   1115.9159,
+   1122.2321
+  ],
+  "soldout_items": [
+   9.996,
+   9.9905,
+   10.0015
+  ],
+  "units": [
+   7899.896,
+   7899.7516,
+   7900.0404
+  ]
+ },
+ "cases": {
+  "1,000人まで1個→5個": {
+   "buyers": [
+    2580.36,
+    2578.4817,
+    2582.2383
+   ],
+   "more_than_limit5": [
+    359.36,
+    355.8217,
+    362.8983
+   ],
+   "more_spread": [
+    307.0,
+    412.0
+   ],
+   "more_by_1000": [
+    [
+     15.398,
+     14.9875,
+     15.8085
+    ],
+    [
+     98.766,
+     97.6043,
+     99.9277
+    ],
+    [
+     245.196,
+     241.7737,
+     248.6183
+    ]
+   ],
+   "got_all": [
+    983.412,
+    980.6091,
+    986.2149
+   ],
+   "got_all_more": [
+    -135.662,
+    -138.3638,
+    -132.9602
+   ],
+   "soldout_items": [
+    8.262,
+    8.2234,
+    8.3006
+   ],
+   "units": [
+    7671.874,
+    7665.4319,
+    7678.3161
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 749.842,
+     "later": 351.814,
+     "later_low": 346.2969,
+     "later_high": 357.3311
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 1147.554,
+     "later": 476.78,
+     "later_low": 470.8761,
+     "later_high": 482.6839
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1351.468,
+     "later": 474.646,
+     "later_low": 467.6357,
+     "later_high": 481.6563
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1509.148,
+     "later": 474.984,
+     "later_low": 468.0561,
+     "later_high": 481.9119
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 1640.826,
+     "later": 475.708,
+     "later_low": 469.46,
+     "later_high": 481.956
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 1956.12,
+     "later": 473.812,
+     "later_low": 468.1019,
+     "later_high": 479.5221
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2241.212,
+     "later": 474.588,
+     "later_low": 468.7223,
+     "later_high": 480.4537
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 2056.622,
+     "number": 2528.276,
+     "later": 471.654,
+     "later_low": 466.1878,
+     "later_high": 477.1202
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 131,
+     "number_limit5": 2486.8931,
+     "number": 2944.7023,
+     "later": 457.8092,
+     "later_low": 448.4245,
+     "later_high": 467.1938
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  },
+  "500人まで1個→5個": {
+   "buyers": [
+    2440.274,
+    2437.7226,
+    2442.8254
+   ],
+   "more_than_limit5": [
+    219.274,
+    216.7114,
+    221.8366
+   ],
+   "more_spread": [
+    180.0,
+    256.0
+   ],
+   "more_by_1000": [
+    [
+     11.982,
+     11.6133,
+     12.3507
+    ],
+    [
+     54.768,
+     53.892,
+     55.644
+    ],
+    [
+     152.524,
+     150.1191,
+     154.9289
+    ]
+   ],
+   "got_all": [
+    1053.842,
+    1050.796,
+    1056.888
+   ],
+   "got_all_more": [
+    -65.232,
+    -67.2918,
+    -63.1722
+   ],
+   "soldout_items": [
+    9.37,
+    9.3241,
+    9.4159
+   ],
+   "units": [
+    7865.846,
+    7862.2184,
+    7869.4736
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 635.118,
+     "later": 237.09,
+     "later_low": 231.949,
+     "later_high": 242.231
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 911.598,
+     "later": 240.824,
+     "later_low": 234.992,
+     "later_high": 246.656
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1113.272,
+     "later": 236.45,
+     "later_low": 231.3331,
+     "later_high": 241.5669
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1270.918,
+     "later": 236.754,
+     "later_low": 232.0249,
+     "later_high": 241.4831
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 1405.15,
+     "later": 240.032,
+     "later_low": 235.5832,
+     "later_high": 244.4808
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 1720.022,
+     "later": 237.714,
+     "later_low": 233.5396,
+     "later_high": 241.8884
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2004.088,
+     "later": 237.464,
+     "later_low": 233.1417,
+     "later_high": 241.7863
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 2056.622,
+     "number": 2293.17,
+     "later": 236.548,
+     "later_low": 232.6101,
+     "later_high": 240.4859
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 486,
+     "number_limit5": 2573.7922,
+     "number": 2812.0782,
+     "later": 238.286,
+     "later_low": 234.5116,
+     "later_high": 242.0604
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 199,
+     "number_limit5": 2710.7839,
+     "number": 2937.7688,
+     "later": 226.9849,
+     "later_low": 221.7357,
+     "later_high": 232.2341
+    }
+   ]
+  },
+  "2,000人まで1個→5個": {
+   "buyers": [
+    2758.504,
+    2757.1891,
+    2759.8189
+   ],
+   "more_than_limit5": [
+    537.504,
+    533.8187,
+    541.1893
+   ],
+   "more_spread": [
+    481.0,
+    589.0
+   ],
+   "more_by_1000": [
+    [
+     15.398,
+     14.9875,
+     15.8085
+    ],
+    [
+     143.904,
+     142.5955,
+     145.2125
+    ],
+    [
+     378.202,
+     374.6747,
+     381.7293
+    ]
+   ],
+   "got_all": [
+    869.154,
+    866.66,
+    871.648
+   ],
+   "got_all_more": [
+    -249.92,
+    -252.8981,
+    -246.9419
+   ],
+   "soldout_items": [
+    7.518,
+    7.4742,
+    7.5618
+   ],
+   "units": [
+    7031.988,
+    7025.7106,
+    7038.2654
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 749.842,
+     "later": 351.814,
+     "later_low": 346.2969,
+     "later_high": 357.3311
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 1272.444,
+     "later": 601.67,
+     "later_low": 595.4574,
+     "later_high": 607.8826
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1661.712,
+     "later": 784.89,
+     "later_low": 777.9338,
+     "later_high": 791.8462
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1949.464,
+     "later": 915.3,
+     "later_low": 908.7184,
+     "later_high": 921.8816
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 2114.346,
+     "later": 949.228,
+     "later_low": 943.2447,
+     "later_high": 955.2113
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 2431.83,
+     "later": 949.522,
+     "later_low": 943.0803,
+     "later_high": 955.9637
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2717.13,
+     "later": 950.506,
+     "later_low": 943.0283,
+     "later_high": 957.9837
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 259,
+     "number_limit5": 2026.1583,
+     "number": 2943.3629,
+     "later": 917.2046,
+     "later_low": 907.6034,
+     "later_high": 926.8059
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  },
+  "1,000人まで1個→3個": {
+   "buyers": [
+    2647.102,
+    2645.4284,
+    2648.7756
+   ],
+   "more_than_limit5": [
+    426.102,
+    422.4365,
+    429.7675
+   ],
+   "more_spread": [
+    374.0,
+    482.0
+   ],
+   "more_by_1000": [
+    [
+     15.398,
+     14.9875,
+     15.8085
+    ],
+    [
+     110.862,
+     109.636,
+     112.088
+    ],
+    [
+     299.842,
+     296.2919,
+     303.3921
+    ]
+   ],
+   "got_all": [
+    994.124,
+    991.4525,
+    996.7955
+   ],
+   "got_all_more": [
+    -124.95,
+    -127.6668,
+    -122.2332
+   ],
+   "soldout_items": [
+    8.0,
+    8.0,
+    8.0
+   ],
+   "units": [
+    7330.564,
+    7325.2047,
+    7335.9233
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 749.842,
+     "later": 351.814,
+     "later_low": 346.2969,
+     "later_high": 357.3311
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 1167.728,
+     "later": 496.954,
+     "later_low": 491.2171,
+     "later_high": 502.6909
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1403.236,
+     "later": 526.414,
+     "later_low": 519.6219,
+     "later_high": 533.2061
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1582.998,
+     "later": 548.834,
+     "later_low": 542.0562,
+     "later_high": 555.6118
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 1736.024,
+     "later": 570.906,
+     "later_low": 564.7365,
+     "later_high": 577.0755
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 2098.934,
+     "later": 616.626,
+     "later_low": 610.9487,
+     "later_high": 622.3033
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2428.406,
+     "later": 661.782,
+     "later_low": 655.8765,
+     "later_high": 667.6875
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 2056.622,
+     "number": 2757.508,
+     "later": 700.886,
+     "later_low": 695.0471,
+     "later_high": 706.7249
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  },
+  "1,000人まで5個→1個": {
+   "buyers": [
+    2597.472,
+    2595.2354,
+    2599.7086
+   ],
+   "more_than_limit5": [
+    376.472,
+    372.9912,
+    379.9528
+   ],
+   "more_spread": [
+    328.0,
+    424.0
+   ],
+   "more_by_1000": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     54.474,
+     53.4758,
+     55.4722
+    ],
+    [
+     321.998,
+     318.4342,
+     325.5618
+    ]
+   ],
+   "got_all": [
+    1047.198,
+    1044.5156,
+    1049.8804
+   ],
+   "got_all_more": [
+    -71.876,
+    -73.3787,
+    -70.3733
+   ],
+   "soldout_items": [
+    7.522,
+    7.4782,
+    7.5658
+   ],
+   "units": [
+    7033.898,
+    7027.993,
+    7039.803
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 398.028,
+     "later": 0.0,
+     "later_low": 0.0,
+     "later_high": 0.0
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 670.774,
+     "later": 0.0,
+     "later_low": 0.0,
+     "later_high": 0.0
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 879.004,
+     "later": 2.182,
+     "later_low": 1.2818,
+     "later_high": 3.0822
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1077.152,
+     "later": 42.988,
+     "later_low": 38.45,
+     "later_high": 47.526
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 1309.648,
+     "later": 144.53,
+     "later_low": 138.7187,
+     "later_high": 150.3413
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 1911.316,
+     "later": 429.008,
+     "later_low": 422.3234,
+     "later_high": 435.6926
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2455.062,
+     "later": 688.438,
+     "later_low": 681.1799,
+     "later_high": 695.6961
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 261,
+     "number_limit5": 2007.3295,
+     "number": 2894.8544,
+     "later": 887.5249,
+     "later_low": 880.4014,
+     "later_high": 894.6484
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  },
+  "3個のまま": {
+   "buyers": [
+    2473.958,
+    2471.9098,
+    2476.0062
+   ],
+   "more_than_limit5": [
+    252.958,
+    249.6921,
+    256.2239
+   ],
+   "more_spread": [
+    202.0,
+    300.0
+   ],
+   "more_by_1000": [
+    [
+     6.088,
+     5.8251,
+     6.3509
+    ],
+    [
+     47.492,
+     46.6417,
+     48.3423
+    ],
+    [
+     199.378,
+     196.2062,
+     202.5498
+    ]
+   ],
+   "got_all": [
+    1164.214,
+    1161.4466,
+    1166.9814
+   ],
+   "got_all_more": [
+    45.14,
+    43.6738,
+    46.6062
+   ],
+   "soldout_items": [
+    8.62,
+    8.5771,
+    8.6629
+   ],
+   "units": [
+    7761.404,
+    7756.5681,
+    7766.2399
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 456.914,
+     "later": 58.886,
+     "later_low": 56.3881,
+     "later_high": 61.3839
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 771.726,
+     "later": 100.952,
+     "later_low": 97.9598,
+     "later_high": 103.9442
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1009.376,
+     "later": 132.554,
+     "later_low": 129.4252,
+     "later_high": 135.6828
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1188.754,
+     "later": 154.59,
+     "later_low": 151.6185,
+     "later_high": 157.5615
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 1343.868,
+     "later": 178.75,
+     "later_low": 175.6163,
+     "later_high": 181.8837
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1482.308,
+     "number": 1706.864,
+     "later": 224.556,
+     "later_low": 221.4192,
+     "later_high": 227.6928
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1766.624,
+     "number": 2035.286,
+     "later": 268.662,
+     "later_low": 265.1368,
+     "later_high": 272.1872
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 2056.622,
+     "number": 2365.888,
+     "later": 309.266,
+     "later_low": 305.8339,
+     "later_high": 312.6981
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 309,
+     "number_limit5": 2529.6731,
+     "number": 2916.5372,
+     "later": 386.8641,
+     "later_low": 382.2992,
+     "later_high": 391.4289
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 1,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  },
+  "1個のまま": {
+   "buyers": [
+    2814.38,
+    2813.1725,
+    2815.5875
+   ],
+   "more_than_limit5": [
+    593.38,
+    589.6584,
+    597.1016
+   ],
+   "more_spread": [
+    540.0,
+    651.0
+   ],
+   "more_by_1000": [
+    [
+     15.398,
+     14.9875,
+     15.8085
+    ],
+    [
+     143.904,
+     142.5955,
+     145.2125
+    ],
+    [
+     434.078,
+     430.5104,
+     437.6456
+    ]
+   ],
+   "got_all": [
+    769.744,
+    767.489,
+    771.999
+   ],
+   "got_all_more": [
+    -349.33,
+    -352.2008,
+    -346.4592
+   ],
+   "soldout_items": [
+    5.98,
+    5.9677,
+    5.9923
+   ],
+   "units": [
+    6042.826,
+    6038.6302,
+    6047.0218
+   ],
+   "items": [
+    {
+     "item": "品A",
+     "stock": 100,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 398.028,
+     "number": 749.842,
+     "later": 351.814,
+     "later_low": 346.2969,
+     "later_high": 357.3311
+    },
+    {
+     "item": "品B",
+     "stock": 200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 670.774,
+     "number": 1272.444,
+     "later": 601.67,
+     "later_low": 595.4574,
+     "later_high": 607.8826
+    },
+    {
+     "item": "品C",
+     "stock": 300,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 876.822,
+     "number": 1661.712,
+     "later": 784.89,
+     "later_low": 777.9338,
+     "later_high": 791.8462
+    },
+    {
+     "item": "品D",
+     "stock": 400,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1034.164,
+     "number": 1957.096,
+     "later": 922.932,
+     "later_low": 915.9426,
+     "later_high": 929.9214
+    },
+    {
+     "item": "品E",
+     "stock": 500,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 500,
+     "number_limit5": 1165.118,
+     "number": 2211.778,
+     "later": 1046.66,
+     "later_low": 1039.4132,
+     "later_high": 1053.9068
+    },
+    {
+     "item": "品F",
+     "stock": 700,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 490,
+     "number_limit5": 1478.998,
+     "number": 2809.4673,
+     "later": 1330.4694,
+     "later_low": 1323.9807,
+     "later_high": 1336.958
+    },
+    {
+     "item": "品G",
+     "stock": 900,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品H",
+     "stock": 1200,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品I",
+     "stock": 1600,
+     "soldout_runs_limit5": 500,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    },
+    {
+     "item": "品J",
+     "stock": 2000,
+     "soldout_runs_limit5": 498,
+     "soldout_runs": 0,
+     "number_limit5": null,
+     "number": null,
+     "later": null,
+     "later_low": null,
+     "later_high": null
+    }
+   ]
+  }
+ },
+ "remade_fields": {
+  "290101": {
+   "more_than_limit5": [
+    362.514,
+    358.8601,
+    366.1679
+   ],
+   "H_later": [
+    478.254,
+    472.9614,
+    483.5466
+   ]
+  },
+  "290102": {
+   "more_than_limit5": [
+    359.948,
+    356.1852,
+    363.7108
+   ],
+   "H_later": [
+    473.05,
+    467.564,
+    478.536
+   ]
+  },
+  "290103": {
+   "more_than_limit5": [
+    360.666,
+    357.0326,
+    364.2994
+   ],
+   "H_later": [
+    471.624,
+    465.9309,
+    477.3171
+   ]
+  }
+ }
+}

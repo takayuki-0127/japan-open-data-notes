@@ -1,0 +1,532 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "got": {
+   "first5_kinds": [
+    2,
+    2,
+    4,
+    2,
+    5
+   ],
+   "first3_want": [
+    "0001000010",
+    "0000030002",
+    "0020001130"
+   ],
+   "first3_order": [
+    "ID",
+    "JF",
+    "HGIC"
+   ],
+   "heavy_people": 149647,
+   "kinds_mean": 2.4309,
+   "qty_mean": 2.1978,
+   "want_units": 8013865,
+   "want_people_by_item": [
+    399.146,
+    472.13,
+    541.872,
+    612.818,
+    677.816,
+    745.814,
+    804.208,
+    924.384,
+    979.346,
+    1135.222
+   ],
+   "none_any_run1": 1878,
+   "none_any_mean": 1920.078,
+   "none_all_mean": 1073.84,
+   "none_units_mean": 7900.0,
+   "none_soldout_run1": [
+    477,
+    698,
+    628,
+    797,
+    937,
+    1291,
+    1399,
+    1924,
+    2329,
+    2281
+   ],
+   "none_soldout_items_mean": 10.0,
+   "lim5_any_run1": 2201,
+   "lim5_any_mean": 2221.0,
+   "lim5_all_mean": 1119.074,
+   "lim5_units_mean": 7899.896,
+   "lim5_soldout_run1": [
+    498,
+    775,
+    793,
+    944,
+    1125,
+    1476,
+    1713,
+    2187,
+    2711,
+    2658
+   ],
+   "lim5_soldout_items_mean": 9.996,
+   "lim3_any_run1": 2487,
+   "lim3_any_mean": 2473.958,
+   "lim3_all_mean": 1164.214,
+   "lim3_units_mean": 7761.404,
+   "lim3_soldout_run1": [
+    530,
+    867,
+    989,
+    1122,
+    1328,
+    1721,
+    2021,
+    2490,
+    0,
+    0
+   ],
+   "lim3_soldout_items_mean": 8.62,
+   "lim1_any_run1": 2810,
+   "lim1_any_mean": 2814.38,
+   "lim1_all_mean": 769.744,
+   "lim1_units_mean": 6042.826,
+   "lim1_soldout_run1": [
+    687,
+    1448,
+    1606,
+    1901,
+    2290,
+    2876,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lim1_soldout_items_mean": 5.98
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "limit2_by_item": {
+   "mean": 2.2,
+   "people_%": 22.0,
+   "units_%": 55.0,
+   "cut_%": 35.0
+  },
+  "limit3_by_item": {
+   "mean": 2.2,
+   "people_%": 14.0,
+   "units_%": 44.0909,
+   "cut_%": 25.0
+  },
+  "limit2_by_person": {
+   "people_%": 35.3934,
+   "units_%": 66.1412
+  },
+  "limit3_by_person": {
+   "people_%": 19.2775,
+   "units_%": 49.1102
+  },
+  "mean_without_heavy": 1.5556,
+  "by_person_kinds_limit2": {
+   "1": {
+    "people_%": 22.0,
+    "units_%": 55.0
+   },
+   "2": {
+    "people_%": 32.4,
+    "units_%": 61.0
+   },
+   "3": {
+    "people_%": 41.4133,
+    "units_%": 66.2
+   },
+   "4": {
+    "people_%": 49.2249,
+    "units_%": 70.7067
+   },
+   "5": {
+    "people_%": 55.9949,
+    "units_%": 74.6124
+   }
+  },
+  "heavy_share_of_units_%": 36.3636
+ },
+ "counted": {
+  "mean": 2.1978,
+  "median": 1,
+  "limit2": {
+   "item_people_%": [
+    21.9563,
+    21.8981,
+    22.0145
+   ],
+   "item_units_%": [
+    54.9329,
+    54.8216,
+    55.0433
+   ],
+   "cut_%": [
+    34.9529,
+    34.8601,
+    35.0484
+   ],
+   "person_any_%": [
+    35.3317,
+    35.2616,
+    35.4017
+   ],
+   "person_all_units_%": [
+    66.0728,
+    65.9779,
+    66.1699
+   ]
+  },
+  "limit3": {
+   "item_people_%": [
+    13.9793,
+    13.9215,
+    14.0371
+   ],
+   "item_units_%": [
+    44.0443,
+    43.9127,
+    44.1826
+   ],
+   "cut_%": [
+    24.9629,
+    24.8782,
+    25.0533
+   ],
+   "person_any_%": [
+    19.2682,
+    19.2068,
+    19.3296
+   ],
+   "person_all_units_%": [
+    49.0787,
+    48.9489,
+    49.2121
+   ]
+  },
+  "limit2_spread": {
+   "item_people_%": [
+    21.1102,
+    22.9147
+   ],
+   "person_any_%": [
+    34.2667,
+    36.3667
+   ]
+  }
+ },
+ "formula_inside_counted_band": {
+  "item_people_%": true,
+  "item_units_%": true,
+  "cut_%": true,
+  "person_any_%": true,
+  "person_all_units_%": true
+ },
+ "by_kinds_limit2": [
+  {
+   "kinds": 1,
+   "item_people_formula_%": 22.0,
+   "item_people_%": 21.9295,
+   "item_low_%": 21.8078,
+   "item_high_%": 22.0512,
+   "person_any_formula_%": 22.0,
+   "person_any_%": 21.9295,
+   "person_low_%": 21.8078,
+   "person_high_%": 22.0512
+  },
+  {
+   "kinds": 2,
+   "item_people_formula_%": 22.0,
+   "item_people_%": 21.9296,
+   "item_low_%": 21.8198,
+   "item_high_%": 22.0393,
+   "person_any_formula_%": 32.4,
+   "person_any_%": 32.3088,
+   "person_low_%": 32.1658,
+   "person_high_%": 32.4518
+  },
+  {
+   "kinds": 3,
+   "item_people_formula_%": 22.0,
+   "item_people_%": 21.9491,
+   "item_low_%": 21.8345,
+   "item_high_%": 22.0637,
+   "person_any_formula_%": 41.4133,
+   "person_any_%": 41.3182,
+   "person_low_%": 41.1371,
+   "person_high_%": 41.4993
+  },
+  {
+   "kinds": 4,
+   "item_people_formula_%": 22.0,
+   "item_people_%": 21.9778,
+   "item_low_%": 21.8444,
+   "item_high_%": 22.1112,
+   "person_any_formula_%": 49.2249,
+   "person_any_%": 49.2826,
+   "person_low_%": 49.071,
+   "person_high_%": 49.4943
+  },
+  {
+   "kinds": 5,
+   "item_people_formula_%": 22.0,
+   "item_people_%": 21.9898,
+   "item_low_%": 21.8275,
+   "item_high_%": 22.152,
+   "person_any_formula_%": 55.9949,
+   "person_any_%": 55.8628,
+   "person_low_%": 55.5836,
+   "person_high_%": 56.1419
+  }
+ ],
+ "counts_per_run_limit2": {
+  "item_people_all": 7292.756,
+  "item_people_over": 1601.17,
+  "persons_all": 3000,
+  "persons_over": 1059.95,
+  "persons_over_all_items": 421.32,
+  "persons_over_part_of_items": 638.63
+ },
+ "variants_formula": [
+  {
+   "case": "主な場",
+   "limit": 2,
+   "mean": 2.2,
+   "people_%": 22.0,
+   "units_%": 55.0,
+   "cut_%": 35.0
+  },
+  {
+   "case": "主な場",
+   "limit": 3,
+   "mean": 2.2,
+   "people_%": 14.0,
+   "units_%": 44.0909,
+   "cut_%": 25.0
+  },
+  {
+   "case": "多く欲しい人5%",
+   "limit": 2,
+   "mean": 1.8778,
+   "people_%": 17.6667,
+   "units_%": 44.3491,
+   "cut_%": 25.5325
+  },
+  {
+   "case": "多く欲しい人5%",
+   "limit": 3,
+   "mean": 1.8778,
+   "people_%": 9.2222,
+   "units_%": 30.858,
+   "cut_%": 16.1243
+  },
+  {
+   "case": "多く欲しい人20%",
+   "limit": 2,
+   "mean": 2.8444,
+   "people_%": 30.6667,
+   "units_%": 69.0625,
+   "cut_%": 47.5
+  },
+  {
+   "case": "多く欲しい人20%",
+   "limit": 3,
+   "mean": 2.8444,
+   "people_%": 23.5556,
+   "units_%": 61.5625,
+   "cut_%": 36.7188
+  },
+  {
+   "case": "多く欲しい人が5個",
+   "limit": 2,
+   "mean": 1.9,
+   "people_%": 22.0,
+   "units_%": 47.8947,
+   "cut_%": 24.7368
+  },
+  {
+   "case": "多く欲しい人が5個",
+   "limit": 3,
+   "mean": 1.9,
+   "people_%": 14.0,
+   "units_%": 35.2632,
+   "cut_%": 13.1579
+  },
+  {
+   "case": "多く欲しい人が12個",
+   "limit": 2,
+   "mean": 2.6,
+   "people_%": 22.0,
+   "units_%": 61.9231,
+   "cut_%": 45.0
+  },
+  {
+   "case": "多く欲しい人が12個",
+   "limit": 3,
+   "mean": 2.6,
+   "people_%": 14.0,
+   "units_%": 52.6923,
+   "cut_%": 36.5385
+  }
+ ],
+ "remade_fields": {
+  "290101": {
+   "item_people_%": [
+    21.9688,
+    21.9113,
+    22.0263
+   ],
+   "item_units_%": [
+    54.955,
+    54.849,
+    55.0573
+   ],
+   "person_any_%": [
+    35.3435,
+    35.265,
+    35.422
+   ]
+  },
+  "290102": {
+   "item_people_%": [
+    21.9806,
+    21.9226,
+    22.0386
+   ],
+   "item_units_%": [
+    54.984,
+    54.8809,
+    55.0928
+   ],
+   "person_any_%": [
+    35.3315,
+    35.2584,
+    35.4047
+   ]
+  },
+  "290103": {
+   "item_people_%": [
+    21.9607,
+    21.9018,
+    22.0196
+   ],
+   "item_units_%": [
+    54.9501,
+    54.8456,
+    55.0505
+   ],
+   "person_any_%": [
+    35.3205,
+    35.2437,
+    35.3974
+   ]
+  }
+ }
+}
