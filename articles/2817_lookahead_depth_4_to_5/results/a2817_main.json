@@ -1,0 +1,345 @@
+{
+ "field_check": {
+  "expected": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "got": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "all_equal": true
+ },
+ "main": {
+  "b": 20,
+  "positions_d4": 168420,
+  "positions_d5": 3368420,
+  "times": 20.000118750742192,
+  "times_last_move_only": 20.0,
+  "added_positions": 3200000,
+  "last_move_share_pct_d5": 95.00002968750928,
+  "sec_d4": 1.6842,
+  "sec_d5": 33.6842,
+  "added_sec": 32.0,
+  "one_game_20_turns_upper_sec_d4": 33.684,
+  "one_game_20_turns_upper_sec_d5": 673.684,
+  "one_game_real_sec_d4": 32.004,
+  "one_game_real_sec_d5": 608.0039999999999
+ },
+ "walked_one_by_one": {
+  "1": 20,
+  "2": 420,
+  "3": 8420,
+  "4": 168420
+ },
+ "by_depth": [
+  {
+   "depth": 1,
+   "last_move_positions": 20,
+   "positions": 20,
+   "sec": 0.0002,
+   "times_vs_prev": null,
+   "counted_from_start": 20
+  },
+  {
+   "depth": 2,
+   "last_move_positions": 400,
+   "positions": 420,
+   "sec": 0.0042,
+   "times_vs_prev": 21.0,
+   "counted_from_start": 420
+  },
+  {
+   "depth": 3,
+   "last_move_positions": 8000,
+   "positions": 8420,
+   "sec": 0.0842,
+   "times_vs_prev": 20.047619047619047,
+   "counted_from_start": 8420
+  },
+  {
+   "depth": 4,
+   "last_move_positions": 160000,
+   "positions": 168420,
+   "sec": 1.6842,
+   "times_vs_prev": 20.002375296912113,
+   "counted_from_start": 168420
+  },
+  {
+   "depth": 5,
+   "last_move_positions": 3200000,
+   "positions": 3368420,
+   "sec": 33.6842,
+   "times_vs_prev": 20.000118750742192,
+   "counted_from_start": 3368420
+  },
+  {
+   "depth": 6,
+   "last_move_positions": 64000000,
+   "positions": 67368420,
+   "sec": 673.6842,
+   "times_vs_prev": 20.000005937501854,
+   "counted_from_start": 67368420
+  }
+ ],
+ "robust": [
+  {
+   "b": 5,
+   "us_per_position": 5,
+   "positions_d4": 780,
+   "positions_d5": 3905,
+   "times": 5.006410256410256,
+   "sec_d4": 0.0039,
+   "sec_d5": 0.019525
+  },
+  {
+   "b": 5,
+   "us_per_position": 10,
+   "positions_d4": 780,
+   "positions_d5": 3905,
+   "times": 5.006410256410256,
+   "sec_d4": 0.0078,
+   "sec_d5": 0.03905
+  },
+  {
+   "b": 5,
+   "us_per_position": 20,
+   "positions_d4": 780,
+   "positions_d5": 3905,
+   "times": 5.006410256410256,
+   "sec_d4": 0.0156,
+   "sec_d5": 0.0781
+  },
+  {
+   "b": 10,
+   "us_per_position": 5,
+   "positions_d4": 11110,
+   "positions_d5": 111110,
+   "times": 10.000900090009,
+   "sec_d4": 0.05555,
+   "sec_d5": 0.55555
+  },
+  {
+   "b": 10,
+   "us_per_position": 10,
+   "positions_d4": 11110,
+   "positions_d5": 111110,
+   "times": 10.000900090009,
+   "sec_d4": 0.1111,
+   "sec_d5": 1.1111
+  },
+  {
+   "b": 10,
+   "us_per_position": 20,
+   "positions_d4": 11110,
+   "positions_d5": 111110,
+   "times": 10.000900090009,
+   "sec_d4": 0.2222,
+   "sec_d5": 2.2222
+  },
+  {
+   "b": 20,
+   "us_per_position": 5,
+   "positions_d4": 168420,
+   "positions_d5": 3368420,
+   "times": 20.000118750742192,
+   "sec_d4": 0.8421,
+   "sec_d5": 16.8421
+  },
+  {
+   "b": 20,
+   "us_per_position": 10,
+   "positions_d4": 168420,
+   "positions_d5": 3368420,
+   "times": 20.000118750742192,
+   "sec_d4": 1.6842,
+   "sec_d5": 33.6842
+  },
+  {
+   "b": 20,
+   "us_per_position": 20,
+   "positions_d4": 168420,
+   "positions_d5": 3368420,
+   "times": 20.000118750742192,
+   "sec_d4": 3.3684,
+   "sec_d5": 67.3684
+  },
+  {
+   "b": 30,
+   "us_per_position": 5,
+   "positions_d4": 837930,
+   "positions_d5": 25137930,
+   "times": 30.000035802513338,
+   "sec_d4": 4.18965,
+   "sec_d5": 125.68965
+  },
+  {
+   "b": 30,
+   "us_per_position": 10,
+   "positions_d4": 837930,
+   "positions_d5": 25137930,
+   "times": 30.000035802513338,
+   "sec_d4": 8.3793,
+   "sec_d5": 251.3793
+  },
+  {
+   "b": 30,
+   "us_per_position": 20,
+   "positions_d4": 837930,
+   "positions_d5": 25137930,
+   "times": 30.000035802513338,
+   "sec_d4": 16.7586,
+   "sec_d5": 502.7586
+  }
+ ],
+ "prune": {
+  "start": {
+   "boards": 100,
+   "mean_d4": 1629.91,
+   "mean_d5": 10583.39,
+   "times_of_means": 6.493235822836843,
+   "times_each_min": 4.375,
+   "times_each_max": 8.879062736205594,
+   "sec_d4": 0.0162991,
+   "sec_d5": 0.1058339
+  },
+  "after20": {
+   "boards": 100,
+   "mean_d4": 1968.19,
+   "mean_d5": 12764.46,
+   "times_of_means": 6.48537996839736,
+   "times_each_min": 3.7950295857988166,
+   "times_each_max": 9.027027027027026,
+   "sec_d4": 0.019681900000000002,
+   "sec_d5": 0.1276446
+  }
+ }
+}

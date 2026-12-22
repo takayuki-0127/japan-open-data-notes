@@ -1,0 +1,345 @@
+{
+ "field_check": {
+  "expected": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "got": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "all_equal": true
+ },
+ "actual": {
+  "from20": -0.396,
+  "from20_se": 0.2022,
+  "from21": 5.166,
+  "from21_se": 0.1995,
+  "gap_21_minus_20": 5.562,
+  "mean": 2.385
+ },
+ "main": [
+  {
+   "depth": 1,
+   "est20": 7.0683,
+   "est21": 7.0127,
+   "bias20": 7.4643,
+   "bias21": 1.8467,
+   "bias": 4.6555,
+   "se": 0.0451,
+   "made20": 5.0,
+   "made21": 0.0,
+   "made": 2.5,
+   "counted": 2.1555,
+   "error_part": 1.095,
+   "rest": 1.0605,
+   "good_side_pct": 100.0
+  },
+  {
+   "depth": 2,
+   "est20": -0.5254,
+   "est21": -0.6278,
+   "bias20": -0.1294,
+   "bias21": -5.7938,
+   "bias": -2.9616,
+   "se": 0.0322,
+   "made20": 0.0,
+   "made21": -5.0,
+   "made": -2.5,
+   "counted": -0.4616,
+   "error_part": -0.0091,
+   "rest": -0.4525,
+   "good_side_pct": 0.8
+  },
+  {
+   "depth": 3,
+   "est20": 6.5676,
+   "est21": 6.4785,
+   "bias20": 6.9636,
+   "bias21": 1.3125,
+   "bias": 4.1381,
+   "se": 0.0304,
+   "made20": 5.0,
+   "made21": 0.0,
+   "made": 2.5,
+   "counted": 1.6381,
+   "error_part": 0.8036,
+   "rest": 0.8345,
+   "good_side_pct": 100.0
+  },
+  {
+   "depth": 4,
+   "est20": -1.2047,
+   "est21": -1.2505,
+   "bias20": -0.8087,
+   "bias21": -6.4165,
+   "bias": -3.6126,
+   "se": 0.0253,
+   "made20": 0.0,
+   "made21": -5.0,
+   "made": -2.5,
+   "counted": -1.1126,
+   "error_part": -0.6876,
+   "rest": -0.425,
+   "good_side_pct": 0.0
+  },
+  {
+   "depth": 5,
+   "est20": 6.6061,
+   "est21": 6.5783,
+   "bias20": 7.0021,
+   "bias21": 1.4123,
+   "bias": 4.2072,
+   "se": 0.0269,
+   "made20": 5.0,
+   "made21": 0.0,
+   "made": 2.5,
+   "counted": 1.7072,
+   "error_part": 0.6662,
+   "rest": 1.041,
+   "good_side_pct": 100.0
+  },
+  {
+   "depth": 6,
+   "est20": -1.259,
+   "est21": -1.2225,
+   "bias20": -0.863,
+   "bias21": -6.3885,
+   "bias": -3.6257,
+   "se": 0.024,
+   "made20": 0.0,
+   "made21": -5.0,
+   "made": -2.5,
+   "counted": -1.1257,
+   "error_part": -0.6662,
+   "rest": -0.4595,
+   "good_side_pct": 0.0
+  }
+ ],
+ "parity_mean": {
+  "odd": {
+   "bias": 4.3336,
+   "made": 2.5,
+   "counted": 1.8336,
+   "error_part": 0.8549,
+   "rest": 0.9787,
+   "bias20": 7.1433,
+   "bias21": 1.5238
+  },
+  "even": {
+   "bias": -3.4,
+   "made": -2.5,
+   "counted": -0.9,
+   "error_part": -0.4543,
+   "rest": -0.4457,
+   "bias20": -0.6004,
+   "bias21": -6.1996
+  }
+ },
+ "pairs": [
+  {
+   "pair": "1と2",
+   "bias_mean_of_two": 0.847,
+   "se": 0.0303,
+   "gap_abs": 7.6171
+  },
+  {
+   "pair": "2と3",
+   "bias_mean_of_two": 0.5882,
+   "se": 0.0236,
+   "gap_abs": 7.0997
+  },
+  {
+   "pair": "3と4",
+   "bias_mean_of_two": 0.2627,
+   "se": 0.0205,
+   "gap_abs": 7.7507
+  },
+  {
+   "pair": "4と5",
+   "bias_mean_of_two": 0.2973,
+   "se": 0.0201,
+   "gap_abs": 7.8198
+  },
+  {
+   "pair": "5と6",
+   "bias_mean_of_two": 0.2907,
+   "se": 0.0207,
+   "gap_abs": 7.8329
+  }
+ ],
+ "robust": [
+  {
+   "variant": "主（誤差2点、20手・21手）",
+   "d1": 4.6555,
+   "d2": -2.9616,
+   "d3": 4.1381,
+   "d4": -3.6126,
+   "d5": 4.2072,
+   "d6": -3.6257,
+   "actual_even": -0.396,
+   "actual_odd": 5.166
+  },
+  {
+   "variant": "誤差0（対局も読みも）",
+   "d1": 3.8525,
+   "d2": -2.7035,
+   "d3": 3.1995,
+   "d4": -3.1635,
+   "d5": 3.6105,
+   "d6": -3.038,
+   "actual_even": -0.94,
+   "actual_odd": 5.535
+  },
+  {
+   "variant": "10手・11手まで進める",
+   "d1": 4.684,
+   "d2": -3.2101,
+   "d3": 4.2068,
+   "d4": -3.7455,
+   "d5": 4.1649,
+   "d6": -3.7448,
+   "actual_even": -0.175,
+   "actual_odd": 5.427
+  },
+  {
+   "variant": "30手・31手まで進める",
+   "d1": 4.6735,
+   "d2": -2.9373,
+   "d3": 4.1389,
+   "d4": -3.6365,
+   "d5": 4.1822,
+   "d6": -3.6459,
+   "actual_even": -0.599,
+   "actual_odd": 5.284
+  }
+ ]
+}

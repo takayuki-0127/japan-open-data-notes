@@ -1,0 +1,603 @@
+{
+ "field_check": {
+  "expected": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "got": {
+   "board1_col1_first5": [
+    6,
+    8,
+    4,
+    3,
+    8
+   ],
+   "board1_heads": [
+    6,
+    1,
+    8,
+    6,
+    9,
+    7,
+    2,
+    5,
+    6,
+    8
+   ],
+   "point_mean": 4.9991,
+   "key_first3": [
+    793772,
+    569501,
+    614672
+   ],
+   "err_first3": [
+    0.1179,
+    0.5227,
+    0.0428
+   ],
+   "board1_depth3_first3": [
+    5.1241,
+    1.6747,
+    7.8399
+   ],
+   "board1_depth3_pick": 5,
+   "game1_taken_3v2": [
+    6,
+    0,
+    9,
+    5,
+    4,
+    6,
+    0,
+    2,
+    5,
+    3
+   ],
+   "first5_diff_3v2": [
+    3,
+    6,
+    21,
+    5,
+    23
+   ],
+   "match_3v2_win_pct": 80.1,
+   "match_3v2_mean_diff": 9.034,
+   "prune_first3_counts": [
+    507,
+    478,
+    543
+   ],
+   "prune_mean_count": 549.55,
+   "prune_same_pick": 20,
+   "full_count_20_4": 168420,
+   "full_count_20_5": 3368420
+  },
+  "all_equal": true
+ },
+ "main": {
+  "3v2": {
+   "games": 1000,
+   "win_pct": 81.95,
+   "win_se": 1.2015750351643715,
+   "win_lo": 79.59491293107783,
+   "win_hi": 84.30508706892218,
+   "mean_diff": 9.161,
+   "mean_diff_se": 0.3231811413127325,
+   "sd_diff": 10.073980295791728,
+   "mean_over_sd": 0.9093724358213096,
+   "tie_pct": 1.7000000000000002,
+   "win_pct_deep_first": 87.6,
+   "win_pct_deep_second": 76.3,
+   "mean_diff_deep_first": 11.422,
+   "mean_diff_deep_second": 6.9
+  },
+  "4v3": {
+   "games": 1000,
+   "win_pct": 82.5,
+   "win_se": 1.1748448923334875,
+   "win_lo": 80.19730401102636,
+   "win_hi": 84.80269598897364,
+   "mean_diff": 7.618,
+   "mean_diff_se": 0.2668268072930086,
+   "sd_diff": 8.129457300459853,
+   "mean_over_sd": 0.9370859232594873,
+   "tie_pct": 3.0,
+   "win_pct_deep_first": 86.0,
+   "win_pct_deep_second": 79.0,
+   "mean_diff_deep_first": 8.496,
+   "mean_diff_deep_second": 6.74
+  },
+  "5v4": {
+   "games": 1000,
+   "win_pct": 81.5,
+   "win_se": 1.1415367766414053,
+   "win_lo": 79.26258791778285,
+   "win_hi": 83.73741208221715,
+   "mean_diff": 6.088,
+   "mean_diff_se": 0.20710455473790615,
+   "sd_diff": 6.990297275509819,
+   "mean_over_sd": 0.8709214730150353,
+   "tie_pct": 4.3999999999999995,
+   "win_pct_deep_first": 87.2,
+   "win_pct_deep_second": 75.8,
+   "mean_diff_deep_first": 7.568,
+   "mean_diff_deep_second": 4.608
+  },
+  "6v5": {
+   "games": 1000,
+   "win_pct": 72.55,
+   "win_se": 1.3598505016263909,
+   "win_lo": 69.88469301681226,
+   "win_hi": 75.21530698318773,
+   "mean_diff": 3.592,
+   "mean_diff_se": 0.18794072318383187,
+   "sd_diff": 6.35118382665783,
+   "mean_over_sd": 0.5655638536115575,
+   "tie_pct": 5.1,
+   "win_pct_deep_first": 77.2,
+   "win_pct_deep_second": 67.9,
+   "mean_diff_deep_first": 4.412,
+   "mean_diff_deep_second": 2.772
+  }
+ },
+ "steps": {
+  "4v3_minus_3v2": {
+   "win_pt": 0.55,
+   "win_pt_se": 1.7372192900504666,
+   "win_pt_lo": -2.8549498084989144,
+   "win_pt_hi": 3.954949808498914,
+   "mean_diff": -1.543,
+   "mean_diff_se": 0.42196375296657324,
+   "mean_diff_lo": -2.3700489558144833,
+   "mean_diff_hi": -0.7159510441855164
+  },
+  "5v4_minus_4v3": {
+   "win_pt": -1.0,
+   "win_pt_se": 1.599411214311357,
+   "win_pt_lo": -4.13484598005026,
+   "win_pt_hi": 2.1348459800502595,
+   "mean_diff": -1.53,
+   "mean_diff_se": 0.3275863636528581,
+   "mean_diff_lo": -2.172069272759602,
+   "mean_diff_hi": -0.8879307272403982
+  },
+  "6v5_minus_5v4": {
+   "win_pt": -8.95,
+   "win_pt_se": 1.8327610389933828,
+   "win_pt_lo": -12.54221163642703,
+   "win_pt_hi": -5.357788363572968,
+   "mean_diff": -2.496,
+   "mean_diff_se": 0.2850833439997014,
+   "mean_diff_lo": -3.054763354239415,
+   "mean_diff_hi": -1.9372366457605852
+  },
+  "6v5_minus_3v2": {
+   "win_pt": -9.4,
+   "win_pt_se": 1.798540936147408,
+   "win_pt_lo": -12.92514023484892,
+   "win_pt_hi": -5.874859765151081,
+   "mean_diff": -5.569,
+   "mean_diff_se": 0.3605544022112444,
+   "mean_diff_lo": -6.275686628334039,
+   "mean_diff_hi": -4.862313371665961
+  }
+ },
+ "robust": [
+  {
+   "variant": "4対2（2つ違い）",
+   "games": 1000,
+   "win_pct": 95.85,
+   "win_se": 0.5820072722310775,
+   "win_lo": 94.70926574642708,
+   "win_hi": 96.99073425357291,
+   "mean_diff": 14.718,
+   "mean_diff_se": 0.28568195665936175,
+   "sd_diff": 8.415252580879555,
+   "mean_over_sd": 1.7489671116278827,
+   "tie_pct": 1.7000000000000002,
+   "win_pct_deep_first": 98.4,
+   "win_pct_deep_second": 93.30000000000001,
+   "mean_diff_deep_first": 16.75,
+   "mean_diff_deep_second": 12.686
+  },
+  {
+   "variant": "5対3（2つ違い）",
+   "games": 1000,
+   "win_pct": 95.24999999999999,
+   "win_se": 0.6543939661441354,
+   "win_lo": 93.96738782635748,
+   "win_hi": 96.53261217364249,
+   "mean_diff": 12.061,
+   "mean_diff_se": 0.25783816443280105,
+   "sd_diff": 7.492214559127361,
+   "mean_over_sd": 1.609804404934818,
+   "tie_pct": 1.3,
+   "win_pct_deep_first": 96.6,
+   "win_pct_deep_second": 93.9,
+   "mean_diff_deep_first": 13.184,
+   "mean_diff_deep_second": 10.938
+  },
+  {
+   "variant": "誤差0・3対2",
+   "games": 1000,
+   "win_pct": 86.25,
+   "win_se": 1.1541399733811806,
+   "win_lo": 83.98788565217289,
+   "win_hi": 88.51211434782711,
+   "mean_diff": 8.295,
+   "mean_diff_se": 0.27145962989240713,
+   "sd_diff": 7.903162341746499,
+   "mean_over_sd": 1.0495798569369776,
+   "tie_pct": 1.9,
+   "win_pct_deep_first": 90.0,
+   "win_pct_deep_second": 82.5,
+   "mean_diff_deep_first": 9.778,
+   "mean_diff_deep_second": 6.812
+  },
+  {
+   "variant": "誤差0・4対3",
+   "games": 1000,
+   "win_pct": 77.75,
+   "win_se": 1.2828352710560036,
+   "win_lo": 75.23564286873024,
+   "win_hi": 80.26435713126976,
+   "mean_diff": 5.422,
+   "mean_diff_se": 0.2664880179810246,
+   "sd_diff": 7.622723660214898,
+   "mean_over_sd": 0.711294314432375,
+   "tie_pct": 5.3,
+   "win_pct_deep_first": 81.80000000000001,
+   "win_pct_deep_second": 73.7,
+   "mean_diff_deep_first": 6.43,
+   "mean_diff_deep_second": 4.414
+  },
+  {
+   "variant": "誤差0・5対4",
+   "games": 1000,
+   "win_pct": 78.2,
+   "win_se": 1.215514273836305,
+   "win_lo": 75.81759202328084,
+   "win_hi": 80.58240797671917,
+   "mean_diff": 4.91,
+   "mean_diff_se": 0.21303184064890512,
+   "sd_diff": 6.823334961732423,
+   "mean_over_sd": 0.7195894716494128,
+   "tie_pct": 4.8,
+   "win_pct_deep_first": 84.7,
+   "win_pct_deep_second": 71.7,
+   "mean_diff_deep_first": 6.102,
+   "mean_diff_deep_second": 3.718
+  },
+  {
+   "variant": "選べる手5・3対2",
+   "games": 1000,
+   "win_pct": 76.5,
+   "win_se": 1.3243896768066656,
+   "win_lo": 73.90419623345893,
+   "win_hi": 79.09580376654107,
+   "mean_diff": 8.457,
+   "mean_diff_se": 0.3752451463239456,
+   "sd_diff": 11.900006344536123,
+   "mean_over_sd": 0.7106718900097918,
+   "tie_pct": 3.0,
+   "win_pct_deep_first": 80.7,
+   "win_pct_deep_second": 72.3,
+   "mean_diff_deep_first": 10.528,
+   "mean_diff_deep_second": 6.386
+  },
+  {
+   "variant": "選べる手5・4対3",
+   "games": 1000,
+   "win_pct": 73.14999999999999,
+   "win_se": 1.3149574998656441,
+   "win_lo": 70.57268330026334,
+   "win_hi": 75.72731669973665,
+   "mean_diff": 6.429,
+   "mean_diff_se": 0.30845292089526016,
+   "sd_diff": 10.813554411015835,
+   "mean_over_sd": 0.5945316179711213,
+   "tie_pct": 3.1,
+   "win_pct_deep_first": 77.60000000000001,
+   "win_pct_deep_second": 68.7,
+   "mean_diff_deep_first": 7.722,
+   "mean_diff_deep_second": 5.136
+  },
+  {
+   "variant": "選べる手5・5対4",
+   "games": 1000,
+   "win_pct": 69.55,
+   "win_se": 1.386340101762735,
+   "win_lo": 66.83277340054504,
+   "win_hi": 72.26722659945496,
+   "mean_diff": 4.563,
+   "mean_diff_se": 0.27719440014354885,
+   "sd_diff": 9.894343383974501,
+   "mean_over_sd": 0.4611725935639671,
+   "tie_pct": 2.9000000000000004,
+   "win_pct_deep_first": 73.8,
+   "win_pct_deep_second": 65.3,
+   "mean_diff_deep_first": 6.11,
+   "mean_diff_deep_second": 3.016
+  },
+  {
+   "variant": "選べる手5・6対5",
+   "games": 1000,
+   "win_pct": 62.55,
+   "win_se": 1.29454497542062,
+   "win_lo": 60.012691848175585,
+   "win_hi": 65.08730815182442,
+   "mean_diff": 2.917,
+   "mean_diff_se": 0.22905054093060162,
+   "sd_diff": 9.17660672580012,
+   "mean_over_sd": 0.3178734893148276,
+   "tie_pct": 5.1,
+   "win_pct_deep_first": 66.2,
+   "win_pct_deep_second": 58.9,
+   "mean_diff_deep_first": 3.698,
+   "mean_diff_deep_second": 2.136
+  }
+ ],
+ "robust_steps": {
+  "誤差0・4対3 − 誤差0・3対2": {
+   "win_pt": -8.5,
+   "win_pt_lo": -11.943510465884678,
+   "win_pt_hi": -5.056489534115322
+  },
+  "誤差0・5対4 − 誤差0・4対3": {
+   "win_pt": 0.45,
+   "win_pt_lo": -3.123302272444988,
+   "win_pt_hi": 4.0233022724449885
+  },
+  "選べる手5・4対3 − 選べる手5・3対2": {
+   "win_pt": -3.35,
+   "win_pt_lo": -7.144283656361219,
+   "win_pt_hi": 0.4442836563612187
+  },
+  "選べる手5・5対4 − 選べる手5・4対3": {
+   "win_pt": -3.6,
+   "win_pt_lo": -7.591560451461977,
+   "win_pt_hi": 0.39156045146197727
+  },
+  "選べる手5・6対5 − 選べる手5・5対4": {
+   "win_pt": -7.0,
+   "win_pt_lo": -10.835625012755672,
+   "win_pt_hi": -3.1643749872443276
+  },
+  "選べる手5・6対5 − 選べる手5・3対2": {
+   "win_pt": -13.95,
+   "win_pt_lo": -17.637913703840418,
+   "win_pt_hi": -10.262086296159582
+  }
+ },
+ "tie_rule_point": {
+  "main": {
+   "3v2": {
+    "games": 1000,
+    "win_pct": 82.6,
+    "win_se": 1.2154977868097823,
+    "win_lo": 80.21762433785283,
+    "win_hi": 84.98237566214716,
+    "mean_diff": 9.372,
+    "mean_diff_se": 0.3222902014456781,
+    "sd_diff": 10.076190550004501,
+    "mean_over_sd": 0.9301134147364664,
+    "tie_pct": 2.0,
+    "win_pct_deep_first": 87.4,
+    "win_pct_deep_second": 77.8,
+    "mean_diff_deep_first": 11.626,
+    "mean_diff_deep_second": 7.118,
+    "change": {
+     "win_pt": 0.65,
+     "win_pt_lo": -0.29430358811828405,
+     "win_pt_hi": 1.594303588118284
+    }
+   },
+   "4v3": {
+    "games": 1000,
+    "win_pct": 82.55,
+    "win_se": 1.194297992709852,
+    "win_lo": 80.20917593428868,
+    "win_hi": 84.89082406571131,
+    "mean_diff": 7.519,
+    "mean_diff_se": 0.26920851481499947,
+    "sd_diff": 7.985965126395181,
+    "mean_over_sd": 0.941526776162374,
+    "tie_pct": 3.1,
+    "win_pct_deep_first": 85.8,
+    "win_pct_deep_second": 79.3,
+    "mean_diff_deep_first": 8.348,
+    "mean_diff_deep_second": 6.69,
+    "change": {
+     "win_pt": 0.05,
+     "win_pt_lo": -1.5589232611035992,
+     "win_pt_hi": 1.6589232611035993
+    }
+   },
+   "5v4": {
+    "games": 1000,
+    "win_pct": 81.85,
+    "win_se": 1.1710669475274171,
+    "win_lo": 79.55470878284626,
+    "win_hi": 84.14529121715373,
+    "mean_diff": 6.013,
+    "mean_diff_se": 0.20169785832304768,
+    "sd_diff": 6.647919298547479,
+    "mean_over_sd": 0.9044935309780002,
+    "tie_pct": 4.7,
+    "win_pct_deep_first": 86.6,
+    "win_pct_deep_second": 77.10000000000001,
+    "mean_diff_deep_first": 7.228,
+    "mean_diff_deep_second": 4.798,
+    "change": {
+     "win_pt": 0.35,
+     "win_pt_lo": -1.5795733504143494,
+     "win_pt_hi": 2.2795733504143496
+    }
+   },
+   "6v5": {
+    "games": 1000,
+    "win_pct": 69.75,
+    "win_se": 1.334517468505937,
+    "win_lo": 67.13434576172837,
+    "win_hi": 72.36565423827163,
+    "mean_diff": 2.739,
+    "mean_diff_se": 0.1738194015889408,
+    "sd_diff": 5.906680878462963,
+    "mean_over_sd": 0.46371220256489337,
+    "tie_pct": 7.1,
+    "win_pct_deep_first": 75.5,
+    "win_pct_deep_second": 64.0,
+    "mean_diff_deep_first": 3.656,
+    "mean_diff_deep_second": 1.822,
+    "change": {
+     "win_pt": -2.8,
+     "win_pt_lo": -5.218329246543856,
+     "win_pt_hi": -0.381670753456143
+    }
+   }
+  },
+  "steps": {
+   "4v3_minus_3v2": {
+    "win_pt": -0.05,
+    "win_pt_lo": -3.406903691915153,
+    "win_pt_hi": 3.3069036919151533
+   },
+   "5v4_minus_4v3": {
+    "win_pt": -0.7,
+    "win_pt_lo": -3.923248966462193,
+    "win_pt_hi": 2.5232489664621935
+   },
+   "6v5_minus_5v4": {
+    "win_pt": -12.1,
+    "win_pt_lo": -15.708188011933263,
+    "win_pt_hi": -8.491811988066736
+   },
+   "6v5_minus_3v2": {
+    "win_pt": -12.85,
+    "win_pt_lo": -16.36638005132134,
+    "win_pt_hi": -9.333619948678662
+   }
+  }
+ },
+ "tie_rule": [
+  {
+   "variant": "3対2",
+   "win_pct_small": 81.95,
+   "win_pct_large": 82.4,
+   "win_change": 0.45,
+   "win_change_lo": -1.279529038029363,
+   "win_change_hi": 2.179529038029363,
+   "mean_diff_small": 9.161,
+   "mean_diff_large": 9.123,
+   "games_diff_changed": 444
+  },
+  {
+   "variant": "6対5",
+   "win_pct_small": 72.55,
+   "win_pct_large": 70.45,
+   "win_change": -2.1,
+   "win_change_lo": -5.380751705250338,
+   "win_change_hi": 1.1807517052503385,
+   "mean_diff_small": 3.592,
+   "mean_diff_large": 3.469,
+   "games_diff_changed": 858
+  },
+  {
+   "variant": "誤差0・3対2",
+   "win_pct_small": 86.25,
+   "win_pct_large": 83.94999999999999,
+   "win_change": -2.3,
+   "win_change_lo": -5.035809419231667,
+   "win_change_hi": 0.4358094192316675,
+   "mean_diff_small": 8.295,
+   "mean_diff_large": 8.316,
+   "games_diff_changed": 940
+  },
+  {
+   "variant": "誤差0・4対3",
+   "win_pct_small": 77.75,
+   "win_pct_large": 77.7,
+   "win_change": -0.05,
+   "win_change_lo": -3.480628399350308,
+   "win_change_hi": 3.3806283993503086,
+   "mean_diff_small": 5.422,
+   "mean_diff_large": 5.963,
+   "games_diff_changed": 955
+  },
+  {
+   "variant": "誤差0・5対4",
+   "win_pct_small": 78.2,
+   "win_pct_large": 78.10000000000001,
+   "win_change": -0.1,
+   "win_change_lo": -3.4640542340722686,
+   "win_change_hi": 3.2640542340722685,
+   "mean_diff_small": 4.91,
+   "mean_diff_large": 4.658,
+   "games_diff_changed": 936
+  }
+ ]
+}
