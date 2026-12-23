@@ -1,0 +1,1481 @@
+{
+ "field_check": {
+  "expected": {
+   "table1_kind1": "001100111000",
+   "table1_kind2": "001101000011",
+   "table1_kind3": "101111110111",
+   "table1_who_1_to_5": [
+    38,
+    24,
+    12,
+    4,
+    38
+   ],
+   "table1_branch_1_to_5": [
+    10,
+    24,
+    12,
+    3,
+    38
+   ],
+   "table1_match_1_to_5": [
+    38,
+    24,
+    12,
+    4,
+    38
+   ],
+   "wrong_answers_12": 59988,
+   "branch_hits_5": 73420,
+   "match_hits_5": 91164,
+   "branch_hits_10": 53161,
+   "match_hits_10": 75887,
+   "mean_gap_true": 0.5999,
+   "mean_gap_nearest": 0.5604
+  },
+  "got": {
+   "table1_kind1": "001100111000",
+   "table1_kind2": "001101000011",
+   "table1_kind3": "101111110111",
+   "table1_who_1_to_5": [
+    38,
+    24,
+    12,
+    4,
+    38
+   ],
+   "table1_branch_1_to_5": [
+    10,
+    24,
+    12,
+    3,
+    38
+   ],
+   "table1_match_1_to_5": [
+    38,
+    24,
+    12,
+    4,
+    38
+   ],
+   "wrong_answers_12": 59988,
+   "branch_hits_5": 73420,
+   "match_hits_5": 91164,
+   "branch_hits_10": 53161,
+   "match_hits_10": 75887,
+   "mean_gap_true": 0.5999,
+   "mean_gap_nearest": 0.5604
+  },
+  "all_equal": true
+ },
+ "formula_tree": {
+  "5": {
+   "64": 73.5092,
+   "200": 67.3197
+  },
+  "10": {
+   "64": 53.1441,
+   "200": 44.386
+  }
+ },
+ "main": {
+  "5": {
+   "match_64": [
+    91.164,
+    90.9772,
+    91.3508
+   ],
+   "match_200": [
+    81.497,
+    81.2644,
+    81.7296
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    9.667,
+    9.4436,
+    9.8904
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    3.485,
+    3.2476,
+    3.7224
+   ],
+   "match_minus_tree_64": [
+    17.744,
+    17.4746,
+    18.0134
+   ],
+   "match_minus_tree_200": [
+    14.259,
+    13.9919,
+    14.5261
+   ],
+   "kept_match_pct": 89.396,
+   "kept_tree_pct": 91.58
+  },
+  "10": {
+   "match_64": [
+    75.887,
+    75.6096,
+    76.1644
+   ],
+   "match_200": [
+    60.371,
+    60.0615,
+    60.6805
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    15.516,
+    15.2243,
+    15.8077
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    6.764,
+    6.4449,
+    7.0831
+   ],
+   "match_minus_tree_64": [
+    22.726,
+    22.4049,
+    23.0471
+   ],
+   "match_minus_tree_200": [
+    15.962,
+    15.6778,
+    16.2462
+   ],
+   "kept_match_pct": 79.5538,
+   "kept_tree_pct": 83.5368
+  }
+ },
+ "by_items": [
+  {
+   "miss_pct": 5,
+   "items": 8,
+   "match_64": [
+    76.293,
+    76.0237,
+    76.5623
+   ],
+   "match_200": [
+    67.169,
+    66.8726,
+    67.4654
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    9.124,
+    8.934,
+    9.314
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    2.942,
+    2.7369,
+    3.1471
+   ],
+   "match_minus_tree_64": [
+    2.873,
+    2.6699,
+    3.0761
+   ],
+   "match_minus_tree_200": [
+    -0.069,
+    -0.1441,
+    0.0061
+   ],
+   "kept_match_pct": 88.0408,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 10,
+   "match_64": [
+    84.774,
+    84.5508,
+    84.9972
+   ],
+   "match_200": [
+    71.684,
+    71.4022,
+    71.9658
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    13.09,
+    12.8405,
+    13.3395
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    6.908,
+    6.6582,
+    7.1578
+   ],
+   "match_minus_tree_64": [
+    11.354,
+    11.1021,
+    11.6059
+   ],
+   "match_minus_tree_200": [
+    4.446,
+    4.222,
+    4.67
+   ],
+   "kept_match_pct": 84.5589,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 12,
+   "match_64": [
+    91.164,
+    90.9772,
+    91.3508
+   ],
+   "match_200": [
+    81.497,
+    81.2644,
+    81.7296
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    9.667,
+    9.4436,
+    9.8904
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    3.485,
+    3.2476,
+    3.7224
+   ],
+   "match_minus_tree_64": [
+    17.744,
+    17.4746,
+    18.0134
+   ],
+   "match_minus_tree_200": [
+    14.259,
+    13.9919,
+    14.5261
+   ],
+   "kept_match_pct": 89.396,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 14,
+   "match_64": [
+    95.001,
+    94.8619,
+    95.1401
+   ],
+   "match_200": [
+    88.758,
+    88.5634,
+    88.9526
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    6.243,
+    6.0485,
+    6.4375
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    0.061,
+    -0.1612,
+    0.2832
+   ],
+   "match_minus_tree_64": [
+    21.581,
+    21.3126,
+    21.8494
+   ],
+   "match_minus_tree_200": [
+    21.52,
+    21.2307,
+    21.8093
+   ],
+   "kept_match_pct": 93.4285,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 16,
+   "match_64": [
+    97.273,
+    97.1694,
+    97.3766
+   ],
+   "match_200": [
+    93.414,
+    93.2541,
+    93.5739
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    3.859,
+    3.6974,
+    4.0206
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    -2.323,
+    -2.5292,
+    -2.1168
+   ],
+   "match_minus_tree_64": [
+    23.853,
+    23.5785,
+    24.1275
+   ],
+   "match_minus_tree_200": [
+    26.176,
+    25.8902,
+    26.4618
+   ],
+   "kept_match_pct": 96.0328,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 20,
+   "match_64": [
+    99.253,
+    99.1974,
+    99.3086
+   ],
+   "match_200": [
+    97.936,
+    97.8521,
+    98.0199
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    1.317,
+    1.2274,
+    1.4066
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    -4.865,
+    -5.0315,
+    -4.6985
+   ],
+   "match_minus_tree_64": [
+    25.833,
+    25.5603,
+    26.1057
+   ],
+   "match_minus_tree_200": [
+    30.698,
+    30.4092,
+    30.9868
+   ],
+   "kept_match_pct": 98.6731,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 5,
+   "items": 24,
+   "match_64": [
+    99.795,
+    99.7681,
+    99.8219
+   ],
+   "match_200": [
+    99.41,
+    99.3619,
+    99.4581
+   ],
+   "tree_64": [
+    73.42,
+    73.144,
+    73.696
+   ],
+   "tree_200": [
+    67.238,
+    66.9403,
+    67.5357
+   ],
+   "down_match": [
+    0.385,
+    0.3317,
+    0.4383
+   ],
+   "down_tree": [
+    6.182,
+    6.0415,
+    6.3225
+   ],
+   "down_match_minus_tree": [
+    -5.797,
+    -5.9442,
+    -5.6498
+   ],
+   "match_minus_tree_64": [
+    26.375,
+    26.0964,
+    26.6536
+   ],
+   "match_minus_tree_200": [
+    32.172,
+    31.8789,
+    32.4651
+   ],
+   "kept_match_pct": 99.6142,
+   "kept_tree_pct": 91.58
+  },
+  {
+   "miss_pct": 10,
+   "items": 8,
+   "match_64": [
+    56.688,
+    56.377,
+    56.999
+   ],
+   "match_200": [
+    44.326,
+    44.0152,
+    44.6368
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    12.362,
+    12.1517,
+    12.5723
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    3.61,
+    3.3725,
+    3.8475
+   ],
+   "match_minus_tree_64": [
+    3.527,
+    3.2876,
+    3.7664
+   ],
+   "match_minus_tree_200": [
+    -0.083,
+    -0.173,
+    0.007
+   ],
+   "kept_match_pct": 78.1929,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 10,
+   "match_64": [
+    67.177,
+    66.8913,
+    67.4627
+   ],
+   "match_200": [
+    49.399,
+    49.0938,
+    49.7042
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    17.778,
+    17.5061,
+    18.0499
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    9.026,
+    8.7355,
+    9.3165
+   ],
+   "match_minus_tree_64": [
+    14.016,
+    13.7338,
+    14.2982
+   ],
+   "match_minus_tree_200": [
+    4.99,
+    4.7521,
+    5.2279
+   ],
+   "kept_match_pct": 73.5356,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 12,
+   "match_64": [
+    75.887,
+    75.6096,
+    76.1644
+   ],
+   "match_200": [
+    60.371,
+    60.0615,
+    60.6805
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    15.516,
+    15.2243,
+    15.8077
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    6.764,
+    6.4449,
+    7.0831
+   ],
+   "match_minus_tree_64": [
+    22.726,
+    22.4049,
+    23.0471
+   ],
+   "match_minus_tree_200": [
+    15.962,
+    15.6778,
+    16.2462
+   ],
+   "kept_match_pct": 79.5538,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 14,
+   "match_64": [
+    83.045,
+    82.8233,
+    83.2667
+   ],
+   "match_200": [
+    69.943,
+    69.667,
+    70.219
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    13.102,
+    12.8461,
+    13.3579
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    4.35,
+    4.0421,
+    4.6579
+   ],
+   "match_minus_tree_64": [
+    29.884,
+    29.5698,
+    30.1982
+   ],
+   "match_minus_tree_200": [
+    25.534,
+    25.229,
+    25.839
+   ],
+   "kept_match_pct": 84.223,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 16,
+   "match_64": [
+    88.188,
+    87.9797,
+    88.3963
+   ],
+   "match_200": [
+    77.729,
+    77.4784,
+    77.9796
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    10.459,
+    10.2066,
+    10.7114
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    1.707,
+    1.3948,
+    2.0192
+   ],
+   "match_minus_tree_64": [
+    35.027,
+    34.7013,
+    35.3527
+   ],
+   "match_minus_tree_200": [
+    33.32,
+    32.9959,
+    33.6441
+   ],
+   "kept_match_pct": 88.1401,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 20,
+   "match_64": [
+    94.68,
+    94.5374,
+    94.8226
+   ],
+   "match_200": [
+    88.53,
+    88.3311,
+    88.7289
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    6.15,
+    5.9607,
+    6.3393
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    -2.602,
+    -2.8637,
+    -2.3403
+   ],
+   "match_minus_tree_64": [
+    41.519,
+    41.1918,
+    41.8462
+   ],
+   "match_minus_tree_200": [
+    44.121,
+    43.7942,
+    44.4478
+   ],
+   "kept_match_pct": 93.5044,
+   "kept_tree_pct": 83.5368
+  },
+  {
+   "miss_pct": 10,
+   "items": 24,
+   "match_64": [
+    97.675,
+    97.5851,
+    97.7649
+   ],
+   "match_200": [
+    94.493,
+    94.3625,
+    94.6235
+   ],
+   "tree_64": [
+    53.161,
+    52.8372,
+    53.4848
+   ],
+   "tree_200": [
+    44.409,
+    44.0965,
+    44.7215
+   ],
+   "down_match": [
+    3.182,
+    3.049,
+    3.315
+   ],
+   "down_tree": [
+    8.752,
+    8.5777,
+    8.9263
+   ],
+   "down_match_minus_tree": [
+    -5.57,
+    -5.789,
+    -5.351
+   ],
+   "match_minus_tree_64": [
+    44.514,
+    44.1876,
+    44.8404
+   ],
+   "match_minus_tree_200": [
+    50.084,
+    49.7725,
+    50.3955
+   ],
+   "kept_match_pct": 96.7423,
+   "kept_tree_pct": 83.5368
+  }
+ ],
+ "questions_tree_200": 7.72,
+ "near_kinds_12": {
+  "64": 0.9096,
+  "200": 3.3116
+ },
+ "plain_check_200": {
+  "checked": 1000,
+  "same_match": 1000,
+  "same_tree": 1000
+ },
+ "remake": [
+  {
+   "seed": 350101,
+   "5": {
+    "match_64": 91.096,
+    "match_200": 81.317,
+    "tree_64": 73.577,
+    "tree_200": 67.421,
+    "down_match": 9.779,
+    "down_tree": 6.156,
+    "down_match_minus_tree": 3.623,
+    "match_minus_tree_64": 17.519,
+    "match_minus_tree_200": 13.896,
+    "kept_match_pct": 89.2652,
+    "kept_tree_pct": 91.6333
+   },
+   "10": {
+    "match_64": 76.0,
+    "match_200": 60.15,
+    "tree_64": 53.069,
+    "tree_200": 44.358,
+    "down_match": 15.85,
+    "down_tree": 8.711,
+    "down_match_minus_tree": 7.139,
+    "match_minus_tree_64": 22.931,
+    "match_minus_tree_200": 15.792,
+    "kept_match_pct": 79.1447,
+    "kept_tree_pct": 83.5855
+   },
+   "5_items16": {
+    "match_64": 97.367,
+    "match_200": 93.374,
+    "tree_64": 73.577,
+    "tree_200": 67.421,
+    "down_match": 3.993,
+    "down_tree": 6.156,
+    "down_match_minus_tree": -2.163,
+    "match_minus_tree_64": 23.79,
+    "match_minus_tree_200": 25.953,
+    "kept_match_pct": 95.899,
+    "kept_tree_pct": 91.6333
+   },
+   "5_items24": {
+    "match_64": 99.79,
+    "match_200": 99.43,
+    "tree_64": 73.577,
+    "tree_200": 67.421,
+    "down_match": 0.36,
+    "down_tree": 6.156,
+    "down_match_minus_tree": -5.796,
+    "match_minus_tree_64": 26.213,
+    "match_minus_tree_200": 32.009,
+    "kept_match_pct": 99.6392,
+    "kept_tree_pct": 91.6333
+   },
+   "5_items8": {
+    "match_64": 76.341,
+    "match_200": 67.368,
+    "tree_64": 73.577,
+    "tree_200": 67.421,
+    "down_match": 8.973,
+    "down_tree": 6.156,
+    "down_match_minus_tree": 2.817,
+    "match_minus_tree_64": 2.764,
+    "match_minus_tree_200": -0.053,
+    "kept_match_pct": 88.2462,
+    "kept_tree_pct": 91.6333
+   }
+  },
+  {
+   "seed": 350102,
+   "5": {
+    "match_64": 91.138,
+    "match_200": 81.407,
+    "tree_64": 73.547,
+    "tree_200": 67.351,
+    "down_match": 9.731,
+    "down_tree": 6.196,
+    "down_match_minus_tree": 3.535,
+    "match_minus_tree_64": 17.591,
+    "match_minus_tree_200": 14.056,
+    "kept_match_pct": 89.3228,
+    "kept_tree_pct": 91.5755
+   },
+   "10": {
+    "match_64": 76.216,
+    "match_200": 60.22,
+    "tree_64": 53.204,
+    "tree_200": 44.427,
+    "down_match": 15.996,
+    "down_tree": 8.777,
+    "down_match_minus_tree": 7.219,
+    "match_minus_tree_64": 23.012,
+    "match_minus_tree_200": 15.793,
+    "kept_match_pct": 79.0123,
+    "kept_tree_pct": 83.5031
+   },
+   "5_items16": {
+    "match_64": 97.291,
+    "match_200": 93.322,
+    "tree_64": 73.547,
+    "tree_200": 67.351,
+    "down_match": 3.969,
+    "down_tree": 6.196,
+    "down_match_minus_tree": -2.227,
+    "match_minus_tree_64": 23.744,
+    "match_minus_tree_200": 25.971,
+    "kept_match_pct": 95.9205,
+    "kept_tree_pct": 91.5755
+   },
+   "5_items24": {
+    "match_64": 99.797,
+    "match_200": 99.417,
+    "tree_64": 73.547,
+    "tree_200": 67.351,
+    "down_match": 0.38,
+    "down_tree": 6.196,
+    "down_match_minus_tree": -5.816,
+    "match_minus_tree_64": 26.25,
+    "match_minus_tree_200": 32.066,
+    "kept_match_pct": 99.6192,
+    "kept_tree_pct": 91.5755
+   },
+   "5_items8": {
+    "match_64": 76.417,
+    "match_200": 67.361,
+    "tree_64": 73.547,
+    "tree_200": 67.351,
+    "down_match": 9.056,
+    "down_tree": 6.196,
+    "down_match_minus_tree": 2.86,
+    "match_minus_tree_64": 2.87,
+    "match_minus_tree_200": 0.01,
+    "kept_match_pct": 88.1492,
+    "kept_tree_pct": 91.5755
+   }
+  },
+  {
+   "seed": 350103,
+   "5": {
+    "match_64": 91.016,
+    "match_200": 81.398,
+    "tree_64": 73.528,
+    "tree_200": 67.375,
+    "down_match": 9.618,
+    "down_tree": 6.153,
+    "down_match_minus_tree": 3.465,
+    "match_minus_tree_64": 17.488,
+    "match_minus_tree_200": 14.023,
+    "kept_match_pct": 89.4326,
+    "kept_tree_pct": 91.6318
+   },
+   "10": {
+    "match_64": 75.996,
+    "match_200": 60.343,
+    "tree_64": 53.195,
+    "tree_200": 44.429,
+    "down_match": 15.653,
+    "down_tree": 8.766,
+    "down_match_minus_tree": 6.887,
+    "match_minus_tree_64": 22.801,
+    "match_minus_tree_200": 15.914,
+    "kept_match_pct": 79.4029,
+    "kept_tree_pct": 83.521
+   },
+   "5_items16": {
+    "match_64": 97.313,
+    "match_200": 93.504,
+    "tree_64": 73.528,
+    "tree_200": 67.375,
+    "down_match": 3.809,
+    "down_tree": 6.153,
+    "down_match_minus_tree": -2.344,
+    "match_minus_tree_64": 23.785,
+    "match_minus_tree_200": 26.129,
+    "kept_match_pct": 96.0858,
+    "kept_tree_pct": 91.6318
+   },
+   "5_items24": {
+    "match_64": 99.786,
+    "match_200": 99.427,
+    "tree_64": 73.528,
+    "tree_200": 67.375,
+    "down_match": 0.359,
+    "down_tree": 6.153,
+    "down_match_minus_tree": -5.794,
+    "match_minus_tree_64": 26.258,
+    "match_minus_tree_200": 32.052,
+    "kept_match_pct": 99.6402,
+    "kept_tree_pct": 91.6318
+   },
+   "5_items8": {
+    "match_64": 76.156,
+    "match_200": 67.36,
+    "tree_64": 73.528,
+    "tree_200": 67.375,
+    "down_match": 8.796,
+    "down_tree": 6.153,
+    "down_match_minus_tree": 2.643,
+    "match_minus_tree_64": 2.628,
+    "match_minus_tree_200": -0.015,
+    "kept_match_pct": 88.45,
+    "kept_tree_pct": 91.6318
+   }
+  },
+  {
+   "seed": 350104,
+   "5": {
+    "match_64": 91.142,
+    "match_200": 81.35,
+    "tree_64": 73.459,
+    "tree_200": 67.198,
+    "down_match": 9.792,
+    "down_tree": 6.261,
+    "down_match_minus_tree": 3.531,
+    "match_minus_tree_64": 17.683,
+    "match_minus_tree_200": 14.152,
+    "kept_match_pct": 89.2563,
+    "kept_tree_pct": 91.4769
+   },
+   "10": {
+    "match_64": 76.189,
+    "match_200": 60.281,
+    "tree_64": 52.853,
+    "tree_200": 43.994,
+    "down_match": 15.908,
+    "down_tree": 8.859,
+    "down_match_minus_tree": 7.049,
+    "match_minus_tree_64": 23.336,
+    "match_minus_tree_200": 16.287,
+    "kept_match_pct": 79.1203,
+    "kept_tree_pct": 83.2384
+   },
+   "5_items16": {
+    "match_64": 97.301,
+    "match_200": 93.364,
+    "tree_64": 73.459,
+    "tree_200": 67.198,
+    "down_match": 3.937,
+    "down_tree": 6.261,
+    "down_match_minus_tree": -2.324,
+    "match_minus_tree_64": 23.842,
+    "match_minus_tree_200": 26.166,
+    "kept_match_pct": 95.9538,
+    "kept_tree_pct": 91.4769
+   },
+   "5_items24": {
+    "match_64": 99.791,
+    "match_200": 99.417,
+    "tree_64": 73.459,
+    "tree_200": 67.198,
+    "down_match": 0.374,
+    "down_tree": 6.261,
+    "down_match_minus_tree": -5.887,
+    "match_minus_tree_64": 26.332,
+    "match_minus_tree_200": 32.219,
+    "kept_match_pct": 99.6252,
+    "kept_tree_pct": 91.4769
+   },
+   "5_items8": {
+    "match_64": 76.0,
+    "match_200": 67.152,
+    "tree_64": 73.459,
+    "tree_200": 67.198,
+    "down_match": 8.848,
+    "down_tree": 6.261,
+    "down_match_minus_tree": 2.587,
+    "match_minus_tree_64": 2.541,
+    "match_minus_tree_200": -0.046,
+    "kept_match_pct": 88.3579,
+    "kept_tree_pct": 91.4769
+   }
+  },
+  {
+   "seed": 350105,
+   "5": {
+    "match_64": 91.24,
+    "match_200": 81.542,
+    "tree_64": 73.717,
+    "tree_200": 67.365,
+    "down_match": 9.698,
+    "down_tree": 6.352,
+    "down_match_minus_tree": 3.346,
+    "match_minus_tree_64": 17.523,
+    "match_minus_tree_200": 14.177,
+    "kept_match_pct": 89.3709,
+    "kept_tree_pct": 91.3833
+   },
+   "10": {
+    "match_64": 76.24,
+    "match_200": 60.546,
+    "tree_64": 53.34,
+    "tree_200": 44.434,
+    "down_match": 15.694,
+    "down_tree": 8.906,
+    "down_match_minus_tree": 6.788,
+    "match_minus_tree_64": 22.9,
+    "match_minus_tree_200": 16.112,
+    "kept_match_pct": 79.415,
+    "kept_tree_pct": 83.3033
+   },
+   "5_items16": {
+    "match_64": 97.267,
+    "match_200": 93.46,
+    "tree_64": 73.717,
+    "tree_200": 67.365,
+    "down_match": 3.807,
+    "down_tree": 6.352,
+    "down_match_minus_tree": -2.545,
+    "match_minus_tree_64": 23.55,
+    "match_minus_tree_200": 26.095,
+    "kept_match_pct": 96.086,
+    "kept_tree_pct": 91.3833
+   },
+   "5_items24": {
+    "match_64": 99.806,
+    "match_200": 99.377,
+    "tree_64": 73.717,
+    "tree_200": 67.365,
+    "down_match": 0.429,
+    "down_tree": 6.352,
+    "down_match_minus_tree": -5.923,
+    "match_minus_tree_64": 26.089,
+    "match_minus_tree_200": 32.012,
+    "kept_match_pct": 99.5702,
+    "kept_tree_pct": 91.3833
+   },
+   "5_items8": {
+    "match_64": 76.332,
+    "match_200": 67.37,
+    "tree_64": 73.717,
+    "tree_200": 67.365,
+    "down_match": 8.962,
+    "down_tree": 6.352,
+    "down_match_minus_tree": 2.61,
+    "match_minus_tree_64": 2.615,
+    "match_minus_tree_200": 0.005,
+    "kept_match_pct": 88.2592,
+    "kept_tree_pct": 91.3833
+   }
+  }
+ ],
+ "remake_range": {
+  "5": {
+   "match_64": [
+    91.016,
+    91.24
+   ],
+   "match_200": [
+    81.317,
+    81.542
+   ],
+   "tree_64": [
+    73.459,
+    73.717
+   ],
+   "tree_200": [
+    67.198,
+    67.421
+   ],
+   "down_match": [
+    9.618,
+    9.792
+   ],
+   "down_tree": [
+    6.153,
+    6.352
+   ],
+   "down_match_minus_tree": [
+    3.346,
+    3.623
+   ],
+   "match_minus_tree_64": [
+    17.488,
+    17.683
+   ],
+   "match_minus_tree_200": [
+    13.896,
+    14.177
+   ],
+   "kept_match_pct": [
+    89.2563,
+    89.4326
+   ],
+   "kept_tree_pct": [
+    91.3833,
+    91.6333
+   ]
+  },
+  "10": {
+   "match_64": [
+    75.996,
+    76.24
+   ],
+   "match_200": [
+    60.15,
+    60.546
+   ],
+   "tree_64": [
+    52.853,
+    53.34
+   ],
+   "tree_200": [
+    43.994,
+    44.434
+   ],
+   "down_match": [
+    15.653,
+    15.996
+   ],
+   "down_tree": [
+    8.711,
+    8.906
+   ],
+   "down_match_minus_tree": [
+    6.788,
+    7.219
+   ],
+   "match_minus_tree_64": [
+    22.801,
+    23.336
+   ],
+   "match_minus_tree_200": [
+    15.792,
+    16.287
+   ],
+   "kept_match_pct": [
+    79.0123,
+    79.415
+   ],
+   "kept_tree_pct": [
+    83.2384,
+    83.5855
+   ]
+  },
+  "5_items16": {
+   "match_64": [
+    97.267,
+    97.367
+   ],
+   "match_200": [
+    93.322,
+    93.504
+   ],
+   "tree_64": [
+    73.459,
+    73.717
+   ],
+   "tree_200": [
+    67.198,
+    67.421
+   ],
+   "down_match": [
+    3.807,
+    3.993
+   ],
+   "down_tree": [
+    6.153,
+    6.352
+   ],
+   "down_match_minus_tree": [
+    -2.545,
+    -2.163
+   ],
+   "match_minus_tree_64": [
+    23.55,
+    23.842
+   ],
+   "match_minus_tree_200": [
+    25.953,
+    26.166
+   ],
+   "kept_match_pct": [
+    95.899,
+    96.086
+   ],
+   "kept_tree_pct": [
+    91.3833,
+    91.6333
+   ]
+  },
+  "5_items24": {
+   "match_64": [
+    99.786,
+    99.806
+   ],
+   "match_200": [
+    99.377,
+    99.43
+   ],
+   "tree_64": [
+    73.459,
+    73.717
+   ],
+   "tree_200": [
+    67.198,
+    67.421
+   ],
+   "down_match": [
+    0.359,
+    0.429
+   ],
+   "down_tree": [
+    6.153,
+    6.352
+   ],
+   "down_match_minus_tree": [
+    -5.923,
+    -5.794
+   ],
+   "match_minus_tree_64": [
+    26.089,
+    26.332
+   ],
+   "match_minus_tree_200": [
+    32.009,
+    32.219
+   ],
+   "kept_match_pct": [
+    99.5702,
+    99.6402
+   ],
+   "kept_tree_pct": [
+    91.3833,
+    91.6333
+   ]
+  },
+  "5_items8": {
+   "match_64": [
+    76.0,
+    76.417
+   ],
+   "match_200": [
+    67.152,
+    67.37
+   ],
+   "tree_64": [
+    73.459,
+    73.717
+   ],
+   "tree_200": [
+    67.198,
+    67.421
+   ],
+   "down_match": [
+    8.796,
+    9.056
+   ],
+   "down_tree": [
+    6.153,
+    6.352
+   ],
+   "down_match_minus_tree": [
+    2.587,
+    2.86
+   ],
+   "match_minus_tree_64": [
+    2.541,
+    2.87
+   ],
+   "match_minus_tree_200": [
+    -0.053,
+    0.01
+   ],
+   "kept_match_pct": [
+    88.1492,
+    88.45
+   ],
+   "kept_tree_pct": [
+    91.3833,
+    91.6333
+   ]
+  }
+ }
+}
