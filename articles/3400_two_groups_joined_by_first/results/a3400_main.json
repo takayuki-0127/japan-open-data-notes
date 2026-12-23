@@ -1,0 +1,864 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_beat1_first4_noise": [
+    0.4166,
+    1.4989,
+    -0.9789,
+    0.4028
+   ],
+   "run1_person1_first4_noise": [
+    0.4166,
+    -0.8936,
+    0.6959,
+    2.0098
+   ],
+   "noise_sd": 0.9995,
+   "all_run1_beat2_first3": [
+    -6.4259,
+    30.99,
+    -8.7156
+   ],
+   "all_gap": 40.6972,
+   "front_run1_beat2_first3": [
+    -4.7706,
+    32.6453,
+    -2.7312
+   ],
+   "front_gap": 75.9016,
+   "ring_run1_beat2_first3": [
+    -4.2669,
+    29.8544,
+    -4.9233
+   ],
+   "ring_gap": 53.8331,
+   "lead_gap": 40.6972,
+   "lead_beat200_off": 137.7137,
+   "all_beat200_off": 40.6873,
+   "all_share10_gap": 74.6614,
+   "all_2people_gap": 14.0932,
+   "front_4people_gap": 32.7322,
+   "slow_beat200_sec": 1.6162,
+   "rule_range12": 3.2585,
+   "rule_gap12": 40.7307,
+   "rule_gap2": 14.1047
+  },
+  "got": {
+   "run1_beat1_first4_noise": [
+    0.4166,
+    1.4989,
+    -0.9789,
+    0.4028
+   ],
+   "run1_person1_first4_noise": [
+    0.4166,
+    -0.8936,
+    0.6959,
+    2.0098
+   ],
+   "noise_sd": 0.9995,
+   "all_run1_beat2_first3": [
+    -6.4259,
+    30.99,
+    -8.7156
+   ],
+   "all_gap": 40.6972,
+   "front_run1_beat2_first3": [
+    -4.7706,
+    32.6453,
+    -2.7312
+   ],
+   "front_gap": 75.9016,
+   "ring_run1_beat2_first3": [
+    -4.2669,
+    29.8544,
+    -4.9233
+   ],
+   "ring_gap": 53.8331,
+   "lead_gap": 40.6972,
+   "lead_beat200_off": 137.7137,
+   "all_beat200_off": 40.6873,
+   "all_share10_gap": 74.6614,
+   "all_2people_gap": 14.0932,
+   "front_4people_gap": 32.7322,
+   "slow_beat200_sec": 1.6162,
+   "rule_range12": 3.2585,
+   "rule_gap12": 40.7307,
+   "rule_gap2": 14.1047
+  },
+  "all_equal": true
+ },
+ "main": {
+  "all": {
+   "mean": 40.69721655147207,
+   "low": 40.66785350304685,
+   "high": 40.726579599897285
+  },
+  "two": {
+   "name": "1人目は相手の組の1人目だけ、ほかは組の平均（主）",
+   "gap": {
+    "mean": 51.35937885967733,
+    "low": 51.26015355770911,
+    "high": 51.458604161645546
+   },
+   "wider_pct": {
+    "mean": 26.198750705027262,
+    "low": 25.979538983565952,
+    "high": 26.41796242648857
+   }
+  },
+  "two_both": {
+   "name": "1人目は組の平均と相手の1人目の真ん中",
+   "gap": {
+    "mean": 49.223134907638105,
+    "low": 49.11671787793641,
+    "high": 49.3295519373398
+   },
+   "wider_pct": {
+    "mean": 20.949635082249007,
+    "low": 20.70870685481139,
+    "high": 21.190563309686627
+   }
+  },
+  "to_first": {
+   "name": "1人目どうしは互いに、ほかは自分の組の1人目に",
+   "gap": {
+    "mean": 41.92300102053348,
+    "low": 41.890510775806334,
+    "high": 41.95549126526063
+   },
+   "wider_pct": {
+    "mean": 3.011961438471089,
+    "low": 2.9773546571742804,
+    "high": 3.046568219767898
+   }
+  }
+ },
+ "inside": {
+  "within_one_group": {
+   "mean": 37.87384217901698,
+   "low": 37.78305847758316,
+   "high": 37.964625880450804
+  },
+  "six_people_all": {
+   "mean": 31.650135179820094,
+   "low": 31.61775798311672,
+   "high": 31.682512376523466
+  },
+  "between_group_means": {
+   "mean": 12.015141976933352,
+   "low": 11.944614490873217,
+   "high": 12.085669462993486
+  },
+  "first_vs_own_five": {
+   "mean": 19.488618764961856,
+   "low": 19.381310009000778,
+   "high": 19.595927520922935
+  },
+  "first_vs_first": {
+   "mean": 11.500622848458585,
+   "low": 11.480737755095271,
+   "high": 11.520507941821899
+  },
+  "first_minus_group_mean_gap": {
+   "mean": 7.473476788028504,
+   "low": 7.353611053992675,
+   "high": 7.593342522064332
+  }
+ },
+ "by_beat": [
+  {
+   "beat": 10,
+   "all": 40.97432483526325,
+   "two": 48.59153600011254,
+   "two_both": 46.38214007172578,
+   "to_first": 42.18057398731727,
+   "apart": 48.009841707244014
+  },
+  {
+   "beat": 50,
+   "all": 40.785059572793486,
+   "two": 51.217707113510166,
+   "two_both": 49.393518286260864,
+   "to_first": 41.973475556287205,
+   "apart": 65.49532387549078
+  },
+  {
+   "beat": 100,
+   "all": 40.84748710019799,
+   "two": 51.63885563081372,
+   "two_both": 49.52769422012838,
+   "to_first": 42.165847511671465,
+   "apart": 78.25145042109816
+  },
+  {
+   "beat": 200,
+   "all": 40.783354124178835,
+   "two": 51.390785618411115,
+   "two_both": 49.45093506635737,
+   "to_first": 41.904618857992524,
+   "apart": 96.04511825198537
+  },
+  {
+   "beat": 300,
+   "all": 41.088185574418546,
+   "two": 51.72771485228924,
+   "two_both": 49.54270120314613,
+   "to_first": 42.36375064251621,
+   "apart": 109.23796389354486
+  }
+ ],
+ "other_rules": {
+  "front": 75.90163600747555,
+  "ring": 53.83305848919379
+ },
+ "by_share": [
+  {
+   "share_pct": 10,
+   "runs": 4000,
+   "all": 74.66136975165816,
+   "two": 96.3417242485066,
+   "two_wider_pct": 29.038249055652955,
+   "two_wider_pct_low": 28.598668433563024,
+   "two_wider_pct_high": 29.477829677742882,
+   "two_both": 92.00517718097021,
+   "two_both_wider_pct": 23.229961474055138,
+   "two_both_wider_pct_low": 22.7646324136054,
+   "two_both_wider_pct_high": 23.695290534504878,
+   "to_first": 75.79255679755701,
+   "to_first_wider_pct": 1.515090132502861,
+   "to_first_wider_pct_low": 1.4477854810894808,
+   "to_first_wider_pct_high": 1.582394783916241
+  },
+  {
+   "share_pct": 20,
+   "runs": 4000,
+   "all": 54.246377750105005,
+   "two": 69.60450551498181,
+   "two_wider_pct": 28.31180329795766,
+   "two_wider_pct_low": 27.991933360686417,
+   "two_wider_pct_high": 28.631673235228906,
+   "two_both": 66.6476169541672,
+   "two_both_wider_pct": 22.860953520602934,
+   "two_both_wider_pct_low": 22.511016615987735,
+   "two_both_wider_pct_high": 23.210890425218132,
+   "to_first": 55.246826035354445,
+   "to_first_wider_pct": 1.844267445576131,
+   "to_first_wider_pct_low": 1.7970387115760822,
+   "to_first_wider_pct_high": 1.8914961795761798
+  },
+  {
+   "share_pct": 40,
+   "runs": 4000,
+   "all": 40.69721655147207,
+   "two": 51.35937885967733,
+   "two_wider_pct": 26.198750705027262,
+   "two_wider_pct_low": 25.979538983565952,
+   "two_wider_pct_high": 26.41796242648857,
+   "two_both": 49.223134907638105,
+   "two_both_wider_pct": 20.949635082249007,
+   "two_both_wider_pct_low": 20.70870685481139,
+   "two_both_wider_pct_high": 21.190563309686627,
+   "to_first": 41.92300102053348,
+   "to_first_wider_pct": 3.011961438471089,
+   "to_first_wider_pct_low": 2.9773546571742804,
+   "to_first_wider_pct_high": 3.046568219767898
+  },
+  {
+   "share_pct": 60,
+   "runs": 4000,
+   "all": 35.528717689009326,
+   "two": 44.16357430454831,
+   "two_wider_pct": 24.303879163672004,
+   "two_wider_pct_low": 24.134564385807344,
+   "two_wider_pct_high": 24.473193941536664,
+   "two_both": 42.24228611149257,
+   "two_both_wider_pct": 18.896174303977364,
+   "two_both_wider_pct_low": 18.711646143389913,
+   "two_both_wider_pct_high": 19.080702464564816,
+   "to_first": 37.60599253756915,
+   "to_first_wider_pct": 5.846748725193729,
+   "to_first_wider_pct_low": 5.812400536817397,
+   "to_first_wider_pct_high": 5.881096913570061
+  },
+  {
+   "share_pct": 80,
+   "runs": 4000,
+   "all": 33.24007526849661,
+   "two": 41.268176312150786,
+   "two_wider_pct": 24.15187384146156,
+   "two_wider_pct_low": 24.012282588554278,
+   "two_wider_pct_high": 24.291465094368835,
+   "two_both": 38.82689268348533,
+   "two_both_wider_pct": 16.8074752233899,
+   "two_both_wider_pct_low": 16.660013778998085,
+   "two_both_wider_pct_high": 16.954936667781716,
+   "to_first": 38.192942896012894,
+   "to_first_wider_pct": 14.900290049013144,
+   "to_first_wider_pct_low": 14.834886865139252,
+   "to_first_wider_pct_high": 14.965693232887034
+  },
+  {
+   "share_pct": 90,
+   "runs": 4000,
+   "all": 32.73605205760553,
+   "two": 41.99788956429383,
+   "two_wider_pct": 28.29246938632146,
+   "two_wider_pct_low": 28.145146850256996,
+   "two_wider_pct_high": 28.439791922385925,
+   "two_both": 37.91846631732462,
+   "two_both_wider_pct": 15.830907925609417,
+   "two_both_wider_pct_low": 15.698430907011552,
+   "two_both_wider_pct_high": 15.96338494420728,
+   "to_first": 42.62465800981789,
+   "to_first_wider_pct": 30.207081583360782,
+   "to_first_wider_pct_low": 30.05191241818663,
+   "to_first_wider_pct_high": 30.362250748534937
+  },
+  {
+   "share_pct": 100,
+   "runs": 4000,
+   "all": 32.57498834638186,
+   "two": 160.22346742029617,
+   "two_wider_pct": 391.8603982803647,
+   "two_wider_pct_low": 382.7976201173098,
+   "two_wider_pct_high": 400.9231764434195,
+   "two_both": 37.471653490904586,
+   "two_both_wider_pct": 15.031978192761542,
+   "two_both_wider_pct_low": 14.91295134227688,
+   "two_both_wider_pct_high": 15.151005043246201,
+   "to_first": 181.05967313923568,
+   "to_first_wider_pct": 455.8242146212347,
+   "to_first_wider_pct_low": 446.49243075199445,
+   "to_first_wider_pct_high": 465.15599849047493
+  }
+ ],
+ "by_people": [
+  {
+   "people": 4,
+   "runs": 4000,
+   "all": 25.71908931981103,
+   "two": 30.614210979761847,
+   "two_wider_pct": 19.033028732398314,
+   "two_wider_pct_low": 18.885653491300648,
+   "two_wider_pct_high": 19.180403973495984,
+   "two_both": 31.2168956176807,
+   "two_both_wider_pct": 21.37636457304417,
+   "two_both_wider_pct_low": 21.189502456194198,
+   "two_both_wider_pct_high": 21.563226689894144,
+   "to_first": 25.13836384729336,
+   "to_first_wider_pct": -2.2579550360297684,
+   "to_first_wider_pct_low": -2.3216196450232984,
+   "to_first_wider_pct_high": -2.1942904270362384
+  },
+  {
+   "people": 6,
+   "runs": 4000,
+   "all": 31.650135179820094,
+   "two": 38.997611787955364,
+   "two_wider_pct": 23.214676861222294,
+   "two_wider_pct_low": 23.05034633271155,
+   "two_wider_pct_high": 23.37900738973304,
+   "two_both": 38.67683855405594,
+   "two_both_wider_pct": 22.2011796610462,
+   "two_both_wider_pct_low": 21.99279070429281,
+   "two_both_wider_pct_high": 22.409568617799593,
+   "to_first": 31.888319939990847,
+   "to_first_wider_pct": 0.7525552697247972,
+   "to_first_wider_pct_low": 0.7052523137631939,
+   "to_first_wider_pct_high": 0.7998582256864006
+  },
+  {
+   "people": 8,
+   "runs": 4000,
+   "all": 35.56301037949089,
+   "two": 44.28475774990997,
+   "two_wider_pct": 24.524772445723244,
+   "two_wider_pct_low": 24.34470347094142,
+   "two_wider_pct_high": 24.704841420505062,
+   "two_both": 43.341786558359814,
+   "two_both_wider_pct": 21.873221911930507,
+   "two_both_wider_pct_low": 21.65095732571305,
+   "two_both_wider_pct_high": 22.095486498147963,
+   "to_first": 36.27559713562337,
+   "to_first_wider_pct": 2.0037301356901516,
+   "to_first_wider_pct_low": 1.962581977044997,
+   "to_first_wider_pct_high": 2.044878294335306
+  },
+  {
+   "people": 12,
+   "runs": 4000,
+   "all": 40.69721655147207,
+   "two": 51.35937885967733,
+   "two_wider_pct": 26.198750705027262,
+   "two_wider_pct_low": 25.979538983565952,
+   "two_wider_pct_high": 26.41796242648857,
+   "two_both": 49.223134907638105,
+   "two_both_wider_pct": 20.949635082249007,
+   "two_both_wider_pct_low": 20.70870685481139,
+   "two_both_wider_pct_high": 21.190563309686627,
+   "to_first": 41.92300102053348,
+   "to_first_wider_pct": 3.011961438471089,
+   "to_first_wider_pct_low": 2.9773546571742804,
+   "to_first_wider_pct_high": 3.046568219767898
+  },
+  {
+   "people": 24,
+   "runs": 2000,
+   "all": 48.660285692950524,
+   "two": 63.154480130785686,
+   "two_wider_pct": 29.78649679390386,
+   "two_wider_pct_low": 29.323757118900474,
+   "two_wider_pct_high": 30.24923646890725,
+   "two_both": 58.21296626312633,
+   "two_both_wider_pct": 19.631369676811673,
+   "two_both_wider_pct_low": 19.216923189779365,
+   "two_both_wider_pct_high": 20.045816163843977,
+   "to_first": 50.545274079180246,
+   "to_first_wider_pct": 3.8737717203801925,
+   "to_first_wider_pct_low": 3.8326218326306893,
+   "to_first_wider_pct_high": 3.9149216081296956
+  }
+ ],
+ "by_place": [
+  {
+   "place": "主（左右対称の山の形）",
+   "runs": 4000,
+   "all": 40.69721655147207,
+   "two": 51.35937885967733,
+   "two_wider_pct": 26.198750705027262,
+   "two_wider_pct_low": 25.979538983565952,
+   "two_wider_pct_high": 26.41796242648857,
+   "two_both": 49.223134907638105,
+   "two_both_wider_pct": 20.949635082249007,
+   "two_both_wider_pct_low": 20.70870685481139,
+   "two_both_wider_pct_high": 21.190563309686627,
+   "to_first": 41.92300102053348,
+   "to_first_wider_pct": 3.011961438471089,
+   "to_first_wider_pct_low": 2.9773546571742804,
+   "to_first_wider_pct_high": 3.046568219767898
+  },
+  {
+   "place": "均しい",
+   "runs": 4000,
+   "all": 39.6748509465128,
+   "two": 50.93268464014458,
+   "two_wider_pct": 28.375238784914146,
+   "two_wider_pct_low": 28.150492151870044,
+   "two_wider_pct_high": 28.59998541795825,
+   "two_both": 48.81357111360302,
+   "two_both_wider_pct": 23.034037807502994,
+   "two_both_wider_pct_low": 22.77627748063511,
+   "two_both_wider_pct_high": 23.29179813437088,
+   "to_first": 41.02767759229665,
+   "to_first_wider_pct": 3.409783813952183,
+   "to_first_wider_pct_low": 3.373552636629751,
+   "to_first_wider_pct_high": 3.446014991274615
+  },
+  {
+   "place": "時々大きい",
+   "runs": 4000,
+   "all": 41.64907998490773,
+   "two": 51.8865176432803,
+   "two_wider_pct": 24.58022521045431,
+   "two_wider_pct_low": 24.367713879950003,
+   "two_wider_pct_high": 24.792736540958614,
+   "two_both": 49.81759992441864,
+   "two_both_wider_pct": 19.612726001320823,
+   "two_both_wider_pct_low": 19.3812611838732,
+   "two_both_wider_pct_high": 19.844190818768446,
+   "to_first": 42.704580578966436,
+   "to_first_wider_pct": 2.5342710918012656,
+   "to_first_wider_pct_low": 2.5003957531562593,
+   "to_first_wider_pct_high": 2.568146430446272
+  },
+  {
+   "place": "前の拍と似る",
+   "runs": 4000,
+   "all": 55.44132162748583,
+   "two": 76.01190185006905,
+   "two_wider_pct": 37.10333667872929,
+   "two_wider_pct_low": 36.80705478140873,
+   "two_wider_pct_high": 37.39961857604985,
+   "two_both": 72.0211129223888,
+   "two_both_wider_pct": 29.905115549560236,
+   "two_both_wider_pct_low": 29.57963324952353,
+   "two_both_wider_pct_high": 30.23059784959694,
+   "to_first": 56.79564871515219,
+   "to_first_wider_pct": 2.442811693354252,
+   "to_first_wider_pct_low": 2.3964019038798856,
+   "to_first_wider_pct_high": 2.4892214828286185
+  },
+  {
+   "place": "ほかの人と似る",
+   "runs": 4000,
+   "all": 28.777277798963308,
+   "two": 36.31656506920686,
+   "two_wider_pct": 26.198750705027262,
+   "two_wider_pct_low": 25.979538983565952,
+   "two_wider_pct_high": 26.41796242648857,
+   "two_both": 34.80601248445117,
+   "two_both_wider_pct": 20.949635082248985,
+   "two_both_wider_pct_low": 20.708706854811364,
+   "two_both_wider_pct_high": 21.190563309686606,
+   "to_first": 29.64403830930978,
+   "to_first_wider_pct": 3.011961438471089,
+   "to_first_wider_pct_low": 2.9773546571742804,
+   "to_first_wider_pct_high": 3.046568219767898
+  },
+  {
+   "place": "その拍の音だけのぶれ10も足す",
+   "runs": 4000,
+   "all": 54.63057794413212,
+   "two": 63.65107033845397,
+   "two_wider_pct": 16.51180114467512,
+   "two_wider_pct_low": 16.36213139894551,
+   "two_wider_pct_high": 16.66147089040473,
+   "two_both": 61.68526333728156,
+   "two_both_wider_pct": 12.91343723356524,
+   "two_both_wider_pct_low": 12.748615375000893,
+   "two_both_wider_pct_high": 13.078259092129585,
+   "to_first": 56.65160086228063,
+   "to_first_wider_pct": 3.6994353605691366,
+   "to_first_wider_pct_low": 3.671834646410188,
+   "to_first_wider_pct_high": 3.727036074728085
+  },
+  {
+   "place": "1人目2人のぶれが0",
+   "runs": 4000,
+   "all": 38.43230323735881,
+   "two": 44.85128291286211,
+   "two_wider_pct": 16.70204264329289,
+   "two_wider_pct_low": 16.527146544240235,
+   "two_wider_pct_high": 16.876938742345548,
+   "two_both": 46.783399821564934,
+   "two_both_wider_pct": 21.729367955465897,
+   "two_both_wider_pct_low": 21.468212985046954,
+   "two_both_wider_pct_high": 21.990522925884836,
+   "to_first": 38.43230323735881,
+   "to_first_wider_pct": 0.0,
+   "to_first_wider_pct_low": 0.0,
+   "to_first_wider_pct_high": 0.0
+  },
+  {
+   "place": "1人目2人のぶれが0.3倍",
+   "runs": 4000,
+   "all": 38.47042013777141,
+   "two": 45.253558568152116,
+   "two_wider_pct": 17.63208825401108,
+   "two_wider_pct_low": 17.45774203546815,
+   "two_wider_pct_high": 17.80643447255401,
+   "two_both": 46.863473908978996,
+   "two_both_wider_pct": 21.816901768034057,
+   "two_both_wider_pct_low": 21.55565889570974,
+   "two_both_wider_pct_high": 22.078144640358378,
+   "to_first": 38.6568133748322,
+   "to_first_wider_pct": 0.4845105314505771,
+   "to_first_wider_pct_low": 0.47086114091439146,
+   "to_first_wider_pct_high": 0.49815992198676273
+  },
+  {
+   "place": "1人目2人のぶれが2倍",
+   "runs": 4000,
+   "all": 51.28971814702552,
+   "two": 69.0494291370965,
+   "two_wider_pct": 34.626259670917946,
+   "two_wider_pct_low": 34.29664914243775,
+   "two_wider_pct_high": 34.95587019939814,
+   "two_both": 59.83190547202181,
+   "two_both_wider_pct": 16.654775330426897,
+   "two_both_wider_pct_low": 16.471546230607892,
+   "two_both_wider_pct_high": 16.838004430245903,
+   "to_first": 53.425990646716635,
+   "to_first_wider_pct": 4.165108674544382,
+   "to_first_wider_pct_low": 4.126161872652001,
+   "to_first_wider_pct_high": 4.204055476436763
+  }
+ ],
+ "search_180": {
+  "two": {
+   "tried": 180,
+   "below_1": 0,
+   "below_1_band": 0,
+   "smallest": [
+    {
+     "people": 12,
+     "share_pct": 40,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two": 1.0241925331197712,
+     "two_low": 1.0232183179827161,
+     "two_high": 1.0251667482568263
+    },
+    {
+     "people": 8,
+     "share_pct": 40,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two": 1.028440794852558,
+     "two_low": 1.027452471840297,
+     "two_high": 1.029429117864819
+    },
+    {
+     "people": 6,
+     "share_pct": 40,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two": 1.0321371402112327,
+     "two_low": 1.0310395099545226,
+     "two_high": 1.0332347704679428
+    },
+    {
+     "people": 12,
+     "share_pct": 70,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two": 1.0356210437407523,
+     "two_low": 1.0344825261754806,
+     "two_high": 1.0367595613060239
+    }
+   ]
+  },
+  "two_both": {
+   "tried": 180,
+   "below_1": 2,
+   "below_1_band": 2,
+   "smallest": [
+    {
+     "people": 4,
+     "share_pct": 70,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two_both": 0.9948698266294725,
+     "two_both_low": 0.9937143573597405,
+     "two_both_high": 0.9960252958992046
+    },
+    {
+     "people": 4,
+     "share_pct": 70,
+     "hand_ms": 30,
+     "first_times": 1,
+     "two_both": 0.9982991192067823,
+     "two_both_low": 0.9970967042652198,
+     "two_both_high": 0.9995015341483448
+    },
+    {
+     "people": 6,
+     "share_pct": 70,
+     "hand_ms": 30,
+     "first_times": 0,
+     "two_both": 1.001434710376433,
+     "two_both_low": 1.0004740576747906,
+     "two_both_high": 1.0023953630780753
+    },
+    {
+     "people": 6,
+     "share_pct": 70,
+     "hand_ms": 30,
+     "first_times": 1,
+     "two_both": 1.0047931528283098,
+     "two_both_low": 1.0037991186100568,
+     "two_both_high": 1.005787187046563
+    }
+   ]
+  },
+  "to_first": {
+   "tried": 180,
+   "below_1": 33,
+   "below_1_band": 32,
+   "smallest": [
+    {
+     "people": 4,
+     "share_pct": 10,
+     "hand_ms": 0,
+     "first_times": 3,
+     "to_first": 0.9135840370123317,
+     "to_first_low": 0.9100961594212243,
+     "to_first_high": 0.9170719146034391
+    },
+    {
+     "people": 4,
+     "share_pct": 10,
+     "hand_ms": 10,
+     "first_times": 3,
+     "to_first": 0.9168754988447367,
+     "to_first_low": 0.9135185174365478,
+     "to_first_high": 0.9202324802529257
+    },
+    {
+     "people": 4,
+     "share_pct": 20,
+     "hand_ms": 0,
+     "first_times": 3,
+     "to_first": 0.9295739819084333,
+     "to_first_low": 0.9271153340736443,
+     "to_first_high": 0.9320326297432223
+    },
+    {
+     "people": 4,
+     "share_pct": 20,
+     "hand_ms": 10,
+     "first_times": 3,
+     "to_first": 0.9363221123030723,
+     "to_first_low": 0.9339956153639276,
+     "to_first_high": 0.9386486092422169
+    }
+   ]
+  }
+ },
+ "search_again": [
+  {
+   "way": "two",
+   "people": 12,
+   "share_pct": 40,
+   "hand_ms": 30,
+   "first_times": 0,
+   "runs": 3500,
+   "ratio": 1.0250410036345778,
+   "ratio_low": 1.0246673983736332,
+   "ratio_high": 1.0254146088955225
+  },
+  {
+   "way": "two",
+   "people": 8,
+   "share_pct": 40,
+   "hand_ms": 30,
+   "first_times": 0,
+   "runs": 3500,
+   "ratio": 1.0278490206778752,
+   "ratio_low": 1.0274741449494076,
+   "ratio_high": 1.0282238964063428
+  },
+  {
+   "way": "two_both",
+   "people": 4,
+   "share_pct": 70,
+   "hand_ms": 30,
+   "first_times": 0,
+   "runs": 3500,
+   "ratio": 0.9953570015680298,
+   "ratio_low": 0.9949211623986765,
+   "ratio_high": 0.9957928407373831
+  },
+  {
+   "way": "two_both",
+   "people": 4,
+   "share_pct": 70,
+   "hand_ms": 30,
+   "first_times": 1,
+   "runs": 3500,
+   "ratio": 0.9991433248542361,
+   "ratio_low": 0.9986963074640709,
+   "ratio_high": 0.9995903422444012
+  },
+  {
+   "way": "to_first",
+   "people": 4,
+   "share_pct": 10,
+   "hand_ms": 0,
+   "first_times": 3,
+   "runs": 3500,
+   "ratio": 0.9130853578906115,
+   "ratio_low": 0.9117765870506016,
+   "ratio_high": 0.9143941287306214
+  },
+  {
+   "way": "to_first",
+   "people": 4,
+   "share_pct": 10,
+   "hand_ms": 10,
+   "first_times": 3,
+   "runs": 3500,
+   "ratio": 0.9165714752380572,
+   "ratio_low": 0.9153180892069429,
+   "ratio_high": 0.9178248612691714
+  }
+ ],
+ "remake": [
+  {
+   "seed": 339301,
+   "runs": 4000,
+   "all": 40.71960977219828,
+   "two": 51.44405410427766,
+   "two_wider_pct": 26.337296433036062,
+   "two_wider_pct_low": 26.120607771830052,
+   "two_wider_pct_high": 26.553985094242073,
+   "two_both": 49.32769973993467,
+   "two_both_wider_pct": 21.139912724835707,
+   "two_both_wider_pct_low": 20.898637403877874,
+   "two_both_wider_pct_high": 21.381188045793543,
+   "to_first": 41.96501928983319,
+   "to_first_wider_pct": 3.0585006207137555,
+   "to_first_wider_pct_low": 3.0238529093751243,
+   "to_first_wider_pct_high": 3.0931483320523867
+  },
+  {
+   "seed": 339302,
+   "runs": 4000,
+   "all": 40.72903990394731,
+   "two": 51.453855913498266,
+   "two_wider_pct": 26.332111031449923,
+   "two_wider_pct_low": 26.113386495673918,
+   "two_wider_pct_high": 26.550835567225928,
+   "two_both": 49.433952593283614,
+   "two_both_wider_pct": 21.372742175767947,
+   "two_both_wider_pct_low": 21.12336668263324,
+   "two_both_wider_pct_high": 21.622117668902654,
+   "to_first": 41.965408123719854,
+   "to_first_wider_pct": 3.035593823690208,
+   "to_first_wider_pct_low": 3.0019631897431953,
+   "to_first_wider_pct_high": 3.0692244576372207
+  },
+  {
+   "seed": 339303,
+   "runs": 4000,
+   "all": 40.71586786225129,
+   "two": 51.43146806432816,
+   "two_wider_pct": 26.317995328822597,
+   "two_wider_pct_low": 26.097137720793874,
+   "two_wider_pct_high": 26.53885293685132,
+   "two_both": 49.36292855051424,
+   "two_both_wider_pct": 21.23756938576731,
+   "two_both_wider_pct_low": 20.98707208211057,
+   "two_both_wider_pct_high": 21.488066689424045,
+   "to_first": 41.952010899677276,
+   "to_first_wider_pct": 3.0360228145156265,
+   "to_first_wider_pct_low": 3.0015432012679977,
+   "to_first_wider_pct_high": 3.0705024277632553
+  },
+  {
+   "seed": 339304,
+   "runs": 4000,
+   "all": 40.73671003127071,
+   "two": 51.352370298808225,
+   "two_wider_pct": 26.059198839053565,
+   "two_wider_pct_low": 25.84323945754892,
+   "two_wider_pct_high": 26.275158220558215,
+   "two_both": 49.28772729457967,
+   "two_both_wider_pct": 20.990937306289425,
+   "two_both_wider_pct_low": 20.751546018994272,
+   "two_both_wider_pct_high": 21.23032859358458,
+   "to_first": 41.98240754738662,
+   "to_first_wider_pct": 3.057923713426236,
+   "to_first_wider_pct_low": 3.022967006255284,
+   "to_first_wider_pct_high": 3.0928804205971883
+  },
+  {
+   "seed": 339305,
+   "runs": 4000,
+   "all": 40.7435564440184,
+   "two": 51.4880478833663,
+   "two_wider_pct": 26.371020051013016,
+   "two_wider_pct_low": 26.153280335646436,
+   "two_wider_pct_high": 26.5887597663796,
+   "two_both": 49.40539996925946,
+   "two_both_wider_pct": 21.25941935663478,
+   "two_both_wider_pct_low": 21.016909861331,
+   "two_both_wider_pct_high": 21.50192885193856,
+   "to_first": 41.974201104578974,
+   "to_first_wider_pct": 3.0204645052315904,
+   "to_first_wider_pct_low": 2.9861937027041874,
+   "to_first_wider_pct_high": 3.0547353077589934
+  }
+ ]
+}
