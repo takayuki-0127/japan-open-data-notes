@@ -1,0 +1,471 @@
+{
+ "field_check": {
+  "expected": {
+   "img1_top_left": [
+    0.7074,
+    0.9402,
+    0.6548
+   ],
+   "img1_bottom_right": [
+    0.2677,
+    0.7284,
+    0.7151
+   ],
+   "hand1_first": [
+    0.0797,
+    0.2411,
+    0.4489
+   ],
+   "mean_color": [
+    0.4861,
+    0.463,
+    0.4905
+   ],
+   "mean_flat": 0.4673,
+   "mean_fine": 0.4989,
+   "start1_first5": [
+    1283,
+    5016,
+    283,
+    967,
+    16228
+   ],
+   "img1_picked16_first": [
+    0.4061,
+    0.758,
+    0.6951
+   ],
+   "picked16_gap": 0.1035,
+   "picked16_spread_gap": 0.1308,
+   "equal8_gap": 0.2398,
+   "equal64_gap": 0.1237,
+   "hand50_img1_first5": [
+    32,
+    40,
+    39,
+    45,
+    2
+   ],
+   "hand50_gap": 0.1694,
+   "hand200_img1_first5": [
+    32,
+    166,
+    196,
+    189,
+    61
+   ],
+   "hand200_gap": 0.1313,
+   "picked16_lone_pct": 5.9389,
+   "picked16_spread_lone_pct": 23.1075
+  },
+  "got": {
+   "img1_top_left": [
+    0.7074,
+    0.9402,
+    0.6548
+   ],
+   "img1_bottom_right": [
+    0.2677,
+    0.7284,
+    0.7151
+   ],
+   "hand1_first": [
+    0.0797,
+    0.2411,
+    0.4489
+   ],
+   "mean_color": [
+    0.4861,
+    0.463,
+    0.4905
+   ],
+   "mean_flat": 0.4673,
+   "mean_fine": 0.4989,
+   "start1_first5": [
+    1283,
+    5016,
+    283,
+    967,
+    16228
+   ],
+   "img1_picked16_first": [
+    0.4061,
+    0.758,
+    0.6951
+   ],
+   "picked16_gap": 0.1035,
+   "picked16_spread_gap": 0.1308,
+   "equal8_gap": 0.2398,
+   "equal64_gap": 0.1237,
+   "hand50_img1_first5": [
+    32,
+    40,
+    39,
+    45,
+    2
+   ],
+   "hand50_gap": 0.1694,
+   "hand200_img1_first5": [
+    32,
+    166,
+    196,
+    189,
+    61
+   ],
+   "hand200_gap": 0.1313,
+   "picked16_lone_pct": 5.9389,
+   "picked16_spread_lone_pct": 23.1075
+  },
+  "all_equal": true
+ },
+ "formula": {
+  "unit_mean": 0.4803,
+  "mean": {
+   "8": 0.2401,
+   "27": 0.1601,
+   "64": 0.1201,
+   "125": 0.0961,
+   "216": 0.08,
+   "512": 0.06
+  },
+  "max": {
+   "8": 0.433,
+   "27": 0.2887,
+   "64": 0.2165,
+   "125": 0.1732,
+   "216": 0.1443,
+   "512": 0.1083
+  },
+  "ratio_8_to_64": 0.5
+ },
+ "main": {
+  "even8": [
+   0.2398,
+   0.2336,
+   0.2459
+  ],
+  "even64": [
+   0.1237,
+   0.1223,
+   0.1251
+  ],
+  "ratio": [
+   0.5159,
+   0.5049,
+   0.5299
+  ],
+  "half_or_less_images": 11,
+  "ratio_per_image_min_max": [
+   0.4686,
+   0.6403
+  ],
+  "gap_from_half": [
+   0.0038,
+   0.0006,
+   0.007
+  ],
+  "largest_gap_seen": {
+   "8": 0.433,
+   "64": 0.2165
+  }
+ },
+ "by_colors": [
+  {
+   "colors": 8,
+   "gap": [
+    0.2398,
+    0.2336,
+    0.2459
+   ],
+   "formula": 0.2401
+  },
+  {
+   "colors": 27,
+   "gap": [
+    0.1654,
+    0.1622,
+    0.1687
+   ],
+   "formula": 0.1601
+  },
+  {
+   "colors": 64,
+   "gap": [
+    0.1237,
+    0.1223,
+    0.1251
+   ],
+   "formula": 0.1201
+  },
+  {
+   "colors": 125,
+   "gap": [
+    0.0999,
+    0.0986,
+    0.1012
+   ],
+   "formula": 0.0961
+  },
+  {
+   "colors": 216,
+   "gap": [
+    0.0829,
+    0.0823,
+    0.0835
+   ],
+   "formula": 0.08
+  },
+  {
+   "colors": 512,
+   "gap": [
+    0.0627,
+    0.0623,
+    0.0631
+   ],
+   "formula": 0.06
+  }
+ ],
+ "ratio_64_to_512": [
+  0.5069,
+  0.501,
+  0.5128
+ ],
+ "by_place": {
+  "smooth": {
+   "even8": [
+    0.2301,
+    0.2194,
+    0.2407
+   ],
+   "even64": [
+    0.1193,
+    0.117,
+    0.1215
+   ],
+   "ratio": [
+    0.5185,
+    0.499,
+    0.5435
+   ]
+  },
+  "fine": {
+   "even8": [
+    0.2544,
+    0.2501,
+    0.2587
+   ],
+   "even64": [
+    0.1303,
+    0.1292,
+    0.1315
+   ],
+   "ratio": [
+    0.5124,
+    0.5065,
+    0.5183
+   ]
+  }
+ },
+ "picked": {
+  "picked8": [
+   0.1418,
+   0.1364,
+   0.1472
+  ],
+  "picked64": [
+   0.0618,
+   0.0602,
+   0.0634
+  ],
+  "ratio": [
+   0.4359,
+   0.4281,
+   0.4437
+  ],
+  "half_or_less_images": 30,
+  "ratio_per_image_min_max": [
+   0.3941,
+   0.494
+  ]
+ },
+ "by_kind": [
+  {
+   "kind": "主な絵",
+   "even8": 0.2398,
+   "even64": 0.1237,
+   "even_ratio": 0.5159,
+   "even_low": 0.5049,
+   "even_high": 0.5299,
+   "even_half_or_less_images": 11,
+   "picked8": 0.1418,
+   "picked64": 0.0618,
+   "picked_ratio": 0.4359,
+   "picked_low": 0.4281,
+   "picked_high": 0.4437
+  },
+  {
+   "kind": "ざらつき0.05",
+   "even8": 0.2368,
+   "even64": 0.122,
+   "even_ratio": 0.5152,
+   "even_low": 0.5038,
+   "even_high": 0.5297,
+   "even_half_or_less_images": 11,
+   "picked8": 0.1295,
+   "picked64": 0.0477,
+   "picked_ratio": 0.3683,
+   "picked_low": 0.3588,
+   "picked_high": 0.378
+  },
+  {
+   "kind": "ざらつき0.15",
+   "even8": 0.2437,
+   "even64": 0.1255,
+   "even_ratio": 0.515,
+   "even_low": 0.5042,
+   "even_high": 0.5289,
+   "even_half_or_less_images": 14,
+   "picked8": 0.1545,
+   "picked64": 0.0702,
+   "picked_ratio": 0.4541,
+   "picked_low": 0.4473,
+   "picked_high": 0.4608
+  },
+  {
+   "kind": "区切り60",
+   "even8": 0.2397,
+   "even64": 0.1236,
+   "even_ratio": 0.5155,
+   "even_low": 0.5045,
+   "even_high": 0.5297,
+   "even_half_or_less_images": 10,
+   "picked8": 0.1404,
+   "picked64": 0.0612,
+   "picked_ratio": 0.436,
+   "picked_low": 0.428,
+   "picked_high": 0.4445
+  },
+  {
+   "kind": "区切り400",
+   "even8": 0.2397,
+   "even64": 0.1236,
+   "even_ratio": 0.5157,
+   "even_low": 0.5046,
+   "even_high": 0.5296,
+   "even_half_or_less_images": 11,
+   "picked8": 0.1426,
+   "picked64": 0.0622,
+   "picked_ratio": 0.4362,
+   "picked_low": 0.4302,
+   "picked_high": 0.4427
+  },
+  {
+   "kind": "色の幅半分",
+   "even8": 0.2764,
+   "even64": 0.1171,
+   "even_ratio": 0.4234,
+   "even_low": 0.4185,
+   "even_high": 0.4283,
+   "even_half_or_less_images": 30,
+   "picked8": 0.0919,
+   "picked64": 0.0451,
+   "picked_ratio": 0.4903,
+   "picked_low": 0.4845,
+   "picked_high": 0.4961
+  },
+  {
+   "kind": "なだらか2割",
+   "even8": 0.2493,
+   "even64": 0.1278,
+   "even_ratio": 0.5127,
+   "even_low": 0.5072,
+   "even_high": 0.5188,
+   "even_half_or_less_images": 6,
+   "picked8": 0.1676,
+   "picked64": 0.082,
+   "picked_ratio": 0.4892,
+   "picked_low": 0.4829,
+   "picked_high": 0.4948
+  },
+  {
+   "kind": "なだらか8割",
+   "even8": 0.235,
+   "even64": 0.1215,
+   "even_ratio": 0.5169,
+   "even_low": 0.502,
+   "even_high": 0.5363,
+   "even_half_or_less_images": 14,
+   "picked8": 0.1186,
+   "picked64": 0.0479,
+   "picked_ratio": 0.4041,
+   "picked_low": 0.3967,
+   "picked_high": 0.4112
+  },
+  {
+   "kind": "全部でたらめな色",
+   "even8": 0.2401,
+   "even64": 0.12,
+   "even_ratio": 0.5,
+   "even_low": 0.4995,
+   "even_high": 0.5005,
+   "even_half_or_less_images": 14,
+   "picked8": 0.2407,
+   "picked64": 0.1194,
+   "picked_ratio": 0.4962,
+   "picked_low": 0.4941,
+   "picked_high": 0.4979
+  }
+ ],
+ "remake": [
+  {
+   "seed": 321301,
+   "even8": 0.2403,
+   "even64": 0.1225,
+   "even_ratio": 0.5098,
+   "even_half_or_less_images": 15,
+   "picked8": 0.1396,
+   "picked64": 0.0612,
+   "picked_ratio": 0.4383
+  },
+  {
+   "seed": 321302,
+   "even8": 0.2425,
+   "even64": 0.1225,
+   "even_ratio": 0.5052,
+   "even_half_or_less_images": 15,
+   "picked8": 0.142,
+   "picked64": 0.0621,
+   "picked_ratio": 0.4373
+  },
+  {
+   "seed": 321303,
+   "even8": 0.2422,
+   "even64": 0.1234,
+   "even_ratio": 0.5096,
+   "even_half_or_less_images": 13,
+   "picked8": 0.1405,
+   "picked64": 0.0612,
+   "picked_ratio": 0.436
+  },
+  {
+   "seed": 321304,
+   "even8": 0.2447,
+   "even64": 0.123,
+   "even_ratio": 0.5028,
+   "even_half_or_less_images": 15,
+   "picked8": 0.143,
+   "picked64": 0.0624,
+   "picked_ratio": 0.436
+  },
+  {
+   "seed": 321305,
+   "even8": 0.2388,
+   "even64": 0.1237,
+   "even_ratio": 0.5178,
+   "even_half_or_less_images": 11,
+   "picked8": 0.1378,
+   "picked64": 0.061,
+   "picked_ratio": 0.4424
+  }
+ ]
+}

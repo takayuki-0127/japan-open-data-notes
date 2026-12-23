@@ -1,0 +1,474 @@
+{
+ "field_check": {
+  "expected": {
+   "img1_top_left": [
+    0.7074,
+    0.9402,
+    0.6548
+   ],
+   "img1_bottom_right": [
+    0.2677,
+    0.7284,
+    0.7151
+   ],
+   "hand1_first": [
+    0.0797,
+    0.2411,
+    0.4489
+   ],
+   "mean_color": [
+    0.4861,
+    0.463,
+    0.4905
+   ],
+   "mean_flat": 0.4673,
+   "mean_fine": 0.4989,
+   "start1_first5": [
+    1283,
+    5016,
+    283,
+    967,
+    16228
+   ],
+   "img1_picked16_first": [
+    0.4061,
+    0.758,
+    0.6951
+   ],
+   "picked16_gap": 0.1035,
+   "picked16_spread_gap": 0.1308,
+   "equal8_gap": 0.2398,
+   "equal64_gap": 0.1237,
+   "hand50_img1_first5": [
+    32,
+    40,
+    39,
+    45,
+    2
+   ],
+   "hand50_gap": 0.1694,
+   "hand200_img1_first5": [
+    32,
+    166,
+    196,
+    189,
+    61
+   ],
+   "hand200_gap": 0.1313,
+   "picked16_lone_pct": 5.9389,
+   "picked16_spread_lone_pct": 23.1075
+  },
+  "got": {
+   "img1_top_left": [
+    0.7074,
+    0.9402,
+    0.6548
+   ],
+   "img1_bottom_right": [
+    0.2677,
+    0.7284,
+    0.7151
+   ],
+   "hand1_first": [
+    0.0797,
+    0.2411,
+    0.4489
+   ],
+   "mean_color": [
+    0.4861,
+    0.463,
+    0.4905
+   ],
+   "mean_flat": 0.4673,
+   "mean_fine": 0.4989,
+   "start1_first5": [
+    1283,
+    5016,
+    283,
+    967,
+    16228
+   ],
+   "img1_picked16_first": [
+    0.4061,
+    0.758,
+    0.6951
+   ],
+   "picked16_gap": 0.1035,
+   "picked16_spread_gap": 0.1308,
+   "equal8_gap": 0.2398,
+   "equal64_gap": 0.1237,
+   "hand50_img1_first5": [
+    32,
+    40,
+    39,
+    45,
+    2
+   ],
+   "hand50_gap": 0.1694,
+   "hand200_img1_first5": [
+    32,
+    166,
+    196,
+    189,
+    61
+   ],
+   "hand200_gap": 0.1313,
+   "picked16_lone_pct": 5.9389,
+   "picked16_spread_lone_pct": 23.1075
+  },
+  "all_equal": true
+ },
+ "whole": {
+  "near": [
+   5.9389,
+   5.457,
+   6.4209
+  ],
+  "spread": [
+   23.1075,
+   22.2491,
+   23.9659
+  ],
+  "difference": [
+   17.1686,
+   16.5009,
+   17.8362
+  ],
+  "ratio": [
+   3.8909,
+   3.6795,
+   4.1382
+  ],
+  "images_increased": 30,
+  "ratio_per_image_min_max": [
+   2.8207,
+   7.1856
+  ],
+  "difference_per_image_min_max": [
+   13.1836,
+   21.3318
+  ]
+ },
+ "flat": {
+  "near": [
+   0.0041,
+   0.0008,
+   0.0073
+  ],
+  "spread": [
+   25.3734,
+   24.2459,
+   26.5009
+  ],
+  "difference": [
+   25.3693,
+   24.2418,
+   26.4969
+  ],
+  "images_increased": 30,
+  "images_with_no_single_near": 22
+ },
+ "fine": {
+  "near": [
+   14.8994,
+   13.6896,
+   16.1093
+  ],
+  "spread": [
+   19.6865,
+   18.6158,
+   20.7572
+  ],
+  "difference": [
+   4.7871,
+   4.3404,
+   5.2337
+  ],
+  "ratio": [
+   1.3213,
+   1.2812,
+   1.3725
+  ],
+  "images_increased": 30
+ },
+ "increase_from_flat_pct": [
+  88.8905,
+  87.7943,
+  89.896
+ ],
+ "cells_near_spread": [
+  29191,
+  113578
+ ],
+ "random_16": [
+  77.3061,
+  77.17,
+  77.4422
+ ],
+ "random_16_formula": 77.4086,
+ "tests": [
+  {
+   "group": "main",
+   "name": "主な置き方",
+   "near": 5.9389,
+   "near_low": 5.457,
+   "near_high": 6.4209,
+   "spread": 23.1075,
+   "spread_low": 22.2491,
+   "spread_high": 23.9659,
+   "difference": 17.1686,
+   "difference_low": 16.5009,
+   "difference_high": 17.8362,
+   "ratio": 3.8909,
+   "ratio_low": 3.6795,
+   "ratio_high": 4.1382,
+   "images_increased": 30
+  },
+  {
+   "group": "rule",
+   "name": "ずれの半分だけ渡す",
+   "near": 5.9389,
+   "near_low": 5.457,
+   "near_high": 6.4209,
+   "spread": 15.1109,
+   "spread_low": 14.4145,
+   "spread_high": 15.8072,
+   "difference": 9.172,
+   "difference_low": 8.7866,
+   "difference_high": 9.5573,
+   "ratio": 2.5444,
+   "ratio_low": 2.4407,
+   "ratio_high": 2.6727,
+   "images_increased": 30
+  },
+  {
+   "group": "rule",
+   "name": "右と下へ半分ずつ",
+   "near": 5.9389,
+   "near_low": 5.457,
+   "near_high": 6.4209,
+   "spread": 29.1062,
+   "spread_low": 28.0645,
+   "spread_high": 30.148,
+   "difference": 23.1673,
+   "difference_low": 22.2744,
+   "difference_high": 24.0602,
+   "ratio": 4.9009,
+   "ratio_low": 4.6174,
+   "ratio_high": 5.2462,
+   "images_increased": 30
+  },
+  {
+   "group": "count",
+   "name": "ななめの隣も見る",
+   "near": 3.7083,
+   "near_low": 3.4004,
+   "near_high": 4.0162,
+   "spread": 11.3129,
+   "spread_low": 10.8332,
+   "spread_high": 11.7925,
+   "difference": 7.6046,
+   "difference_low": 7.2402,
+   "difference_high": 7.9689,
+   "ratio": 3.0507,
+   "ratio_low": 2.8806,
+   "ratio_high": 3.2497,
+   "images_increased": 30
+  },
+  {
+   "group": "colors",
+   "name": "選んだ8色",
+   "near": 3.1008,
+   "near_low": 2.7189,
+   "near_high": 3.4827,
+   "spread": 19.8303,
+   "spread_low": 19.0997,
+   "spread_high": 20.561,
+   "difference": 16.7295,
+   "difference_low": 16.0249,
+   "difference_high": 17.4342,
+   "ratio": 6.3952,
+   "ratio_low": 5.773,
+   "ratio_high": 7.1555,
+   "images_increased": 30
+  },
+  {
+   "group": "colors",
+   "name": "選んだ32色",
+   "near": 11.0504,
+   "near_low": 10.3828,
+   "near_high": 11.718,
+   "spread": 27.381,
+   "spread_low": 26.4966,
+   "spread_high": 28.2654,
+   "difference": 16.3306,
+   "difference_low": 15.839,
+   "difference_high": 16.8221,
+   "ratio": 2.4778,
+   "ratio_low": 2.3911,
+   "ratio_high": 2.5659,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "ざらつき0.05",
+   "near": 1.7188,
+   "near_low": 1.5133,
+   "near_high": 1.9242,
+   "spread": 20.9599,
+   "spread_low": 20.1363,
+   "spread_high": 21.7834,
+   "difference": 19.2411,
+   "difference_low": 18.5346,
+   "difference_high": 19.9477,
+   "ratio": 12.1948,
+   "ratio_low": 11.1845,
+   "ratio_high": 13.4431,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "ざらつき0.15",
+   "near": 11.2195,
+   "near_low": 10.5721,
+   "near_high": 11.8669,
+   "spread": 26.7544,
+   "spread_low": 25.8375,
+   "spread_high": 27.6712,
+   "difference": 15.5349,
+   "difference_low": 14.8215,
+   "difference_high": 16.2483,
+   "ratio": 2.3846,
+   "ratio_low": 2.2902,
+   "ratio_high": 2.4889,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "区切り60",
+   "near": 5.9454,
+   "near_low": 5.3661,
+   "near_high": 6.5248,
+   "spread": 22.926,
+   "spread_low": 22.0681,
+   "spread_high": 23.7839,
+   "difference": 16.9806,
+   "difference_low": 16.329,
+   "difference_high": 17.6322,
+   "ratio": 3.8561,
+   "ratio_low": 3.6068,
+   "ratio_high": 4.1512,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "区切り400",
+   "near": 6.6699,
+   "near_low": 6.04,
+   "near_high": 7.2999,
+   "spread": 23.8894,
+   "spread_low": 22.9325,
+   "spread_high": 24.8463,
+   "difference": 17.2194,
+   "difference_low": 16.586,
+   "difference_high": 17.8529,
+   "ratio": 3.5817,
+   "ratio_low": 3.3678,
+   "ratio_high": 3.8345,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "色の幅半分",
+   "near": 16.134,
+   "near_low": 15.5022,
+   "near_high": 16.7659,
+   "spread": 29.4851,
+   "spread_low": 28.6558,
+   "spread_high": 30.3143,
+   "difference": 13.351,
+   "difference_low": 12.6235,
+   "difference_high": 14.0786,
+   "ratio": 1.8275,
+   "ratio_low": 1.7723,
+   "ratio_high": 1.8863,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "なだらか2割",
+   "near": 14.1972,
+   "near_low": 13.2484,
+   "near_high": 15.1459,
+   "spread": 21.7688,
+   "spread_low": 20.9195,
+   "spread_high": 22.6181,
+   "difference": 7.5716,
+   "difference_low": 7.114,
+   "difference_high": 8.0293,
+   "ratio": 1.5333,
+   "ratio_low": 1.4834,
+   "ratio_high": 1.5943,
+   "images_increased": 30
+  },
+  {
+   "group": "kind",
+   "name": "なだらか8割",
+   "near": 2.878,
+   "near_low": 2.577,
+   "near_high": 3.179,
+   "spread": 24.1711,
+   "spread_low": 23.3777,
+   "spread_high": 24.9646,
+   "difference": 21.2931,
+   "difference_low": 20.6172,
+   "difference_high": 21.969,
+   "ratio": 8.3986,
+   "ratio_low": 7.7313,
+   "ratio_high": 9.1433,
+   "images_increased": 30
+  }
+ ],
+ "remake": [
+  {
+   "seed": 321301,
+   "near": 5.8907,
+   "spread": 22.7069,
+   "difference": 16.8162,
+   "ratio": 3.8547,
+   "images_increased": 30
+  },
+  {
+   "seed": 321302,
+   "near": 6.3385,
+   "spread": 23.2648,
+   "difference": 16.9263,
+   "ratio": 3.6704,
+   "images_increased": 30
+  },
+  {
+   "seed": 321303,
+   "near": 6.1627,
+   "spread": 23.4735,
+   "difference": 17.3108,
+   "ratio": 3.809,
+   "images_increased": 30
+  },
+  {
+   "seed": 321304,
+   "near": 6.2193,
+   "spread": 23.8367,
+   "difference": 17.6174,
+   "ratio": 3.8327,
+   "images_increased": 30
+  },
+  {
+   "seed": 321305,
+   "near": 6.8217,
+   "spread": 23.924,
+   "difference": 17.1023,
+   "ratio": 3.507,
+   "images_increased": 30
+  }
+ ]
+}
