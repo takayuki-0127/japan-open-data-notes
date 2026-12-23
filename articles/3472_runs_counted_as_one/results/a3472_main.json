@@ -1,0 +1,232 @@
+{
+ "field_check": {
+  "expected": {
+   "short_day1_begin3": [
+    2545,
+    5031,
+    6115
+   ],
+   "short_day1_stop3": [
+    3333,
+    5370,
+    8743
+   ],
+   "short_day1_true": 0.2348,
+   "short_mean_true": 0.2503,
+   "short_sd_true": 0.009,
+   "short_mean_times": 899.824,
+   "short_any_15": 0.5453,
+   "short_whole_15": 0.0561,
+   "short_moment_15": 0.2503,
+   "short_any_30": 0.7245,
+   "short_whole_30": 0.0125,
+   "short_moment_30": 0.2503,
+   "short_any_60": 0.8988,
+   "short_whole_60": 0.0007,
+   "short_moment_60": 0.2502,
+   "long_day1_begin3": [
+    7796,
+    25950,
+    40923
+   ],
+   "long_day1_stop3": [
+    7898,
+    38501,
+    43062
+   ],
+   "long_day1_true": 0.2294,
+   "long_mean_true": 0.2503,
+   "long_sd_true": 0.0216,
+   "long_mean_times": 150.0875,
+   "long_any_15": 0.3103,
+   "long_whole_15": 0.195,
+   "long_moment_15": 0.2503,
+   "long_any_30": 0.3655,
+   "long_whole_30": 0.1519,
+   "long_moment_30": 0.2503,
+   "long_any_60": 0.463,
+   "long_whole_60": 0.0923,
+   "long_moment_60": 0.2502
+  },
+  "got": {
+   "short_day1_begin3": [
+    2545,
+    5031,
+    6115
+   ],
+   "short_day1_stop3": [
+    3333,
+    5370,
+    8743
+   ],
+   "short_day1_true": 0.2348,
+   "short_mean_true": 0.2503,
+   "short_sd_true": 0.009,
+   "short_mean_times": 899.824,
+   "short_any_15": 0.5453,
+   "short_whole_15": 0.0561,
+   "short_moment_15": 0.2503,
+   "short_any_30": 0.7245,
+   "short_whole_30": 0.0125,
+   "short_moment_30": 0.2503,
+   "short_any_60": 0.8988,
+   "short_whole_60": 0.0007,
+   "short_moment_60": 0.2502,
+   "long_day1_begin3": [
+    7796,
+    25950,
+    40923
+   ],
+   "long_day1_stop3": [
+    7898,
+    38501,
+    43062
+   ],
+   "long_day1_true": 0.2294,
+   "long_mean_true": 0.2503,
+   "long_sd_true": 0.0216,
+   "long_mean_times": 150.0875,
+   "long_any_15": 0.3103,
+   "long_whole_15": 0.195,
+   "long_moment_15": 0.2503,
+   "long_any_30": 0.3655,
+   "long_whole_30": 0.1519,
+   "long_moment_30": 0.2503,
+   "long_any_60": 0.463,
+   "long_whole_60": 0.0923,
+   "long_moment_60": 0.2502
+  },
+  "all_equal": true
+ },
+ "slow_check": {
+  "values": 152,
+  "mismatch": 0
+ },
+ "count_any": {
+  "one_in_10s": 4.2915,
+  "one_in_60s": 1.2786,
+  "times_different": [
+   3.3563,
+   3.3455,
+   3.3673
+  ],
+  "true_count_10s_over_60s": [
+   5.9953,
+   5.9776,
+   6.0131
+  ],
+  "shown_count_10s_over_60s": [
+   1.7863,
+   1.7805,
+   1.792
+  ],
+  "true_10s": 899.824,
+  "true_60s": 150.0875,
+  "shown_10s": 209.6775,
+  "shown_60s": 117.383,
+  "formula_10s": 209.2897,
+  "formula_60s": 116.9554,
+  "formula_one_in_10s": 4.3003,
+  "formula_one_in_60s": 1.2825
+ },
+ "count_moment": {
+  "one_in_10s": 4.0655,
+  "one_in_60s": 1.3683,
+  "times_different": [
+   2.9712,
+   2.9629,
+   2.9792
+  ],
+  "true_count_10s_over_60s": [
+   5.9953,
+   5.9776,
+   6.0131
+  ],
+  "shown_count_10s_over_60s": [
+   2.0178,
+   2.0106,
+   2.025
+  ]
+ },
+ "longest": {
+  "bout10": {
+   "bout": 10,
+   "way": "any",
+   "step": 30,
+   "true_longest_sec": 74.3736,
+   "true_longest_sec_low": 73.7976,
+   "true_longest_sec_high": 74.9497,
+   "shown_longest_sec": 651.6,
+   "shown_longest_sec_low": 645.6431,
+   "shown_longest_sec_high": 657.5569,
+   "longest_ratio": 8.7612,
+   "longest_ratio_low": 8.6572,
+   "longest_ratio_high": 8.8651,
+   "shorter_than_true_days_pct": 0.0
+  },
+  "bout60": {
+   "bout": 60,
+   "way": "any",
+   "step": 30,
+   "true_longest_sec": 338.4725,
+   "true_longest_sec_low": 335.1862,
+   "true_longest_sec_high": 341.7588,
+   "shown_longest_sec": 479.34,
+   "shown_longest_sec_low": 474.6375,
+   "shown_longest_sec_high": 484.0425,
+   "longest_ratio": 1.4162,
+   "longest_ratio_low": 1.4015,
+   "longest_ratio_high": 1.4309,
+   "shorter_than_true_days_pct": 0.0
+  },
+  "true_60s_over_10s": [
+   4.551,
+   4.4945,
+   4.6075
+  ],
+  "shown_60s_over_10s": [
+   0.7356,
+   0.7258,
+   0.7455
+  ],
+  "link_between_two_fields": {
+   "true": 0.1464,
+   "shown": 0.0135
+  },
+  "moment_shown_60s_over_10s": [
+   2.4455,
+   2.4136,
+   2.4774
+  ]
+ },
+ "remake": {
+  "one_in_10s": [
+   4.2818,
+   4.2983
+  ],
+  "one_in_60s": [
+   1.2783,
+   1.2812
+  ],
+  "times_different": [
+   3.345,
+   3.3548
+  ],
+  "longest_ratio_10s": [
+   8.7529,
+   8.8215
+  ],
+  "longest_ratio_60s": [
+   1.4271,
+   1.437
+  ],
+  "true_60s_over_10s": [
+   4.4892,
+   4.5621
+  ],
+  "shown_60s_over_10s": [
+   0.7341,
+   0.7433
+  ]
+ }
+}
