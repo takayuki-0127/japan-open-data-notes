@@ -1,0 +1,635 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_first3_x": [
+    2.3807,
+    2.0452,
+    5.4047
+   ],
+   "run1_first3_heading_deg": [
+    179.6131,
+    236.7769,
+    321.6904
+   ],
+   "run1_first3_noise_base": [
+    -0.2593,
+    -0.4074,
+    0.369
+   ],
+   "p100_noise4_run1_step1": 0.0601,
+   "p100_noise4_run1_order": 0.6474,
+   "p100_noise4_order": 0.622,
+   "p100_noise5_run1_step1": 0.0669,
+   "p100_noise5_run1_order": 0.3791,
+   "p100_noise5_order": 0.4241,
+   "p50_noise5_run1_step1": 0.076,
+   "p50_noise5_run1_order": 0.2924,
+   "p50_noise5_order": 0.3222,
+   "random_order_50": 0.1255,
+   "random_order_100": 0.0887,
+   "random_order_200": 0.0627,
+   "ceiling_noise4": 0.7568,
+   "ceiling_noise5": 0.6366
+  },
+  "got": {
+   "run1_first3_x": [
+    2.3807,
+    2.0452,
+    5.4047
+   ],
+   "run1_first3_heading_deg": [
+    179.6131,
+    236.7769,
+    321.6904
+   ],
+   "run1_first3_noise_base": [
+    -0.2593,
+    -0.4074,
+    0.369
+   ],
+   "p100_noise4_run1_step1": 0.0601,
+   "p100_noise4_run1_order": 0.6474,
+   "p100_noise4_order": 0.622,
+   "p100_noise5_run1_step1": 0.0669,
+   "p100_noise5_run1_order": 0.3791,
+   "p100_noise5_order": 0.4241,
+   "p50_noise5_run1_step1": 0.076,
+   "p50_noise5_run1_order": 0.2924,
+   "p50_noise5_order": 0.3222,
+   "random_order_50": 0.1255,
+   "random_order_100": 0.0887,
+   "random_order_200": 0.0627,
+   "ceiling_noise4": 0.7568,
+   "ceiling_noise5": 0.6366
+  },
+  "all_equal": true
+ },
+ "main": {
+  "mates": [
+   9.2889,
+   9.1312,
+   9.4466
+  ],
+  "guess": 6.4114,
+  "low_pct": [
+   30.98,
+   29.79,
+   32.13
+  ],
+  "guess_without_self": 6.3473,
+  "low_without_self_pct": [
+   31.67,
+   30.49,
+   32.81
+  ],
+  "times_guess": 1.4488,
+  "first_step_mates": 6.3248,
+  "runs_above_guess_pct": 100.0
+ },
+ "by_noise": [
+  {
+   "noise": 0.0,
+   "place": "ぶれ0割",
+   "mates": [
+    14.662,
+    13.7587,
+    15.5653
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    56.27,
+    53.4,
+    58.81
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    56.71,
+    53.87,
+    59.22
+   ],
+   "runs": 50
+  },
+  {
+   "noise": 0.1,
+   "place": "ぶれ1割",
+   "mates": [
+    11.008,
+    10.6332,
+    11.3829
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    41.76,
+    39.7,
+    43.68
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    42.34,
+    40.31,
+    44.24
+   ],
+   "runs": 100
+  },
+  {
+   "noise": 0.2,
+   "place": "ぶれ2割",
+   "mates": [
+    10.1342,
+    9.8184,
+    10.4501
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    36.74,
+    34.7,
+    38.65
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    37.37,
+    35.35,
+    39.26
+   ],
+   "runs": 50
+  },
+  {
+   "noise": 0.3,
+   "place": "ぶれ3割",
+   "mates": [
+    9.4279,
+    9.263,
+    9.5929
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    32.0,
+    30.78,
+    33.17
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    32.68,
+    31.48,
+    33.83
+   ],
+   "runs": 100
+  },
+  {
+   "noise": 0.4,
+   "place": "ぶれ4割",
+   "mates": [
+    9.2889,
+    9.1312,
+    9.4466
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    30.98,
+    29.79,
+    32.13
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    31.67,
+    30.49,
+    32.81
+   ],
+   "runs": 100
+  },
+  {
+   "noise": 0.5,
+   "place": "ぶれ5割",
+   "mates": [
+    8.9048,
+    8.793,
+    9.0166
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    28.0,
+    27.08,
+    28.89
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    28.72,
+    27.81,
+    29.6
+   ],
+   "runs": 100
+  },
+  {
+   "noise": 0.6,
+   "place": "ぶれ6割",
+   "mates": [
+    8.0384,
+    7.9025,
+    8.1743
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    20.24,
+    18.87,
+    21.57
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    21.04,
+    19.68,
+    22.35
+   ],
+   "runs": 50
+  },
+  {
+   "noise": 0.7,
+   "place": "ぶれ7割",
+   "mates": [
+    7.108,
+    7.0596,
+    7.1565
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    9.8,
+    9.18,
+    10.41
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    10.7,
+    10.09,
+    11.31
+   ],
+   "runs": 100
+  },
+  {
+   "noise": 0.8,
+   "place": "ぶれ8割",
+   "mates": [
+    6.5716,
+    6.5231,
+    6.62
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    2.44,
+    1.71,
+    3.15
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    3.41,
+    2.7,
+    4.12
+   ],
+   "runs": 50
+  },
+  {
+   "noise": 0.9,
+   "place": "ぶれ9割",
+   "mates": [
+    6.4078,
+    6.3529,
+    6.4626
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    -0.06,
+    -0.92,
+    0.79
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    0.94,
+    0.09,
+    1.78
+   ],
+   "runs": 50
+  },
+  {
+   "noise": 1.0,
+   "place": "ぶれ10割",
+   "mates": [
+    6.3351,
+    6.2848,
+    6.3853
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    -1.2,
+    -2.01,
+    -0.41
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    -0.19,
+    -0.99,
+    0.6
+   ],
+   "runs": 50
+  }
+ ],
+ "by_place": [
+  {
+   "place": "止まったまま",
+   "mates": [
+    6.3248,
+    6.2581,
+    6.3915
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    -1.37,
+    -2.45,
+    -0.31
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    -0.36,
+    -1.42,
+    0.69
+   ],
+   "runs": 100
+  },
+  {
+   "place": "範囲0.5",
+   "mates": [
+    3.3542,
+    3.3072,
+    3.4013
+   ],
+   "guess": 1.6029,
+   "low_pct": [
+    52.21,
+    51.53,
+    52.88
+   ],
+   "guess_without_self": 1.5868,
+   "low_without_self_pct": [
+    52.69,
+    52.02,
+    53.35
+   ],
+   "runs": 100
+  },
+  {
+   "place": "範囲2",
+   "mates": [
+    26.0373,
+    25.9243,
+    26.1502
+   ],
+   "guess": 25.6457,
+   "low_pct": [
+    1.5,
+    1.07,
+    1.93
+   ],
+   "guess_without_self": 25.3892,
+   "low_without_self_pct": [
+    2.49,
+    2.06,
+    2.91
+   ],
+   "runs": 100
+  },
+  {
+   "place": "0.2より近い仲間からはなれる",
+   "mates": [
+    8.0889,
+    8.0031,
+    8.1747
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    20.74,
+    19.89,
+    21.57
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    21.53,
+    20.69,
+    22.35
+   ],
+   "runs": 100
+  },
+  {
+   "place": "50個",
+   "mates": [
+    5.629,
+    5.4902,
+    5.7679
+   ],
+   "guess": 3.2057,
+   "low_pct": [
+    43.05,
+    41.61,
+    44.42
+   ],
+   "guess_without_self": 3.1416,
+   "low_without_self_pct": [
+    44.19,
+    42.78,
+    45.53
+   ],
+   "runs": 50
+  },
+  {
+   "place": "200個",
+   "mates": [
+    15.0505,
+    14.8404,
+    15.2606
+   ],
+   "guess": 12.8228,
+   "low_pct": [
+    14.8,
+    13.6,
+    15.97
+   ],
+   "guess_without_self": 12.7587,
+   "low_without_self_pct": [
+    15.23,
+    14.03,
+    16.39
+   ],
+   "runs": 40
+  },
+  {
+   "place": "5×5の広場",
+   "mates": [
+    13.929,
+    13.7905,
+    14.0676
+   ],
+   "guess": 12.5664,
+   "low_pct": [
+    9.78,
+    8.88,
+    10.67
+   ],
+   "guess_without_self": 12.4407,
+   "low_without_self_pct": [
+    10.68,
+    9.79,
+    11.56
+   ],
+   "runs": 50
+  },
+  {
+   "place": "14×14の広場",
+   "mates": [
+    3.6948,
+    3.5808,
+    3.8088
+   ],
+   "guess": 1.6029,
+   "low_pct": [
+    56.62,
+    55.24,
+    57.92
+   ],
+   "guess_without_self": 1.5868,
+   "low_without_self_pct": [
+    57.05,
+    55.69,
+    58.34
+   ],
+   "runs": 50
+  },
+  {
+   "place": "始めの向きをそろえる",
+   "mates": [
+    9.24,
+    9.0495,
+    9.4305
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    30.61,
+    29.15,
+    32.01
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    31.31,
+    29.86,
+    32.69
+   ],
+   "runs": 50
+  },
+  {
+   "place": "1,200刻み",
+   "mates": [
+    9.1224,
+    8.9314,
+    9.3135
+   ],
+   "guess": 6.4114,
+   "low_pct": [
+    29.72,
+    28.21,
+    31.16
+   ],
+   "guess_without_self": 6.3473,
+   "low_without_self_pct": [
+    30.42,
+    28.93,
+    31.85
+   ],
+   "runs": 50
+  },
+  {
+   "place": "50個・ぶれ1割",
+   "mates": [
+    6.8928,
+    6.5605,
+    7.2252
+   ],
+   "guess": 3.2057,
+   "low_pct": [
+    53.49,
+    51.14,
+    55.63
+   ],
+   "guess_without_self": 3.1416,
+   "low_without_self_pct": [
+    54.42,
+    52.11,
+    56.52
+   ],
+   "runs": 50
+  },
+  {
+   "place": "200個・ぶれ1割",
+   "mates": [
+    18.6077,
+    17.8509,
+    19.3645
+   ],
+   "guess": 12.8228,
+   "low_pct": [
+    31.09,
+    28.17,
+    33.78
+   ],
+   "guess_without_self": 12.7587,
+   "low_without_self_pct": [
+    31.43,
+    28.53,
+    34.11
+   ],
+   "runs": 40
+  }
+ ],
+ "remake": {
+  "rows": [
+   {
+    "seed": 336901,
+    "mates": 9.1422,
+    "low_pct": 29.87,
+    "low_noise1_pct": 41.92
+   },
+   {
+    "seed": 336902,
+    "mates": 9.2223,
+    "low_pct": 30.48,
+    "low_noise1_pct": 42.52
+   },
+   {
+    "seed": 336903,
+    "mates": 9.2621,
+    "low_pct": 30.78,
+    "low_noise1_pct": 41.83
+   },
+   {
+    "seed": 336904,
+    "mates": 9.2843,
+    "low_pct": 30.94,
+    "low_noise1_pct": 42.45
+   },
+   {
+    "seed": 336905,
+    "mates": 9.1976,
+    "low_pct": 30.29,
+    "low_noise1_pct": 43.49
+   }
+  ],
+  "span": {
+   "mates": [
+    9.1422,
+    9.2843
+   ],
+   "low_pct": [
+    29.87,
+    30.94
+   ],
+   "low_noise1_pct": [
+    41.83,
+    43.49
+   ]
+  }
+ }
+}
