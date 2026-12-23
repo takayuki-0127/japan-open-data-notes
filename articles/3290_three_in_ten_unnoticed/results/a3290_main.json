@@ -1,0 +1,389 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "got": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "all_equal": true
+ },
+ "main": {
+  "case": "待つ相手を順に探す",
+  "miss_pct": 30.0,
+  "mean_no_miss": 66.33333333333334,
+  "mean_miss": 102.2981684981685,
+  "ratio": 1.5421834446960072,
+  "simple_ratio": 1.4285714285714286,
+  "simple_mean": 94.76190476190479,
+  "simple_error_pct": -7.3669586141208665,
+  "slow_tenth_no_miss": 156.54141414141412,
+  "slow_tenth_miss": 297.6812607392607,
+  "not_yet_at_198_pct": 9.419999999999996,
+  "not_yet_at_last_pct": 4.1178226418930194e-16,
+  "median_no_miss": 58,
+  "median_miss": 83
+ },
+ "cases": [
+  {
+   "case": "待つ相手を順に探す",
+   "miss_pct": 30.0,
+   "mean_no_miss": 66.33333333333334,
+   "mean_miss": 102.2981684981685,
+   "ratio": 1.5421834446960072,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 94.76190476190479,
+   "simple_error_pct": -7.3669586141208665
+  },
+  {
+   "case": "隅(0,0)から順に回り始める",
+   "miss_pct": 30.0,
+   "mean_no_miss": 50.0,
+   "mean_miss": 92.85714285714286,
+   "ratio": 1.8571428571428572,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 71.42857142857143,
+   "simple_error_pct": -23.076923076923073
+  },
+  {
+   "case": "2人とも順に回る",
+   "miss_pct": 30.0,
+   "mean_no_miss": 49.75252525252525,
+   "mean_miss": 92.18109668109666,
+   "ratio": 1.8527923198515013,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 71.07503607503608,
+   "simple_error_pct": -22.896300180803497
+  },
+  {
+   "case": "2人ともでたらめ",
+   "miss_pct": 30.0,
+   "mean_no_miss": 164.36761394112855,
+   "mean_miss": 201.01608684317915,
+   "ratio": 1.2229665079592684,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 234.8108770587551,
+   "simple_error_pct": 16.811982934450743
+  },
+  {
+   "case": "待つ相手をでたらめに探す",
+   "miss_pct": 30.0,
+   "mean_no_miss": 271.9651419360495,
+   "mean_miss": 314.8222847931882,
+   "ratio": 1.1575832202320113,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 388.52163133721365,
+   "simple_error_pct": 23.40982519469348
+  },
+  {
+   "case": "順に探し、1マス先まで見える",
+   "miss_pct": 30.0,
+   "mean_no_miss": 49.27151515151515,
+   "mean_miss": 54.21876156593585,
+   "ratio": 1.1004078400919353,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 70.38787878787879,
+   "simple_error_pct": 29.82199658374629
+  }
+ ],
+ "next_meeting_steps": {
+  "route_wait": [
+   69.29333333333334,
+   132.66666666666666
+  ],
+  "route_wait_from_corner": [
+   100.0,
+   100.0
+  ],
+  "route_route": [
+   99.0,
+   99.0
+  ],
+  "route_wait_sight1": [
+   14.436464646464646,
+   2.637272727272727
+  ],
+  "random_wait": [
+   100.00000000000004,
+   100.00000000000004
+  ]
+ },
+ "formula_random_wait": 314.8222847931924,
+ "by_miss": [
+  {
+   "case": "待つ相手を順に探す",
+   "miss_pct": 10.0,
+   "mean_no_miss": 66.33333333333334,
+   "mean_miss": 74.67272727272726,
+   "ratio": 1.1257195066240289,
+   "simple_ratio": 1.1111111111111112,
+   "simple_mean": 73.70370370370371,
+   "simple_error_pct": -1.2976940904868561
+  },
+  {
+   "case": "待つ相手を順に探す",
+   "miss_pct": 30.0,
+   "mean_no_miss": 66.33333333333334,
+   "mean_miss": 102.2981684981685,
+   "ratio": 1.5421834446960072,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 94.76190476190479,
+   "simple_error_pct": -7.3669586141208665
+  },
+  {
+   "case": "待つ相手を順に探す",
+   "miss_pct": 50.0,
+   "mean_no_miss": 66.33333333333334,
+   "mean_miss": 156.75111110559772,
+   "ratio": 2.3630820769688095,
+   "simple_ratio": 2.0,
+   "simple_mean": 132.66666666666669,
+   "simple_error_pct": -15.36476792353082
+  },
+  {
+   "case": "待つ相手をでたらめに探す",
+   "miss_pct": 10.0,
+   "mean_no_miss": 271.9651419360495,
+   "mean_miss": 283.0762530471596,
+   "ratio": 1.04085490894904,
+   "simple_ratio": 1.1111111111111112,
+   "simple_mean": 302.183491040055,
+   "simple_error_pct": 6.7498554849502845
+  },
+  {
+   "case": "待つ相手をでたらめに探す",
+   "miss_pct": 30.0,
+   "mean_no_miss": 271.9651419360495,
+   "mean_miss": 314.8222847931882,
+   "ratio": 1.1575832202320113,
+   "simple_ratio": 1.4285714285714286,
+   "simple_mean": 388.52163133721365,
+   "simple_error_pct": 23.40982519469348
+  },
+  {
+   "case": "待つ相手をでたらめに探す",
+   "miss_pct": 50.0,
+   "mean_no_miss": 271.9651419360495,
+   "mean_miss": 371.9651419360398,
+   "ratio": 1.3676941805413596,
+   "simple_ratio": 2.0,
+   "simple_mean": 543.930283872099,
+   "simple_error_pct": 46.23152079278143
+  }
+ ],
+ "hall20": {
+  "mean_no_miss": 266.3333333333333,
+  "mean_miss": 407.7508386350397,
+  "starts_used": 100,
+  "mean_no_miss_same_starts": 266.25563909774434,
+  "ratio_same_starts": 1.5314261137032723
+ },
+ "walked": {
+  "pairs": 20000,
+  "mean_no_miss": [
+   66.9739,
+   66.32708387115007,
+   67.62071612884993
+  ],
+  "mean_miss": [
+   102.7205,
+   101.5025271526363,
+   103.9384728473637
+  ],
+  "ratio": [
+   1.5337392626082698,
+   1.5103711583669035,
+   1.559025715724077
+  ],
+  "longest": 1488
+ },
+ "remake": [
+  {
+   "seed": 328501,
+   "route_wait": 1.5364835834596822,
+   "random_wait": 1.1452092294661216
+  },
+  {
+   "seed": 328502,
+   "route_wait": 1.5411917548510874,
+   "random_wait": 1.1789197577767032
+  },
+  {
+   "seed": 328503,
+   "route_wait": 1.5159090738868295,
+   "random_wait": 1.1399053532130323
+  },
+  {
+   "seed": 328504,
+   "route_wait": 1.5403144031440315,
+   "random_wait": 1.1629270311826057
+  },
+  {
+   "seed": 328505,
+   "route_wait": 1.5579225842383737,
+   "random_wait": 1.1699362829343982
+  }
+ ],
+ "remake_range": {
+  "route_wait": [
+   1.5159090738868295,
+   1.5579225842383737
+  ],
+  "random_wait": [
+   1.1399053532130323,
+   1.1789197577767032
+  ]
+ }
+}

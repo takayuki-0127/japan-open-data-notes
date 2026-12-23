@@ -1,0 +1,331 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "got": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "all_equal": true
+ },
+ "two": 82.93385426512602,
+ "rules": [
+  {
+   "rule": "どの2人も1マス以内に、一度に",
+   "steps": 1307.04955,
+   "low": 1288.8119121300017,
+   "high": 1325.2871878699982,
+   "times": 15.760144775396252,
+   "times_low": 15.540238947654357,
+   "times_high": 15.980050603138148
+  },
+  {
+   "rule": "1人から、ほかの2人とも見える",
+   "steps": 567.32625,
+   "low": 559.510015139523,
+   "high": 575.1424848604769,
+   "times": 6.840707634138773,
+   "times_low": 6.746461021223742,
+   "times_high": 6.9349542470538035
+  },
+  {
+   "rule": "会った2人は、いっしょに歩く",
+   "steps": 113.33215,
+   "low": 111.99056645583926,
+   "high": 114.67373354416074,
+   "times": 1.3665366333716455,
+   "times_low": 1.350360084529819,
+   "times_high": 1.3827131822134722
+  }
+ ],
+ "main": {
+  "median": 890.5,
+  "slow": 4345.6735,
+  "longest": 14747,
+  "at_start_pct": 0.0,
+  "at_start_two_pct": 3.6363636363636376,
+  "all_over_join": 11.532910564213244,
+  "join_median": 87.0,
+  "join_slow": 333.798,
+  "first_duo": [
+   22.166,
+   21.79398581199728,
+   22.53801418800272
+  ],
+  "after_first_duo": [
+   1284.88355,
+   1266.6493157910054,
+   1303.1177842089946
+  ],
+  "join_first_duo": [
+   21.83845,
+   21.475885713526637,
+   22.201014286473367
+  ],
+  "join_after_first_duo": [
+   91.4937,
+   90.2112927703169,
+   92.7761072296831
+  ],
+  "join_two_pairs_at_once_pct": 0.545
+ },
+ "join_solved": {
+  "first_duo": 21.991027521429718,
+  "steps": 113.25850717624938,
+  "times": 1.3656486627786573
+ },
+ "same_square_only": {
+  "two": 209.0889739216207,
+  "times": 55.9016629656499
+ },
+ "by_sight": [
+  {
+   "sight": 0,
+   "two": 164.36761394112855,
+   "steps": 11688.42135,
+   "low": 11527.98740168152,
+   "high": 11848.855298318482,
+   "times": 71.11146210461165,
+   "times_low": 70.13539422559539,
+   "times_high": 72.08752998362792
+  },
+  {
+   "sight": 1,
+   "two": 82.93385426512602,
+   "steps": 1307.04955,
+   "low": 1288.8119121300017,
+   "high": 1325.2871878699982,
+   "times": 15.760144775396252,
+   "times_low": 15.540238947654357,
+   "times_high": 15.980050603138148
+  },
+  {
+   "sight": 2,
+   "two": 49.65368221580028,
+   "steps": 358.42035,
+   "low": 353.3414530187116,
+   "high": 363.49924698128837,
+   "times": 7.218404235203873,
+   "times_low": 7.116117823509068,
+   "times_high": 7.3206906468986785
+  },
+  {
+   "sight": 3,
+   "two": 32.02999280006133,
+   "steps": 166.91135,
+   "low": 164.5107356175987,
+   "high": 169.3119643824013,
+   "times": 5.211095457994621,
+   "times_low": 5.136146506323401,
+   "times_high": 5.28604440966584
+  }
+ ],
+ "inside": {
+  "two": 81.4417062696345,
+  "steps": 1360.86825,
+  "low": 1336.714094479929,
+  "high": 1385.022405520071,
+  "times": 16.709721742499877,
+  "times_low": 16.41313960263038,
+  "times_high": 17.00630388236937
+ },
+ "remake": [
+  {
+   "seed": 328501,
+   "all": 1292.175,
+   "star": 565.3156,
+   "join": 113.69335,
+   "all_times": 15.580790395549773,
+   "star_times": 6.816463614397785,
+   "join_times": 1.3708919114809361
+  },
+  {
+   "seed": 328502,
+   "all": 1283.81365,
+   "star": 563.03875,
+   "join": 110.58235,
+   "all_times": 15.479970892174588,
+   "star_times": 6.789009807744578,
+   "join_times": 1.3333800892273286
+  },
+  {
+   "seed": 328503,
+   "all": 1312.0543,
+   "star": 552.0489,
+   "join": 113.01095,
+   "all_times": 15.820491060328346,
+   "star_times": 6.656496371616706,
+   "join_times": 1.362663667345333
+  },
+  {
+   "seed": 328504,
+   "all": 1299.1695,
+   "star": 547.7494,
+   "join": 115.0209,
+   "all_times": 15.665128692159499,
+   "star_times": 6.604653851597617,
+   "join_times": 1.3868992466248695
+  },
+  {
+   "seed": 328505,
+   "all": 1294.7977,
+   "star": 558.3385,
+   "join": 112.7687,
+   "all_times": 15.612414393050429,
+   "star_times": 6.7323351235441535,
+   "join_times": 1.359742664792798
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "got": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "all_equal": true
+ },
+ "main": {
+  "random_wait": 271.9651,
+  "random_random": 164.3676,
+  "route_wait": 66.3333,
+  "route_route": 49.7525,
+  "diff_route": 16.5808,
+  "diff_random": 107.5975,
+  "diff_random_over_route": 6.4893,
+  "ratio_route": 1.3333,
+  "ratio_random": 1.6546,
+  "wait_random_minus_route": 205.6318
+ },
+ "walked": {
+  "random_wait": [
+   270.6174,
+   266.3153,
+   274.9194
+  ],
+  "random_random": [
+   163.9084,
+   161.5681,
+   166.2487
+  ],
+  "route_wait": [
+   66.9739,
+   66.3271,
+   67.6207
+  ],
+  "route_route": [
+   49.8881,
+   49.4952,
+   50.281
+  ],
+  "diff_route": [
+   17.0858,
+   16.578,
+   17.5936
+  ],
+  "diff_random": [
+   106.709,
+   101.8838,
+   111.5341
+  ]
+ },
+ "remake": {
+  "random_wait": [
+   271.0028,
+   277.0934
+  ],
+  "random_random": [
+   163.4958,
+   165.1409
+  ],
+  "route_wait": [
+   66.0744,
+   66.7575
+  ],
+  "route_route": [
+   49.5999,
+   49.9047
+  ],
+  "diff_route": [
+   16.2302,
+   17.0695
+  ],
+  "diff_random": [
+   105.8619,
+   112.127
+  ]
+ },
+ "route_and_random": [
+  112.4554,
+  110.9152,
+  113.9956
+ ],
+ "by_pair": {
+  "shorter_pct": 74.4091,
+  "same_pct": 1.0101,
+  "longer_pct": 24.5808,
+  "largest_gain": 98,
+  "largest_loss": 98
+ },
+ "by_way": {
+  "same": 49.7525,
+  "opposite": 49.7525
+ },
+ "paths": {
+  "same_path": {
+   "never_pct": 0.0,
+   "met_only_mean": 49.7525,
+   "all_mean": 49.7525,
+   "longest_met": 99
+  },
+  "same_path_wait": {
+   "never_pct": 0.0,
+   "met_only_mean": 66.3333,
+   "all_mean": 66.3333,
+   "longest_met": 197
+  },
+  "row_and_column": {
+   "never_pct": 41.3232,
+   "met_only_mean": 57.2042,
+   "all_mean": null,
+   "longest_met": 193
+  },
+  "row_and_column_wait": {
+   "never_pct": 0.0,
+   "met_only_mean": 66.3333,
+   "all_mean": 66.3333,
+   "longest_met": 197
+  },
+  "ring": {
+   "never_pct": 50.0,
+   "met_only_mean": 25.2525,
+   "all_mean": null,
+   "longest_met": 50
+  },
+  "ring_wait": {
+   "never_pct": 0.0,
+   "met_only_mean": 50.0,
+   "all_mean": 50.0,
+   "longest_met": 99
+  }
+ },
+ "ring_by_way_never_pct": {
+  "same": 100.0,
+  "opposite": 0.0
+ },
+ "by_sight": {
+  "0": {
+   "sight": 0,
+   "random_wait": 271.9651,
+   "random_random": 164.3676,
+   "route_wait": 66.3333,
+   "route_route": 49.7525,
+   "diff_route": 16.5808,
+   "diff_random": 107.5975
+  },
+  "1": {
+   "sight": 1,
+   "random_wait": 152.3849,
+   "random_random": 82.9339,
+   "route_wait": 49.2715,
+   "route_route": 43.6802,
+   "diff_route": 5.5913,
+   "diff_random": 69.451
+  },
+  "2": {
+   "sight": 2,
+   "random_wait": 97.9573,
+   "random_random": 49.6537,
+   "route_wait": 35.4287,
+   "route_route": 32.1394,
+   "diff_route": 3.2893,
+   "diff_random": 48.3037
+  }
+ }
+}

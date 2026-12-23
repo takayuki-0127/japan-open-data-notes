@@ -1,0 +1,397 @@
+{
+ "field_check": {
+  "expected": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "got": {
+   "first5_a": [
+    59,
+    13,
+    55,
+    28,
+    45
+   ],
+   "first5_b": [
+    53,
+    35,
+    58,
+    73,
+    32
+   ],
+   "first5_way": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "path_9_to_12": [
+    9,
+    19,
+    18,
+    17
+   ],
+   "mean_dist": 6.6667,
+   "random_wait_mean": 271.9651,
+   "random_wait_slow": 988.8877,
+   "random_wait_walked": 270.6174,
+   "random_wait_walked_first5": [
+    67,
+    84,
+    113,
+    258,
+    57
+   ],
+   "random_wait_longest": 4034,
+   "random_random_mean": 164.3676,
+   "random_random_slow": 552.6037,
+   "random_random_walked": 163.9084,
+   "random_random_walked_first5": [
+    100,
+    149,
+    153,
+    53,
+    13
+   ],
+   "random_random_longest": 1697,
+   "route_wait_mean": 66.3333,
+   "route_wait_slow": 156.5414,
+   "route_wait_walked": 66.9739,
+   "route_wait_walked_first5": [
+    6,
+    18,
+    3,
+    48,
+    116
+   ],
+   "route_wait_longest": 197,
+   "route_route_mean": 49.7525,
+   "route_route_slow": 94.0783,
+   "route_route_walked": 49.8881,
+   "route_route_walked_first5": [
+    46,
+    9,
+    2,
+    24,
+    95
+   ],
+   "route_route_longest": 99
+  },
+  "all_equal": true
+ },
+ "main": {
+  "line": 100,
+  "wait_met": 42.90835253764786,
+  "walk_met": 43.31622736301699,
+  "seen_times": 0.9905837869500755,
+  "true_times": 1.6546151362485502,
+  "wait_met_pct": 34.82781912959816,
+  "walk_met_pct": 46.43223917051784
+ },
+ "four_ways": [
+  {
+   "way": "待つ相手をでたらめに探す",
+   "true_mean": 271.9651419360495,
+   "met_mean": 42.90835253764786,
+   "met_pct": 34.82781912959816,
+   "looks_shorter_pct": 84.22284847528827
+  },
+  {
+   "way": "2人ともでたらめに歩く",
+   "true_mean": 164.36761394112855,
+   "met_mean": 43.31622736301699,
+   "met_pct": 46.43223917051784,
+   "looks_shorter_pct": 73.64673835410696
+  },
+  {
+   "way": "待つ相手を順に探す",
+   "true_mean": 66.33333333333333,
+   "met_mean": 44.93599146552874,
+   "met_pct": 75.74747474747475,
+   "looks_shorter_pct": 32.257299298197886
+  },
+  {
+   "way": "2人とも順に回る",
+   "true_mean": 49.75252525252526,
+   "met_mean": 49.75252525252526,
+   "met_pct": 99.99999999999999,
+   "looks_shorter_pct": 0.0
+  }
+ ],
+ "by_line": [
+  {
+   "line": 50,
+   "wait_met": 22.244966572497415,
+   "walk_met": 22.77355873183222,
+   "seen_times": 0.976789215705846,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 21.04027174049825,
+   "walk_met_pct": 27.894524151312694
+  },
+  {
+   "line": 100,
+   "wait_met": 42.90835253764786,
+   "walk_met": 43.31622736301699,
+   "seen_times": 0.9905837869500755,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 34.82781912959816,
+   "walk_met_pct": 46.43223917051784
+  },
+  {
+   "line": 200,
+   "wait_met": 80.86367242858482,
+   "walk_met": 78.1149108347952,
+   "seen_times": 1.0351886927145442,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 54.77619344399823,
+   "walk_met_pct": 70.3789837945196
+  },
+  {
+   "line": 300,
+   "wait_met": 113.72085276744555,
+   "walk_met": 104.63419309206931,
+   "seen_times": 1.0868421632246041,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 68.24801945295881,
+   "walk_met_pct": 83.61979174610323
+  },
+  {
+   "line": 500,
+   "wait_met": 164.91202495446598,
+   "walk_met": 137.74125695617204,
+   "seen_times": 1.1972594747479284,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 83.8828491532454,
+   "walk_met_pct": 94.99091411387836
+  },
+  {
+   "line": 1000,
+   "wait_met": 233.0561402742384,
+   "walk_met": 161.75773442539403,
+   "seen_times": 1.4407727772777916,
+   "true_times": 1.6546151362485502,
+   "wait_met_pct": 96.57312118254325,
+   "walk_met_pct": 99.74096638486529
+  }
+ ],
+ "repair": [
+  {
+   "how": "全部の組（本当の平均）",
+   "wait": 271.9651419360495,
+   "walk": 164.36761394112855,
+   "times": 1.6546151362485502
+  },
+  {
+   "how": "会えた組だけ",
+   "wait": 42.90835253764786,
+   "walk": 43.31622736301699,
+   "times": 0.9905837869500755
+  },
+  {
+   "how": "会えなかった組を100歩として入れる",
+   "wait": 80.11622428370416,
+   "walk": 73.68045511832351,
+   "times": 1.0873470332810165
+  },
+  {
+   "how": "歩数の合計÷会えた組の数",
+   "wait": 230.0351451395301,
+   "walk": 158.68382924144422,
+   "times": 1.4496445305055112
+  }
+ ],
+ "other_field": [
+  {
+   "case": "会場20×20",
+   "line": 100,
+   "wait_met": 45.076427472006856,
+   "walk_met": 46.152761527510165,
+   "seen_times": 0.9766788807455922,
+   "true_times": 1.6571614226921019,
+   "wait_met_pct": 10.409718372401077,
+   "walk_met_pct": 13.873096573190946
+  },
+  {
+   "case": "見える距離1マス",
+   "line": 100,
+   "wait_met": 35.254581849341655,
+   "walk_met": 35.998320956950494,
+   "seen_times": 0.9793396167421736,
+   "true_times": 1.8374266738060454,
+   "wait_met_pct": 54.229420945946536,
+   "walk_met_pct": 70.01940304456915
+  },
+  {
+   "case": "見える距離2マス",
+   "line": 100,
+   "wait_met": 29.267171784881427,
+   "walk_met": 29.07033888960494,
+   "seen_times": 1.006770918496133,
+   "true_times": 1.9728112409437915,
+   "wait_met_pct": 67.90943127742317,
+   "walk_met_pct": 84.51693831834069
+  },
+  {
+   "case": "会場の外への向きは選ばない",
+   "line": 100,
+   "wait_met": 42.775131585544706,
+   "walk_met": 42.70814042382792,
+   "seen_times": 1.0015685806277674,
+   "true_times": 1.3863795199080051,
+   "wait_met_pct": 37.43860950255029,
+   "walk_met_pct": 47.34840274675902
+  }
+ ],
+ "walked": {
+  "wait_met": [
+   42.62508919651777,
+   41.93689362652929,
+   43.31328476650625
+  ],
+  "walk_met": [
+   43.39457179930796,
+   42.80082224894429,
+   43.98832134967163
+  ],
+  "seen_times": [
+   0.982267768274131,
+   0.9597282730658744,
+   1.00143373947825
+  ],
+  "wait_met_pct": [
+   35.035,
+   34.37378497524069,
+   35.696215024759304
+  ],
+  "walk_met_pct": [
+   46.24,
+   45.54898022806272,
+   46.93101977193729
+  ],
+  "wait_met_pairs": 7007,
+  "walk_met_pairs": 9248
+ },
+ "remake": [
+  {
+   "seed": 328501,
+   "wait_met": 43.129046180405695,
+   "walk_met": 43.251213461331034,
+   "seen_times": 0.9971754022338688,
+   "true_times": 1.6781683927563869,
+   "walk_shorter_pct": 73.54597079047558
+  },
+  {
+   "seed": 328502,
+   "wait_met": 42.96048375755871,
+   "walk_met": 43.43047783039174,
+   "seen_times": 0.9891782431068687,
+   "true_times": 1.6486547469230883,
+   "walk_shorter_pct": 73.62184119685449
+  },
+  {
+   "seed": 328503,
+   "wait_met": 43.506318082788674,
+   "walk_met": 43.51678359417161,
+   "seen_times": 0.9997595063210429,
+   "true_times": 1.6796964956792702,
+   "walk_shorter_pct": 73.6208120054959
+  },
+  {
+   "seed": 328504,
+   "wait_met": 42.89621952999562,
+   "walk_met": 43.68945714595297,
+   "seen_times": 0.9818437291791612,
+   "true_times": 1.654504700243209,
+   "walk_shorter_pct": 73.52187811794337
+  },
+  {
+   "seed": 328505,
+   "wait_met": 42.80161476355248,
+   "walk_met": 43.81702449023627,
+   "seen_times": 0.9768261369068989,
+   "true_times": 1.6410395607629606,
+   "walk_shorter_pct": 73.46688525360085
+  }
+ ]
+}
