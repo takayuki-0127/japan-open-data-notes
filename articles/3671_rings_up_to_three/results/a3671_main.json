@@ -1,0 +1,566 @@
+{
+ "field_check": {
+  "expected": {
+   "fair1_wants_person_1_to_3": [
+    [
+     42,
+     5,
+     10
+    ],
+    [
+     32,
+     40,
+     16
+    ],
+    [
+     30,
+     28,
+     7
+    ]
+   ],
+   "fair1_hot_items": [
+    12,
+    14,
+    16,
+    24,
+    25,
+    27,
+    35,
+    39,
+    40,
+    49
+   ],
+   "fair1_people_two_three_any_come": [
+    12,
+    22,
+    47,
+    23
+   ],
+   "all_pairs": 4551,
+   "all_people_two": 8104,
+   "all_people_three": 21170,
+   "all_people_any": 46700,
+   "all_people_come": 29804,
+   "all_people_any_hot60": 35109,
+   "mean_people_two": 8.104,
+   "mean_people_three": 21.17,
+   "mean_people_any": 46.7,
+   "mean_people_come": 29.804,
+   "mean_people_any_hot60": 35.109
+  },
+  "got": {
+   "fair1_wants_person_1_to_3": [
+    [
+     42,
+     5,
+     10
+    ],
+    [
+     32,
+     40,
+     16
+    ],
+    [
+     30,
+     28,
+     7
+    ]
+   ],
+   "fair1_hot_items": [
+    12,
+    14,
+    16,
+    24,
+    25,
+    27,
+    35,
+    39,
+    40,
+    49
+   ],
+   "fair1_people_two_three_any_come": [
+    12,
+    22,
+    47,
+    23
+   ],
+   "all_pairs": 4551,
+   "all_people_two": 8104,
+   "all_people_three": 21170,
+   "all_people_any": 46700,
+   "all_people_come": 29804,
+   "all_people_any_hot60": 35109,
+   "mean_people_two": 8.104,
+   "mean_people_three": 21.17,
+   "mean_people_any": 46.7,
+   "mean_people_come": 29.804,
+   "mean_people_any_hot60": 35.109
+  },
+  "all_equal": true
+ },
+ "main": {
+  "three_over_any": [
+   0.4533,
+   0.4477,
+   0.4589
+  ],
+  "two_over_any": [
+   0.1735,
+   0.1689,
+   0.1782
+  ],
+  "three_over_two": [
+   2.6123,
+   2.5482,
+   2.6764
+  ],
+  "two_pct": [
+   16.208,
+   15.78,
+   16.636
+  ],
+  "three_pct": [
+   42.34,
+   41.8248,
+   42.8552
+  ],
+  "any_pct": [
+   93.4,
+   93.1679,
+   93.6321
+  ],
+  "two_people": [
+   8.104,
+   7.89,
+   8.318
+  ],
+  "three_people": [
+   21.17,
+   20.9124,
+   21.4276
+  ],
+  "any_people": [
+   46.7,
+   46.584,
+   46.816
+  ],
+  "each_min": 0.1818,
+  "each_max": 0.7174,
+  "each_q10_q50_q90": [
+   0.3333,
+   0.4565,
+   0.5652
+  ],
+  "fairs_half_or_more": 319,
+  "fairs_three_not_less_than_any": 0,
+  "fairs_three_not_more_than_two": 0,
+  "possible_pairs": [
+   4.551,
+   4.424,
+   4.678
+  ],
+  "possible_trios": [
+   8.926,
+   8.7542,
+   9.0978
+  ],
+  "possible_trios_formula": 8.9963,
+  "possible_pairs_formula": 4.5918,
+  "picked_pairs": [
+   2.44,
+   2.3448,
+   2.5352
+  ],
+  "picked_trios": [
+   5.43,
+   5.3386,
+   5.5214
+  ]
+ },
+ "small_check_100_fairs": {
+  "three": 100
+ },
+ "remake": {
+  "runs": [
+   {
+    "seed": 366901,
+    "three_over_any": 0.4615,
+    "two_over_any": 0.176,
+    "three_over_two": 2.6224,
+    "two_pct": 16.42,
+    "three_pct": 43.06,
+    "any_pct": 93.308
+   },
+   {
+    "seed": 366902,
+    "three_over_any": 0.454,
+    "two_over_any": 0.1756,
+    "three_over_two": 2.5845,
+    "two_pct": 16.388,
+    "three_pct": 42.354,
+    "any_pct": 93.3
+   },
+   {
+    "seed": 366903,
+    "three_over_any": 0.4551,
+    "two_over_any": 0.1757,
+    "three_over_two": 2.5903,
+    "two_pct": 16.42,
+    "three_pct": 42.532,
+    "any_pct": 93.46
+   },
+   {
+    "seed": 366904,
+    "three_over_any": 0.4613,
+    "two_over_any": 0.1746,
+    "three_over_two": 2.6426,
+    "two_pct": 16.336,
+    "three_pct": 43.17,
+    "any_pct": 93.582
+   },
+   {
+    "seed": 366905,
+    "three_over_any": 0.4575,
+    "two_over_any": 0.1747,
+    "three_over_two": 2.6183,
+    "two_pct": 16.292,
+    "three_pct": 42.658,
+    "any_pct": 93.25
+   }
+  ],
+  "range": {
+   "three_over_any": [
+    0.454,
+    0.4615
+   ],
+   "two_over_any": [
+    0.1746,
+    0.176
+   ],
+   "three_over_two": [
+    2.5845,
+    2.6426
+   ],
+   "two_pct": [
+    16.292,
+    16.42
+   ],
+   "three_pct": [
+    42.354,
+    43.17
+   ],
+   "any_pct": [
+    93.25,
+    93.582
+   ]
+  }
+ },
+ "cases": [
+  {
+   "case": "主な場",
+   "fairs": 1000,
+   "three_over_any": [
+    0.4533,
+    0.4477,
+    0.4589
+   ],
+   "two_over_any": [
+    0.1735,
+    0.1689,
+    0.1782
+   ],
+   "three_over_two": [
+    2.6123,
+    2.5482,
+    2.6764
+   ],
+   "two_pct": [
+    16.208,
+    15.78,
+    16.636
+   ],
+   "three_pct": [
+    42.34,
+    41.8248,
+    42.8552
+   ],
+   "any_pct": [
+    93.4,
+    93.1679,
+    93.6321
+   ]
+  },
+  {
+   "case": "人気の2割に票の40%",
+   "fairs": 1000,
+   "three_over_any": [
+    0.4534,
+    0.4478,
+    0.4591
+   ],
+   "two_over_any": [
+    0.1823,
+    0.1776,
+    0.187
+   ],
+   "three_over_two": [
+    2.4875,
+    2.4295,
+    2.5455
+   ],
+   "two_pct": [
+    15.996,
+    15.5849,
+    16.4071
+   ],
+   "three_pct": [
+    39.79,
+    39.302,
+    40.278
+   ],
+   "any_pct": [
+    87.756,
+    87.4419,
+    88.0701
+   ]
+  },
+  {
+   "case": "人気の2割に票の60%",
+   "fairs": 1000,
+   "three_over_any": [
+    0.481,
+    0.4748,
+    0.4871
+   ],
+   "two_over_any": [
+    0.2153,
+    0.2102,
+    0.2203
+   ],
+   "three_over_two": [
+    2.2342,
+    2.1874,
+    2.281
+   ],
+   "two_pct": [
+    15.116,
+    14.771,
+    15.461
+   ],
+   "three_pct": [
+    33.772,
+    33.3498,
+    34.1942
+   ],
+   "any_pct": [
+    70.218,
+    69.7242,
+    70.7118
+   ]
+  },
+  {
+   "case": "書く数2つ",
+   "fairs": 1000,
+   "three_over_any": [
+    0.2626,
+    0.2558,
+    0.2694
+   ],
+   "two_over_any": [
+    0.1044,
+    0.1,
+    0.1088
+   ],
+   "three_over_two": [
+    2.5155,
+    2.4245,
+    2.6065
+   ],
+   "two_pct": [
+    7.736,
+    7.4164,
+    8.0556
+   ],
+   "three_pct": [
+    19.46,
+    18.972,
+    19.948
+   ],
+   "any_pct": [
+    74.106,
+    73.6754,
+    74.5366
+   ]
+  },
+  {
+   "case": "書く数4つ",
+   "fairs": 1000,
+   "three_over_any": [
+    0.6558,
+    0.6512,
+    0.6605
+   ],
+   "two_over_any": [
+    0.2668,
+    0.262,
+    0.2717
+   ],
+   "three_over_two": [
+    2.4579,
+    2.4161,
+    2.4996
+   ],
+   "two_pct": [
+    26.168,
+    25.6925,
+    26.6435
+   ],
+   "three_pct": [
+    64.318,
+    63.8671,
+    64.7689
+   ],
+   "any_pct": [
+    98.07,
+    97.9454,
+    98.1946
+   ]
+  },
+  {
+   "case": "30人",
+   "fairs": 1000,
+   "three_over_any": [
+    0.6068,
+    0.6005,
+    0.6131
+   ],
+   "two_over_any": [
+    0.2761,
+    0.2696,
+    0.2827
+   ],
+   "three_over_two": [
+    2.1974,
+    2.1507,
+    2.2441
+   ],
+   "two_pct": [
+    25.9533,
+    25.3402,
+    26.5665
+   ],
+   "three_pct": [
+    57.03,
+    56.4439,
+    57.6161
+   ],
+   "any_pct": [
+    93.9867,
+    93.704,
+    94.2693
+   ]
+  },
+  {
+   "case": "100人",
+   "fairs": 300,
+   "three_over_any": [
+    0.2794,
+    0.2727,
+    0.2862
+   ],
+   "two_over_any": [
+    0.0918,
+    0.0877,
+    0.0959
+   ],
+   "three_over_two": [
+    3.0434,
+    2.913,
+    3.1738
+   ],
+   "two_pct": [
+    8.5333,
+    8.1511,
+    8.9155
+   ],
+   "three_pct": [
+    25.97,
+    25.337,
+    26.603
+   ],
+   "any_pct": [
+    92.9333,
+    92.638,
+    93.2287
+   ]
+  },
+  {
+   "case": "書く数が1〜5でばらつく",
+   "fairs": 1000,
+   "three_over_any": [
+    0.43,
+    0.4243,
+    0.4358
+   ],
+   "two_over_any": [
+    0.1764,
+    0.1717,
+    0.1811
+   ],
+   "three_over_two": [
+    2.4375,
+    2.3805,
+    2.4946
+   ],
+   "two_pct": [
+    15.788,
+    15.3638,
+    16.2122
+   ],
+   "three_pct": [
+    38.484,
+    37.9319,
+    39.0361
+   ],
+   "any_pct": [
+    89.492,
+    89.1392,
+    89.8448
+   ]
+  },
+  {
+   "case": "好みの組が2つ",
+   "fairs": 1000,
+   "three_over_any": [
+    0.5789,
+    0.5736,
+    0.5842
+   ],
+   "two_over_any": [
+    0.2689,
+    0.2639,
+    0.2738
+   ],
+   "three_over_two": [
+    2.1531,
+    2.1168,
+    2.1895
+   ],
+   "two_pct": [
+    25.208,
+    24.7451,
+    25.6709
+   ],
+   "three_pct": [
+    54.276,
+    53.7739,
+    54.7781
+   ],
+   "any_pct": [
+    93.75,
+    93.5226,
+    93.9774
+   ]
+  }
+ ]
+}
