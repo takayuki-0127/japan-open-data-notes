@@ -44,7 +44,7 @@ old["share_cy"] = old.order_households / old.tabulated_households * 1e4
 cy_share = pd.concat([old[["year", "share_cy"]], share[["year", "annual"]].rename(columns={"annual": "share_cy"})])
 cy_share = cy_share.set_index("year").share_cy
 fy_share = {}
-for fy in range(2004, 2025):
+for fy in range(2004, 2026):
     a, b = cy_share.get(fy), cy_share.get(fy + 1)
     fy_share[fy] = 0.75 * a + 0.25 * b if a is not None and b is not None else np.nan
 fy_sh2 = pd.DataFrame({"fy": list(fy_share), "net_share": list(fy_share.values())})
@@ -58,7 +58,7 @@ yrs = [c for c in it.columns if c.isdigit()]
 g = pd.DataFrame({"year": [int(y) for y in yrs], "goods_cy": goods[yrs].sum().values, "all22_cy": it[yrs].sum().values})
 g["goods_fy"] = [0.75 * g.goods_cy[i] + 0.25 * g.goods_cy[i + 1] if i + 1 < len(g) else np.nan for i in range(len(g))]
 
-# 人口（総人口、千人、10月1日）と単独世帯（国勢調査を対数で直線補間、2020年以降と2005年以前は前後5年の伸びでのばす）
+# 人口（総人口、千人、10月1日）と単独世帯（国勢調査を対数で直線補間、最後の調査年より後と2005年以前は前後5年の伸びでのばす）
 pop = pd.read_csv(RAW / "pop_national_year.csv")[["year", "pop_total"]]
 ce = pd.read_csv(RAW / "census_households.csv").set_index("year")
 yrs_all = np.arange(2003, 2026)
@@ -66,8 +66,9 @@ lh = np.interp(yrs_all, ce.index, np.log(ce.one_person_thou))
 lt = np.interp(yrs_all, ce.index, np.log(ce.private_households_thou))
 for arr, col in [(lh, "one_person_thou"), (lt, "private_households_thou")]:
     lo = np.log(ce[col])
-    s_hi = (lo[2020] - lo[2015]) / 5; s_lo = (lo[2010] - lo[2005]) / 5
-    arr[yrs_all > 2020] = lo[2020] + s_hi * (yrs_all[yrs_all > 2020] - 2020)
+    last = ce.index.max()
+    s_hi = (lo[last] - lo[last - 5]) / 5; s_lo = (lo[2010] - lo[2005]) / 5
+    arr[yrs_all > last] = lo[last] + s_hi * (yrs_all[yrs_all > last] - last)
     arr[yrs_all < 2005] = lo[2005] + s_lo * (yrs_all[yrs_all < 2005] - 2005)
 hh = pd.DataFrame({"fy": yrs_all, "one_person_thou": np.exp(lh), "households_thou": np.exp(lt)})
 hh["hh_interp"] = ~hh.fy.isin(ce.index)

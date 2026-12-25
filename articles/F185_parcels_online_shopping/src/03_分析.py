@@ -12,7 +12,7 @@ DATA, RES = ROOT / "data", ROOT / "results"
 RES.mkdir(exist_ok=True)
 np.random.seed(185)
 d = pd.read_csv(DATA / "fy_panel.csv")
-d = d[(d.fy >= 2004) & (d.fy <= 2024)].reset_index(drop=True)
+d = d[(d.fy >= 2004) & (d.fy <= 2025)].reset_index(drop=True)
 d["lP"] = np.log(d.parcels_adj_mil); d["lPraw"] = np.log(d.parcels_total_mil)
 d["lN"] = np.log(d.net_spend); d["lNcy"] = np.log(d.net_spend_cy); d["lS"] = np.log(d.net_share)
 d["lPOP"] = np.log(d.pop_total); d["lH"] = np.log(d.one_person_thou); d["t"] = d.fy - 2004
@@ -29,7 +29,7 @@ def ols(y, X, df, hac=True):
 
 # 1) 全体の動き
 a, b = d.iloc[0], d.iloc[-1]
-S["overview"] = {"fy0": 2004, "fy1": 2024, "P0": a.parcels_adj_mil, "P1": b.parcels_adj_mil,
+S["overview"] = {"fy0": 2004, "fy1": 2025, "P0": a.parcels_adj_mil, "P1": b.parcels_adj_mil,
                  "P_growth_pct": (b.parcels_adj_mil / a.parcels_adj_mil - 1) * 100,
                  "Praw0": a.parcels_total_mil, "N0": a.net_spend, "N1": b.net_spend,
                  "share0": a.net_share / 100, "share1": b.net_share / 100,
@@ -97,7 +97,7 @@ const_part = main.params["const"] * (len(d) - 1)
 S["decomp"] = {"total_log": tot, "beta": beta, "by_splice": expl, "const_part_log": const_part,
                "const_share_pct": const_part / tot * 100}
 
-# 6) 予測で確かめる：前半（FY2005〜2014）で推定し、後半（FY2016〜2024）の伸びを当てる
+# 6) 予測で確かめる：前半（FY2005〜2014）で推定し、後半（FY2016〜2025）の伸びを当てる
 tr = dd[(dd.fy >= 2005) & (dd.fy <= 2013)]; te = dd[(dd.fy >= 2016)]
 m_tr = ols("dlP", ["dlN"], tr)
 pred = m_tr.params["const"] + m_tr.params["dlN"] * te.dlN
@@ -113,17 +113,17 @@ def add(label, df, y, X, key="dlN"):
     m = ols(y, X, df)
     rob.append({"check": label, "n": int(m.nobs), "beta": m.params.get(key, np.nan), "se": m.bse.get(key, np.nan),
                 "p": m.pvalues.get(key, np.nan), "r2": m.rsquared})
-add("主分析：FY2005〜2024、ゆうパック補正、年度に組み替え", dd, "dlP", ["dlN", "dD"])
+add("主分析：FY2005〜2025、ゆうパック補正、年度に組み替え", dd, "dlP", ["dlN", "dD"])
 add("期間：コロナ前（〜FY2019）", dd[dd.fy <= 2019], "dlP", ["dlN", "dD"])
 add("期間：FY2020 を除く", dd[dd.fy != 2020], "dlP", ["dlN", "dD"])
 add("期間：FY2008〜（補正の要らない期間）", dd[dd.fy >= 2008], "dlP", ["dlN", "dD"])
 add("期間：旧定義だけ（FY2005〜2013）", dd[dd.fy <= 2013], "dlP", ["dlN"])
-add("期間：新定義だけ（FY2016〜2024）", dd[dd.fy >= 2016], "dlP", ["dlN"])
+add("期間：新定義だけ（FY2016〜2025）", dd[dd.fy >= 2016], "dlP", ["dlN"])
 add("補正なし（国交省の値そのまま、FY2007 の段差あり）", dd, "dlPraw", ["dlN", "dD"])
 add("暦年の年平均（年度に組み替えない）", dd, "dlP", ["dlNcy", "dDcy"], key="dlNcy")
 add("つないだネット支出（つなぎ方A）、切れ目の2年を除く", dd[~dd.fy.isin([2014, 2015])], "dlP", ["dlN_spl"], key="dlN_spl")
 add("注文世帯の割合（金額の代わり）", dd, "dlP", ["dlS"], key="dlS")
-add("モノだけの支出（FY2016〜2024）", dd[dd.fy >= 2016], "dlP", ["dlG"], key="dlG")
+add("モノだけの支出（FY2016〜2024、2025年度は2026年の品目別がまだない）", dd[dd.fy >= 2016], "dlP", ["dlG"], key="dlG")
 add("単独世帯・人口も入れる", dd, "dlP", ["dlN", "dD", "dlH", "dlPOP"])
 add("前年のネット支出の伸びも入れる", dd.assign(dlN_l1=dd.dlN.shift(1), dD_l1=dd.dD.shift(1)).dropna(subset=["dlN_l1"]), "dlP", ["dlN", "dD", "dlN_l1", "dD_l1"])
 add("トレンドの代わりに前年度の伸び（自己回帰）を入れる", dd.assign(dlP_l1=dd.dlP.shift(1)).dropna(subset=["dlP_l1"]), "dlP", ["dlN", "dD", "dlP_l1"])
@@ -146,7 +146,7 @@ S["perm"] = {"r_obs": obs, "p_two_sided": float((np.abs(perm) >= abs(obs)).mean(
 # 9) 1世帯・1人あたり
 d["parcels_per_net10k"] = d.parcels_adj_mil * 1e6 / (d.net_spend * 12 * d.households_thou * 1e3 / 1e4)
 S["intensity"] = {"per_net10k_2004": d.parcels_per_net10k.iloc[0], "per_net10k_2014": d.loc[d.fy == 2014, "parcels_per_net10k"].item(),
-                  "per_net10k_2015": d.loc[d.fy == 2015, "parcels_per_net10k"].item(), "per_net10k_2024": d.parcels_per_net10k.iloc[-1]}
+                  "per_net10k_2015": d.loc[d.fy == 2015, "parcels_per_net10k"].item(), "per_net10k_2025": d.parcels_per_net10k.iloc[-1]}
 yy = dd.set_index("fy")
 S["fy2020"] = {"dP_pct": (np.exp(yy.loc[2020, "dlP"]) - 1) * 100, "dN_pct": (np.exp(yy.loc[2020, "dlN"]) - 1) * 100,
                "fitted_pct": (np.exp(main.params["const"] + main.params["dlN"] * yy.loc[2020, "dlN"]) - 1) * 100}

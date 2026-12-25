@@ -39,10 +39,10 @@ for col, lab, c, ls in [("lN_spl", "ネット通販への支出（二人以上�
     v = np.exp(d[col] - d[col].iloc[0]) * 100 if col == "lN_spl" else d[col] / base[col] * 100
     ax.plot(d.fy, v, color=c, ls=ls, lw=2.4 if col == "parcels_adj_mil" else 1.6, label=lab)
     off = {"parcels_adj_mil": 0.93, "one_person_thou": 1.06}.get(col, 1.0)
-    ax.text(2024.3, v.iloc[-1] * off, f"{v.iloc[-1]:,.0f}", color=c, va="center", fontsize=9)
+    ax.text(2025.3, v.iloc[-1] * off, f"{v.iloc[-1]:,.0f}", color=c, va="center", fontsize=9)
 ax.set_yscale("log"); ax.set_yticks([50, 100, 200, 500, 1000, 1500]); ax.set_yticklabels(["50", "100", "200", "500", "1,000", "1,500"])
-ax.set_xlim(2003.5, 2025.5); ax.set_ylabel("2004年度＝100（対数目盛）"); ax.set_xticks(range(2004, 2025, 4)); ax.set_xlabel("年度")
-ax.set_title("宅配便は1.6倍、ネット通販への支出は13倍（2004〜2024年度）", loc="left")
+ax.set_xlim(2003.5, 2026.5); ax.set_ylabel("2004年度＝100（対数目盛）"); ax.set_xticks(range(2004, 2026, 4)); ax.set_xlabel("年度")
+ax.set_title("宅配便は1.7倍、ネット通販への支出は14倍（2004〜2025年度）", loc="left")
 ax.legend(frameon=False, fontsize=8.5, loc="upper left")
 foot(fig, "注：宅配便は2003〜2006年度にゆうパックを足した値。ネット支出は2015年に品目の定義が変わったため、2014・2015年度の伸びを前後3年の平均の伸びで置きかえてつないだ")
 fig.savefig(FIG / "f185_1_long_run.png"); plt.close(fig)
@@ -60,7 +60,7 @@ xs = np.linspace(0, 27, 50); ax.plot(xs, (c0 + b * xs / 100) * 100, color=ORANGE
 ax.axhline(0, color=GRAY, lw=0.8)
 ax.set_xlabel("ネット通販への支出の伸び（前年度比、%・対数差）"); ax.set_ylabel("宅配便の個数の伸び（前年度比、%・対数差）")
 ax.set_title("年ごとの伸びは、ほとんどそろっていない", loc="left"); ax.legend(frameon=False, fontsize=9, loc="upper left")
-foot(fig, f"注：FY2005〜2024 の20年度。並べ替え検定で p={S['perm']['p_two_sided']:.2f}。FY2020 を除くと弾力性は {S['loo']['beta_min']:.2f}")
+foot(fig, f"注：FY2005〜2025 の20年度。並べ替え検定で p={S['perm']['p_two_sided']:.2f}。FY2020 を除くと弾力性は {S['loo']['beta_min']:.2f}")
 fig.savefig(FIG / "f185_2_growth_scatter.png"); plt.close(fig)
 
 # 3. 水準と変化の説明力
@@ -76,7 +76,7 @@ axs[1].barh(show.vars, show.r2, color=cols)
 for i, v in enumerate(show.r2): axs[1].text(v + 0.005, i, f"{v:.2f}", va="center", fontsize=9)
 axs[1].set_xlim(0, 1); axs[1].set_title("前年度比の R²（変数の組み合わせ）", loc="left"); axs[1].set_xlabel("R²")
 fig.suptitle("水準ではどれも9割以上「説明」するが、前年度比では2割前後まで", x=0.01, ha="left", fontsize=13)
-fig.tight_layout(); foot(fig, "注：FY2004〜2024。ネット支出を使うモデルには、定義の切れ目のダミー（その年度に新しい定義の月が占める割合）を入れている")
+fig.tight_layout(); foot(fig, "注：FY2004〜2025。ネット支出を使うモデルには、定義の切れ目のダミー（その年度に新しい定義の月が占める割合）を入れている")
 fig.savefig(FIG / "f185_3_r2_levels_vs_changes.png"); plt.close(fig)
 
 # 4. 前半で学んで後半を当てる
@@ -89,7 +89,7 @@ cst = S["oos"]["mean_train"]
 ax.plot(o.fy, (np.exp(np.arange(0, len(o)) * cst) - 1) * 100, color=GRAY, lw=1.4, ls="--", label="前半の平均と同じだけ毎年伸びるとした場合")
 ax.set_ylabel("FY2015 からの累積の伸び（%）"); ax.set_title("前半の関係では、後半の伸びの半分しか当たらない", loc="left")
 ax.legend(frameon=False, fontsize=9, loc="upper left")
-foot(fig, f"注：実際 +{S['oos']['actual_growth_pct']:.1f}%、予測 +{S['oos']['pred_growth_pct']:.1f}%、毎年同じ伸び +{S['oos']['const_only_growth_pct']:.1f}%（FY2015→2024）")
+foot(fig, f"注：実際 +{S['oos']['actual_growth_pct']:.1f}%、予測 +{S['oos']['pred_growth_pct']:.1f}%、毎年同じ伸び +{S['oos']['const_only_growth_pct']:.1f}%（FY2015→2025）")
 fig.savefig(FIG / "f185_4_out_of_sample.png"); plt.close(fig)
 
 # 5. 頑健性
