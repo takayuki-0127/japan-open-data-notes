@@ -1,0 +1,413 @@
+{
+ "field_check": {
+  "expected": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "got": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "all_equal": true
+ },
+ "main": {
+  "at_6": 45.45454545454545,
+  "at_8": 13.939393939393941,
+  "at_10": 4.646464646464646,
+  "loops": 15,
+  "not_loops": 480,
+  "lost_mode": 6,
+  "lost_median": 6.0,
+  "lost_mean": 6.529166666666667
+ },
+ "steps": [
+  {
+   "laid": 1,
+   "still_possible_pct": 100.0,
+   "still_possible_orders": 495,
+   "kinds_of_starts": 2,
+   "live_starts": 2,
+   "live_starts_pct": 100.0,
+   "loop_pct_if_still_possible": 3.0303030303030303,
+   "lost_here_orders": 0,
+   "lost_here_pct_of_not_loops": 0.0
+  },
+  {
+   "laid": 2,
+   "still_possible_pct": 100.0,
+   "still_possible_orders": 495,
+   "kinds_of_starts": 4,
+   "live_starts": 4,
+   "live_starts_pct": 100.0,
+   "loop_pct_if_still_possible": 3.0303030303030303,
+   "lost_here_orders": 0,
+   "lost_here_pct_of_not_loops": 0.0
+  },
+  {
+   "laid": 3,
+   "still_possible_pct": 98.18181818181819,
+   "still_possible_orders": 486,
+   "kinds_of_starts": 8,
+   "live_starts": 7,
+   "live_starts_pct": 87.5,
+   "loop_pct_if_still_possible": 3.0864197530864192,
+   "lost_here_orders": 9,
+   "lost_here_pct_of_not_loops": 1.875
+  },
+  {
+   "laid": 4,
+   "still_possible_pct": 93.33333333333333,
+   "still_possible_orders": 462,
+   "kinds_of_starts": 16,
+   "live_starts": 11,
+   "live_starts_pct": 68.75,
+   "loop_pct_if_still_possible": 3.246753246753247,
+   "lost_here_orders": 24,
+   "lost_here_pct_of_not_loops": 5.0
+  },
+  {
+   "laid": 5,
+   "still_possible_pct": 77.77777777777779,
+   "still_possible_orders": 385,
+   "kinds_of_starts": 31,
+   "live_starts": 15,
+   "live_starts_pct": 48.38709677419355,
+   "loop_pct_if_still_possible": 3.8961038961038956,
+   "lost_here_orders": 77,
+   "lost_here_pct_of_not_loops": 16.041666666666668
+  },
+  {
+   "laid": 6,
+   "still_possible_pct": 45.45454545454545,
+   "still_possible_orders": 225,
+   "kinds_of_starts": 57,
+   "live_starts": 15,
+   "live_starts_pct": 26.31578947368421,
+   "loop_pct_if_still_possible": 6.666666666666667,
+   "lost_here_orders": 160,
+   "lost_here_pct_of_not_loops": 33.33333333333333
+  },
+  {
+   "laid": 7,
+   "still_possible_pct": 25.252525252525253,
+   "still_possible_orders": 125,
+   "kinds_of_starts": 99,
+   "live_starts": 15,
+   "live_starts_pct": 15.151515151515152,
+   "loop_pct_if_still_possible": 11.999999999999998,
+   "lost_here_orders": 100,
+   "lost_here_pct_of_not_loops": 20.833333333333336
+  },
+  {
+   "laid": 8,
+   "still_possible_pct": 13.939393939393941,
+   "still_possible_orders": 69,
+   "kinds_of_starts": 163,
+   "live_starts": 15,
+   "live_starts_pct": 9.202453987730062,
+   "loop_pct_if_still_possible": 21.73913043478261,
+   "lost_here_orders": 56,
+   "lost_here_pct_of_not_loops": 11.666666666666666
+  },
+  {
+   "laid": 9,
+   "still_possible_pct": 7.878787878787878,
+   "still_possible_orders": 39,
+   "kinds_of_starts": 255,
+   "live_starts": 15,
+   "live_starts_pct": 5.88235294117647,
+   "loop_pct_if_still_possible": 38.46153846153846,
+   "lost_here_orders": 30,
+   "lost_here_pct_of_not_loops": 6.25
+  },
+  {
+   "laid": 10,
+   "still_possible_pct": 4.646464646464646,
+   "still_possible_orders": 23,
+   "kinds_of_starts": 375,
+   "live_starts": 15,
+   "live_starts_pct": 4.0,
+   "loop_pct_if_still_possible": 65.21739130434784,
+   "lost_here_orders": 16,
+   "lost_here_pct_of_not_loops": 3.3333333333333335
+  },
+  {
+   "laid": 11,
+   "still_possible_pct": 3.0303030303030303,
+   "still_possible_orders": 15,
+   "kinds_of_starts": 495,
+   "live_starts": 15,
+   "live_starts_pct": 3.0303030303030303,
+   "loop_pct_if_still_possible": 100.0,
+   "lost_here_orders": 8,
+   "lost_here_pct_of_not_loops": 1.6666666666666667
+  },
+  {
+   "laid": 12,
+   "still_possible_pct": 3.0303030303030303,
+   "still_possible_orders": 15,
+   "kinds_of_starts": 495,
+   "live_starts": 15,
+   "live_starts_pct": 3.0303030303030303,
+   "loop_pct_if_still_possible": 100.0,
+   "lost_here_orders": 0,
+   "lost_here_pct_of_not_loops": 0.0
+  }
+ ],
+ "try_all_same": true,
+ "straight_length_same": true,
+ "boxes": [
+  {
+   "box": "主な場（曲線8本＋直線4本）",
+   "pieces": 12,
+   "orders": 495,
+   "loops": 15,
+   "by_laid": [
+    100.0,
+    100.0,
+    98.18181818181819,
+    93.33333333333333,
+    77.77777777777779,
+    45.45454545454545,
+    25.252525252525253,
+    13.939393939393941,
+    7.878787878787878,
+    4.646464646464646,
+    3.0303030303030303,
+    3.0303030303030303
+   ],
+   "lost_median": 6.0,
+   "lost_mean": 6.529166666666667
+  },
+  {
+   "box": "直線を2本にする",
+   "pieces": 10,
+   "orders": 45,
+   "loops": 5,
+   "by_laid": [
+    100.0,
+    97.77777777777777,
+    93.33333333333333,
+    86.66666666666667,
+    55.55555555555556,
+    37.77777777777778,
+    24.444444444444443,
+    15.555555555555555,
+    11.11111111111111,
+    11.11111111111111
+   ],
+   "lost_median": 5.0,
+   "lost_mean": 5.75
+  },
+  {
+   "box": "直線を6本にする",
+   "pieces": 14,
+   "orders": 3003,
+   "loops": 35,
+   "by_laid": [
+    100.0,
+    100.0,
+    100.0,
+    98.5014985014985,
+    90.9090909090909,
+    72.26107226107226,
+    40.79254079254079,
+    20.812520812520813,
+    10.822510822510822,
+    5.760905760905761,
+    3.1635031635031634,
+    1.8315018315018317,
+    1.1655011655011656,
+    1.1655011655011656
+   ],
+   "lost_median": 7.0,
+   "lost_mean": 7.383086253369272
+  },
+  {
+   "box": "直線を8本にする",
+   "pieces": 16,
+   "orders": 12870,
+   "loops": 70,
+   "by_laid": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    97.43589743589743,
+    88.11188811188812,
+    68.53146853146853,
+    38.07303807303807,
+    19.036519036519035,
+    9.712509712509712,
+    5.05050505050505,
+    2.6884226884226883,
+    1.4763014763014763,
+    0.8547008547008548,
+    0.5439005439005439,
+    0.5439005439005439
+   ],
+   "lost_median": 8.0,
+   "lost_mean": 8.273125
+  },
+  {
+   "box": "右の曲線も入れる（左10・右2・直線4）",
+   "pieces": 16,
+   "orders": 120120,
+   "loops": 456,
+   "by_laid": [
+    100.0,
+    100.0,
+    97.97619047619047,
+    93.95604395604396,
+    87.91208791208791,
+    75.61188811188812,
+    56.52847152847153,
+    31.142191142191145,
+    15.536130536130536,
+    7.631535131535132,
+    3.8336663336663337,
+    1.9613719613719616,
+    1.0572760572760571,
+    0.6027306027306027,
+    0.37962037962037964,
+    0.37962037962037964
+   ],
+   "lost_median": 8.0,
+   "lost_mean": 7.709820831661987
+  },
+  {
+   "box": "30度の曲線12本＋直線4本",
+   "pieces": 16,
+   "orders": 1820,
+   "loops": 28,
+   "by_laid": [
+    100.0,
+    100.0,
+    99.28571428571429,
+    97.3076923076923,
+    93.68131868131869,
+    88.18681318681318,
+    73.84615384615385,
+    43.07692307692308,
+    26.923076923076923,
+    16.373626373626372,
+    9.780219780219781,
+    5.824175824175824,
+    3.5164835164835164,
+    2.197802197802198,
+    1.5384615384615385,
+    1.5384615384615385
+   ],
+   "lost_median": 8.0,
+   "lost_mean": 8.5
+  },
+  {
+   "box": "60度の曲線6本＋直線4本",
+   "pieces": 10,
+   "orders": 210,
+   "loops": 10,
+   "by_laid": [
+    100.0,
+    100.0,
+    96.66666666666667,
+    80.95238095238095,
+    47.61904761904761,
+    24.761904761904763,
+    13.333333333333334,
+    7.6190476190476195,
+    4.761904761904762,
+    4.761904761904762
+   ],
+   "lost_median": 5.0,
+   "lost_mean": 5.545
+  }
+ ],
+ "same_progress": [
+  {
+   "box": "主な場（曲線8本＋直線4本）",
+   "pieces": 12,
+   "pct_at_25": 98.18181818181819,
+   "pct_at_50": 45.45454545454545,
+   "pct_at_75": 7.878787878787878,
+   "pct_at_100": 3.0303030303030303
+  },
+  {
+   "box": "直線を8本にする",
+   "pieces": 16,
+   "pct_at_25": 100.0,
+   "pct_at_50": 38.07303807303807,
+   "pct_at_75": 2.6884226884226883,
+   "pct_at_100": 0.5439005439005439
+  },
+  {
+   "box": "右の曲線も入れる（左10・右2・直線4）",
+   "pieces": 16,
+   "pct_at_25": 93.95604395604396,
+   "pct_at_50": 31.142191142191145,
+   "pct_at_75": 1.9613719613719616,
+   "pct_at_100": 0.37962037962037964
+  },
+  {
+   "box": "30度の曲線12本＋直線4本",
+   "pieces": 16,
+   "pct_at_25": 97.3076923076923,
+   "pct_at_50": 43.07692307692308,
+   "pct_at_75": 5.824175824175824,
+   "pct_at_100": 1.5384615384615385
+  }
+ ],
+ "example": {
+  "order": "左直左左左直左左左左直直",
+  "lost_at": 8
+ }
+}

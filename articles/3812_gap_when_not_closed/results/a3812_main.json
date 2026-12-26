@@ -1,0 +1,565 @@
+{
+ "field_check": {
+  "expected": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "got": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "all_equal": true
+ },
+ "main": {
+  "rule": "主な場",
+  "not_loops": 480,
+  "median": 2.0,
+  "mean": 2.15526771185,
+  "near": 60,
+  "near_pct": 12.5,
+  "just_1": 0,
+  "p10": 0.765366865,
+  "p90": 3.414213562,
+  "min": 0.585786438,
+  "max": 4.0,
+  "kinds": 20,
+  "same_way_pct": 100.0,
+  "with_loops_median": 2.0,
+  "with_loops_near_pct": 15.151515151515152
+ },
+ "within": [
+  {
+   "within": 0.5,
+   "orders": 0,
+   "pct": 0.0
+  },
+  {
+   "within": 0.6,
+   "orders": 12,
+   "pct": 2.5
+  },
+  {
+   "within": 0.8,
+   "orders": 60,
+   "pct": 12.5
+  },
+  {
+   "within": 1.0,
+   "orders": 60,
+   "pct": 12.5
+  },
+  {
+   "within": 1.5,
+   "orders": 144,
+   "pct": 30.0
+  },
+  {
+   "within": 2.0,
+   "orders": 204,
+   "pct": 42.5
+  },
+  {
+   "within": 3.0,
+   "orders": 372,
+   "pct": 77.5
+  },
+  {
+   "within": 4.0,
+   "orders": 468,
+   "pct": 97.5
+  }
+ ],
+ "kinds": [
+  {
+   "gap": 0.585786,
+   "orders": 12
+  },
+  {
+   "gap": 0.765367,
+   "orders": 48
+  },
+  {
+   "gap": 1.082392,
+   "orders": 12
+  },
+  {
+   "gap": 1.325654,
+   "orders": 24
+  },
+  {
+   "gap": 1.414214,
+   "orders": 48
+  },
+  {
+   "gap": 1.530734,
+   "orders": 12
+  },
+  {
+   "gap": 1.847759,
+   "orders": 48
+  },
+  {
+   "gap": 2.0,
+   "orders": 48
+  },
+  {
+   "gap": 2.141445,
+   "orders": 24
+  },
+  {
+   "gap": 2.39945,
+   "orders": 24
+  },
+  {
+   "gap": 2.44949,
+   "orders": 24
+  },
+  {
+   "gap": 2.613126,
+   "orders": 12
+  },
+  {
+   "gap": 2.722905,
+   "orders": 24
+  },
+  {
+   "gap": 2.828427,
+   "orders": 12
+  },
+  {
+   "gap": 3.162278,
+   "orders": 24
+  },
+  {
+   "gap": 3.200413,
+   "orders": 24
+  },
+  {
+   "gap": 3.414214,
+   "orders": 12
+  },
+  {
+   "gap": 3.695518,
+   "orders": 12
+  },
+  {
+   "gap": 3.773942,
+   "orders": 24
+  },
+  {
+   "gap": 4.0,
+   "orders": 12
+  }
+ ],
+ "other_way_max_diff": 4.6475179260596633e-10,
+ "by_length": [
+  {
+   "rule": "直線の長さ0.5",
+   "not_loops": 480,
+   "median": 1.0,
+   "mean": 1.077633855875,
+   "near": 204,
+   "near_pct": 42.5,
+   "just_1": 48,
+   "p10": 0.382683432,
+   "p90": 1.707106781,
+   "min": 0.292893219,
+   "max": 2.0,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.0,
+   "with_loops_near_pct": 44.24242424242424
+  },
+  {
+   "rule": "直線の長さ0.7",
+   "not_loops": 480,
+   "median": 1.4,
+   "mean": 1.5086873983499998,
+   "near": 144,
+   "near_pct": 30.0,
+   "just_1": 0,
+   "p10": 0.535756805,
+   "p90": 2.389949494,
+   "min": 0.410050506,
+   "max": 2.8,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.4,
+   "with_loops_near_pct": 32.121212121212125
+  },
+  {
+   "rule": "直線の長さ0.9",
+   "not_loops": 480,
+   "median": 1.8,
+   "mean": 1.9397409406750001,
+   "near": 72,
+   "near_pct": 15.0,
+   "just_1": 0,
+   "p10": 0.688830178,
+   "p90": 3.072792206,
+   "min": 0.527207794,
+   "max": 3.6,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.8,
+   "with_loops_near_pct": 17.575757575757574
+  },
+  {
+   "rule": "直線の長さ0.95",
+   "not_loops": 480,
+   "median": 1.9,
+   "mean": 2.047504326225,
+   "near": 60,
+   "near_pct": 12.5,
+   "just_1": 0,
+   "p10": 0.727098521,
+   "p90": 3.243502884,
+   "min": 0.556497116,
+   "max": 3.8,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.9,
+   "with_loops_near_pct": 15.151515151515152
+  },
+  {
+   "rule": "直線の長さ1",
+   "not_loops": 480,
+   "median": 2.0,
+   "mean": 2.15526771185,
+   "near": 60,
+   "near_pct": 12.5,
+   "just_1": 0,
+   "p10": 0.765366865,
+   "p90": 3.414213562,
+   "min": 0.585786438,
+   "max": 4.0,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.0,
+   "with_loops_near_pct": 15.151515151515152
+  },
+  {
+   "rule": "直線の長さ1.2",
+   "not_loops": 480,
+   "median": 2.4,
+   "mean": 2.5863212542249996,
+   "near": 60,
+   "near_pct": 12.5,
+   "just_1": 0,
+   "p10": 0.918440238,
+   "p90": 4.097056275,
+   "min": 0.702943725,
+   "max": 4.8,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.4,
+   "with_loops_near_pct": 15.151515151515152
+  },
+  {
+   "rule": "直線の長さ1.3",
+   "not_loops": 480,
+   "median": 2.6,
+   "mean": 2.8018480254,
+   "near": 60,
+   "near_pct": 12.5,
+   "just_1": 0,
+   "p10": 0.994976924,
+   "p90": 4.438477631,
+   "min": 0.761522369,
+   "max": 5.2,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.6,
+   "with_loops_near_pct": 15.151515151515152
+  },
+  {
+   "rule": "直線の長さ1.4",
+   "not_loops": 480,
+   "median": 2.8,
+   "mean": 3.01737479655,
+   "near": 12,
+   "near_pct": 2.5,
+   "just_1": 0,
+   "p10": 1.071513611,
+   "p90": 4.779898987,
+   "min": 0.820101013,
+   "max": 5.6,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.8,
+   "with_loops_near_pct": 5.454545454545454
+  }
+ ],
+ "by_box": [
+  {
+   "rule": "直線2本",
+   "not_loops": 40,
+   "median": 1.414213562,
+   "mean": 1.506834873,
+   "near": 10,
+   "near_pct": 25.0,
+   "just_1": 0,
+   "p10": 0.765366865,
+   "p90": 2.0,
+   "min": 0.765366865,
+   "max": 2.0,
+   "kinds": 4,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.414213562,
+   "with_loops_near_pct": 33.33333333333333
+  },
+  {
+   "rule": "主な場（直線4本）",
+   "not_loops": 480,
+   "median": 2.0,
+   "mean": 2.15526771185,
+   "near": 60,
+   "near_pct": 12.5,
+   "just_1": 0,
+   "p10": 0.765366865,
+   "p90": 3.414213562,
+   "min": 0.585786438,
+   "max": 4.0,
+   "kinds": 20,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.0,
+   "with_loops_near_pct": 15.151515151515152
+  },
+  {
+   "rule": "直線6本",
+   "not_loops": 2968,
+   "median": 2.722905353,
+   "mean": 2.792058889179245,
+   "near": 224,
+   "near_pct": 7.547169811320755,
+   "just_1": 0,
+   "p10": 1.127864326,
+   "p90": 4.526066877,
+   "min": 0.317025336,
+   "max": 6.0,
+   "kinds": 63,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.722905353,
+   "with_loops_near_pct": 8.624708624708624
+  },
+  {
+   "rule": "直線8本",
+   "not_loops": 12800,
+   "median": 3.26898937,
+   "mean": 3.4199510641512494,
+   "near": 656,
+   "near_pct": 5.125,
+   "just_1": 0,
+   "p10": 1.325654296,
+   "p90": 5.647963787,
+   "min": 0.317025336,
+   "max": 8.0,
+   "kinds": 155,
+   "same_way_pct": 100.0,
+   "with_loops_median": 3.200412581,
+   "with_loops_near_pct": 5.641025641025641
+  },
+  {
+   "rule": "右へも曲げる箱",
+   "not_loops": 119664,
+   "median": 3.69551813,
+   "mean": 3.6654599252573874,
+   "near": 4736,
+   "near_pct": 3.957748362080492,
+   "just_1": 0,
+   "p10": 1.530733729,
+   "p90": 5.830951895,
+   "min": 0.242640687,
+   "max": 6.92820323,
+   "kinds": 238,
+   "same_way_pct": 100.0,
+   "with_loops_median": 3.643086321,
+   "with_loops_near_pct": 4.322344322344322
+  },
+  {
+   "rule": "曲線90度・4本",
+   "not_loops": 64,
+   "median": 2.0,
+   "mean": 2.497676196125,
+   "near": 0,
+   "near_pct": 0.0,
+   "just_1": 0,
+   "p10": 1.414213562,
+   "p90": 4.0,
+   "min": 1.414213562,
+   "max": 4.0,
+   "kinds": 5,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.0,
+   "with_loops_near_pct": 8.571428571428571
+  },
+  {
+   "rule": "曲線60度・6本",
+   "not_loops": 200,
+   "median": 2.0,
+   "mean": 2.2727180916500003,
+   "near": 0,
+   "near_pct": 0.0,
+   "just_1": 40,
+   "p10": 1.0,
+   "p90": 3.605551275,
+   "min": 1.0,
+   "max": 4.0,
+   "kinds": 8,
+   "same_way_pct": 100.0,
+   "with_loops_median": 2.0,
+   "with_loops_near_pct": 4.761904761904762
+  },
+  {
+   "rule": "曲線30度・12本",
+   "not_loops": 1792,
+   "median": 1.931851653,
+   "mean": 2.036382348107143,
+   "near": 192,
+   "near_pct": 10.714285714285714,
+   "just_1": 144,
+   "p10": 0.896575472,
+   "p90": 3.385867926,
+   "min": 0.267949192,
+   "max": 4.0,
+   "kinds": 37,
+   "same_way_pct": 100.0,
+   "with_loops_median": 1.931851653,
+   "with_loops_near_pct": 12.087912087912088
+  }
+ ],
+ "bend": {
+  "no_answer": 0,
+  "rank_correlation": 0.9644242512952667,
+  "kinds": 26,
+  "each_no_answer": 4,
+  "each_max_diff": 4.936360653573502e-07,
+  "longer_no_answer": 0,
+  "longer_max_diff": 3.907985046680551e-14,
+  "longer_of_no_answer": [
+   20.2507,
+   24.181
+  ],
+  "other_way": {
+   "kinds": 26,
+   "starts": 20,
+   "closed_0.001deg_wider": 26,
+   "closed_0.001deg_narrower": 0,
+   "smallest_left_gap_narrower": 0.000121
+  },
+  "pairs": 114960,
+  "pairs_same": 100368,
+  "pairs_opposite": 6768,
+  "pairs_tied": 7824,
+  "pairs_same_pct_of_untied": 93.68279569892472,
+  "smallest_bend": 3.193246,
+  "gap_of_smallest_bend": 0.765366865,
+  "bend_of_nearest": [
+   3.245681,
+   3.245681
+  ],
+  "near_bend": [
+   3.193246,
+   3.245681,
+   3.604155
+  ],
+  "far_bend": [
+   5.040416,
+   11.25,
+   24.180979
+  ],
+  "up_to_11": {
+   "orders": 264,
+   "rank_correlation": 0.8980090149734051,
+   "max": 10.584849
+  },
+  "by_deg": [
+   {
+    "bend_up_to": 4,
+    "orders": 60,
+    "orders_near": 60,
+    "gap_max": 0.765366865
+   },
+   {
+    "bend_up_to": 5,
+    "orders": 60,
+    "orders_near": 60,
+    "gap_max": 0.765366865
+   },
+   {
+    "bend_up_to": 6,
+    "orders": 96,
+    "orders_near": 60,
+    "gap_max": 1.530733729
+   },
+   {
+    "bend_up_to": 7,
+    "orders": 144,
+    "orders_near": 60,
+    "gap_max": 1.530733729
+   },
+   {
+    "bend_up_to": 8,
+    "orders": 156,
+    "orders_near": 60,
+    "gap_max": 1.530733729
+   },
+   {
+    "bend_up_to": 10,
+    "orders": 216,
+    "orders_near": 60,
+    "gap_max": 2.141444942
+   }
+  ]
+ }
+}

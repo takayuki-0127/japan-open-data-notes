@@ -1,0 +1,801 @@
+{
+ "field_check": {
+  "expected": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "got": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "all_equal": true
+ },
+ "main": {
+  "total_orders": 495,
+  "loops_without_play": 15,
+  "by_angle": [
+   {
+    "angle_deg": 0,
+    "orders": 15,
+    "pct": 3.0303030303030303,
+    "times": 1.0
+   },
+   {
+    "angle_deg": 1,
+    "orders": 15,
+    "pct": 3.0303030303030303,
+    "times": 1.0
+   },
+   {
+    "angle_deg": 2,
+    "orders": 15,
+    "pct": 3.0303030303030303,
+    "times": 1.0
+   },
+   {
+    "angle_deg": 3,
+    "orders": 15,
+    "pct": 3.0303030303030303,
+    "times": 1.0
+   },
+   {
+    "angle_deg": 4,
+    "orders": 75,
+    "pct": 15.151515151515152,
+    "times": 5.0
+   },
+   {
+    "angle_deg": 5,
+    "orders": 75,
+    "pct": 15.151515151515152,
+    "times": 5.0
+   },
+   {
+    "angle_deg": 6,
+    "orders": 111,
+    "pct": 22.424242424242426,
+    "times": 7.4
+   },
+   {
+    "angle_deg": 7,
+    "orders": 159,
+    "pct": 32.121212121212125,
+    "times": 10.6
+   },
+   {
+    "angle_deg": 8,
+    "orders": 171,
+    "pct": 34.54545454545455,
+    "times": 11.4
+   },
+   {
+    "angle_deg": 10,
+    "orders": 231,
+    "pct": 46.666666666666664,
+    "times": 15.4
+   }
+  ],
+  "kinds": 29,
+  "kinds_not_settled": 0,
+  "largest_left_gap": 1.7554167342883505e-15,
+  "solved_one_by_one": {
+   "not_settled_after_12_turns": 4,
+   "smallest_need_of_those": 20.250695469086754,
+   "orders_by_angle_one_by_one": {
+    "3": 15,
+    "4": 75,
+    "5": 75,
+    "5.05": 87,
+    "6": 111,
+    "7": 159,
+    "8": 171,
+    "10": 231
+   },
+   "orders_by_angle_by_kind": {
+    "3": 15,
+    "4": 75,
+    "5": 75,
+    "5.05": 87,
+    "6": 111,
+    "7": 159,
+    "8": 171,
+    "10": 231
+   },
+   "largest_difference_of_settled_after_12_turns": 3.907985046680551e-14,
+   "not_settled_after_60_turns": 0,
+   "largest_difference_after_60_turns": 3.907985046680551e-14
+  },
+  "need_median_not_loop": 10.406490595723968,
+  "other_way": {
+   "kinds": 26,
+   "starts": 20,
+   "closed_0.001deg_wider": 26,
+   "closed_0.001deg_narrower": 0,
+   "smallest_left_gap_narrower": 0.000121
+  }
+ },
+ "steps_up_to_11deg": [
+  {
+   "parts": "LLSLLSLLSLLS",
+   "need_deg": 0.0,
+   "orders_of_kind": 3,
+   "orders_up_to_here": 3,
+   "pct_up_to_here": 0.6060606060606061,
+   "end_gap_without_bend": 0.0
+  },
+  {
+   "parts": "LLLSLSLLLSLS",
+   "need_deg": 0.0,
+   "orders_of_kind": 6,
+   "orders_up_to_here": 9,
+   "pct_up_to_here": 1.8181818181818181,
+   "end_gap_without_bend": 0.0
+  },
+  {
+   "parts": "LLLLSSLLLLSS",
+   "need_deg": 0.0,
+   "orders_of_kind": 6,
+   "orders_up_to_here": 15,
+   "pct_up_to_here": 3.0303030303030303,
+   "end_gap_without_bend": 0.0
+  },
+  {
+   "parts": "LLLLSLSLLLSS",
+   "need_deg": 3.1932455540879463,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 39,
+   "pct_up_to_here": 7.878787878787879,
+   "end_gap_without_bend": 0.7653668647301795
+  },
+  {
+   "parts": "LLLSLLSLLLSS",
+   "need_deg": 3.2456806492488144,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 51,
+   "pct_up_to_here": 10.303030303030303,
+   "end_gap_without_bend": 0.5857864376269046
+  },
+  {
+   "parts": "LLLSLLSLLSLS",
+   "need_deg": 3.6041547687971804,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 75,
+   "pct_up_to_here": 15.151515151515152,
+   "end_gap_without_bend": 0.7653668647301796
+  },
+  {
+   "parts": "LLLSLLSLSLLS",
+   "need_deg": 5.040415923762682,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 87,
+   "pct_up_to_here": 17.575757575757574,
+   "end_gap_without_bend": 1.082392200292394
+  },
+  {
+   "parts": "LLLLLSSLLLSS",
+   "need_deg": 5.911932075759572,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 99,
+   "pct_up_to_here": 20.0,
+   "end_gap_without_bend": 1.530733729460359
+  },
+  {
+   "parts": "LLLLSLSLLSLS",
+   "need_deg": 5.9857186615917914,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 111,
+   "pct_up_to_here": 22.424242424242426,
+   "end_gap_without_bend": 1.414213562373095
+  },
+  {
+   "parts": "LLLSLLLSLLSS",
+   "need_deg": 6.6133287445461235,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 135,
+   "pct_up_to_here": 27.272727272727273,
+   "end_gap_without_bend": 1.3256542961423667
+  },
+  {
+   "parts": "LLLLSLLSLLSS",
+   "need_deg": 6.613328744546129,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 159,
+   "pct_up_to_here": 32.121212121212125,
+   "end_gap_without_bend": 1.4142135623730947
+  },
+  {
+   "parts": "LLLSLLLSLSLS",
+   "need_deg": 7.082925099948911,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 171,
+   "pct_up_to_here": 34.54545454545455,
+   "end_gap_without_bend": 1.414213562373095
+  },
+  {
+   "parts": "LLLLSLLSLSLS",
+   "need_deg": 8.657971540966544,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 195,
+   "pct_up_to_here": 39.39393939393939,
+   "end_gap_without_bend": 1.8477590650225733
+  },
+  {
+   "parts": "LLLLLSLSLLSS",
+   "need_deg": 9.229132683170413,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 219,
+   "pct_up_to_here": 44.24242424242424,
+   "end_gap_without_bend": 2.1414449415352483
+  },
+  {
+   "parts": "LLLLSLLSSLLS",
+   "need_deg": 9.533669237620698,
+   "orders_of_kind": 12,
+   "orders_up_to_here": 231,
+   "pct_up_to_here": 46.666666666666664,
+   "end_gap_without_bend": 2.0
+  },
+  {
+   "parts": "LLLLSLLLSLSS",
+   "need_deg": 10.406490595723968,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 255,
+   "pct_up_to_here": 51.515151515151516,
+   "end_gap_without_bend": 1.847759065022573
+  },
+  {
+   "parts": "LLLLSLLLSSLS",
+   "need_deg": 10.584848666218923,
+   "orders_of_kind": 24,
+   "orders_up_to_here": 279,
+   "pct_up_to_here": 56.36363636363637,
+   "end_gap_without_bend": 1.9999999999999998
+  }
+ ],
+ "turns": [
+  {
+   "turns": 6,
+   "largest_change_deg": 1.865174681370263e-14
+  },
+  {
+   "turns": 24,
+   "largest_change_deg": 1.9539925233402755e-14
+  }
+ ],
+ "variants": [
+  {
+   "rule": "主な場",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 15,
+   "pct_3deg": 3.0303030303030303,
+   "orders_4deg": 75,
+   "pct_4deg": 15.151515151515152,
+   "orders_5deg": 75,
+   "pct_5deg": 15.151515151515152,
+   "orders_6deg": 111,
+   "pct_6deg": 22.424242424242426,
+   "orders_7deg": 159,
+   "pct_7deg": 32.121212121212125,
+   "orders_8deg": 171,
+   "pct_8deg": 34.54545454545455,
+   "last_need_up_to_4deg": 3.6041547687971804,
+   "next_need_above_4deg": 5.040415923762682,
+   "last_need_up_to_8deg": 7.082925099948911,
+   "next_need_above_8deg": 8.657971540966544,
+   "times_4deg": 5.0,
+   "times_8deg": 11.4
+  },
+  {
+   "rule": "直線の長さ0.7",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 75,
+   "pct_3deg": 15.151515151515152,
+   "orders_4deg": 87,
+   "pct_4deg": 17.575757575757574,
+   "orders_5deg": 99,
+   "pct_5deg": 20.0,
+   "orders_6deg": 171,
+   "pct_6deg": 34.54545454545455,
+   "orders_7deg": 195,
+   "pct_7deg": 39.39393939393939,
+   "orders_8deg": 255,
+   "pct_8deg": 51.515151515151516,
+   "last_need_up_to_4deg": 3.94810703723847,
+   "next_need_above_4deg": 4.992926757457534,
+   "last_need_up_to_8deg": 7.73414595240476,
+   "next_need_above_8deg": 8.001282374454325,
+   "times_4deg": 5.8,
+   "times_8deg": 17.0
+  },
+  {
+   "rule": "直線の長さ1.2",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 15,
+   "pct_3deg": 3.0303030303030303,
+   "orders_4deg": 75,
+   "pct_4deg": 15.151515151515152,
+   "orders_5deg": 75,
+   "pct_5deg": 15.151515151515152,
+   "orders_6deg": 87,
+   "pct_6deg": 17.575757575757574,
+   "orders_7deg": 111,
+   "pct_7deg": 22.424242424242426,
+   "orders_8deg": 159,
+   "pct_8deg": 32.121212121212125,
+   "last_need_up_to_4deg": 3.9939612160702698,
+   "next_need_above_4deg": 5.651602198890614,
+   "last_need_up_to_8deg": 7.448718703054019,
+   "next_need_above_8deg": 8.034890656552202,
+   "times_4deg": 5.0,
+   "times_8deg": 10.6
+  },
+  {
+   "rule": "端のずれを半径の2%まで許す",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 15,
+   "pct_3deg": 3.0303030303030303,
+   "orders_4deg": 75,
+   "pct_4deg": 15.151515151515152,
+   "orders_5deg": 87,
+   "pct_5deg": 17.575757575757574,
+   "orders_6deg": 111,
+   "pct_6deg": 22.424242424242426,
+   "orders_7deg": 171,
+   "pct_7deg": 34.54545454545455,
+   "orders_8deg": 171,
+   "pct_8deg": 34.54545454545455,
+   "last_need_up_to_4deg": 3.5102883393736786,
+   "next_need_above_4deg": 4.947660085912706,
+   "last_need_up_to_8deg": 6.984926831786053,
+   "next_need_above_8deg": 8.561628408566445,
+   "times_4deg": 5.0,
+   "times_8deg": 11.4
+  },
+  {
+   "rule": "端のずれを半径の3%まで許す",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 15,
+   "pct_3deg": 3.0303030303030303,
+   "orders_4deg": 75,
+   "pct_4deg": 15.151515151515152,
+   "orders_5deg": 87,
+   "pct_5deg": 17.575757575757574,
+   "orders_6deg": 111,
+   "pct_6deg": 22.424242424242426,
+   "orders_7deg": 171,
+   "pct_7deg": 34.54545454545455,
+   "orders_8deg": 171,
+   "pct_8deg": 34.54545454545455,
+   "last_need_up_to_4deg": 3.463379262733363,
+   "next_need_above_4deg": 4.901236385905793,
+   "last_need_up_to_8deg": 6.935986987044978,
+   "next_need_above_8deg": 8.51345657029111,
+   "times_4deg": 5.0,
+   "times_8deg": 11.4
+  },
+  {
+   "rule": "端のずれを半径の5%まで許す",
+   "total_orders": 495,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 15,
+   "pct_0deg": 3.0303030303030303,
+   "orders_3deg": 51,
+   "pct_3deg": 10.303030303030303,
+   "orders_4deg": 75,
+   "pct_4deg": 15.151515151515152,
+   "orders_5deg": 87,
+   "pct_5deg": 17.575757575757574,
+   "orders_6deg": 111,
+   "pct_6deg": 22.424242424242426,
+   "orders_7deg": 171,
+   "pct_7deg": 34.54545454545455,
+   "orders_8deg": 171,
+   "pct_8deg": 34.54545454545455,
+   "last_need_up_to_4deg": 3.369611801097999,
+   "next_need_above_4deg": 4.808299013557483,
+   "last_need_up_to_8deg": 6.838227663898256,
+   "next_need_above_8deg": 8.417114457369735,
+   "times_4deg": 5.0,
+   "times_8deg": 11.4
+  },
+  {
+   "rule": "直線2本",
+   "total_orders": 45,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 5,
+   "pct_0deg": 11.11111111111111,
+   "orders_3deg": 5,
+   "pct_3deg": 11.11111111111111,
+   "orders_4deg": 5,
+   "pct_4deg": 11.11111111111111,
+   "orders_5deg": 15,
+   "pct_5deg": 33.333333333333336,
+   "orders_6deg": 15,
+   "pct_6deg": 33.333333333333336,
+   "orders_7deg": 15,
+   "pct_7deg": 33.333333333333336,
+   "orders_8deg": 15,
+   "pct_8deg": 33.333333333333336,
+   "last_need_up_to_4deg": 2.34978147413118e-15,
+   "next_need_above_4deg": 4.863622182040751,
+   "last_need_up_to_8deg": 4.863622182040751,
+   "next_need_above_8deg": 9.346187258696666,
+   "times_4deg": 1.0,
+   "times_8deg": 3.0
+  },
+  {
+   "rule": "直線6本",
+   "total_orders": 3003,
+   "kinds_not_settled": 3,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": 19.5421464861096,
+   "orders_0deg": 35,
+   "pct_0deg": 1.1655011655011656,
+   "orders_3deg": 245,
+   "pct_3deg": 8.158508158508159,
+   "orders_4deg": 329,
+   "pct_4deg": 10.955710955710956,
+   "orders_5deg": 553,
+   "pct_5deg": 18.414918414918414,
+   "orders_6deg": 721,
+   "pct_6deg": 24.009324009324008,
+   "orders_7deg": 1001,
+   "pct_7deg": 33.333333333333336,
+   "orders_8deg": 1099,
+   "pct_8deg": 36.5967365967366,
+   "last_need_up_to_4deg": 3.9649334588785567,
+   "next_need_above_4deg": 4.048592448369155,
+   "last_need_up_to_8deg": 7.863504887465677,
+   "next_need_above_8deg": 8.0285768950799,
+   "times_4deg": 9.4,
+   "times_8deg": 31.4
+  },
+  {
+   "rule": "直線8本",
+   "total_orders": 12870,
+   "kinds_not_settled": 23,
+   "still_not_settled_after_300_turns": 5,
+   "smallest_need_of_those_settled_late": 14.783744996279577,
+   "orders_0deg": 70,
+   "pct_0deg": 0.5439005439005439,
+   "orders_3deg": 950,
+   "pct_3deg": 7.381507381507381,
+   "orders_4deg": 1686,
+   "pct_4deg": 13.1002331002331,
+   "orders_5deg": 2598,
+   "pct_5deg": 20.186480186480185,
+   "orders_6deg": 3478,
+   "pct_6deg": 27.024087024087024,
+   "orders_7deg": 4598,
+   "pct_7deg": 35.72649572649573,
+   "orders_8deg": 5638,
+   "pct_8deg": 43.80730380730381,
+   "last_need_up_to_4deg": 3.966078012144111,
+   "next_need_above_4deg": 4.000112985689364,
+   "last_need_up_to_8deg": 7.987013680200348,
+   "next_need_above_8deg": 8.015025442977477,
+   "times_4deg": 24.085714285714285,
+   "times_8deg": 80.54285714285714
+  },
+  {
+   "rule": "30度の曲線12本＋直線4本",
+   "total_orders": 1820,
+   "kinds_not_settled": 0,
+   "still_not_settled_after_300_turns": 0,
+   "smallest_need_of_those_settled_late": "なし",
+   "orders_0deg": 28,
+   "pct_0deg": 1.5384615384615385,
+   "orders_3deg": 252,
+   "pct_3deg": 13.846153846153847,
+   "orders_4deg": 380,
+   "pct_4deg": 20.87912087912088,
+   "orders_5deg": 524,
+   "pct_5deg": 28.791208791208792,
+   "orders_6deg": 700,
+   "pct_6deg": 38.46153846153846,
+   "orders_7deg": 812,
+   "pct_7deg": 44.61538461538461,
+   "orders_8deg": 1068,
+   "pct_8deg": 58.68131868131868,
+   "last_need_up_to_4deg": 3.906262936508156,
+   "next_need_above_4deg": 4.151323930433129,
+   "last_need_up_to_8deg": 7.863794474870145,
+   "next_need_above_8deg": 8.690025912479092,
+   "times_4deg": 13.571428571428571,
+   "times_8deg": 38.142857142857146
+  },
+  {
+   "rule": "左10本・右2本＋直線2本",
+   "total_orders": 6006,
+   "kinds_not_settled": 7,
+   "still_not_settled_after_300_turns": 1,
+   "smallest_need_of_those_settled_late": 18.36094229218409,
+   "orders_0deg": 70,
+   "pct_0deg": 1.1655011655011656,
+   "orders_3deg": 294,
+   "pct_3deg": 4.895104895104895,
+   "orders_4deg": 448,
+   "pct_4deg": 7.459207459207459,
+   "orders_5deg": 686,
+   "pct_5deg": 11.421911421911421,
+   "orders_6deg": 896,
+   "pct_6deg": 14.918414918414918,
+   "orders_7deg": 1190,
+   "pct_7deg": 19.813519813519815,
+   "orders_8deg": 1526,
+   "pct_8deg": 25.407925407925408,
+   "last_need_up_to_4deg": 3.8475777264196376,
+   "next_need_above_4deg": 4.085286533623455,
+   "last_need_up_to_8deg": 7.948836345621562,
+   "next_need_above_8deg": 8.02150906594352,
+   "times_4deg": 6.4,
+   "times_8deg": 21.8
+  }
+ ],
+ "variants_other_way": [
+  {
+   "rule": "主な場",
+   "kinds": 29,
+   "starts": 5,
+   "orders_4deg": 75,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 171,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "直線の長さ0.7",
+   "kinds": 29,
+   "starts": 5,
+   "orders_4deg": 87,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 255,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "直線の長さ1.2",
+   "kinds": 29,
+   "starts": 5,
+   "orders_4deg": 75,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 159,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "直線2本",
+   "kinds": 5,
+   "starts": 5,
+   "orders_4deg": 5,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 15,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "直線6本",
+   "kinds": 126,
+   "starts": 5,
+   "orders_4deg": 329,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 1099,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "直線8本",
+   "kinds": 440,
+   "starts": 5,
+   "orders_4deg": 1686,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 5638,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "30度の曲線12本＋直線4本",
+   "kinds": 72,
+   "starts": 5,
+   "orders_4deg": 380,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 1068,
+   "kinds_different_8deg": 0
+  },
+  {
+   "rule": "左10本・右2本＋直線2本",
+   "kinds": 237,
+   "starts": 5,
+   "orders_4deg": 448,
+   "kinds_different_4deg": 0,
+   "orders_8deg": 1526,
+   "kinds_different_8deg": 0
+  }
+ ],
+ "bent_lines": [
+  {
+   "parts": "LLLLSLSLLLSS",
+   "need_deg": 3.1932455540879463,
+   "difference_deg": 8.881784197001252e-16,
+   "left_gap": 4.775902129394309e-15,
+   "crosses": false,
+   "nearest": 0.8093697848131637,
+   "orders": 24
+  },
+  {
+   "parts": "LLLSLLSLLLSS",
+   "need_deg": 3.2456806492488144,
+   "difference_deg": 1.7763568394002505e-15,
+   "left_gap": 2.4116147993151177e-15,
+   "crosses": false,
+   "nearest": 0.8093504176759257,
+   "orders": 12
+  },
+  {
+   "parts": "LLLSLLSLLSLS",
+   "need_deg": 3.6041547687971804,
+   "difference_deg": 8.881784197001252e-16,
+   "left_gap": 1.4175393798279635e-16,
+   "crosses": false,
+   "nearest": 0.8092170753610409,
+   "orders": 24
+  },
+  {
+   "parts": "LLLSLLSLSLLS",
+   "need_deg": 5.040415923762682,
+   "difference_deg": 1.3322676295501878e-14,
+   "left_gap": 2.3688185786821345e-15,
+   "crosses": false,
+   "nearest": 0.8086664835940423,
+   "orders": 12
+  },
+  {
+   "parts": "LLLLLSSLLLSS",
+   "need_deg": 5.911932075759572,
+   "difference_deg": 1.7763568394002505e-14,
+   "left_gap": 3.4840577963733856e-15,
+   "crosses": false,
+   "nearest": 0.8083197243187371,
+   "orders": 12
+  },
+  {
+   "parts": "LLLLSLSLLSLS",
+   "need_deg": 5.9857186615917914,
+   "difference_deg": 0.0,
+   "left_gap": 1.3470715209696555e-15,
+   "crosses": false,
+   "nearest": 0.8082899297373041,
+   "orders": 12
+  },
+  {
+   "parts": "LLLSLLLSLLSS",
+   "need_deg": 6.6133287445461235,
+   "difference_deg": 0.0,
+   "left_gap": 2.653415117656538e-15,
+   "crosses": false,
+   "nearest": 0.8080337627806982,
+   "orders": 24
+  },
+  {
+   "parts": "LLLLSLLSLLSS",
+   "need_deg": 6.613328744546129,
+   "difference_deg": 1.7763568394002505e-15,
+   "left_gap": 3.6285708845210395e-15,
+   "crosses": false,
+   "nearest": 0.8080337627806982,
+   "orders": 24
+  },
+  {
+   "parts": "LLLSLLLSLSLS",
+   "need_deg": 7.082925099948911,
+   "difference_deg": 0.0,
+   "left_gap": 6.890185696795333e-16,
+   "crosses": false,
+   "nearest": 0.8124728749759139,
+   "orders": 12
+  }
+ ],
+ "histogram_1deg": {
+  "no_bend": 15,
+  "from_0_1_2_deg": [
+   0,
+   0,
+   0,
+   60,
+   0,
+   36,
+   48,
+   12,
+   24,
+   36,
+   48,
+   36,
+   24,
+   48,
+   24,
+   0,
+   36,
+   0,
+   12,
+   0,
+   24,
+   0,
+   0,
+   0,
+   12
+  ]
+ }
+}

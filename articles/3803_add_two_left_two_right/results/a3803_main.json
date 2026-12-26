@@ -1,0 +1,469 @@
+{
+ "field_check": {
+  "expected": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "got": {
+   "basic_orders": 495,
+   "basic_loops": 15,
+   "basic_shapes": 3,
+   "basic_shape_orders": [
+    6,
+    6,
+    3
+   ],
+   "basic_first5_gap": [
+    4.0,
+    3.7739,
+    3.6955,
+    3.7739,
+    4.0
+   ],
+   "basic_mean_gap": 2.09,
+   "basic_areas": [
+    7.1416,
+    7.8487,
+    8.1416
+   ],
+   "both_orders": 120120,
+   "both_loops": 456,
+   "both_shapes": 23,
+   "both_mean_gap": 3.6515,
+   "shuffle_first": "LSLLLSLLLLSS",
+   "shuffle_loops": 2911
+  },
+  "all_equal": true
+ },
+ "main": {
+  "base": {
+   "box": "もとの箱",
+   "left": 8,
+   "right": 0,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 495,
+   "loops": 15,
+   "loop_pct": 3.0303030303030303,
+   "shapes": 3,
+   "shapes_mirror_apart": 3,
+   "crossing_shapes": 0,
+   "one_over": 1.0
+  },
+  "added": {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 120120,
+   "loops": 456,
+   "loop_pct": 0.37962037962037964,
+   "shapes": 23,
+   "shapes_mirror_apart": 39,
+   "crossing_shapes": 0,
+   "one_over": 7.982456140350877
+  },
+  "one_over": 7.982456140350877,
+  "times_shapes": 7.666666666666667,
+  "times_mirror_apart": 13.0,
+  "nearest_4_apart": 0.9301512653149671,
+  "orders_per_shape_min": 8,
+  "orders_per_shape_max": 32
+ },
+ "boxes": [
+  {
+   "box": "もとの箱",
+   "left": 8,
+   "right": 0,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 495,
+   "loops": 15,
+   "loop_pct": 3.0303030303030303,
+   "shapes": 3,
+   "shapes_mirror_apart": 3,
+   "crossing_shapes": 0,
+   "one_over": 1.0
+  },
+  {
+   "box": "左右を1本ずつ足す",
+   "left": 9,
+   "right": 1,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 10010,
+   "loops": 14,
+   "loop_pct": 0.13986013986013987,
+   "shapes": 1,
+   "shapes_mirror_apart": 1,
+   "crossing_shapes": 0,
+   "one_over": 21.666666666666664
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 120120,
+   "loops": 456,
+   "loop_pct": 0.37962037962037964,
+   "shapes": 23,
+   "shapes_mirror_apart": 39,
+   "crossing_shapes": 0,
+   "one_over": 7.982456140350877
+  },
+  {
+   "box": "左右を3本ずつ足す",
+   "left": 11,
+   "right": 3,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 1113840,
+   "loops": 468,
+   "loop_pct": 0.04201680672268908,
+   "shapes": 16,
+   "shapes_mirror_apart": 26,
+   "crossing_shapes": 0,
+   "one_over": 72.12121212121211
+  },
+  {
+   "box": "直線を4本足す",
+   "left": 8,
+   "right": 0,
+   "straights": 8,
+   "straight_length": 1.0,
+   "orders": 12870,
+   "loops": 70,
+   "loop_pct": 0.5439005439005439,
+   "shapes": 8,
+   "shapes_mirror_apart": 10,
+   "crossing_shapes": 0,
+   "one_over": 5.571428571428572
+  }
+ ],
+ "two_each_by_straights": [
+  {
+   "box": "左右2本ずつ＋直線0本",
+   "left": 10,
+   "right": 2,
+   "straights": 0,
+   "straight_length": 1.0,
+   "orders": 66,
+   "loops": 6,
+   "loop_pct": 9.090909090909092,
+   "shapes": 1,
+   "shapes_mirror_apart": 1,
+   "crossing_shapes": 0,
+   "base_loop_pct": 100.0,
+   "base_shapes": 1,
+   "one_over": 10.999999999999998,
+   "times_shapes": 1.0
+  },
+  {
+   "box": "左右2本ずつ＋直線2本",
+   "left": 10,
+   "right": 2,
+   "straights": 2,
+   "straight_length": 1.0,
+   "orders": 6006,
+   "loops": 70,
+   "loop_pct": 1.1655011655011656,
+   "shapes": 4,
+   "shapes_mirror_apart": 8,
+   "crossing_shapes": 0,
+   "base_loop_pct": 11.11111111111111,
+   "base_shapes": 1,
+   "one_over": 9.533333333333333,
+   "times_shapes": 4.0
+  },
+  {
+   "box": "左右2本ずつ＋直線4本",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 120120,
+   "loops": 456,
+   "loop_pct": 0.37962037962037964,
+   "shapes": 23,
+   "shapes_mirror_apart": 39,
+   "crossing_shapes": 0,
+   "one_over": 7.982456140350877,
+   "base_loop_pct": 3.0303030303030303,
+   "base_shapes": 3,
+   "times_shapes": 7.666666666666667
+  },
+  {
+   "box": "左右2本ずつ＋直線6本",
+   "left": 10,
+   "right": 2,
+   "straights": 6,
+   "straight_length": 1.0,
+   "orders": 1225224,
+   "loops": 2088,
+   "loop_pct": 0.170417817476641,
+   "shapes": 74,
+   "shapes_mirror_apart": 144,
+   "crossing_shapes": 0,
+   "base_loop_pct": 1.1655011655011656,
+   "base_shapes": 4,
+   "one_over": 6.839080459770115,
+   "times_shapes": 18.5
+  }
+ ],
+ "by_straight_length": [
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 0.5,
+   "orders": 120120,
+   "loops": 424,
+   "loop_pct": 0.35298035298035296,
+   "shapes": 21,
+   "shapes_mirror_apart": 37,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 8.584905660377359,
+   "times_shapes": 7.0
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 0.7,
+   "orders": 120120,
+   "loops": 424,
+   "loop_pct": 0.35298035298035296,
+   "shapes": 21,
+   "shapes_mirror_apart": 37,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 8.584905660377359,
+   "times_shapes": 7.0
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 0.9,
+   "orders": 120120,
+   "loops": 424,
+   "loop_pct": 0.35298035298035296,
+   "shapes": 21,
+   "shapes_mirror_apart": 37,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 8.584905660377359,
+   "times_shapes": 7.0
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.0,
+   "orders": 120120,
+   "loops": 456,
+   "loop_pct": 0.37962037962037964,
+   "shapes": 23,
+   "shapes_mirror_apart": 39,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 7.982456140350877,
+   "times_shapes": 7.666666666666667
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.1,
+   "orders": 120120,
+   "loops": 424,
+   "loop_pct": 0.35298035298035296,
+   "shapes": 21,
+   "shapes_mirror_apart": 37,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 8.584905660377359,
+   "times_shapes": 7.0
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.2,
+   "orders": 120120,
+   "loops": 424,
+   "loop_pct": 0.35298035298035296,
+   "shapes": 21,
+   "shapes_mirror_apart": 37,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 8.584905660377359,
+   "times_shapes": 7.0
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 1.4142135623730951,
+   "orders": 120120,
+   "loops": 696,
+   "loop_pct": 0.5794205794205795,
+   "shapes": 32,
+   "shapes_mirror_apart": 54,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 5.229885057471264,
+   "times_shapes": 10.666666666666666
+  },
+  {
+   "box": "左右を2本ずつ足す",
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "straight_length": 2.0,
+   "orders": 120120,
+   "loops": 824,
+   "loop_pct": 0.685980685980686,
+   "shapes": 38,
+   "shapes_mirror_apart": 62,
+   "crossing_shapes": 0,
+   "base_loops": 15,
+   "one_over": 4.41747572815534,
+   "times_shapes": 12.666666666666666
+  }
+ ],
+ "one_or_three_each_other_length": [
+  {
+   "box": "左右を1本ずつ足す",
+   "left": 9,
+   "right": 1,
+   "straights": 4,
+   "straight_length": 0.7,
+   "orders": 10010,
+   "loops": 0,
+   "loop_pct": 0.0,
+   "shapes": 0,
+   "shapes_mirror_apart": 0,
+   "crossing_shapes": 0
+  },
+  {
+   "box": "左右を1本ずつ足す",
+   "left": 9,
+   "right": 1,
+   "straights": 4,
+   "straight_length": 1.2,
+   "orders": 10010,
+   "loops": 0,
+   "loop_pct": 0.0,
+   "shapes": 0,
+   "shapes_mirror_apart": 0,
+   "crossing_shapes": 0
+  },
+  {
+   "box": "左右を3本ずつ足す",
+   "left": 11,
+   "right": 3,
+   "straights": 4,
+   "straight_length": 0.7,
+   "orders": 1113840,
+   "loops": 0,
+   "loop_pct": 0.0,
+   "shapes": 0,
+   "shapes_mirror_apart": 0,
+   "crossing_shapes": 0
+  },
+  {
+   "box": "左右を3本ずつ足す",
+   "left": 11,
+   "right": 3,
+   "straights": 4,
+   "straight_length": 1.2,
+   "orders": 1113840,
+   "loops": 0,
+   "loop_pct": 0.0,
+   "shapes": 0,
+   "shapes_mirror_apart": 0,
+   "crossing_shapes": 0
+  }
+ ],
+ "integer_check": [
+  {
+   "left": 8,
+   "right": 0,
+   "straights": 4,
+   "orders": 495,
+   "same": 495
+  },
+  {
+   "left": 9,
+   "right": 1,
+   "straights": 4,
+   "orders": 10010,
+   "same": 10010
+  },
+  {
+   "left": 10,
+   "right": 2,
+   "straights": 4,
+   "orders": 120120,
+   "same": 120120
+  },
+  {
+   "left": 11,
+   "right": 3,
+   "straights": 4,
+   "orders": 1113840,
+   "same": 1113840
+  }
+ ],
+ "only_when_straight_is_radius": {
+  "orders": 32,
+  "shapes": [
+   {
+    "order": "左左左左右右左左左左直直左左直直",
+    "orders": 16
+   },
+   {
+    "order": "左左左右左左右左左左直直左左直直",
+    "orders": 16
+   }
+  ],
+  "loops_only_at_0.7": 0
+ }
+}
