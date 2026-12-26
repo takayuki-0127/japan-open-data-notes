@@ -42,7 +42,7 @@ plt.close(fig)
 ck = pd.read_csv(RES / "choose_k.csv")
 ckp = pd.read_csv(RES / "choose_k_pref.csv")
 fig, axs = plt.subplots(1, 2, figsize=(11.5, 4.2))
-axs[0].plot(ck.k, ck.silhouette, "o-", color=COL[0], label="市区町村（1,740）")
+axs[0].plot(ck.k, ck.silhouette, "o-", color=COL[0], label=f"市区町村（{summ['n_units']:,}）")
 axs[0].plot(ckp.k, ckp.silhouette, "s--", color=COL[1], label="都道府県（47）")
 axs[0].set_title("まとまりのよさ（シルエット）")
 axs[0].set_xlabel("型の数 k")
@@ -71,13 +71,13 @@ for i in range(3):
             label=f"{names[i]}：{int(r.n)}市区町村・人口の{r.pop_share*100:.0f}%")
 ax.set_xlabel("年齢")
 ax.set_ylabel("その年齢の人の割合（%）")
-ax.set_title("3つに分けたときの、型ごとの平均の形（2020年）")
+ax.set_title("3つに分けたときの、型ごとの平均の形（2025年）")
 ax.legend(frameon=False, fontsize=9.5)
 fig.tight_layout()
 fig.savefig(FIG / "f171_3_types_k3.png", bbox_inches="tight")
 plt.close(fig)
 
-# 4. 第1主成分の分布と、型の境目／2015年との比較
+# 4. 第1主成分の分布と、型の境目／2020年との比較
 ub = pd.read_csv(RES / "types_by_unit.csv", dtype={"code": str})
 sc = sc.set_index(sc.columns[0])
 x = sc["fpc1"]
@@ -103,7 +103,7 @@ plt.close(fig)
 rob = pd.read_csv(RES / "robustness_ari.csv")
 pv = rob.pivot_table(index="check", columns="k", values="ari")
 order = ["平滑化 λ=0", "平滑化 λ=1", "平滑化 λ=100", "平滑化 λ=1000", "年齢 0〜84歳", "年齢 0〜99歳",
-         "人口1,000人以上だけ", "人口5,000人以上だけ", "男性だけ", "女性だけ", "2015年（同じ手順で分け直し）",
+         "人口1,000人以上だけ", "人口5,000人以上だけ", "男性だけ", "女性だけ", "2020年（同じ手順で分け直し）",
          "ウォード法（階層）", "混合正規分布"]
 pv = pv.loc[order]
 fig, ax = plt.subplots(figsize=(7.5, 6.2))

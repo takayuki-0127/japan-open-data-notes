@@ -6,7 +6,7 @@
 3. 平滑化した曲線の主成分（等間隔の格子なので、ふつうの主成分分析が関数主成分にあたる）
 4. 主成分得点（累積寄与95%まで）を k-means で k=2〜10 に分け、シルエット・GMM の BIC・
    復元抽出での安定性（ARI）を比べて「いくつの型か」を判断する
-5. 頑健性：λ／年齢の範囲／年（2015年）／男女別／人口の小さい町村を除く／都道府県単位
+5. 頑健性：λ／年齢の範囲／年（2020年）／男女別／人口の小さい町村を除く／都道府県単位
 
 乱数の種はすべて 171。
 """
@@ -22,7 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA, RES = ROOT / "data", ROOT / "results"
 RES.mkdir(exist_ok=True)
 SEED = 171
-CODE_15_TO_20 = {"04423": "04216", "40305": "40231"}  # 町→市で番号が変わった2つ
+CODE_15_TO_20 = {"04423": "04216", "40305": "40231"}  # 町→市で番号が変わった2つ（2015年のデータを使うときだけ）
+BASE, PREV = 2025, 2020  # 主な年と、比べる年（2020年は2025年と同じ方法で補完し直した遡及値）
 
 units = pd.read_csv(DATA / "units.csv", dtype={"code": str}).set_index("code")
 
@@ -88,9 +89,9 @@ def choose_k(Z, ks=range(2, 11), nboot=50):
 
 def main():
     out = {}
-    pop = units["pop2020"]
-    keep = pop[pop > 0].index  # 2020年に人口0の町を除く
-    c20 = load(2020, 0).loc[keep]
+    pop = units[f"pop{BASE}"]
+    keep = pop[pop > 0].index  # 主な年に人口0の町を除く
+    c20 = load(BASE, 0).loc[keep]
     S = curves(c20)
     mu, Vt, ratio, Z, q = fpca(S)
     out["n_units"] = int(len(S))
@@ -163,9 +164,9 @@ def pipeline(counts, amax=94, lam=10.0, k=3):
 
 def stage2():
     out = json.load(open(RES / "_stage1.json"))
-    pop = units["pop2020"]
+    pop = units[f"pop{BASE}"]
     keep = pop[pop > 0].index
-    c20 = load(2020, 0).loc[keep]
+    c20 = load(BASE, 0).loc[keep]
     fe = features(c20)
     S, Z, _, ratio = pipeline(c20)
     corr = pd.DataFrame({f"fpc{j+1}": [np.corrcoef(Z[:, j], fe[c])[0, 1] for c in fe.columns[1:]] for j in range(4)},
@@ -223,7 +224,7 @@ def stage2():
             _, _, l, _ = pipeline(c20, amax=amax, k=k)
             add(f"年齢 0〜{amax}歳", l, keep, k)
         for sx, nm in ((1, "男性だけ"), (2, "女性だけ")):
-            _, _, l, _ = pipeline(load(2020, sx).loc[keep], k=k)
+            _, _, l, _ = pipeline(load(BASE, sx).loc[keep], k=k)
             add(nm, l, keep, k)
         for th in (1000, 5000):
             idx = fe.index[fe["pop"] >= th]
@@ -234,16 +235,16 @@ def stage2():
         add("ウォード法（階層）", l, keep, k)
         l = GaussianMixture(k, random_state=SEED, n_init=3).fit(Zw).predict(Zw)
         add("混合正規分布", l, keep, k)
-        c15 = load(2015, 0)
+        c15 = load(PREV, 0)
         idx = keep.intersection(c15.index[c15.sum(1) > 0])
         _, _, l, _ = pipeline(c15.loc[idx], k=k)
-        add("2015年（同じ手順で分け直し）", l, idx, k)
+        add(f"{PREV}年（同じ手順で分け直し）", l, idx, k)
     rob = pd.DataFrame(rows)
     rob.to_csv(RES / "robustness_ari.csv", index=False)
     print(rob.pivot_table(index="check", columns="k", values="ari").round(2).to_string())
 
-    # ---- 2015年→2020年：2020年の軸と中心で2015年を分類し、型の移り変わりを数える
-    c15 = load(2015, 0)
+    # ---- PREV年→BASE年：BASE年の軸と中心でPREV年を分類し、型の移り変わりを数える
+    c15 = load(PREV, 0)
     idx = keep.intersection(c15.index[c15.sum(1) > 0])
     S20 = curves(c20)
     mu, Vt, _, Z20, q = fpca(S20)
@@ -256,18 +257,18 @@ def stage2():
         perm = {old: new for old, new in zip(m.labels_, l20)}
         l15 = np.array([perm[x] for x in m.predict(Z15)])
         l20s = pd.Series(l20, index=keep).loc[idx].to_numpy()
-        ct = pd.crosstab(pd.Series(l15 + 1, name="2015"), pd.Series(l20s + 1, name="2020"))
-        ct.to_csv(RES / f"transition_2015_2020_k{k}.csv")
+        ct = pd.crosstab(pd.Series(l15 + 1, name=str(PREV)), pd.Series(l20s + 1, name=str(BASE)))
+        ct.to_csv(RES / f"transition_{PREV}_{BASE}_k{k}.csv")
         trans[k] = ct
         out[f"k{k}_moved_share"] = float((l15 != l20s).mean())
-        out[f"k{k}_2015_counts"] = [int(x) for x in np.bincount(l15, minlength=k)]
-        out[f"k{k}_2020_counts"] = [int(x) for x in np.bincount(l20s, minlength=k)]
-    # 2015→2020 の1本目の主成分得点の動き
+        out[f"k{k}_prev_counts"] = [int(x) for x in np.bincount(l15, minlength=k)]
+        out[f"k{k}_base_counts"] = [int(x) for x in np.bincount(l20s, minlength=k)]
+    # PREV→BASE の1本目の主成分得点の動き
     out["fpc1_shift_median"] = float(np.median(Z20[[keep.get_loc(c) for c in idx], 0] - Z15[:, 0]))
-    out["fpc1_sd_2020"] = float(Z20[:, 0].std())
+    out["fpc1_sd_base"] = float(Z20[:, 0].std())
 
     # ---- 都道府県（代替案）
-    pc = load(2020, 0, pref=True)
+    pc = load(BASE, 0, pref=True)
     Sp = curves(pc)
     _, _, rp, Zp, qp = fpca(Sp)
     ktp = choose_k(Zp, ks=range(2, 8), nboot=50)

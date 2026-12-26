@@ -35,10 +35,10 @@ def fig1(t):
 
 
 def fig2(a):
-    a = a[(a["size"] == "100+") & (a.measure == "度数率") & a.period.isin(["1965-1990", "1990-2010", "2010-2024"])]
+    a = a[(a["size"] == "100+") & (a.measure == "度数率") & a.period.isin(["1965-1990", "1990-2010", "2010-2025"])]
     order = ["調査産業計", "鉱業", "建設業（職別・設備工事業）", "建設業（総合工事業）", "製造業", "運輸業", "電気・ガス・水道業", "サービス業（一部）", "林業（農業，林業）", "卸売・小売業"]
     fig, ax = plt.subplots(figsize=(9, 5.8))
-    for j, (per, col) in enumerate(zip(["1965-1990", "1990-2010", "2010-2024"], [C[0], C[4], C[1]])):
+    for j, (per, col) in enumerate(zip(["1965-1990", "1990-2010", "2010-2025"], [C[0], C[4], C[1]])):
         for i, ind in enumerate(order):
             r = a[(a.ind_ja == ind) & (a.period == per)]
             if r.empty:
@@ -96,7 +96,7 @@ def fig5(dd):
             r = r.iloc[0]; yy = i + (j - 1) * 0.25
             ax.errorbar(r.pct, yy, xerr=[[r.pct - r.lo], [r.hi - r.pct]], fmt="o", color=col, capsize=2, label=lb if i == 0 else None)
     ax.axvline(0, color="#444", lw=0.8); ax.set_yticks(range(len(inds))); ax.set_yticklabels(inds); ax.invert_yaxis()
-    ax.set_xlabel("年あたり変化率（%、2012〜2024年、95%区間）")
+    ax.set_xlabel("年あたり変化率（%、2012〜2025年、95%区間）")
     ax.set_title("分母と統計を替えると向きが変わる：労働者あたりは横ばい、時間あたりは上向き")
     ax.legend(frameon=False, fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2)
     fig.set_size_inches(9, 6.2); fig.tight_layout(); fig.savefig(F / "f188_5_denominator.png", dpi=150); plt.close(fig)

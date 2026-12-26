@@ -36,7 +36,7 @@ def trend(df, ycol="rate", xcol="year", w=None):
 
 def part_a(t):
     out = []
-    PER = {"1965-1990": (1965, 1990), "1990-2010": (1990, 2010), "2010-2024": (2010, 2024), "2015-2024": (2015, 2024)}
+    PER = {"1965-1990": (1965, 1990), "1990-2010": (1990, 2010), "2010-2025": (2010, 2025), "2015-2025": (2015, 2025)}
     for (size, ind), g in t[t.old_scope == 0].groupby(["size", "ind"]):
         for lab, (a, b) in PER.items():
             h = g[(g.year >= a) & (g.year <= b) & (g.fr > 0)]
@@ -117,12 +117,12 @@ def shift_share(sen, emp, y0, y1, ag_forestry_share=0.0, weights="mid"):
 
 
 def part_d(t, sen):
-    """分母を変える：年千人率（労働者あたり）と度数率（労働時間あたり、規模別）の 2012〜2024 年の変化率"""
+    """分母を変える：年千人率（労働者あたり）と度数率（労働時間あたり、規模別）の 2012〜2025 年の変化率"""
     pairs = {"全産業": ("total", "全産業"), "製造業": ("manuf", "製造業"), "建設業": ("constr_spec", "建設業"),
              "運輸業": ("transport", "運輸業"), "卸売・小売業": ("trade", "商業"), "林業": ("forestry", "林業")}
     out = []
     for lab, (k, sk) in pairs.items():
-        s = sen[(sen.year >= 2012) & (sen.year <= 2024)][["year", sk]].rename(columns={sk: "rate"})
+        s = sen[(sen.year >= 2012) & (sen.year <= 2025)][["year", sk]].rename(columns={sk: "rate"})
         r = trend(s); r.update(ind=lab, denom="労働者数（年千人率・休業4日以上）"); out.append(r)
         for size in ["100+", "30-99"]:
             h = t[(t.ind == k) & (t["size"] == size) & (t.old_scope == 0) & (t.year >= 2012) & (t.fr > 0)]
