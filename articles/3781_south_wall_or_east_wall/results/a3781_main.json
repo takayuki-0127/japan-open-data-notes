@@ -1,0 +1,453 @@
+{
+ "field_check": {
+  "expected": {
+   "yard1_house1": [
+    2.9387,
+    11.3916,
+    -11.9386,
+    -3.1515,
+    3.3303
+   ],
+   "yard1_house2": [
+    9.8523,
+    18.5769,
+    -3.8479,
+    5.5984,
+    5.9356
+   ],
+   "yard1_house3": [
+    -10.0372,
+    -2.7063,
+    1.9701,
+    8.8615,
+    4.0867
+   ],
+   "yard1_winter_row1_first4": [
+    1.3333,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yard1_winter_row12_first4": [
+    5.75,
+    6.0833,
+    6.25,
+    6.3333
+   ],
+   "yard1_to_5_winter_mean": [
+    3.7357,
+    2.0282,
+    2.0951,
+    2.9952,
+    3.3203
+   ],
+   "daylight_winter_october_summer": [
+    9.0,
+    10.6667,
+    13.8333
+   ],
+   "winter_slots_all": 2093630,
+   "summer_slots_all": 7062768,
+   "mean_winter": 3.029,
+   "mean_october": 5.5423,
+   "mean_summer": 10.2181,
+   "mean_year": 6.7826,
+   "sd_place_winter": 2.4014,
+   "sd_place_summer": 1.5666,
+   "sd_place_year": 2.0062,
+   "pct_winter_zero": 25.7135,
+   "pct_year_6up": 69.5851
+  },
+  "got": {
+   "yard1_house1": [
+    2.9387,
+    11.3916,
+    -11.9386,
+    -3.1515,
+    3.3303
+   ],
+   "yard1_house2": [
+    9.8523,
+    18.5769,
+    -3.8479,
+    5.5984,
+    5.9356
+   ],
+   "yard1_house3": [
+    -10.0372,
+    -2.7063,
+    1.9701,
+    8.8615,
+    4.0867
+   ],
+   "yard1_winter_row1_first4": [
+    1.3333,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yard1_winter_row12_first4": [
+    5.75,
+    6.0833,
+    6.25,
+    6.3333
+   ],
+   "yard1_to_5_winter_mean": [
+    3.7357,
+    2.0282,
+    2.0951,
+    2.9952,
+    3.3203
+   ],
+   "daylight_winter_october_summer": [
+    9.0,
+    10.6667,
+    13.8333
+   ],
+   "winter_slots_all": 2093630,
+   "summer_slots_all": 7062768,
+   "mean_winter": 3.029,
+   "mean_october": 5.5423,
+   "mean_summer": 10.2181,
+   "mean_year": 6.7826,
+   "sd_place_winter": 2.4014,
+   "sd_place_summer": 1.5666,
+   "sd_place_year": 2.0062,
+   "pct_winter_zero": 25.7135,
+   "pct_year_6up": 69.5851
+  },
+  "all_equal": true
+ },
+ "main": {
+  "case": "主な場",
+  "winter_no_wall": 9.066666666666665,
+  "winter_south_cut": 3.9559244791666663,
+  "winter_east_cut": 1.0445421006944444,
+  "winter_south_minus_east": 2.911382378472222,
+  "summer_no_wall": 13.800000000000002,
+  "summer_south_cut": 0.2203450520833334,
+  "summer_east_cut": 1.822422960069445,
+  "summer_south_minus_east": -1.6020779079861116,
+  "winter_ratio_south_over_east": 3.7872331584688097,
+  "summer_ratio_east_over_south": 8.270768700448121
+ },
+ "west_equals_east_mirrored": true,
+ "west_cut": [
+  1.0445421006944444,
+  1.822422960069445
+ ],
+ "zones": [
+  {
+   "season": "冬",
+   "south_within_1m": 8.662499999999998,
+   "south_beyond_1m": 3.014609375,
+   "south_beyond_1m_max": 9.066666666666666,
+   "east_within_1m": 3.3665364583333335,
+   "east_beyond_1m": 0.7128286210317459
+  },
+  {
+   "season": "夏",
+   "south_within_1m": 1.3220703125000006,
+   "south_beyond_1m": 0.0,
+   "south_beyond_1m_max": 0.0,
+   "east_within_1m": 5.512847222222224,
+   "east_beyond_1m": 1.2952194940476194
+  }
+ ],
+ "summer_reach": {
+  "counted_m": 0.3068204499256336,
+  "formula_noon_m": 0.3068146143713116,
+  "beyond_1m_max_by_grid_step": {
+   "12.5cm・1.0分": 0.0,
+   "12.5cm・0.5分": 0.0,
+   "6.25cm・0.5分": 0.0
+  }
+ },
+ "same_place": [
+  {
+   "season": "冬",
+   "south_bigger_pct": 61.067708333333336,
+   "east_bigger_pct": 38.83463541666667,
+   "same_pct": 0.09765625
+  },
+  {
+   "season": "夏",
+   "south_bigger_pct": 3.8736979166666665,
+   "east_bigger_pct": 75.5859375,
+   "same_pct": 20.540364583333336
+  }
+ ],
+ "months": [
+  {
+   "month": 1,
+   "no_wall": 9.333333333333332,
+   "south_cut": 3.700466579861111,
+   "east_cut": 1.125309244791667,
+   "south_minus_east": 2.575157335069444
+  },
+  {
+   "month": 2,
+   "no_wall": 10.233333333333333,
+   "south_cut": 2.888899739583333,
+   "east_cut": 1.3991699218749993,
+   "south_minus_east": 1.4897298177083338
+  },
+  {
+   "month": 3,
+   "no_wall": 11.233333333333333,
+   "south_cut": 1.8761935763888886,
+   "east_cut": 1.6931152343749993,
+   "south_minus_east": 0.18307834201388928
+  },
+  {
+   "month": 4,
+   "no_wall": 12.400000000000004,
+   "south_cut": 0.8996961805555556,
+   "east_cut": 1.9232204861111113,
+   "south_minus_east": -1.0235243055555556
+  },
+  {
+   "month": 5,
+   "no_wall": 13.300000000000002,
+   "south_cut": 0.38562282986111124,
+   "east_cut": 1.8691243489583338,
+   "south_minus_east": -1.4835015190972225
+  },
+  {
+   "month": 6,
+   "no_wall": 13.800000000000002,
+   "south_cut": 0.22289496527777777,
+   "east_cut": 1.8285373263888893,
+   "south_minus_east": -1.6056423611111115
+  },
+  {
+   "month": 7,
+   "no_wall": 13.599999999999996,
+   "south_cut": 0.3126193576388889,
+   "east_cut": 1.8474121093749998,
+   "south_minus_east": -1.5347927517361108
+  },
+  {
+   "month": 8,
+   "no_wall": 12.799999999999999,
+   "south_cut": 0.6459092881944445,
+   "east_cut": 1.9039225260416675,
+   "south_minus_east": -1.2580132378472229
+  },
+  {
+   "month": 9,
+   "no_wall": 11.733333333333333,
+   "south_cut": 1.460188802083333,
+   "east_cut": 1.8462293836805543,
+   "south_minus_east": -0.38604058159722143
+  },
+  {
+   "month": 10,
+   "no_wall": 10.599999999999998,
+   "south_cut": 2.5304796006944437,
+   "east_cut": 1.5084581163194446,
+   "south_minus_east": 1.022021484374999
+  },
+  {
+   "month": 11,
+   "no_wall": 9.599999999999998,
+   "south_cut": 3.4901909722222215,
+   "east_cut": 1.2074435763888889,
+   "south_minus_east": 2.282747395833333
+  },
+  {
+   "month": 12,
+   "no_wall": 9.099999999999998,
+   "south_cut": 3.9415690104166656,
+   "east_cut": 1.0543728298611108,
+   "south_minus_east": 2.887196180555555
+  }
+ ],
+ "cases": [
+  {
+   "case": "主な場",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.9559244791666663,
+   "winter_east_cut": 1.0445421006944444,
+   "winter_south_minus_east": 2.911382378472222,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.2203450520833334,
+   "summer_east_cut": 1.822422960069445,
+   "summer_south_minus_east": -1.6020779079861116
+  },
+  {
+   "case": "塀の長さをどちらも6mに",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.131087239583333,
+   "winter_east_cut": 1.0445421006944444,
+   "winter_south_minus_east": 2.086545138888889,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.1712782118055556,
+   "summer_east_cut": 1.822422960069445,
+   "summer_south_minus_east": -1.6511447482638895
+  },
+  {
+   "case": "塀を両側へ30m延ばす",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 5.252777777777777,
+   "winter_east_cut": 1.6401041666666665,
+   "winter_south_minus_east": 3.612673611111111,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.2284722222222223,
+   "summer_east_cut": 2.135677083333334,
+   "summer_south_minus_east": -1.9072048611111114
+  },
+  {
+   "case": "塀の高さ0.9m",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 1.960807291666666,
+   "winter_east_cut": 0.626491970486111,
+   "winter_south_minus_east": 1.3343153211805547,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.10582682291666669,
+   "summer_east_cut": 0.9014431423611117,
+   "summer_south_minus_east": -0.795616319444445
+  },
+  {
+   "case": "塀の高さ3.6m",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 6.403949652777778,
+   "winter_east_cut": 1.2143663194444443,
+   "winter_south_minus_east": 5.189583333333334,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.4956597222222223,
+   "summer_east_cut": 2.9863661024305563,
+   "summer_south_minus_east": -2.490706380208334
+  },
+  {
+   "case": "北緯30度",
+   "winter_no_wall": 9.533333333333333,
+   "winter_south_cut": 3.5427734374999993,
+   "winter_east_cut": 1.1190917968749998,
+   "winter_south_minus_east": 2.4236816406249995,
+   "summer_no_wall": 13.433333333333335,
+   "summer_south_cut": 0.0915798611111111,
+   "summer_east_cut": 1.7412272135416667,
+   "summer_south_minus_east": -1.6496473524305555
+  },
+  {
+   "case": "北緯40度",
+   "winter_no_wall": 8.533333333333333,
+   "winter_south_cut": 4.410546875,
+   "winter_east_cut": 0.9470757378472222,
+   "winter_south_minus_east": 3.4634711371527773,
+   "summer_no_wall": 14.233333333333329,
+   "summer_south_cut": 0.3988932291666665,
+   "summer_east_cut": 1.9211751302083329,
+   "summer_south_minus_east": -1.5222819010416664
+  },
+  {
+   "case": "地面で調べる",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 4.470377604166666,
+   "winter_east_cut": 1.1106174045138888,
+   "winter_south_minus_east": 3.3597601996527775,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.2916775173611112,
+   "summer_east_cut": 2.062581380208334,
+   "summer_south_minus_east": -1.7709038628472227
+  },
+  {
+   "case": "太陽が10度より上",
+   "winter_no_wall": 7.700000000000002,
+   "winter_south_cut": 3.3244140625000007,
+   "winter_east_cut": 0.678000217013889,
+   "winter_south_minus_east": 2.6464138454861117,
+   "summer_no_wall": 12.566666666666665,
+   "summer_south_cut": 0.2203450520833333,
+   "summer_east_cut": 1.3906629774305557,
+   "summer_south_minus_east": -1.1703179253472225
+  }
+ ],
+ "fine": [
+  {
+   "case": "主な場（1分・12.5cm）",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.9559244791666663,
+   "winter_east_cut": 1.0445421006944444,
+   "winter_south_minus_east": 2.911382378472222,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.2203450520833334,
+   "summer_east_cut": 1.822422960069445,
+   "summer_south_minus_east": -1.6020779079861116,
+   "summer_ratio_east_over_south": 8.270768700448121
+  },
+  {
+   "case": "5分",
+   "winter_no_wall": 9.0,
+   "winter_south_cut": 3.9301215277777772,
+   "winter_east_cut": 1.0256890190972223,
+   "winter_south_minus_east": 2.904432508680555,
+   "summer_no_wall": 13.833333333333334,
+   "summer_south_cut": 0.22092013888888898,
+   "summer_east_cut": 1.8366156684027783,
+   "summer_south_minus_east": -1.6156955295138893,
+   "summer_ratio_east_over_south": 8.313482318271118
+  },
+  {
+   "case": "0.5分",
+   "winter_no_wall": 9.083333333333332,
+   "winter_south_cut": 3.963167317708333,
+   "winter_east_cut": 1.0492540147569447,
+   "winter_south_minus_east": 2.9139133029513884,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.22062174479166674,
+   "summer_east_cut": 1.8218180338541672,
+   "summer_south_minus_east": -1.6011962890625004,
+   "summer_ratio_east_over_south": 8.257654002213204
+  },
+  {
+   "case": "0.25分",
+   "winter_no_wall": 9.075000000000001,
+   "winter_south_cut": 3.9593804253472222,
+   "winter_east_cut": 1.046880425347222,
+   "winter_south_minus_east": 2.9125000000000005,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.22046440972222223,
+   "summer_east_cut": 1.822056749131945,
+   "summer_south_minus_east": -1.601592339409723,
+   "summer_ratio_east_over_south": 8.264629884831187
+  },
+  {
+   "case": "場所50cmおき",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.9444444444444433,
+   "winter_east_cut": 1.0412326388888886,
+   "winter_south_minus_east": 2.9032118055555545,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.26614583333333336,
+   "summer_east_cut": 1.8227430555555564,
+   "summer_south_minus_east": -1.556597222222223,
+   "summer_ratio_east_over_south": 6.848662752772344
+  },
+  {
+   "case": "場所25cmおき",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.9518663194444437,
+   "winter_east_cut": 1.0431857638888888,
+   "winter_south_minus_east": 2.908680555555555,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.22378472222222226,
+   "summer_east_cut": 1.8223741319444449,
+   "summer_south_minus_east": -1.5985894097222226,
+   "summer_ratio_east_over_south": 8.14342513576416
+  },
+  {
+   "case": "場所6.25cmおき",
+   "winter_no_wall": 9.066666666666665,
+   "winter_south_cut": 3.944566514756944,
+   "winter_east_cut": 1.044509548611111,
+   "winter_south_minus_east": 2.9000569661458333,
+   "summer_no_wall": 13.800000000000002,
+   "summer_south_cut": 0.2426622178819445,
+   "summer_east_cut": 1.822254774305556,
+   "summer_south_minus_east": -1.5795925564236115,
+   "summer_ratio_east_over_south": 7.509429322005477
+  }
+ ]
+}
