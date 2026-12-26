@@ -1,0 +1,537 @@
+{
+ "field_check": {
+  "expected": {
+   "cloth1_threading_1_to_10": [
+    2,
+    4,
+    1,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    2
+   ],
+   "cloth1_treadling_1_to_10": [
+    2,
+    6,
+    5,
+    4,
+    3,
+    5,
+    3,
+    6,
+    2,
+    1
+   ],
+   "cloth1_row1_first10": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "cloth1_to_5_longest": [
+    5,
+    6,
+    7,
+    7,
+    7
+   ],
+   "cloth1_to_5_long_floats": [
+    18,
+    19,
+    31,
+    24,
+    52
+   ],
+   "all_warp_up": 8000489,
+   "all_floats": 20554940,
+   "all_long_floats": 347472,
+   "mean_longest": 6.2831,
+   "pct_longest_7up": 35.91,
+   "mean_long_floats": 34.7472,
+   "mean_floats_3up": 262.7354,
+   "mean_longest_warp": 6.0143,
+   "mean_longest_weft": 5.0039,
+   "mean_long_warp_front": 11.2701,
+   "mean_long_warp_back": 11.3226,
+   "mean_long_weft_front": 6.0794,
+   "mean_long_weft_back": 6.0751
+  },
+  "got": {
+   "cloth1_threading_1_to_10": [
+    2,
+    4,
+    1,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    2
+   ],
+   "cloth1_treadling_1_to_10": [
+    2,
+    6,
+    5,
+    4,
+    3,
+    5,
+    3,
+    6,
+    2,
+    1
+   ],
+   "cloth1_row1_first10": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "cloth1_to_5_longest": [
+    5,
+    6,
+    7,
+    7,
+    7
+   ],
+   "cloth1_to_5_long_floats": [
+    18,
+    19,
+    31,
+    24,
+    52
+   ],
+   "all_warp_up": 8000489,
+   "all_floats": 20554940,
+   "all_long_floats": 347472,
+   "mean_longest": 6.2831,
+   "pct_longest_7up": 35.91,
+   "mean_long_floats": 34.7472,
+   "mean_floats_3up": 262.7354,
+   "mean_longest_warp": 6.0143,
+   "mean_longest_weft": 5.0039,
+   "mean_long_warp_front": 11.2701,
+   "mean_long_warp_back": 11.3226,
+   "mean_long_weft_front": 6.0794,
+   "mean_long_weft_back": 6.0751
+  },
+  "all_equal": true
+ },
+ "main": {
+  "before": [
+   34.7472,
+   34.38238784993552,
+   35.11201215006448
+  ],
+  "after": [
+   58.4119,
+   57.93955589355705,
+   58.88424410644296
+  ],
+  "ratio": [
+   1.6810534373992725,
+   1.6615549586966543,
+   1.7005519161018907
+  ],
+  "more": [
+   23.6647,
+   23.14238765819339,
+   24.18701234180661
+  ],
+  "warp": {
+   "before": [
+    22.5927,
+    22.310083496882264,
+    22.875316503117737
+   ],
+   "after": [
+    46.3191,
+    45.909664250734906,
+    46.72853574926509
+   ],
+   "ratio": [
+    2.0501799253741253,
+    2.017605299350173,
+    2.0827545513980774
+   ]
+  },
+  "weft": {
+   "before": [
+    12.1545,
+    11.926073110021683,
+    12.382926889978318
+   ],
+   "after": [
+    12.0928,
+    11.862388509008202,
+    12.323211490991799
+   ],
+   "ratio": [
+    0.9949236908141018,
+    0.9891436972916562,
+    1.0007036843365473
+   ]
+  },
+  "formula": {
+   "before": {
+    "warp": 22.528000000000006,
+    "weft": 12.016460905349794,
+    "all": 34.5444609053498
+   },
+   "after": {
+    "warp": 46.25,
+    "weft": 12.016460905349794,
+    "all": 58.266460905349795
+   },
+   "ratio": 1.6867092256844638,
+   "warp_ratio": 2.053000710227272
+  },
+  "longest": {
+   "before": [
+    6.2831,
+    6.25711591295157,
+    6.30908408704843
+   ],
+   "after": [
+    7.4442,
+    7.4101659791456385,
+    7.478234020854362
+   ],
+   "more": [
+    1.1611,
+    1.1188156983850661,
+    1.203384301614934
+   ],
+   "warp_before": 6.0143,
+   "warp_after": 7.3459,
+   "pct_7up_before": [
+    35.91,
+    34.969669277705584,
+    36.85033072229441
+   ],
+   "pct_7up_after": [
+    67.76,
+    66.84385966899464,
+    68.67614033100537
+   ],
+   "max_before": 16,
+   "max_after": 18
+  }
+ },
+ "one_by_one": {
+  "fewer_pct": [
+   20.91,
+   20.112894893530925,
+   21.707105106469076
+  ],
+  "same_pct": [
+   0.95,
+   0.7598629157395088,
+   1.1401370842604912
+  ],
+  "quantiles_before": [
+   11,
+   33,
+   59
+  ],
+  "quantiles_after": [
+   29,
+   57,
+   90
+  ]
+ },
+ "by_least": [
+  {
+   "least": 3,
+   "before": 262.7354,
+   "after": 308.5958,
+   "ratio": 1.1745497561424916,
+   "ratio_band_low": 1.1709933481984252,
+   "ratio_band_high": 1.178106164086558,
+   "formula_ratio": 1.1771825486390104
+  },
+  {
+   "least": 4,
+   "before": 95.0797,
+   "after": 131.7809,
+   "ratio": 1.3860045835230863,
+   "ratio_band_low": 1.3772064318776513,
+   "ratio_band_high": 1.3948027351685213,
+   "formula_ratio": 1.3914301950890513
+  },
+  {
+   "least": 5,
+   "before": 34.7472,
+   "after": 58.4119,
+   "ratio": 1.6810534373992725,
+   "ratio_band_low": 1.6615549586966543,
+   "ratio_band_high": 1.7005519161018907,
+   "formula_ratio": 1.6867092256844638
+  },
+  {
+   "least": 6,
+   "before": 12.843,
+   "after": 26.3236,
+   "ratio": 2.049645721404656,
+   "ratio_band_low": 2.0094290239602355,
+   "ratio_band_high": 2.0898624188490764,
+   "formula_ratio": 2.084776597149166
+  },
+  {
+   "least": 7,
+   "before": 4.7197,
+   "after": 12.1219,
+   "ratio": 2.568362395914995,
+   "ratio_band_low": 2.4844076962291446,
+   "ratio_band_high": 2.6523170956008455,
+   "formula_ratio": 2.612383289403195
+  }
+ ],
+ "levels": [
+  {
+   "repeat": "0",
+   "repeat_seen_pct": 0.0,
+   "long_mean": 34.7472,
+   "long_band_low": 34.38238784993552,
+   "long_band_high": 35.11201215006448,
+   "ratio": 1.0,
+   "formula_long": 34.5444609053498,
+   "warp": 22.5927,
+   "weft": 12.1545,
+   "longest": 6.2831,
+   "longest_band_low": 6.25711591295157,
+   "longest_band_high": 6.30908408704843,
+   "pct_7up": 35.91
+  },
+  {
+   "repeat": "6分の1",
+   "repeat_seen_pct": 16.804358974358973,
+   "long_mean": 58.6456,
+   "long_band_low": 58.174328601301774,
+   "long_band_high": 59.11687139869823,
+   "ratio": 1.6877791591840494,
+   "formula_long": 58.266460905349795,
+   "warp": 46.5464,
+   "weft": 12.0992,
+   "longest": 7.4803,
+   "longest_band_low": 7.446305933120559,
+   "longest_band_high": 7.51429406687944,
+   "pct_7up": 68.78999999999999
+  },
+  {
+   "repeat": "3分の1",
+   "repeat_seen_pct": 33.32666666666667,
+   "long_mean": 90.5658,
+   "long_band_low": 90.01965194738511,
+   "long_band_high": 91.11194805261488,
+   "ratio": 2.606420085647189,
+   "formula_long": 89.77646090534981,
+   "warp": 78.4156,
+   "weft": 12.1502,
+   "longest": 9.1799,
+   "longest_band_low": 9.134082584386766,
+   "longest_band_high": 9.225717415613234,
+   "pct_7up": 91.59
+  },
+  {
+   "repeat": "半分",
+   "repeat_seen_pct": 50.07717948717949,
+   "long_mean": 122.6249,
+   "long_band_low": 122.06354216622735,
+   "long_band_high": 123.18625783377264,
+   "ratio": 3.529058456508726,
+   "formula_long": 122.46246090534977,
+   "warp": 110.5113,
+   "weft": 12.1136,
+   "longest": 11.7985,
+   "longest_band_low": 11.73248659444771,
+   "longest_band_high": 11.864513405552291,
+   "pct_7up": 99.1
+  }
+ ],
+ "cases": [
+  {
+   "case": "主な場",
+   "before": 34.7472,
+   "after": 58.4119,
+   "ratio": 1.6810534373992725,
+   "longest_before": 6.2831,
+   "longest_after": 7.4442,
+   "longest_more": 1.1611,
+   "longest_more_band_low": 1.1188156983850661,
+   "longest_more_band_high": 1.203384301614934
+  },
+  {
+   "case": "①隣の縦糸も同じ枠でよい",
+   "before": 68.8653,
+   "after": 92.4075,
+   "ratio": 1.3418586719291137,
+   "longest_before": 7.5048,
+   "longest_after": 8.1788,
+   "longest_more": 0.674,
+   "longest_more_band_low": 0.6414439344886371,
+   "longest_more_band_high": 0.706556065511363
+  },
+  {
+   "case": "③枠に順に通す",
+   "before": 22.617,
+   "after": 46.284,
+   "ratio": 2.0464252553389044,
+   "longest_before": 6.0143,
+   "longest_after": 7.3459,
+   "longest_more": 1.3316,
+   "longest_more_band_low": 1.2862338229890145,
+   "longest_more_band_high": 1.3769661770109853
+  },
+  {
+   "case": "④上げる枠を1〜3つから",
+   "before": 84.1152,
+   "after": 94.2535,
+   "ratio": 1.1205287510461843,
+   "longest_before": 10.9339,
+   "longest_after": 11.0357,
+   "longest_more": 0.1018,
+   "longest_more_band_low": 0.08415218534045006,
+   "longest_more_band_high": 0.11944781465954994
+  },
+  {
+   "case": "⑤80本×80段",
+   "before": 144.7542,
+   "after": 242.7307,
+   "ratio": 1.6768473729950497,
+   "longest_before": 7.0452,
+   "longest_after": 8.505,
+   "longest_more": 1.4598,
+   "longest_more_band_low": 1.4159849740189079,
+   "longest_more_band_high": 1.503615025981092
+  },
+  {
+   "case": "⑥端に触れた浮きを除く",
+   "before": 31.6716,
+   "after": 52.3821,
+   "ratio": 1.653913916568787,
+   "longest_before": 6.1766,
+   "longest_after": 7.2795,
+   "longest_more": 1.1029,
+   "longest_more_band_low": 1.0607742533090767,
+   "longest_more_band_high": 1.1450257466909233
+  }
+ ],
+ "remake": {
+  "runs": [
+   {
+    "seed": 370501,
+    "before": 34.8412,
+    "after": 58.1505,
+    "ratio": 1.6690154185274904,
+    "warp_ratio": 2.01895941636451,
+    "weft_ratio": 0.9986862144566617,
+    "long_repeat_third": 90.3651,
+    "longest_before": 6.2777,
+    "longest_after": 7.4823,
+    "pct_7up_after": 67.83
+   },
+   {
+    "seed": 370502,
+    "before": 34.8166,
+    "after": 58.1862,
+    "ratio": 1.6712200502059362,
+    "warp_ratio": 2.025072006944231,
+    "weft_ratio": 0.9989505509607457,
+    "long_repeat_third": 89.6806,
+    "longest_before": 6.2746,
+    "longest_after": 7.4541,
+    "pct_7up_after": 67.93
+   },
+   {
+    "seed": 370503,
+    "before": 34.6711,
+    "after": 58.2119,
+    "ratio": 1.6789747080421444,
+    "warp_ratio": 2.036545217038253,
+    "weft_ratio": 1.0044207634350415,
+    "long_repeat_third": 89.7297,
+    "longest_before": 6.2694,
+    "longest_after": 7.4753,
+    "pct_7up_after": 68.02
+   },
+   {
+    "seed": 370504,
+    "before": 34.5733,
+    "after": 58.3007,
+    "ratio": 1.6862926015161988,
+    "warp_ratio": 2.04674902642989,
+    "weft_ratio": 1.0016771910404454,
+    "long_repeat_third": 90.19,
+    "longest_before": 6.248,
+    "longest_after": 7.4614,
+    "pct_7up_after": 67.9
+   },
+   {
+    "seed": 370505,
+    "before": 34.795,
+    "after": 58.2214,
+    "ratio": 1.6732691478660726,
+    "warp_ratio": 2.0303058277394594,
+    "weft_ratio": 0.9990786011339016,
+    "long_repeat_third": 90.1802,
+    "longest_before": 6.2565,
+    "longest_after": 7.4804,
+    "pct_7up_after": 67.23
+   }
+  ],
+  "range": {
+   "before": [
+    34.5733,
+    34.8412
+   ],
+   "after": [
+    58.1505,
+    58.3007
+   ],
+   "ratio": [
+    1.6690154185274904,
+    1.6862926015161988
+   ],
+   "warp_ratio": [
+    2.01895941636451,
+    2.04674902642989
+   ],
+   "weft_ratio": [
+    0.9986862144566617,
+    1.0044207634350415
+   ],
+   "long_repeat_third": [
+    89.6806,
+    90.3651
+   ],
+   "longest_before": [
+    6.248,
+    6.2777
+   ],
+   "longest_after": [
+    7.4541,
+    7.4823
+   ],
+   "pct_7up_after": [
+    67.23,
+    68.02
+   ]
+  }
+ }
+}

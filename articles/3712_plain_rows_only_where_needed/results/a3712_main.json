@@ -1,0 +1,408 @@
+{
+ "field_check": {
+  "expected": {
+   "cloth1_threading_1_to_10": [
+    2,
+    4,
+    1,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    2
+   ],
+   "cloth1_treadling_1_to_10": [
+    2,
+    6,
+    5,
+    4,
+    3,
+    5,
+    3,
+    6,
+    2,
+    1
+   ],
+   "cloth1_row1_first10": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "cloth1_to_5_longest": [
+    5,
+    6,
+    7,
+    7,
+    7
+   ],
+   "cloth1_to_5_long_floats": [
+    18,
+    19,
+    31,
+    24,
+    52
+   ],
+   "all_warp_up": 8000489,
+   "all_floats": 20554940,
+   "all_long_floats": 347472,
+   "mean_longest": 6.2831,
+   "pct_longest_7up": 35.91,
+   "mean_long_floats": 34.7472,
+   "mean_floats_3up": 262.7354,
+   "mean_longest_warp": 6.0143,
+   "mean_longest_weft": 5.0039,
+   "mean_long_warp_front": 11.2701,
+   "mean_long_warp_back": 11.3226,
+   "mean_long_weft_front": 6.0794,
+   "mean_long_weft_back": 6.0751
+  },
+  "got": {
+   "cloth1_threading_1_to_10": [
+    2,
+    4,
+    1,
+    3,
+    2,
+    4,
+    2,
+    1,
+    4,
+    2
+   ],
+   "cloth1_treadling_1_to_10": [
+    2,
+    6,
+    5,
+    4,
+    3,
+    5,
+    3,
+    6,
+    2,
+    1
+   ],
+   "cloth1_row1_first10": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "cloth1_to_5_longest": [
+    5,
+    6,
+    7,
+    7,
+    7
+   ],
+   "cloth1_to_5_long_floats": [
+    18,
+    19,
+    31,
+    24,
+    52
+   ],
+   "all_warp_up": 8000489,
+   "all_floats": 20554940,
+   "all_long_floats": 347472,
+   "mean_longest": 6.2831,
+   "pct_longest_7up": 35.91,
+   "mean_long_floats": 34.7472,
+   "mean_floats_3up": 262.7354,
+   "mean_longest_warp": 6.0143,
+   "mean_longest_weft": 5.0039,
+   "mean_long_warp_front": 11.2701,
+   "mean_long_warp_back": 11.3226,
+   "mean_long_weft_front": 6.0794,
+   "mean_long_weft_back": 6.0751
+  },
+  "all_equal": true
+ },
+ "main": {
+  "added": [
+   2.543,
+   2.5115311102632756,
+   2.5744688897367247
+  ],
+  "pct_of_every1": [
+   6.3575,
+   6.278827775658189,
+   6.436172224341811
+  ],
+  "none_pct": [
+   8.63,
+   8.079591670639967,
+   9.180408329360034
+  ],
+  "quantiles": [
+   1,
+   2,
+   5
+  ],
+  "max": 10,
+  "counts": {
+   "0": 863,
+   "1": 1979,
+   "2": 2404,
+   "3": 2180,
+   "4": 1402,
+   "5": 731,
+   "6": 297,
+   "7": 104,
+   "8": 32,
+   "9": 6,
+   "10": 2
+  },
+  "early_mean": 0.1584,
+  "no_long_warp_pct": 9.44,
+  "added_though_no_long_pct": 0.8099999999999999,
+  "long_warp_before": 22.5505,
+  "formula_long_warp_before": 22.528000000000006
+ },
+ "woven": {
+  "warp_before": [
+   6.0143,
+   5.987139409783886,
+   6.041460590216115
+  ],
+  "warp_after": [
+   3.9979,
+   3.9970027138880844,
+   3.9987972861119156
+  ],
+  "warp_after_max": 4,
+  "weft_before": [
+   6.6429,
+   6.609592290447316,
+   6.676207709552684
+  ],
+  "weft_after": [
+   6.6429,
+   6.609592290447316,
+   6.676207709552684
+  ],
+  "weft_same_all": true
+ },
+ "fewest": {
+  "cloths": 1000,
+  "fewest": [
+   2.251,
+   2.162908541484072,
+   2.3390914585159277
+  ],
+  "in_order": [
+   2.491,
+   2.3939380102189314,
+   2.588061989781069
+  ],
+  "diff": [
+   0.24,
+   0.20037071890735436,
+   0.2796292810926456
+  ],
+  "same_pct": [
+   84.6,
+   82.36169703924062,
+   86.83830296075936
+  ],
+  "diff_max": 4
+ },
+ "fewest_other_seed": {
+  "seed": 370501,
+  "cloths": 1000,
+  "fewest": [
+   2.24,
+   2.149361102998494,
+   2.3306388970015064
+  ],
+  "in_order": [
+   2.503,
+   2.40444260258009,
+   2.6015573974199104
+  ],
+  "diff": [
+   0.263,
+   0.2238868640095555,
+   0.30211313599044454
+  ],
+  "same_pct": [
+   83.1,
+   80.77610130833352,
+   85.42389869166647
+  ],
+  "diff_max": 3
+ },
+ "by_allowed": [
+  {
+   "allowed": 2,
+   "added_mean": 28.5757,
+   "added_band_low": 28.461405830513193,
+   "added_band_high": 28.68999416948681,
+   "pct_of_every1": 71.43925,
+   "none_pct": 0.0,
+   "added_max": 52
+  },
+  {
+   "allowed": 3,
+   "added_mean": 7.5476,
+   "added_band_low": 7.493214664751356,
+   "added_band_high": 7.601985335248644,
+   "pct_of_every1": 18.869,
+   "none_pct": 0.1,
+   "added_max": 20
+  },
+  {
+   "allowed": 4,
+   "added_mean": 2.543,
+   "added_band_low": 2.5115311102632756,
+   "added_band_high": 2.5744688897367247,
+   "pct_of_every1": 6.3575,
+   "none_pct": 8.63,
+   "added_max": 10
+  },
+  {
+   "allowed": 5,
+   "added_mean": 0.9264,
+   "added_band_low": 0.9076138840506707,
+   "added_band_high": 0.9451861159493293,
+   "pct_of_every1": 2.316,
+   "none_pct": 39.51,
+   "added_max": 6
+  },
+  {
+   "allowed": 6,
+   "added_mean": 0.3528,
+   "added_band_low": 0.3412149724267921,
+   "added_band_high": 0.3643850275732079,
+   "pct_of_every1": 0.882,
+   "none_pct": 70.17,
+   "added_max": 5
+  }
+ ],
+ "same_length": [
+  {
+   "allowed": 3,
+   "every": 1,
+   "regular_rows": 40,
+   "added_mean": 7.5476,
+   "pct": 18.869
+  },
+  {
+   "allowed": 5,
+   "every": 2,
+   "regular_rows": 20,
+   "added_mean": 0.9264,
+   "pct": 4.632
+  }
+ ],
+ "cases": [
+  {
+   "case": "主な場",
+   "pattern_rows": 40,
+   "added_mean": 2.543,
+   "pct_of_every1": 6.3575,
+   "none_pct": 8.63
+  },
+  {
+   "case": "②続けて同じ踏み方でよい",
+   "pattern_rows": 40,
+   "added_mean": 5.0467,
+   "pct_of_every1": 12.61675,
+   "none_pct": 0.64
+  },
+  {
+   "case": "④上げる枠を1〜3つから",
+   "pattern_rows": 40,
+   "added_mean": 4.1203,
+   "pct_of_every1": 10.30075,
+   "none_pct": 1.26
+  },
+  {
+   "case": "⑤80本×柄80段",
+   "pattern_rows": 80,
+   "added_mean": 5.2882,
+   "pct_of_every1": 6.610249999999999,
+   "none_pct": 0.6
+  }
+ ],
+ "remake": {
+  "runs": [
+   {
+    "seed": 370501,
+    "added_mean": 2.5384,
+    "pct_of_every1": 6.346000000000001,
+    "none_pct": 8.12,
+    "added_mean_allow3": 7.6061,
+    "pct_allow3": 19.01525
+   },
+   {
+    "seed": 370502,
+    "added_mean": 2.5482,
+    "pct_of_every1": 6.3705,
+    "none_pct": 8.53,
+    "added_mean_allow3": 7.6039,
+    "pct_allow3": 19.00975
+   },
+   {
+    "seed": 370503,
+    "added_mean": 2.5436,
+    "pct_of_every1": 6.359,
+    "none_pct": 8.21,
+    "added_mean_allow3": 7.5802,
+    "pct_allow3": 18.950499999999998
+   },
+   {
+    "seed": 370504,
+    "added_mean": 2.5208,
+    "pct_of_every1": 6.302,
+    "none_pct": 8.62,
+    "added_mean_allow3": 7.5936,
+    "pct_allow3": 18.984
+   },
+   {
+    "seed": 370505,
+    "added_mean": 2.5455,
+    "pct_of_every1": 6.3637500000000005,
+    "none_pct": 8.309999999999999,
+    "added_mean_allow3": 7.5893,
+    "pct_allow3": 18.97325
+   }
+  ],
+  "range": {
+   "added_mean": [
+    2.5208,
+    2.5482
+   ],
+   "pct_of_every1": [
+    6.302,
+    6.3705
+   ],
+   "none_pct": [
+    8.12,
+    8.62
+   ],
+   "added_mean_allow3": [
+    7.5802,
+    7.6061
+   ],
+   "pct_allow3": [
+    18.950499999999998,
+    19.01525
+   ]
+  }
+ }
+}
