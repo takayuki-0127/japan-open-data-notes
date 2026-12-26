@@ -1,0 +1,1016 @@
+{
+ "field_check": {
+  "expected": {
+   "window1_first3_x": [
+    80.5113,
+    31.7769,
+    36.8173
+   ],
+   "window1_first3_y": [
+    81.2345,
+    72.1821,
+    67.3093
+   ],
+   "window1_first3_r": [
+    0.1516,
+    0.1101,
+    0.1747
+   ],
+   "window1_count_0_10_20_40_80": [
+    790,
+    674,
+    521,
+    238,
+    55
+   ],
+   "window1_never_merged_0_10_20_40_80": [
+    780,
+    567,
+    335,
+    56,
+    2
+   ],
+   "window1_joined_in_largest_0_10_20_40_80": [
+    2,
+    4,
+    9,
+    15,
+    32
+   ],
+   "mean100_count_0_10_20_40_80": [
+    790.73,
+    690.43,
+    529.95,
+    251.46,
+    57.49
+   ],
+   "mean100_cover_pct_0_10_20_40_80": [
+    0.5835,
+    6.9366,
+    17.4798,
+    37.2731,
+    53.4847
+   ],
+   "mean100_water_mm3_0_10_20_40_80": [
+    6.293,
+    266.5616,
+    1235.677,
+    5771.9722,
+    21207.6707
+   ],
+   "flow_window1_first_minute": 47.2696,
+   "flow_windows1_to_5_runs": [
+    34,
+    47,
+    46,
+    43,
+    39
+   ],
+   "flow20_mean_first_minute": 45.8738,
+   "flow20_mean_runs": 42.05,
+   "flow20_mean_water_before_first": 8255.3533,
+   "flow20_mean_water_90_180": 1845.7421,
+   "flow20_mean_upper_water_90_180": 1124.2908
+  },
+  "got": {
+   "window1_first3_x": [
+    80.5113,
+    31.7769,
+    36.8173
+   ],
+   "window1_first3_y": [
+    81.2345,
+    72.1821,
+    67.3093
+   ],
+   "window1_first3_r": [
+    0.1516,
+    0.1101,
+    0.1747
+   ],
+   "window1_count_0_10_20_40_80": [
+    790,
+    674,
+    521,
+    238,
+    55
+   ],
+   "window1_never_merged_0_10_20_40_80": [
+    780,
+    567,
+    335,
+    56,
+    2
+   ],
+   "window1_joined_in_largest_0_10_20_40_80": [
+    2,
+    4,
+    9,
+    15,
+    32
+   ],
+   "mean100_count_0_10_20_40_80": [
+    790.73,
+    690.43,
+    529.95,
+    251.46,
+    57.49
+   ],
+   "mean100_cover_pct_0_10_20_40_80": [
+    0.5835,
+    6.9366,
+    17.4798,
+    37.2731,
+    53.4847
+   ],
+   "mean100_water_mm3_0_10_20_40_80": [
+    6.293,
+    266.5616,
+    1235.677,
+    5771.9722,
+    21207.6707
+   ],
+   "flow_window1_first_minute": 47.2696,
+   "flow_windows1_to_5_runs": [
+    34,
+    47,
+    46,
+    43,
+    39
+   ],
+   "flow20_mean_first_minute": 45.8738,
+   "flow20_mean_runs": 42.05,
+   "flow20_mean_water_before_first": 8255.3533,
+   "flow20_mean_water_90_180": 1845.7421,
+   "flow20_mean_upper_water_90_180": 1124.2908
+  },
+  "all_equal": true
+ },
+ "same_until_180": true,
+ "main": {
+  "windows": 100,
+  "runs": 4166,
+  "runs_per_window": 41.66,
+  "own_pct_of_total": [
+   31.5677,
+   30.9871,
+   32.1483
+  ],
+  "eaten_drops": [
+   16.0862,
+   15.7147,
+   16.4577
+  ],
+  "own_pct_each_run_mean": [
+   49.7334,
+   48.9912,
+   50.4757
+  ],
+  "fell_per_window": 19579.3091,
+  "own_per_window": 6180.7358,
+  "eaten_q10_50_90": [
+   4,
+   14,
+   32
+  ],
+  "own_pct_q10_50_90": [
+   14.9159,
+   43.0709,
+   98.1171
+  ],
+  "eaten_none_pct": 1.6083,
+  "own_water_mean": 148.3614,
+  "fell_water_mean": 469.9786,
+  "one_eaten_drop_water": 19.9934,
+  "radius_at_bottom": 5.7398,
+  "start_over_4mm_pct": 39.3663
+ },
+ "water_of_4mm": 134.0413,
+ "first_run": {
+  "windows": 100,
+  "runs": 100,
+  "runs_per_window": 1.0,
+  "own_pct_of_total": [
+   16.0518,
+   14.2347,
+   17.8689
+  ],
+  "eaten_drops": [
+   22.55,
+   19.6768,
+   25.4232
+  ],
+  "own_pct_each_run_mean": [
+   26.3913,
+   21.9577,
+   30.8248
+  ],
+  "fell_per_window": 906.7998,
+  "own_per_window": 145.5576,
+  "eaten_q10_50_90": [
+   3,
+   21,
+   42
+  ],
+  "own_pct_q10_50_90": [
+   8.3875,
+   16.5634,
+   56.6907
+  ],
+  "eaten_none_pct": 3.0,
+  "own_water_mean": 145.5576,
+  "fell_water_mean": 906.7998,
+  "one_eaten_drop_water": 33.758,
+  "radius_at_bottom": 7.2306,
+  "start_over_4mm_pct": 56.0
+ },
+ "spans": {
+  "0-90": {
+   "windows": 100,
+   "runs": 2116,
+   "runs_per_window": 21.16,
+   "own_pct_of_total": [
+    29.3485,
+    28.5942,
+    30.1029
+   ],
+   "eaten_drops": [
+    14.0709,
+    13.5943,
+    14.5475
+   ],
+   "own_pct_each_run_mean": [
+    50.5157,
+    49.4949,
+    51.5366
+   ],
+   "fell_per_window": 10913.5052,
+   "own_per_window": 3202.9526,
+   "eaten_q10_50_90": [
+    3,
+    12,
+    28
+   ],
+   "own_pct_q10_50_90": [
+    12.5273,
+    43.0391,
+    99.153
+   ],
+   "eaten_none_pct": 1.5595,
+   "own_water_mean": 151.3683,
+   "fell_water_mean": 515.7611,
+   "one_eaten_drop_water": 25.8969,
+   "radius_at_bottom": 5.8559,
+   "start_over_4mm_pct": 46.5974
+  },
+  "90-180": {
+   "windows": 100,
+   "runs": 2050,
+   "runs_per_window": 20.5,
+   "own_pct_of_total": [
+    34.3625,
+    33.4957,
+    35.2292
+   ],
+   "eaten_drops": [
+    18.1663,
+    17.6206,
+    18.7121
+   ],
+   "own_pct_each_run_mean": [
+    48.9259,
+    47.8798,
+    49.972
+   ],
+   "fell_per_window": 8665.8039,
+   "own_per_window": 2977.7832,
+   "eaten_q10_50_90": [
+    4,
+    17,
+    35
+   ],
+   "own_pct_q10_50_90": [
+    17.4474,
+    43.0709,
+    94.2126
+   ],
+   "eaten_none_pct": 1.6585,
+   "own_water_mean": 145.2577,
+   "fell_water_mean": 422.7221,
+   "one_eaten_drop_water": 15.2735,
+   "radius_at_bottom": 5.62,
+   "start_over_4mm_pct": 31.9024
+  },
+  "180-360": {
+   "windows": 100,
+   "runs": 4118,
+   "runs_per_window": 41.18,
+   "own_pct_of_total": [
+    35.2428,
+    34.7202,
+    35.7654
+   ],
+   "eaten_drops": [
+    19.1824,
+    18.8322,
+    19.5326
+   ],
+   "own_pct_each_run_mean": [
+    48.2397,
+    47.6042,
+    48.8752
+   ],
+   "fell_per_window": 16858.033,
+   "own_per_window": 5941.2376,
+   "eaten_q10_50_90": [
+    5,
+    18,
+    35
+   ],
+   "own_pct_q10_50_90": [
+    18.8692,
+    41.3942,
+    92.7152
+   ],
+   "eaten_none_pct": 1.2627,
+   "own_water_mean": 144.2748,
+   "fell_water_mean": 409.3743,
+   "one_eaten_drop_water": 13.82,
+   "radius_at_bottom": 5.5934,
+   "start_over_4mm_pct": 30.476
+  },
+  "0-360": {
+   "windows": 100,
+   "runs": 8284,
+   "runs_per_window": 82.84,
+   "own_pct_of_total": [
+    33.268,
+    32.8584,
+    33.6776
+   ],
+   "eaten_drops": [
+    17.6253,
+    17.3787,
+    17.8719
+   ],
+   "own_pct_each_run_mean": [
+    48.9909,
+    48.5025,
+    49.4793
+   ],
+   "fell_per_window": 36437.3421,
+   "own_per_window": 12121.9734,
+   "eaten_q10_50_90": [
+    4,
+    16,
+    34
+   ],
+   "own_pct_q10_50_90": [
+    16.8492,
+    42.2841,
+    95.9798
+   ],
+   "eaten_none_pct": 1.4365,
+   "own_water_mean": 146.33,
+   "fell_water_mean": 439.852,
+   "one_eaten_drop_water": 16.6534,
+   "radius_at_bottom": 5.667,
+   "start_over_4mm_pct": 34.9469
+  }
+ },
+ "by_start_height": {
+  "0-25": {
+   "runs_pct": 6.001,
+   "fell_water_pct": 3.0133,
+   "own_pct_of_total": 62.0164,
+   "own_pct_each_run_mean": 69.499,
+   "eaten_drops": 3.212,
+   "fell_water_mean": 235.997
+  },
+  "25-50": {
+   "runs_pct": 9.2895,
+   "fell_water_pct": 8.8822,
+   "own_pct_of_total": 32.7301,
+   "own_pct_each_run_mean": 39.857,
+   "eaten_drops": 10.3385,
+   "fell_water_mean": 449.3727
+  },
+  "50-75": {
+   "runs_pct": 16.1066,
+   "fell_water_pct": 20.6292,
+   "own_pct_of_total": 24.3779,
+   "own_pct_each_run_mean": 34.8383,
+   "eaten_drops": 16.3025,
+   "fell_water_mean": 601.9444
+  },
+  "75-100": {
+   "runs_pct": 68.603,
+   "fell_water_pct": 67.4753,
+   "own_pct_of_total": 32.253,
+   "own_pct_each_run_mean": 52.8389,
+   "eaten_drops": 17.9398,
+   "fell_water_mean": 462.2532
+  }
+ },
+ "by_eaten": {
+  "0-4": {
+   "runs_pct": 12.8421,
+   "fell_water_pct": 5.1407,
+   "own_pct_of_total": 79.9179,
+   "own_pct_each_run_mean": 84.889,
+   "eaten_drops": 2.3738,
+   "fell_water_mean": 188.1348
+  },
+  "5-9": {
+   "runs_pct": 19.1791,
+   "fell_water_pct": 11.7092,
+   "own_pct_of_total": 52.1267,
+   "own_pct_each_run_mean": 61.0898,
+   "eaten_drops": 7.0288,
+   "fell_water_mean": 286.93
+  },
+  "10-19": {
+   "runs_pct": 35.3577,
+   "fell_water_pct": 31.0488,
+   "own_pct_of_total": 36.0249,
+   "own_pct_each_run_mean": 48.7122,
+   "eaten_drops": 14.2091,
+   "fell_water_mean": 412.7054
+  },
+  "20-29": {
+   "runs_pct": 20.0672,
+   "fell_water_pct": 25.9702,
+   "own_pct_of_total": 24.1162,
+   "own_pct_each_run_mean": 36.0809,
+   "eaten_drops": 23.8014,
+   "fell_water_mean": 608.2271
+  },
+  "30-": {
+   "runs_pct": 12.554,
+   "fell_water_pct": 26.1311,
+   "own_pct_of_total": 14.953,
+   "own_pct_each_run_mean": 21.1212,
+   "eaten_drops": 36.9044,
+   "fell_water_mean": 978.2579
+  }
+ },
+ "remake": {
+  "374101": {
+   "windows": 40,
+   "runs": 1648,
+   "runs_per_window": 41.2,
+   "own_pct_of_total": [
+    31.4637,
+    30.5144,
+    32.413
+   ],
+   "eaten_drops": [
+    15.8981,
+    15.3887,
+    16.4075
+   ],
+   "own_pct_each_run_mean": [
+    49.3667,
+    48.0739,
+    50.6596
+   ],
+   "fell_per_window": 19476.8841,
+   "own_per_window": 6128.1508,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    15.0892,
+    42.2993,
+    97.5304
+   ],
+   "eaten_none_pct": 1.2136,
+   "own_water_mean": 148.7415,
+   "fell_water_mean": 472.7399,
+   "one_eaten_drop_water": 20.3797,
+   "radius_at_bottom": 5.7574,
+   "start_over_4mm_pct": 39.1383
+  },
+  "374102": {
+   "windows": 40,
+   "runs": 1648,
+   "runs_per_window": 41.2,
+   "own_pct_of_total": [
+    31.464,
+    30.4935,
+    32.4346
+   ],
+   "eaten_drops": [
+    16.2925,
+    15.5991,
+    16.9858
+   ],
+   "own_pct_each_run_mean": [
+    48.9864,
+    47.7914,
+    50.1814
+   ],
+   "fell_per_window": 19472.8745,
+   "own_per_window": 6126.9494,
+   "eaten_q10_50_90": [
+    4,
+    15,
+    31
+   ],
+   "own_pct_q10_50_90": [
+    15.3638,
+    42.8191,
+    96.8636
+   ],
+   "eaten_none_pct": 1.699,
+   "own_water_mean": 148.7124,
+   "fell_water_mean": 472.6426,
+   "one_eaten_drop_water": 19.8822,
+   "radius_at_bottom": 5.7577,
+   "start_over_4mm_pct": 39.8058
+  },
+  "374103": {
+   "windows": 40,
+   "runs": 1675,
+   "runs_per_window": 41.875,
+   "own_pct_of_total": [
+    32.032,
+    31.0718,
+    32.9921
+   ],
+   "eaten_drops": [
+    15.8878,
+    15.2901,
+    16.4855
+   ],
+   "own_pct_each_run_mean": [
+    50.6373,
+    49.197,
+    52.0776
+   ],
+   "fell_per_window": 19569.3836,
+   "own_per_window": 6268.4575,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    14.936,
+    44.7304,
+    98.245
+   ],
+   "eaten_none_pct": 1.7313,
+   "own_water_mean": 149.6945,
+   "fell_water_mean": 467.3286,
+   "one_eaten_drop_water": 19.9924,
+   "radius_at_bottom": 5.7238,
+   "start_over_4mm_pct": 41.2537
+  },
+  "374104": {
+   "windows": 40,
+   "runs": 1697,
+   "runs_per_window": 42.425,
+   "own_pct_of_total": [
+    32.3728,
+    31.5209,
+    33.2248
+   ],
+   "eaten_drops": [
+    15.574,
+    15.1093,
+    16.0386
+   ],
+   "own_pct_each_run_mean": [
+    50.4496,
+    49.2465,
+    51.6526
+   ],
+   "fell_per_window": 19421.6697,
+   "own_per_window": 6287.3452,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    31
+   ],
+   "own_pct_q10_50_90": [
+    15.3437,
+    43.6427,
+    98.4688
+   ],
+   "eaten_none_pct": 1.8857,
+   "own_water_mean": 148.1991,
+   "fell_water_mean": 457.7883,
+   "one_eaten_drop_water": 19.8787,
+   "radius_at_bottom": 5.7013,
+   "start_over_4mm_pct": 37.8904
+  },
+  "374105": {
+   "windows": 40,
+   "runs": 1701,
+   "runs_per_window": 42.525,
+   "own_pct_of_total": [
+    32.3086,
+    31.3031,
+    33.314
+   ],
+   "eaten_drops": [
+    15.5591,
+    14.9183,
+    16.1999
+   ],
+   "own_pct_each_run_mean": [
+    50.801,
+    49.6438,
+    51.9583
+   ],
+   "fell_per_window": 19693.2121,
+   "own_per_window": 6362.5919,
+   "eaten_q10_50_90": [
+    4,
+    13,
+    31
+   ],
+   "own_pct_q10_50_90": [
+    15.0803,
+    44.3913,
+    98.4867
+   ],
+   "eaten_none_pct": 1.94,
+   "own_water_mean": 149.62,
+   "fell_water_mean": 463.0973,
+   "one_eaten_drop_water": 20.1475,
+   "radius_at_bottom": 5.713,
+   "start_over_4mm_pct": 39.4474
+  }
+ },
+ "remake_range": {
+  "own_pct_of_total": [
+   31.4637,
+   32.3728
+  ],
+  "eaten_drops": [
+   15.5591,
+   16.2925
+  ],
+  "own_pct_each_run_mean": [
+   48.9864,
+   50.801
+  ]
+ },
+ "rules": {
+  "いちばん大きいしずくの組から先に合わせる": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1650,
+   "runs_per_window": 41.25,
+   "own_pct_of_total": [
+    31.2793,
+    30.38,
+    32.1786
+   ],
+   "eaten_drops": [
+    16.0218,
+    15.4881,
+    16.5555
+   ],
+   "own_pct_each_run_mean": [
+    49.4236,
+    48.2555,
+    50.5917
+   ],
+   "fell_per_window": 19564.8658,
+   "own_per_window": 6119.7553,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    15.1072,
+    42.3236,
+    98.2879
+   ],
+   "eaten_none_pct": 1.5758,
+   "own_water_mean": 148.3577,
+   "fell_water_mean": 474.2998,
+   "one_eaten_drop_water": 20.3436,
+   "radius_at_bottom": 5.7557,
+   "start_over_4mm_pct": 39.5758
+  },
+  "合わさった場所を大きい方の場所にする": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1662,
+   "runs_per_window": 41.55,
+   "own_pct_of_total": [
+    35.1528,
+    34.3475,
+    35.9581
+   ],
+   "eaten_drops": [
+    16.2088,
+    15.7426,
+    16.6749
+   ],
+   "own_pct_each_run_mean": [
+    50.4941,
+    49.4863,
+    51.5018
+   ],
+   "fell_per_window": 17750.0342,
+   "own_per_window": 6239.635,
+   "eaten_q10_50_90": [
+    4,
+    15,
+    31
+   ],
+   "own_pct_q10_50_90": [
+    17.6179,
+    44.8988,
+    96.1747
+   ],
+   "eaten_none_pct": 1.7449,
+   "own_water_mean": 150.1717,
+   "fell_water_mean": 427.197,
+   "one_eaten_drop_water": 17.0911,
+   "radius_at_bottom": 5.6234,
+   "start_over_4mm_pct": 39.4705
+  },
+  "流れが、飲み込んだしずくの側へ横にずれる": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1642,
+   "runs_per_window": 41.05,
+   "own_pct_of_total": [
+    31.5155,
+    30.7376,
+    32.2934
+   ],
+   "eaten_drops": [
+    16.1663,
+    15.6341,
+    16.6984
+   ],
+   "own_pct_each_run_mean": [
+    50.4842,
+    49.3353,
+    51.6331
+   ],
+   "fell_per_window": 19481.2753,
+   "own_per_window": 6139.619,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    14.9801,
+    42.7443,
+    98.7478
+   ],
+   "eaten_none_pct": 1.827,
+   "own_water_mean": 149.5644,
+   "fell_water_mean": 474.5743,
+   "one_eaten_drop_water": 20.1042,
+   "radius_at_bottom": 5.746,
+   "start_over_4mm_pct": 41.5347
+  },
+  "新しく付くしずくを3分の1にする": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1529,
+   "runs_per_window": 38.225,
+   "own_pct_of_total": [
+    34.5422,
+    33.4727,
+    35.6117
+   ],
+   "eaten_drops": [
+    8.7698,
+    8.4084,
+    9.1312
+   ],
+   "own_pct_each_run_mean": [
+    53.7038,
+    52.6005,
+    54.807
+   ],
+   "fell_per_window": 16379.7067,
+   "own_per_window": 5657.9178,
+   "eaten_q10_50_90": [
+    1,
+    7,
+    19
+   ],
+   "own_pct_q10_50_90": [
+    16.886,
+    47.2762,
+    99.7441
+   ],
+   "eaten_none_pct": 4.3165,
+   "own_water_mean": 148.0162,
+   "fell_water_mean": 428.5077,
+   "one_eaten_drop_water": 31.9839,
+   "radius_at_bottom": 5.5654,
+   "start_over_4mm_pct": 36.8215
+  },
+  "新しく付くしずくを3倍にする": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1752,
+   "runs_per_window": 43.8,
+   "own_pct_of_total": [
+    27.9048,
+    27.0533,
+    28.7562
+   ],
+   "eaten_drops": [
+    31.1119,
+    30.1285,
+    32.0952
+   ],
+   "own_pct_each_run_mean": [
+    44.8683,
+    43.4769,
+    46.2597
+   ],
+   "fell_per_window": 23606.4179,
+   "own_per_window": 6587.3153,
+   "eaten_q10_50_90": [
+    8,
+    28,
+    60
+   ],
+   "own_pct_q10_50_90": [
+    13.2381,
+    35.1287,
+    95.6769
+   ],
+   "eaten_none_pct": 1.0274,
+   "own_water_mean": 150.3953,
+   "fell_water_mean": 538.9593,
+   "one_eaten_drop_water": 12.4893,
+   "radius_at_bottom": 6.0165,
+   "start_over_4mm_pct": 43.2078
+  },
+  "時間を0.5分ずつ刻む": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1644,
+   "runs_per_window": 41.1,
+   "own_pct_of_total": [
+    31.3559,
+    30.5077,
+    32.204
+   ],
+   "eaten_drops": [
+    15.9775,
+    15.4123,
+    16.5427
+   ],
+   "own_pct_each_run_mean": [
+    49.6536,
+    48.5236,
+    50.7836
+   ],
+   "fell_per_window": 19712.4216,
+   "own_per_window": 6181.0001,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    15.0092,
+    42.7344,
+    98.282
+   ],
+   "eaten_none_pct": 1.5207,
+   "own_water_mean": 150.3893,
+   "fell_water_mean": 479.621,
+   "one_eaten_drop_water": 20.606,
+   "radius_at_bottom": 5.7739,
+   "start_over_4mm_pct": 99.7567
+  },
+  "時間を0.25分ずつ刻む": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1657,
+   "runs_per_window": 41.425,
+   "own_pct_of_total": [
+    31.3261,
+    30.3569,
+    32.2952
+   ],
+   "eaten_drops": [
+    15.9897,
+    15.401,
+    16.5785
+   ],
+   "own_pct_each_run_mean": [
+    49.6204,
+    48.4157,
+    50.8252
+   ],
+   "fell_per_window": 19674.3898,
+   "own_per_window": 6163.2105,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    14.8924,
+    43.1933,
+    98.186
+   ],
+   "eaten_none_pct": 1.5088,
+   "own_water_mean": 148.78,
+   "fell_water_mean": 474.94,
+   "one_eaten_drop_water": 20.3981,
+   "radius_at_bottom": 5.7543,
+   "start_over_4mm_pct": 99.3965
+  },
+  "時間を0.125分ずつ刻む": {
+   "minutes": "0〜180",
+   "windows": 40,
+   "runs": 1654,
+   "runs_per_window": 41.35,
+   "own_pct_of_total": [
+    31.3644,
+    30.4233,
+    32.3055
+   ],
+   "eaten_drops": [
+    15.9758,
+    15.4126,
+    16.539
+   ],
+   "own_pct_each_run_mean": [
+    49.589,
+    48.4296,
+    50.7483
+   ],
+   "fell_per_window": 19602.6191,
+   "own_per_window": 6148.2404,
+   "eaten_q10_50_90": [
+    4,
+    14,
+    32
+   ],
+   "own_pct_q10_50_90": [
+    15.0348,
+    42.9944,
+    98.3119
+   ],
+   "eaten_none_pct": 1.451,
+   "own_water_mean": 148.6878,
+   "fell_water_mean": 474.0658,
+   "one_eaten_drop_water": 20.3669,
+   "radius_at_bottom": 5.7531,
+   "start_over_4mm_pct": 98.4885
+  },
+  "大きいしずくほど半径の伸びが遅い": {
+   "minutes": "0〜360",
+   "windows": 40,
+   "runs": 1820,
+   "runs_per_window": 45.5,
+   "own_pct_of_total": [
+    24.1992,
+    23.4862,
+    24.9122
+   ],
+   "eaten_drops": [
+    21.0313,
+    20.297,
+    21.7657
+   ],
+   "own_pct_each_run_mean": [
+    36.5129,
+    35.3471,
+    37.6787
+   ],
+   "fell_per_window": 28766.1015,
+   "own_per_window": 6961.1578,
+   "eaten_q10_50_90": [
+    6,
+    20,
+    38
+   ],
+   "own_pct_q10_50_90": [
+    12.3146,
+    28.3721,
+    76.6249
+   ],
+   "eaten_none_pct": 1.4286,
+   "own_water_mean": 152.9925,
+   "fell_water_mean": 632.222,
+   "one_eaten_drop_water": 22.7865,
+   "radius_at_bottom": 6.4092,
+   "start_over_4mm_pct": 54.3956
+  }
+ }
+}

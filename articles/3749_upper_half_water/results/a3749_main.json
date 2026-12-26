@@ -1,0 +1,681 @@
+{
+ "field_check": {
+  "expected": {
+   "window1_first3_x": [
+    80.5113,
+    31.7769,
+    36.8173
+   ],
+   "window1_first3_y": [
+    81.2345,
+    72.1821,
+    67.3093
+   ],
+   "window1_first3_r": [
+    0.1516,
+    0.1101,
+    0.1747
+   ],
+   "window1_count_0_10_20_40_80": [
+    790,
+    674,
+    521,
+    238,
+    55
+   ],
+   "window1_never_merged_0_10_20_40_80": [
+    780,
+    567,
+    335,
+    56,
+    2
+   ],
+   "window1_joined_in_largest_0_10_20_40_80": [
+    2,
+    4,
+    9,
+    15,
+    32
+   ],
+   "mean100_count_0_10_20_40_80": [
+    790.73,
+    690.43,
+    529.95,
+    251.46,
+    57.49
+   ],
+   "mean100_cover_pct_0_10_20_40_80": [
+    0.5835,
+    6.9366,
+    17.4798,
+    37.2731,
+    53.4847
+   ],
+   "mean100_water_mm3_0_10_20_40_80": [
+    6.293,
+    266.5616,
+    1235.677,
+    5771.9722,
+    21207.6707
+   ],
+   "flow_window1_first_minute": 47.2696,
+   "flow_windows1_to_5_runs": [
+    34,
+    47,
+    46,
+    43,
+    39
+   ],
+   "flow20_mean_first_minute": 45.8738,
+   "flow20_mean_runs": 42.05,
+   "flow20_mean_water_before_first": 8255.3533,
+   "flow20_mean_water_90_180": 1845.7421,
+   "flow20_mean_upper_water_90_180": 1124.2908
+  },
+  "got": {
+   "window1_first3_x": [
+    80.5113,
+    31.7769,
+    36.8173
+   ],
+   "window1_first3_y": [
+    81.2345,
+    72.1821,
+    67.3093
+   ],
+   "window1_first3_r": [
+    0.1516,
+    0.1101,
+    0.1747
+   ],
+   "window1_count_0_10_20_40_80": [
+    790,
+    674,
+    521,
+    238,
+    55
+   ],
+   "window1_never_merged_0_10_20_40_80": [
+    780,
+    567,
+    335,
+    56,
+    2
+   ],
+   "window1_joined_in_largest_0_10_20_40_80": [
+    2,
+    4,
+    9,
+    15,
+    32
+   ],
+   "mean100_count_0_10_20_40_80": [
+    790.73,
+    690.43,
+    529.95,
+    251.46,
+    57.49
+   ],
+   "mean100_cover_pct_0_10_20_40_80": [
+    0.5835,
+    6.9366,
+    17.4798,
+    37.2731,
+    53.4847
+   ],
+   "mean100_water_mm3_0_10_20_40_80": [
+    6.293,
+    266.5616,
+    1235.677,
+    5771.9722,
+    21207.6707
+   ],
+   "flow_window1_first_minute": 47.2696,
+   "flow_windows1_to_5_runs": [
+    34,
+    47,
+    46,
+    43,
+    39
+   ],
+   "flow20_mean_first_minute": 45.8738,
+   "flow20_mean_runs": 42.05,
+   "flow20_mean_water_before_first": 8255.3533,
+   "flow20_mean_water_90_180": 1845.7421,
+   "flow20_mean_upper_water_90_180": 1124.2908
+  },
+  "all_equal": true
+ },
+ "same_until_180": true,
+ "main": {
+  "upper_pct": [
+   61.3453,
+   60.8892,
+   61.8015
+  ],
+  "upper_drops_pct": 52.1739,
+  "top_third_pct": 46.0935,
+  "bottom_third_pct": 25.0093,
+  "minutes_upper_more_pct": 89.5055,
+  "windows": 100,
+  "windows_upper_more": 100,
+  "window_upper_pct_min": 56.6743,
+  "window_upper_pct_max": 66.8338,
+  "upper_water": 1127.4552,
+  "lower_water": 710.4269,
+  "all_water": 1837.8821,
+  "upper_one_drop": 9.5279,
+  "lower_one_drop": 6.5494,
+  "start_height_after_90": 77.4317,
+  "start_upper_half_pct": 84.2439,
+  "first_run_minute": 46.1426
+ },
+ "other_spans": {
+  "181-360": {
+   "upper_pct": [
+    63.3074,
+    62.8877,
+    63.727
+   ],
+   "upper_drops_pct": 52.1537,
+   "top_third_pct": 48.5462,
+   "bottom_third_pct": 23.4546,
+   "minutes_upper_more_pct": 97.5056,
+   "windows": 100,
+   "windows_upper_more": 100,
+   "window_upper_pct_min": 58.7634,
+   "window_upper_pct_max": 68.6372,
+   "upper_water": 1096.2048,
+   "lower_water": 635.3547,
+   "all_water": 1731.5595,
+   "upper_one_drop": 9.5288,
+   "lower_one_drop": 6.02
+  },
+  "181-270": {
+   "upper_pct": [
+    63.1779,
+    62.5974,
+    63.7584
+   ],
+   "upper_drops_pct": 52.1889,
+   "top_third_pct": 48.4499,
+   "bottom_third_pct": 23.6918,
+   "minutes_upper_more_pct": 97.5111,
+   "windows": 100,
+   "windows_upper_more": 100,
+   "window_upper_pct_min": 56.8131,
+   "window_upper_pct_max": 70.8073,
+   "upper_water": 1097.5558,
+   "lower_water": 639.6895,
+   "all_water": 1737.2452,
+   "upper_one_drop": 9.4965,
+   "lower_one_drop": 6.0416
+  },
+  "271-360": {
+   "upper_pct": [
+    63.4377,
+    62.8953,
+    63.98
+   ],
+   "upper_drops_pct": 52.1183,
+   "top_third_pct": 48.6431,
+   "bottom_third_pct": 23.2159,
+   "minutes_upper_more_pct": 97.5,
+   "windows": 100,
+   "windows_upper_more": 100,
+   "window_upper_pct_min": 56.734,
+   "window_upper_pct_max": 70.7739,
+   "upper_water": 1094.8538,
+   "lower_water": 631.0199,
+   "all_water": 1725.8738,
+   "upper_one_drop": 9.5613,
+   "lower_one_drop": 5.9983
+  },
+  "90-360": {
+   "upper_pct": [
+    62.6222,
+    62.2878,
+    62.9566
+   ],
+   "upper_drops_pct": 52.1606,
+   "top_third_pct": 47.6897,
+   "bottom_third_pct": 23.9975,
+   "minutes_upper_more_pct": 94.8192,
+   "windows": 100,
+   "windows_upper_more": 100,
+   "window_upper_pct_min": 59.2351,
+   "window_upper_pct_max": 66.7848,
+   "upper_water": 1106.6985,
+   "lower_water": 660.5635,
+   "all_water": 1767.2619,
+   "upper_one_drop": 9.5285,
+   "lower_one_drop": 6.201
+  }
+ },
+ "by_minute_upper_pct": {
+  "20": 49.8834,
+  "40": 49.8874,
+  "60": 95.9137,
+  "80": 78.5126,
+  "100": 53.3724,
+  "120": 51.9835,
+  "140": 69.0087,
+  "160": 74.128,
+  "180": 65.3611,
+  "200": 58.5311,
+  "220": 63.6308,
+  "240": 65.8911,
+  "260": 64.9865,
+  "280": 61.2913,
+  "300": 61.8176,
+  "320": 64.1357,
+  "340": 65.4041,
+  "360": 62.6133
+ },
+ "lowest_90_180": [
+  116,
+  51.4644
+ ],
+ "highest_90_180": [
+  152,
+  76.4407
+ ],
+ "lowest_181_360": [
+  201,
+  58.3321
+ ],
+ "highest_181_360": [
+  248,
+  67.6712
+ ],
+ "remake": {
+  "374101": {
+   "upper_pct": [
+    61.4348,
+    60.5878,
+    62.2817
+   ],
+   "upper_drops_pct": 52.0624,
+   "top_third_pct": 45.9567,
+   "bottom_third_pct": 25.33,
+   "minutes_upper_more_pct": 90.4945,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 55.9911,
+   "window_upper_pct_max": 68.1653,
+   "upper_water": 1117.0022,
+   "lower_water": 701.1903,
+   "all_water": 1818.1925,
+   "upper_one_drop": 9.4224,
+   "lower_one_drop": 6.4238
+  },
+  "374102": {
+   "upper_pct": [
+    62.3636,
+    61.6801,
+    63.0471
+   ],
+   "upper_drops_pct": 52.6514,
+   "top_third_pct": 47.1885,
+   "bottom_third_pct": 23.9072,
+   "minutes_upper_more_pct": 91.2088,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 58.0681,
+   "window_upper_pct_max": 68.5821,
+   "upper_water": 1125.7464,
+   "lower_water": 679.3872,
+   "all_water": 1805.1336,
+   "upper_one_drop": 9.5069,
+   "lower_one_drop": 6.38
+  },
+  "374103": {
+   "upper_pct": [
+    61.7495,
+    60.9234,
+    62.5757
+   ],
+   "upper_drops_pct": 51.9926,
+   "top_third_pct": 46.4736,
+   "bottom_third_pct": 24.2532,
+   "minutes_upper_more_pct": 90.989,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 54.1935,
+   "window_upper_pct_max": 66.4666,
+   "upper_water": 1124.2312,
+   "lower_water": 696.3997,
+   "all_water": 1820.6309,
+   "upper_one_drop": 9.4905,
+   "lower_one_drop": 6.3669
+  },
+  "374104": {
+   "upper_pct": [
+    61.9633,
+    61.2152,
+    62.7115
+   ],
+   "upper_drops_pct": 51.9829,
+   "top_third_pct": 47.15,
+   "bottom_third_pct": 24.3208,
+   "minutes_upper_more_pct": 87.5549,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 56.4121,
+   "window_upper_pct_max": 66.3427,
+   "upper_water": 1116.0195,
+   "lower_water": 685.0778,
+   "all_water": 1801.0974,
+   "upper_one_drop": 9.4711,
+   "lower_one_drop": 6.2941
+  },
+  "374105": {
+   "upper_pct": [
+    61.6417,
+    60.8905,
+    62.3928
+   ],
+   "upper_drops_pct": 51.7466,
+   "top_third_pct": 47.0265,
+   "bottom_third_pct": 24.8001,
+   "minutes_upper_more_pct": 90.8242,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 55.9824,
+   "window_upper_pct_max": 67.2149,
+   "upper_water": 1128.5135,
+   "lower_water": 702.2511,
+   "all_water": 1830.7646,
+   "upper_one_drop": 9.5138,
+   "lower_one_drop": 6.3489
+  }
+ },
+ "remake_range": [
+  61.4348,
+  62.3636
+ ],
+ "remake_windows_upper_more": [
+  200,
+  200
+ ],
+ "rules": {
+  "いちばん大きいしずくの組から先に合わせる": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    61.2369,
+    60.4023,
+    62.0716
+   ],
+   "upper_drops_pct": 52.1009,
+   "top_third_pct": 46.1451,
+   "bottom_third_pct": 24.7647,
+   "minutes_upper_more_pct": 89.6978,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 56.6743,
+   "window_upper_pct_max": 66.8338,
+   "upper_water": 1117.7776,
+   "lower_water": 707.5544,
+   "all_water": 1825.3319,
+   "upper_one_drop": 9.5102,
+   "lower_one_drop": 6.5481
+  },
+  "合わさった場所を大きい方の場所にする": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    62.0494,
+    61.2959,
+    62.8029
+   ],
+   "upper_drops_pct": 52.0389,
+   "top_third_pct": 47.3706,
+   "bottom_third_pct": 24.4118,
+   "minutes_upper_more_pct": 92.3626,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 57.246,
+   "window_upper_pct_max": 68.6496,
+   "upper_water": 1088.7367,
+   "lower_water": 665.892,
+   "all_water": 1754.6287,
+   "upper_one_drop": 9.3365,
+   "lower_one_drop": 6.1959
+  },
+  "流れが、飲み込んだしずくの側へ横にずれる": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    61.5248,
+    60.7946,
+    62.2549
+   ],
+   "upper_drops_pct": 52.1245,
+   "top_third_pct": 46.7753,
+   "bottom_third_pct": 24.8123,
+   "minutes_upper_more_pct": 89.2308,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 57.6592,
+   "window_upper_pct_max": 66.6185,
+   "upper_water": 1108.5737,
+   "lower_water": 693.2595,
+   "all_water": 1801.8332,
+   "upper_one_drop": 9.4277,
+   "lower_one_drop": 6.419
+  },
+  "新しく付くしずくを3分の1にする": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    61.8809,
+    60.7014,
+    63.0604
+   ],
+   "upper_drops_pct": 53.2901,
+   "top_third_pct": 45.9984,
+   "bottom_third_pct": 23.6951,
+   "minutes_upper_more_pct": 83.0495,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 53.1189,
+   "window_upper_pct_max": 68.3587,
+   "upper_water": 868.1856,
+   "lower_water": 534.8096,
+   "all_water": 1402.9952,
+   "upper_one_drop": 14.48,
+   "lower_one_drop": 10.1764
+  },
+  "新しく付くしずくを3倍にする": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    59.8199,
+    59.2139,
+    60.426
+   ],
+   "upper_drops_pct": 50.8673,
+   "top_third_pct": 44.3705,
+   "bottom_third_pct": 25.9191,
+   "minutes_upper_more_pct": 93.7088,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 55.3293,
+   "window_upper_pct_max": 65.1529,
+   "upper_water": 1454.4613,
+   "lower_water": 976.938,
+   "all_water": 2431.3994,
+   "upper_one_drop": 6.2812,
+   "lower_one_drop": 4.3679
+  },
+  "時間を0.5分ずつ刻む": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    60.9295,
+    60.1238,
+    61.7352
+   ],
+   "upper_drops_pct": 51.9677,
+   "top_third_pct": 46.03,
+   "bottom_third_pct": 24.9263,
+   "minutes_upper_more_pct": 89.6429,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 55.7768,
+   "window_upper_pct_max": 66.3804,
+   "upper_water": 1103.7882,
+   "lower_water": 707.7941,
+   "all_water": 1811.5823,
+   "upper_one_drop": 9.3317,
+   "lower_one_drop": 6.4741
+  },
+  "時間を0.25分ずつ刻む": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    61.0956,
+    60.2033,
+    61.9879
+   ],
+   "upper_drops_pct": 51.9832,
+   "top_third_pct": 46.1138,
+   "bottom_third_pct": 24.9144,
+   "minutes_upper_more_pct": 90.0549,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 55.9256,
+   "window_upper_pct_max": 66.6872,
+   "upper_water": 1111.5005,
+   "lower_water": 707.7796,
+   "all_water": 1819.2801,
+   "upper_one_drop": 9.4369,
+   "lower_one_drop": 6.5056
+  },
+  "時間を0.125分ずつ刻む": {
+   "minutes": "90〜180",
+   "upper_pct": [
+    61.1771,
+    60.3454,
+    62.0087
+   ],
+   "upper_drops_pct": 52.0282,
+   "top_third_pct": 46.0721,
+   "bottom_third_pct": 24.8776,
+   "minutes_upper_more_pct": 90.3297,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 56.7376,
+   "window_upper_pct_max": 66.9201,
+   "upper_water": 1114.1171,
+   "lower_water": 707.0184,
+   "all_water": 1821.1355,
+   "upper_one_drop": 9.4721,
+   "lower_one_drop": 6.5193
+  },
+  "大きいしずくほど半径の伸びが遅い": {
+   "minutes": "181〜360",
+   "upper_pct": [
+    60.9491,
+    60.415,
+    61.4831
+   ],
+   "upper_drops_pct": 51.4755,
+   "top_third_pct": 45.4074,
+   "bottom_third_pct": 25.237,
+   "minutes_upper_more_pct": 99.5972,
+   "windows": 40,
+   "windows_upper_more": 40,
+   "window_upper_pct_min": 56.5718,
+   "window_upper_pct_max": 64.4454,
+   "upper_water": 2026.6886,
+   "lower_water": 1298.5277,
+   "all_water": 3325.2163,
+   "upper_one_drop": 17.5503,
+   "lower_one_drop": 11.9285,
+   "first_run_minute": 65.2921
+  }
+ },
+ "height": {
+  "50": {
+   "90-180": {
+    "upper_pct": [
+     61.3014,
+     60.6341,
+     61.9687
+    ],
+    "upper_drops_pct": 51.3587,
+    "top_third_pct": 46.4543,
+    "bottom_third_pct": 25.1312,
+    "minutes_upper_more_pct": 89.978,
+    "windows": 100,
+    "windows_upper_more": 100,
+    "window_upper_pct_min": 52.8388,
+    "window_upper_pct_max": 73.7422,
+    "upper_water": 692.5938,
+    "lower_water": 437.223,
+    "all_water": 1129.8168,
+    "upper_one_drop": 11.3847,
+    "lower_one_drop": 7.5885
+   },
+   "181-360": {
+    "upper_pct": [
+     63.4617,
+     63.0359,
+     63.8875
+    ],
+    "upper_drops_pct": 52.0711,
+    "top_third_pct": 48.7994,
+    "bottom_third_pct": 23.5518,
+    "minutes_upper_more_pct": 96.3333,
+    "windows": 100,
+    "windows_upper_more": 100,
+    "window_upper_pct_min": 55.8451,
+    "window_upper_pct_max": 69.0846,
+    "upper_water": 706.4603,
+    "lower_water": 406.7472,
+    "all_water": 1113.2075,
+    "upper_one_drop": 11.7164,
+    "lower_one_drop": 7.3287
+   },
+   "runs_to_180": 34.88
+  },
+  "200": {
+   "90-180": {
+    "upper_pct": [
+     62.0663,
+     61.4495,
+     62.6831
+    ],
+    "upper_drops_pct": 52.3256,
+    "top_third_pct": 46.539,
+    "bottom_third_pct": 24.3297,
+    "minutes_upper_more_pct": 92.7912,
+    "windows": 50,
+    "windows_upper_more": 50,
+    "window_upper_pct_min": 56.4585,
+    "window_upper_pct_max": 66.6557,
+    "upper_water": 1818.4587,
+    "lower_water": 1111.4063,
+    "all_water": 2929.865,
+    "upper_one_drop": 8.0235,
+    "lower_one_drop": 5.3823
+   },
+   "181-360": {
+    "upper_pct": [
+     63.2723,
+     62.7663,
+     63.7784
+    ],
+    "upper_drops_pct": 52.3387,
+    "top_third_pct": 48.4339,
+    "bottom_third_pct": 23.4878,
+    "minutes_upper_more_pct": 99.0,
+    "windows": 50,
+    "windows_upper_more": 50,
+    "window_upper_pct_min": 59.0733,
+    "window_upper_pct_max": 67.7506,
+    "upper_water": 1716.6895,
+    "lower_water": 996.4856,
+    "all_water": 2713.1751,
+    "upper_one_drop": 7.7589,
+    "lower_one_drop": 4.9458
+   },
+   "runs_to_180": 48.06
+  }
+ }
+}
