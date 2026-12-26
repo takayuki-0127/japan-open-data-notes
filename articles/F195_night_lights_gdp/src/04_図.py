@@ -16,7 +16,7 @@ plt.rcParams['font.family'] = 'Noto Sans CJK JP'
 plt.rcParams['axes.spines.top'] = False; plt.rcParams['axes.spines.right'] = False
 C1, C2, C3, C4 = '#2b6cb0', '#dd6b20', '#38a169', '#718096'
 
-P = pd.read_csv(os.path.join(D, 'panel.csv')); E = P[P.edition == 2022]; YM = int(E.fy.max())
+P = pd.read_csv(os.path.join(D, 'panel.csv')); E = P[P.edition == 2023]; YM = int(E.fy.max())
 S = json.load(open(os.path.join(R, 'summary.json'), encoding='utf-8'))
 
 # 図1：光の合計と県内総生産（断面）
@@ -28,7 +28,7 @@ b, a = np.polyfit(x, y, 1); xs = np.linspace(x.min(), x.max(), 10); ax.plot(xs, 
 t = g[g.pref == 13]; ax.annotate('東京都', (np.log10(t.ntl_sum.iloc[0]), np.log10(t.gdp_real.iloc[0] / 1e6)), xytext=(-60, -4), textcoords='offset points', fontsize=10)
 ax.set_xlabel('夜間光の合計（対数目盛、log10）'); ax.set_ylabel('県内総生産・実質（兆円、log10）')
 ax.set_title(f'{YM}年度：光の合計で県内総生産の差の{S["csYM"]["光だけ"]["r2"]*100:.0f}%を説明（47都道府県）', fontsize=11)
-fig.text(0.01, 0.01, '出典：NASA Black Marble（世界銀行 Space2Stats の ADM2 集計）、内閣府「県民経済計算」（令和4年度版）', fontsize=7, color='#555')
+fig.text(0.01, 0.01, '出典：NASA Black Marble（世界銀行 Space2Stats の ADM2 集計）、内閣府「県民経済計算」（令和5年度版）', fontsize=7, color='#555')
 fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(os.path.join(F, 'f195_01_scatter.png'), dpi=150); plt.close(fig)
 
 # 図2：水準と1人あたりの説明力
@@ -64,7 +64,7 @@ ax.plot(N.fy, N.ntl_sum, marker='o', color=C1, label='夜間光の合計（暦�
 ax.plot(N.fy, N.gdp_real, marker='s', color=C2, label='県内総生産・実質の合計（年度）')
 ax.plot(N.fy, N['pop'], color=C4, ls='--', label='人口')
 ax.axhline(100, color='#ccc', lw=.8); ax.set_ylabel('2012年＝100'); ax.legend(frameon=False, fontsize=9)
-ax.set_title(f'全国では前年比の相関 {S["nat_yoy_corr"]["r"]:.2f}（10年分）。2020年は光 {S["nat_2020"]["ntl_sum"]:+.1f}%・生産 {S["nat_2020"]["gdp_real"]:+.1f}%', fontsize=10.5)
+ax.set_title(f'全国では前年比の相関 {S["nat_yoy_corr"]["r"]:.2f}（{S["nat_yoy_corr"]["n"]}年分）。2020年は光 {S["nat_2020"]["ntl_sum"]:+.1f}%・生産 {S["nat_2020"]["gdp_real"]:+.1f}%', fontsize=10.5)
 fig.tight_layout(); fig.savefig(os.path.join(F, 'f195_04_national.png'), dpi=150); plt.close(fig)
 
 # 図5：同じ県の中の変化（長い差）と、条件を変えた弾力性
@@ -72,8 +72,8 @@ ld = pd.read_csv(os.path.join(R, 'longdiff_2012_2022.csv'))
 fig, axs = plt.subplots(1, 2, figsize=(10, 4.4))
 axs[0].scatter(ld.dl * 100, ld.dg * 100, s=22, color=C3)
 axs[0].axhline(0, color='#ccc', lw=.8); axs[0].axvline(0, color='#ccc', lw=.8)
-axs[0].set_xlabel('光の変化 2012→2022（%、対数差）'); axs[0].set_ylabel('実質生産の変化（%、対数差）')
-axs[0].set_title(f'県ごとの10年の変化：順位相関 {S["ld_2012_2022"]["rho"]:.2f}（p={S["ld_2012_2022"]["p"]:.2f}）', fontsize=10.5)
+axs[0].set_xlabel(f'光の変化 2012→{YM}（%、対数差）'); axs[0].set_ylabel('実質生産の変化（%、対数差）')
+axs[0].set_title(f'県ごとの{YM-2012}年の変化：順位相関 {S["ld_2012_2022"]["rho"]:.2f}（p={S["ld_2012_2022"]["p"]:.2f}）', fontsize=10.5)
 r = rob[rob.b_fe.notna()].copy()
 r = r.drop_duplicates('variant')
 yy = np.arange(len(r))

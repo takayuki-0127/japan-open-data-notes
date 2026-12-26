@@ -170,8 +170,8 @@ for bl in BLOCKS:
     lr, se = rob_row(f"地方：{bl}（{hot:.1f}℃ 対 {mid:.1f}℃）", bb, VV, m, hot, mid, nn)
     for l in range(11):
         curves.append(dict(model=f"地方:{bl}", t=hot, lag=l, rr=np.exp(lr[l]), lo=np.exp(lr[l] - 1.96 * se[l]), hi=np.exp(lr[l] + 1.96 * se[l])))
-# 4) 2020年（コロナ・6月から）を除く／2023〜2025年だけ
-for lab, sub in [("2020年を除く", P[P.date.dt.year != 2020]), ("2015〜2019年", P[P.date.dt.year <= 2019]), ("2021〜2025年", P[P.date.dt.year >= 2021])]:
+# 4) 2020年（コロナ・6月から）を除く／2015〜2019年と2021〜2026年に分ける
+for lab, sub in [("2020年を除く", P[P.date.dt.year != 2020]), ("2015〜2019年", P[P.date.dt.year <= 2019]), ("2021〜2026年", P[P.date.dt.year >= 2021])]:
     o, m = prepare("tmax", 10, data=sub); bb, VV, nn = fit(o, m)
     rob_row(lab, bb, VV, m, 35, 25, nn)
 # 5) 年齢・重さ（高齢者／重症以上）

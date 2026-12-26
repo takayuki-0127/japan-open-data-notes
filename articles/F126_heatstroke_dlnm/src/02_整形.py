@@ -8,8 +8,8 @@ import numpy as np
 import pandas as pd
 from common import RAW, DATA, block
 
-hs = pd.read_csv(RAW / "heatstroke_daily_2015_2025.csv", parse_dates=["date"])
-w = pd.read_csv(RAW / "jma_daily_2015_2025.csv", parse_dates=["date"])
+hs = pd.concat([pd.read_csv(RAW / f, parse_dates=["date"]) for f in ["heatstroke_daily_2015_2025.csv", "heatstroke_daily_2026.csv"]], ignore_index=True)
+w = pd.concat([pd.read_csv(RAW / f, parse_dates=["date"]) for f in ["jma_daily_2015_2025.csv", "jma_daily_2026.csv"]], ignore_index=True)
 for c in ["tmean", "tmax", "tmin", "rh"]:
     w[c] = pd.to_numeric(w[c], errors="coerce")
 # 欠測は同じ地点の前後の日で線形補間（ごく少数）

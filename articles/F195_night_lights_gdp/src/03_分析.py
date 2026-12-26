@@ -28,7 +28,7 @@ alt = raw.groupby(['pref', 'year'])[['bgsub', 'medbase', 'npix']].sum().reset_in
 P = P.merge(alt, on=['pref', 'fy'], how='left')
 P['light_nogf10'] = P['ntl_nogf_10km_sum']
 
-E = P[P.edition == 2022].copy()      # 主な分析：令和4年度版（47都道府県そろう。令和5年度版は5県が未公表）
+E = P[P.edition == 2023].copy()      # 主な分析：令和5年度版（2026年11月に47都道府県がそろった）
 YM = int(E.fy.max())
 for c in ['gdp_real', 'gdp_nom', 'pop', 'workers', 'ntl_sum', 'bgsub', 'medbase', 'light_nogf10', 'area_km2']:
     E['l_' + c] = np.log(E[c])
@@ -85,7 +85,7 @@ fe = smf.ols('l_gdp_real ~ l_ntl_sum + C(pref) + C(fy)', E).fit(cov_type='cluste
 out['fe_twoway'] = dict(b=round(fe.params['l_ntl_sum'], 4), se=round(fe.bse['l_ntl_sum'], 4), p=round(fe.pvalues['l_ntl_sum'], 4))
 fe1 = smf.ols('l_gdp_real ~ l_ntl_sum + C(pref)', E).fit(cov_type='cluster', cov_kwds={'groups': E['pref']})
 out['fe_pref_only'] = dict(b=round(fe1.params['l_ntl_sum'], 4), se=round(fe1.bse['l_ntl_sum'], 4), p=round(fe1.pvalues['l_ntl_sum'], 4))
-# 長い差：2012→2023（コロナ前 2012→2019 も）
+# 長い差：2012→最後の年度（コロナ前 2012→2019 も）
 def longdiff(y0, y1, light='ntl_sum'):
     a = E[E.fy == y0].set_index('pref'); b = E[E.fy == y1].set_index('pref')
     dl = np.log(b[light] / a[light]); dg = np.log(b['gdp_real'] / a['gdp_real'])
@@ -114,7 +114,7 @@ for lab, col in [('合計（基本）', 'ntl_sum'), ('ガス燃焼10km以内を�
     f = smf.ols('l_gdp_real ~ lx + C(pref) + C(fy)', d).fit(cov_type='cluster', cov_kwds={'groups': d['pref']})
     rob.append(dict(group='光の加工', variant=lab, r2_last=m.rsquared, b_last=m.params['lx'], b_fe=f.params['lx'], p_fe=f.pvalues['lx']))
 # (b) 目的変数・年の版
-for lab, ed, y in [('実質（令和4年度版・基本）', 2022, 'gdp_real'), ('名目（令和4年度版）', 2022, 'gdp_nom'), ('実質（令和5年度版・42県・2023年度まで）', 2023, 'gdp_real')]:
+for lab, ed, y in [('実質（令和5年度版・基本）', 2023, 'gdp_real'), ('名目（令和5年度版）', 2023, 'gdp_nom'), ('実質（令和4年度版・2022年度まで）', 2022, 'gdp_real')]:
     d = P[(P.edition == ed) & P[y].notna()].copy(); d['ly'] = np.log(d[y]); d['lx'] = np.log(d['ntl_sum'])
     yy = d.fy.max(); m = smf.ols('ly ~ lx', d[d.fy == yy]).fit()
     f = smf.ols('ly ~ lx + C(pref) + C(fy)', d).fit(cov_type='cluster', cov_kwds={'groups': d['pref']})

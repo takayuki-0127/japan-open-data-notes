@@ -26,7 +26,7 @@ ax.axhline(1, color="k", lw=0.8)
 ax.set_xticks(range(11)); ax.set_xlabel("暑い日から何日後か"); ax.set_ylabel("搬送の相対リスク（その日の寄与）")
 ax.set_yscale("log"); logy(ax); ax.legend(frameon=False, fontsize=9)
 ax.set_title("暑い日の影響は当日が大半で、2日後まで残り、3〜4日後はやや下がる", loc="left", fontsize=12)
-fig.text(0.01, 0.01, "47都道府県・2015〜2025年6〜9月。網かけは95%区間。出典：総務省消防庁・気象庁から作成", fontsize=7.5, color="#555")
+fig.text(0.01, 0.01, "47都道府県・2015〜2026年6〜9月。網かけは95%区間。出典：総務省消防庁・気象庁から作成", fontsize=7.5, color="#555")
 fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(FIG / "fig1_lag_response.png", dpi=150); plt.close()
 
 # 2 気温×遅れの面
