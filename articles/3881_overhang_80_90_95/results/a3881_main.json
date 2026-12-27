@@ -1,0 +1,651 @@
+{
+ "field_check": {
+  "expected": {
+   "tower1_levels2_to_4_side_mm": [
+    2.3867,
+    -1.4483,
+    -0.0871
+   ],
+   "tower1_levels2_to_4_depth_mm": [
+    2.8074,
+    -0.9465,
+    5.0029
+   ],
+   "tower1_top_mm": [
+    2.4055,
+    -4.4382
+   ],
+   "tower1_to_5_room_mm": [
+    9.8693,
+    5.7463,
+    12.9597,
+    7.5202,
+    5.223
+   ],
+   "tower1_to_5_high_level": [
+    37,
+    78,
+    139,
+    87,
+    54
+   ],
+   "fallen_by_20": 4599,
+   "mean_room_standing_mm": 7.7064,
+   "median_room_standing_mm": 7.9936,
+   "high_fallen_by_20_30_40_60_100_150": [
+    933,
+    3570,
+    6943,
+    13092,
+    18587,
+    19855
+   ],
+   "high_median_level": 50,
+   "high_10pct_90pct_level": [
+    25,
+    92
+   ],
+   "mean_abs_shift_mm": 2.3936
+  },
+  "got": {
+   "tower1_levels2_to_4_side_mm": [
+    2.3867,
+    -1.4483,
+    -0.0871
+   ],
+   "tower1_levels2_to_4_depth_mm": [
+    2.8074,
+    -0.9465,
+    5.0029
+   ],
+   "tower1_top_mm": [
+    2.4055,
+    -4.4382
+   ],
+   "tower1_to_5_room_mm": [
+    9.8693,
+    5.7463,
+    12.9597,
+    7.5202,
+    5.223
+   ],
+   "tower1_to_5_high_level": [
+    37,
+    78,
+    139,
+    87,
+    54
+   ],
+   "fallen_by_20": 4599,
+   "mean_room_standing_mm": 7.7064,
+   "median_room_standing_mm": 7.9936,
+   "high_fallen_by_20_30_40_60_100_150": [
+    933,
+    3570,
+    6943,
+    13092,
+    18587,
+    19855
+   ],
+   "high_median_level": 50,
+   "high_10pct_90pct_level": [
+    25,
+    92
+   ],
+   "mean_abs_shift_mm": 2.3936
+  },
+  "all_equal": true
+ },
+ "limit_mm": {
+  "5": {
+   "steps_from_bottom": [
+    5.0,
+    6.6667,
+    10.0,
+    20.0
+   ],
+   "total": 41.6667
+  },
+  "8": {
+   "steps_from_bottom": [
+    2.8571,
+    3.3333,
+    4.0,
+    5.0,
+    6.6667,
+    10.0,
+    20.0
+   ],
+   "total": 51.8571
+  }
+ },
+ "edge_only_1mm_95pct": {
+  "counted_from_bottom": [
+   23.32,
+   21.165,
+   18.668,
+   15.964
+  ],
+  "formula_from_bottom": [
+   23.2604,
+   21.1339,
+   18.5547,
+   15.8655
+  ]
+ },
+ "same_ratio_same_towers": {
+  "0.5mm90%と1mm80%": true,
+  "0.5mm95%と1mm90%": true
+ },
+ "edges_1mm_95pct_from_bottom": [
+  34.2129,
+  23.5765,
+  20.9863,
+  21.2243
+ ],
+ "remake_total_0.5mm_80pct": {
+  "towers": 500000,
+  "fallen": 0
+ },
+ "cells": {
+  "5個 0.5mm 80%": {
+   "blocks": 5,
+   "spread_mm": 0.5,
+   "aim_pct": 80,
+   "left_mm": 4.0,
+   "left_over_spread": 8.0,
+   "fallen": 0,
+   "pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "formula_sum_pct": 0.0,
+   "remake": {
+    "min": 0.0,
+    "max": 0.0,
+    "main_outside": false,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "5個 0.5mm 90%": {
+   "blocks": 5,
+   "spread_mm": 0.5,
+   "aim_pct": 90,
+   "left_mm": 2.0,
+   "left_over_spread": 4.0,
+   "fallen": 267,
+   "pct": [
+    0.267,
+    0.235,
+    0.299
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    0.1744,
+    0.067,
+    0.0173,
+    0.0032
+   ],
+   "formula_sum_pct": 0.2619,
+   "remake": {
+    "min": 0.218,
+    "max": 0.271,
+    "main_outside": false,
+    "values": [
+     0.271,
+     0.257,
+     0.266,
+     0.218,
+     0.247
+    ]
+   }
+  },
+  "5個 0.5mm 95%": {
+   "blocks": 5,
+   "spread_mm": 0.5,
+   "aim_pct": 95,
+   "left_mm": 1.0,
+   "left_over_spread": 2.0,
+   "fallen": 13734,
+   "pct": [
+    13.734,
+    13.5207,
+    13.9473
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    7.2064,
+    5.4405,
+    3.6819,
+    2.275
+   ],
+   "formula_sum_pct": 18.6037,
+   "remake": {
+    "min": 13.557,
+    "max": 13.73,
+    "main_outside": true,
+    "values": [
+     13.642,
+     13.677,
+     13.73,
+     13.695,
+     13.557
+    ]
+   }
+  },
+  "5個 1.0mm 80%": {
+   "blocks": 5,
+   "spread_mm": 1.0,
+   "aim_pct": 80,
+   "left_mm": 4.0,
+   "left_over_spread": 4.0,
+   "fallen": 267,
+   "pct": [
+    0.267,
+    0.235,
+    0.299
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    0.1744,
+    0.067,
+    0.0173,
+    0.0032
+   ],
+   "formula_sum_pct": 0.2619,
+   "remake": {
+    "min": 0.218,
+    "max": 0.271,
+    "main_outside": false,
+    "values": [
+     0.271,
+     0.257,
+     0.266,
+     0.218,
+     0.247
+    ]
+   }
+  },
+  "5個 1.0mm 90%": {
+   "blocks": 5,
+   "spread_mm": 1.0,
+   "aim_pct": 90,
+   "left_mm": 2.0,
+   "left_over_spread": 2.0,
+   "fallen": 13734,
+   "pct": [
+    13.734,
+    13.5207,
+    13.9473
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    7.2064,
+    5.4405,
+    3.6819,
+    2.275
+   ],
+   "formula_sum_pct": 18.6037,
+   "remake": {
+    "min": 13.557,
+    "max": 13.73,
+    "main_outside": true,
+    "values": [
+     13.642,
+     13.677,
+     13.73,
+     13.695,
+     13.557
+    ]
+   }
+  },
+  "5個 1.0mm 95%": {
+   "blocks": 5,
+   "spread_mm": 1.0,
+   "aim_pct": 95,
+   "left_mm": 1.0,
+   "left_over_spread": 1.0,
+   "fallen": 45363,
+   "pct": [
+    45.363,
+    45.0544,
+    45.6716
+   ],
+   "fallen_before_last_block": 0,
+   "formula_one_edge_pct": [
+    23.2604,
+    21.1339,
+    18.5547,
+    15.8655
+   ],
+   "formula_sum_pct": 78.8145,
+   "remake": {
+    "min": 44.899,
+    "max": 45.198,
+    "main_outside": true,
+    "values": [
+     44.899,
+     45.025,
+     45.194,
+     45.198,
+     45.043
+    ]
+   }
+  },
+  "8個 0.5mm 80%": {
+   "blocks": 8,
+   "spread_mm": 0.5,
+   "aim_pct": 80,
+   "left_mm": 4.0,
+   "left_over_spread": 8.0,
+   "fallen": 0,
+   "pct": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fallen_before_last_block": 0,
+   "remake": {
+    "min": 0.0,
+    "max": 0.0,
+    "main_outside": false,
+    "values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "8個 0.5mm 90%": {
+   "blocks": 8,
+   "spread_mm": 0.5,
+   "aim_pct": 90,
+   "left_mm": 2.0,
+   "left_over_spread": 4.0,
+   "fallen": 1597,
+   "pct": [
+    1.597,
+    1.5193,
+    1.6747
+   ],
+   "fallen_before_last_block": 0,
+   "remake": {
+    "min": 1.54,
+    "max": 1.627,
+    "main_outside": false,
+    "values": [
+     1.605,
+     1.54,
+     1.543,
+     1.565,
+     1.627
+    ]
+   }
+  },
+  "8個 0.5mm 95%": {
+   "blocks": 8,
+   "spread_mm": 0.5,
+   "aim_pct": 95,
+   "left_mm": 1.0,
+   "left_over_spread": 2.0,
+   "fallen": 26215,
+   "pct": [
+    26.215,
+    25.9424,
+    26.4876
+   ],
+   "fallen_before_last_block": 0,
+   "remake": {
+    "min": 25.947,
+    "max": 26.106,
+    "main_outside": true,
+    "values": [
+     26.064,
+     26.073,
+     25.947,
+     26.106,
+     26.064
+    ]
+   }
+  },
+  "8個 1.0mm 80%": {
+   "blocks": 8,
+   "spread_mm": 1.0,
+   "aim_pct": 80,
+   "left_mm": 4.0,
+   "left_over_spread": 4.0,
+   "fallen": 1597,
+   "pct": [
+    1.597,
+    1.5193,
+    1.6747
+   ],
+   "fallen_before_last_block": 0,
+   "remake": {
+    "min": 1.54,
+    "max": 1.627,
+    "main_outside": false,
+    "values": [
+     1.605,
+     1.54,
+     1.543,
+     1.565,
+     1.627
+    ]
+   }
+  },
+  "8個 1.0mm 90%": {
+   "blocks": 8,
+   "spread_mm": 1.0,
+   "aim_pct": 90,
+   "left_mm": 2.0,
+   "left_over_spread": 2.0,
+   "fallen": 26215,
+   "pct": [
+    26.215,
+    25.9424,
+    26.4876
+   ],
+   "fallen_before_last_block": 1,
+   "remake": {
+    "min": 25.947,
+    "max": 26.106,
+    "main_outside": true,
+    "values": [
+     26.064,
+     26.073,
+     25.947,
+     26.106,
+     26.064
+    ]
+   }
+  },
+  "8個 1.0mm 95%": {
+   "blocks": 8,
+   "spread_mm": 1.0,
+   "aim_pct": 95,
+   "left_mm": 1.0,
+   "left_over_spread": 1.0,
+   "fallen": 60732,
+   "pct": [
+    60.732,
+    60.4293,
+    61.0347
+   ],
+   "fallen_before_last_block": 6,
+   "remake": {
+    "min": 60.056,
+    "max": 60.565,
+    "main_outside": true,
+    "values": [
+     60.056,
+     60.565,
+     60.318,
+     60.335,
+     60.253
+    ]
+   }
+  }
+ },
+ "rules": {
+  "①ずれを0.8倍": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 0.022,
+   "5個 0.5mm 95%": 6.089,
+   "5個 1.0mm 80%": 0.022,
+   "5個 1.0mm 90%": 6.089,
+   "5個 1.0mm 95%": 35.563
+  },
+  "②ずれを1.25倍": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 1.578,
+   "5個 0.5mm 95%": 23.887,
+   "5個 1.0mm 80%": 1.578,
+   "5個 1.0mm 90%": 23.887,
+   "5個 1.0mm 95%": 53.375
+  },
+  "③平らな散らばり": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 0.004,
+   "5個 0.5mm 95%": 12.555,
+   "5個 1.0mm 80%": 0.004,
+   "5個 1.0mm 90%": 12.555,
+   "5個 1.0mm 95%": 50.799
+  },
+  "④10段に1段ほどだけ3倍": {
+   "5個 0.5mm 80%": 0.018,
+   "5個 0.5mm 90%": 1.598,
+   "5個 0.5mm 95%": 10.804,
+   "5個 1.0mm 80%": 1.598,
+   "5個 1.0mm 90%": 10.804,
+   "5個 1.0mm 95%": 37.288
+  },
+  "⑤上の段ほど大きい": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 0.044,
+   "5個 0.5mm 95%": 8.541,
+   "5個 1.0mm 80%": 0.044,
+   "5個 1.0mm 90%": 8.541,
+   "5個 1.0mm 95%": 39.404
+  },
+  "⑥塔で違う（交互）": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 1.194,
+   "5個 0.5mm 95%": 14.593,
+   "5個 1.0mm 80%": 1.194,
+   "5個 1.0mm 90%": 14.593,
+   "5個 1.0mm 95%": 41.238
+  },
+  "⑦ふち1mmは支えない": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 13.734,
+   "5個 0.5mm 95%": 82.036,
+   "5個 1.0mm 80%": 2.354,
+   "5個 1.0mm 90%": 45.363,
+   "5個 1.0mm 95%": 82.036
+  },
+  "⑧積み終わった形だけ": {
+   "5個 0.5mm 80%": 0.0,
+   "5個 0.5mm 90%": 0.267,
+   "5個 0.5mm 95%": 13.734,
+   "5個 1.0mm 80%": 0.267,
+   "5個 1.0mm 90%": 13.734,
+   "5個 1.0mm 95%": 45.363
+  }
+ },
+ "curve": [
+  {
+   "left_over_spread": 0.0,
+   "five_pct": 82.036,
+   "eight_pct": 89.741,
+   "formula_bottom_edge_pct": 50.0,
+   "formula_sum_pct": 200.0
+  },
+  {
+   "left_over_spread": 0.5,
+   "five_pct": 65.225,
+   "eight_pct": 77.522,
+   "formula_bottom_edge_pct": 35.75,
+   "formula_sum_pct": 133.7648
+  },
+  {
+   "left_over_spread": 1.0,
+   "five_pct": 45.363,
+   "eight_pct": 60.732,
+   "formula_bottom_edge_pct": 23.2604,
+   "formula_sum_pct": 78.8145
+  },
+  {
+   "left_over_spread": 1.5,
+   "five_pct": 26.945,
+   "eight_pct": 42.172,
+   "formula_bottom_edge_pct": 13.6661,
+   "formula_sum_pct": 40.7875
+  },
+  {
+   "left_over_spread": 2.0,
+   "five_pct": 13.734,
+   "eight_pct": 26.215,
+   "formula_bottom_edge_pct": 7.2064,
+   "formula_sum_pct": 18.6037
+  },
+  {
+   "left_over_spread": 2.5,
+   "five_pct": 6.089,
+   "eight_pct": 14.671,
+   "formula_bottom_edge_pct": 3.3945,
+   "formula_sum_pct": 7.5338
+  },
+  {
+   "left_over_spread": 3.0,
+   "five_pct": 2.354,
+   "eight_pct": 7.497,
+   "formula_bottom_edge_pct": 1.423,
+   "formula_sum_pct": 2.7303
+  },
+  {
+   "left_over_spread": 3.5,
+   "five_pct": 0.847,
+   "eight_pct": 3.582,
+   "formula_bottom_edge_pct": 0.5294,
+   "formula_sum_pct": 0.8905
+  },
+  {
+   "left_over_spread": 4.0,
+   "five_pct": 0.267,
+   "eight_pct": 1.597,
+   "formula_bottom_edge_pct": 0.1744,
+   "formula_sum_pct": 0.2619
+  },
+  {
+   "left_over_spread": 4.5,
+   "five_pct": 0.073,
+   "eight_pct": 0.653,
+   "formula_bottom_edge_pct": 0.0508,
+   "formula_sum_pct": 0.0694
+  },
+  {
+   "left_over_spread": 5.0,
+   "five_pct": 0.022,
+   "eight_pct": 0.261,
+   "formula_bottom_edge_pct": 0.013,
+   "formula_sum_pct": 0.0165
+  }
+ ]
+}

@@ -1,0 +1,668 @@
+{
+ "field_check": {
+  "expected": {
+   "tower1_levels2_to_4_side_mm": [
+    2.3867,
+    -1.4483,
+    -0.0871
+   ],
+   "tower1_levels2_to_4_depth_mm": [
+    2.8074,
+    -0.9465,
+    5.0029
+   ],
+   "tower1_top_mm": [
+    2.4055,
+    -4.4382
+   ],
+   "tower1_to_5_room_mm": [
+    9.8693,
+    5.7463,
+    12.9597,
+    7.5202,
+    5.223
+   ],
+   "tower1_to_5_high_level": [
+    37,
+    78,
+    139,
+    87,
+    54
+   ],
+   "fallen_by_20": 4599,
+   "mean_room_standing_mm": 7.7064,
+   "median_room_standing_mm": 7.9936,
+   "high_fallen_by_20_30_40_60_100_150": [
+    933,
+    3570,
+    6943,
+    13092,
+    18587,
+    19855
+   ],
+   "high_median_level": 50,
+   "high_10pct_90pct_level": [
+    25,
+    92
+   ],
+   "mean_abs_shift_mm": 2.3936
+  },
+  "got": {
+   "tower1_levels2_to_4_side_mm": [
+    2.3867,
+    -1.4483,
+    -0.0871
+   ],
+   "tower1_levels2_to_4_depth_mm": [
+    2.8074,
+    -0.9465,
+    5.0029
+   ],
+   "tower1_top_mm": [
+    2.4055,
+    -4.4382
+   ],
+   "tower1_to_5_room_mm": [
+    9.8693,
+    5.7463,
+    12.9597,
+    7.5202,
+    5.223
+   ],
+   "tower1_to_5_high_level": [
+    37,
+    78,
+    139,
+    87,
+    54
+   ],
+   "fallen_by_20": 4599,
+   "mean_room_standing_mm": 7.7064,
+   "median_room_standing_mm": 7.9936,
+   "high_fallen_by_20_30_40_60_100_150": [
+    933,
+    3570,
+    6943,
+    13092,
+    18587,
+    19855
+   ],
+   "high_median_level": 50,
+   "high_10pct_90pct_level": [
+    25,
+    92
+   ],
+   "mean_abs_shift_mm": 2.3936
+  },
+  "all_equal": true
+ },
+ "both_sides_equal_either": true,
+ "cells": {
+  "3mm 奥行き1": {
+   "spread_mm": 3,
+   "depth_ratio": 1,
+   "fallen": 4599,
+   "fallen_pct": 4.599,
+   "missed": 2258,
+   "miss_from_front": [
+    49.0976,
+    47.6528,
+    50.5425
+   ],
+   "miss_from_side": [
+    49.4455,
+    48.0005,
+    50.8905
+   ],
+   "front_only_pct": 2.341,
+   "depth_only_pct": 2.325,
+   "both_ways_out_pct": 0.067,
+   "formula_miss_from_front": 49.2364,
+   "formula_miss_from_front_same_a": 49.4078,
+   "fell_among_front_says_stand_pct": [
+    2.3121,
+    2.2179,
+    2.4064
+   ],
+   "remake_front": {
+    "min": 47.5663,
+    "max": 49.875,
+    "main_outside": false,
+    "values": [
+     49.875,
+     48.4712,
+     49.3609,
+     49.3649,
+     47.5663
+    ]
+   },
+   "remake_side": {
+    "min": 49.0833,
+    "max": 51.1385,
+    "main_outside": false,
+    "values": [
+     49.0833,
+     50.2886,
+     49.5313,
+     49.6613,
+     51.1385
+    ]
+   }
+  },
+  "3mm 奥行き0.9": {
+   "spread_mm": 3,
+   "depth_ratio": 0.9,
+   "fallen": 3254,
+   "fallen_pct": 3.254,
+   "missed": 913,
+   "miss_from_front": [
+    28.0578,
+    26.5141,
+    29.6015
+   ],
+   "miss_from_side": [
+    71.2661,
+    69.7113,
+    72.821
+   ],
+   "front_only_pct": 2.341,
+   "depth_only_pct": 0.935,
+   "both_ways_out_pct": 0.022,
+   "formula_miss_from_front": 28.0602,
+   "formula_miss_from_front_same_a": 49.4078,
+   "fell_among_front_says_stand_pct": [
+    0.9349,
+    0.8745,
+    0.9952
+   ],
+   "remake_front": {
+    "min": 26.9712,
+    "max": 29.2769,
+    "main_outside": false,
+    "values": [
+     29.2769,
+     27.0139,
+     28.3389,
+     28.2543,
+     26.9712
+    ]
+   },
+   "remake_side": {
+    "min": 70.1352,
+    "max": 72.2895,
+    "main_outside": false,
+    "values": [
+     70.1352,
+     72.2895,
+     71.1185,
+     71.2058,
+     72.2723
+    ]
+   }
+  },
+  "3mm 奥行き0.8": {
+   "spread_mm": 3,
+   "depth_ratio": 0.8,
+   "fallen": 2621,
+   "fallen_pct": 2.621,
+   "missed": 280,
+   "miss_from_front": [
+    10.6829,
+    9.5004,
+    11.8655
+   ],
+   "miss_from_side": [
+    88.8974,
+    87.6946,
+    90.1001
+   ],
+   "front_only_pct": 2.341,
+   "depth_only_pct": 0.291,
+   "both_ways_out_pct": 0.011,
+   "formula_miss_from_front": 10.8254,
+   "formula_miss_from_front_same_a": 49.4078,
+   "fell_among_front_says_stand_pct": [
+    0.2867,
+    0.2532,
+    0.3202
+   ],
+   "remake_front": {
+    "min": 9.1937,
+    "max": 11.1521,
+    "main_outside": false,
+    "values": [
+     11.1521,
+     9.1937,
+     9.4476,
+     10.6129,
+     10.6125
+    ]
+   },
+   "remake_side": {
+    "min": 88.6263,
+    "max": 90.5049,
+    "main_outside": false,
+    "values": [
+     88.6263,
+     90.5049,
+     90.3619,
+     89.1629,
+     88.9957
+    ]
+   }
+  },
+  "3mm 奥行き0.6": {
+   "spread_mm": 3,
+   "depth_ratio": 0.6,
+   "fallen": 2346,
+   "fallen_pct": 2.346,
+   "missed": 5,
+   "miss_from_front": [
+    0.2131,
+    0.0265,
+    0.3997
+   ],
+   "miss_from_side": [
+    99.7442,
+    99.5399,
+    99.9486
+   ],
+   "front_only_pct": 2.341,
+   "depth_only_pct": 0.006,
+   "both_ways_out_pct": 0.001,
+   "formula_miss_from_front": 0.2497,
+   "formula_miss_from_front_same_a": 49.4078,
+   "fell_among_front_says_stand_pct": [
+    0.0051,
+    0.0006,
+    0.0096
+   ],
+   "remake_front": {
+    "min": 0.1261,
+    "max": 0.2488,
+    "main_outside": false,
+    "values": [
+     0.2488,
+     0.1657,
+     0.1261,
+     0.2086,
+     0.1591
+    ]
+   },
+   "remake_side": {
+    "min": 99.7512,
+    "max": 99.8739,
+    "main_outside": true,
+    "values": [
+     99.7512,
+     99.8343,
+     99.8739,
+     99.7914,
+     99.8409
+    ]
+   }
+  },
+  "4mm 奥行き1": {
+   "spread_mm": 4,
+   "depth_ratio": 1,
+   "fallen": 25563,
+   "fallen_pct": 25.563,
+   "missed": 11825,
+   "miss_from_front": [
+    46.2583,
+    45.647,
+    46.8695
+   ],
+   "miss_from_side": [
+    46.004,
+    45.393,
+    46.615
+   ],
+   "front_only_pct": 13.738,
+   "depth_only_pct": 13.803,
+   "both_ways_out_pct": 1.978,
+   "formula_miss_from_front": 46.4296,
+   "formula_miss_from_front_same_a": 46.3122,
+   "fell_among_front_says_stand_pct": [
+    13.7082,
+    13.4787,
+    13.9378
+   ],
+   "remake_front": {
+    "min": 45.791,
+    "max": 46.8921,
+    "main_outside": false,
+    "values": [
+     46.8921,
+     46.6011,
+     45.791,
+     46.3952,
+     46.4912
+    ]
+   },
+   "remake_side": {
+    "min": 46.0865,
+    "max": 46.9752,
+    "main_outside": true,
+    "values": [
+     46.0865,
+     46.2195,
+     46.9752,
+     46.1347,
+     46.3198
+    ]
+   }
+  },
+  "4mm 奥行き0.9": {
+   "spread_mm": 4,
+   "depth_ratio": 0.9,
+   "fallen": 20532,
+   "fallen_pct": 20.532,
+   "missed": 6794,
+   "miss_from_front": [
+    33.0898,
+    32.4462,
+    33.7334
+   ],
+   "miss_from_side": [
+    61.3043,
+    60.6381,
+    61.9705
+   ],
+   "front_only_pct": 13.738,
+   "depth_only_pct": 7.945,
+   "both_ways_out_pct": 1.151,
+   "formula_miss_from_front": 33.2832,
+   "formula_miss_from_front_same_a": 46.3122,
+   "fell_among_front_says_stand_pct": [
+    7.876,
+    7.6962,
+    8.0558
+   ],
+   "remake_front": {
+    "min": 33.0285,
+    "max": 33.8103,
+    "main_outside": false,
+    "values": [
+     33.8103,
+     33.3628,
+     33.0285,
+     33.3156,
+     33.3818
+    ]
+   },
+   "remake_side": {
+    "min": 61.1399,
+    "max": 61.7595,
+    "main_outside": false,
+    "values": [
+     61.1399,
+     61.6102,
+     61.7595,
+     61.2664,
+     61.4691
+    ]
+   }
+  },
+  "4mm 奥行き0.8": {
+   "spread_mm": 4,
+   "depth_ratio": 0.8,
+   "fallen": 16993,
+   "fallen_pct": 16.993,
+   "missed": 3255,
+   "miss_from_front": [
+    19.1549,
+    18.5633,
+    19.7466
+   ],
+   "miss_from_side": [
+    77.5967,
+    76.9698,
+    78.2236
+   ],
+   "front_only_pct": 13.738,
+   "depth_only_pct": 3.807,
+   "both_ways_out_pct": 0.552,
+   "formula_miss_from_front": 19.2927,
+   "formula_miss_from_front_same_a": 46.3122,
+   "fell_among_front_says_stand_pct": [
+    3.7734,
+    3.6462,
+    3.9006
+   ],
+   "remake_front": {
+    "min": 19.2206,
+    "max": 20.0457,
+    "main_outside": true,
+    "values": [
+     20.0457,
+     19.3033,
+     19.2854,
+     19.2206,
+     19.2952
+    ]
+   },
+   "remake_side": {
+    "min": 77.0421,
+    "max": 77.8377,
+    "main_outside": false,
+    "values": [
+     77.0421,
+     77.7778,
+     77.8377,
+     77.6209,
+     77.6564
+    ]
+   }
+  },
+  "4mm 奥行き0.6": {
+   "spread_mm": 4,
+   "depth_ratio": 0.6,
+   "fallen": 13983,
+   "fallen_pct": 13.983,
+   "missed": 245,
+   "miss_from_front": [
+    1.7521,
+    1.5347,
+    1.9696
+   ],
+   "miss_from_side": [
+    97.9189,
+    97.6823,
+    98.1555
+   ],
+   "front_only_pct": 13.738,
+   "depth_only_pct": 0.291,
+   "both_ways_out_pct": 0.046,
+   "formula_miss_from_front": 1.7944,
+   "formula_miss_from_front_same_a": 46.3122,
+   "fell_among_front_says_stand_pct": [
+    0.284,
+    0.2485,
+    0.3195
+   ],
+   "remake_front": {
+    "min": 1.5145,
+    "max": 1.8922,
+    "main_outside": false,
+    "values": [
+     1.8769,
+     1.5735,
+     1.5145,
+     1.8162,
+     1.8922
+    ]
+   },
+   "remake_side": {
+    "min": 97.7851,
+    "max": 98.2095,
+    "main_outside": false,
+    "values": [
+     97.7851,
+     98.1727,
+     98.2095,
+     97.9345,
+     97.7936
+    ]
+   }
+  },
+  "2.5mm 奥行き1": {
+   "spread_mm": 2.5,
+   "depth_ratio": 1,
+   "fallen": 901,
+   "fallen_pct": 0.901,
+   "missed": 448,
+   "miss_from_front": [
+    49.7225,
+    46.4577,
+    52.9873
+   ],
+   "miss_from_side": [
+    49.9445,
+    46.6797,
+    53.2094
+   ],
+   "front_only_pct": 0.453,
+   "depth_only_pct": 0.451,
+   "both_ways_out_pct": 0.003,
+   "formula_miss_from_front": 49.7759,
+   "formula_miss_from_front_same_a": 49.8865,
+   "fell_among_front_says_stand_pct": [
+    0.45,
+    0.4085,
+    0.4916
+   ]
+  },
+  "2.5mm 奥行き0.9": {
+   "spread_mm": 2.5,
+   "depth_ratio": 0.9,
+   "fallen": 585,
+   "fallen_pct": 0.585,
+   "missed": 132,
+   "miss_from_front": [
+    22.5641,
+    19.1768,
+    25.9514
+   ],
+   "miss_from_side": [
+    77.094,
+    73.6887,
+    80.4994
+   ],
+   "front_only_pct": 0.453,
+   "depth_only_pct": 0.134,
+   "both_ways_out_pct": 0.002,
+   "formula_miss_from_front": 22.7481,
+   "formula_miss_from_front_same_a": 49.8865,
+   "fell_among_front_says_stand_pct": [
+    0.1326,
+    0.11,
+    0.1552
+   ]
+  },
+  "2.5mm 奥行き0.8": {
+   "spread_mm": 2.5,
+   "depth_ratio": 0.8,
+   "fallen": 485,
+   "fallen_pct": 0.485,
+   "missed": 32,
+   "miss_from_front": [
+    6.5979,
+    4.3886,
+    8.8073
+   ],
+   "miss_from_side": [
+    93.1959,
+    90.9547,
+    95.437
+   ],
+   "front_only_pct": 0.453,
+   "depth_only_pct": 0.033,
+   "both_ways_out_pct": 0.001,
+   "formula_miss_from_front": 6.7614,
+   "formula_miss_from_front_same_a": 49.8865,
+   "fell_among_front_says_stand_pct": [
+    0.0321,
+    0.021,
+    0.0433
+   ]
+  },
+  "2.5mm 奥行き0.6": {
+   "spread_mm": 2.5,
+   "depth_ratio": 0.6,
+   "fallen": 453,
+   "fallen_pct": 0.453,
+   "missed": 0,
+   "miss_from_front": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "miss_from_side": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "front_only_pct": 0.453,
+   "depth_only_pct": 0.0,
+   "both_ways_out_pct": 0.0,
+   "formula_miss_from_front": 0.0,
+   "formula_miss_from_front_same_a": 49.8865,
+   "fell_among_front_says_stand_pct": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "rules": {
+  "①ずれを0.8倍": {
+   "3mm 奥行き1": 48.6577,
+   "3mm 奥行き0.8": 5.8462,
+   "4mm 奥行き1": 49.0222,
+   "4mm 奥行き0.8": 12.3445
+  },
+  "②ずれを1.25倍": {
+   "3mm 奥行き1": 47.33,
+   "3mm 奥行き0.8": 17.1559,
+   "4mm 奥行き1": 39.7835,
+   "4mm 奥行き0.8": 21.7752
+  },
+  "③平らな散らばり": {
+   "3mm 奥行き1": 48.4669,
+   "3mm 奥行き0.8": 7.4074,
+   "4mm 奥行き1": 46.6093,
+   "4mm 奥行き0.8": 17.8661
+  },
+  "④10段に1段ほどだけ3倍": {
+   "3mm 奥行き1": 48.1413,
+   "3mm 奥行き0.8": 16.6075,
+   "4mm 奥行き1": 43.2758,
+   "4mm 奥行き0.8": 21.6983
+  },
+  "⑤上の段ほど大きい": {
+   "3mm 奥行き1": 48.9745,
+   "3mm 奥行き0.8": 8.7258,
+   "4mm 奥行き1": 46.3744,
+   "4mm 奥行き0.8": 17.34
+  },
+  "⑥塔で違う（交互）": {
+   "3mm 奥行き1": 45.8673,
+   "3mm 奥行き0.8": 18.8646,
+   "4mm 奥行き1": 37.3424,
+   "4mm 奥行き0.8": 21.0239
+  },
+  "⑦ふち1mmは支えない": {
+   "3mm 奥行き1": 48.9971,
+   "3mm 奥行き0.8": 12.0996,
+   "4mm 奥行き1": 44.9701,
+   "4mm 奥行き0.8": 19.9807
+  },
+  "⑧積み終わった形だけ": {
+   "3mm 奥行き1": 49.1623,
+   "3mm 奥行き0.8": 10.7585,
+   "4mm 奥行き1": 46.3835,
+   "4mm 奥行き0.8": 19.536
+  }
+ }
+}
