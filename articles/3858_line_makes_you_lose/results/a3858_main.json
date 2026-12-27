@@ -1,0 +1,487 @@
+{
+ "field_check": {
+  "expected": {
+   "ways": [
+    131184,
+    77904,
+    46080
+   ],
+   "ways_total": 255168,
+   "boards_by_move": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1260,
+    1520,
+    1140,
+    390,
+    78
+   ],
+   "boards_total": 5478,
+   "boards_going": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1140,
+    1372,
+    696,
+    222,
+    0
+   ],
+   "boards_ended": [
+    626,
+    316,
+    16
+   ],
+   "random_pct": [
+    58.4921,
+    28.8095,
+    12.6984
+   ],
+   "random_mean_moves": 7.6262,
+   "both_pct": [
+    31.1376,
+    17.381,
+    51.4815
+   ],
+   "best_result": 0,
+   "run_game1_cells": [
+    5,
+    4,
+    3,
+    1,
+    6,
+    8,
+    0,
+    -1,
+    -1
+   ],
+   "run_game2_cells": [
+    8,
+    6,
+    2,
+    0,
+    3,
+    4,
+    7,
+    5,
+    1
+   ],
+   "run_first5_result": [
+    0,
+    2,
+    1,
+    2,
+    0
+   ],
+   "run_first5_moves": [
+    7,
+    9,
+    8,
+    9,
+    5
+   ],
+   "run_counts": [
+    117095,
+    57495,
+    25410
+   ],
+   "run_mean_moves": 7.6221
+  },
+  "got": {
+   "ways": [
+    131184,
+    77904,
+    46080
+   ],
+   "ways_total": 255168,
+   "boards_by_move": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1260,
+    1520,
+    1140,
+    390,
+    78
+   ],
+   "boards_total": 5478,
+   "boards_going": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1140,
+    1372,
+    696,
+    222,
+    0
+   ],
+   "boards_ended": [
+    626,
+    316,
+    16
+   ],
+   "random_pct": [
+    58.4921,
+    28.8095,
+    12.6984
+   ],
+   "random_mean_moves": 7.6262,
+   "both_pct": [
+    31.1376,
+    17.381,
+    51.4815
+   ],
+   "best_result": 0,
+   "run_game1_cells": [
+    5,
+    4,
+    3,
+    1,
+    6,
+    8,
+    0,
+    -1,
+    -1
+   ],
+   "run_game2_cells": [
+    8,
+    6,
+    2,
+    0,
+    3,
+    4,
+    7,
+    5,
+    1
+   ],
+   "run_first5_result": [
+    0,
+    2,
+    1,
+    2,
+    0
+   ],
+   "run_first5_moves": [
+    7,
+    9,
+    8,
+    9,
+    5
+   ],
+   "run_counts": [
+    117095,
+    57495,
+    25410
+   ],
+   "run_mean_moves": 7.6221
+  },
+  "all_equal": true
+ },
+ "results": [
+  {
+   "rule": "ふつうの決まり",
+   "players": "でたらめどうし",
+   "first_pct": 58.4921,
+   "second_pct": 28.8095,
+   "draw_pct": 12.6984
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "でたらめどうし",
+   "first_pct": 28.8095,
+   "second_pct": 58.4921,
+   "draw_pct": 12.6984
+  },
+  {
+   "rule": "ふつうの決まり",
+   "players": "2人とも最後まで読む",
+   "first_pct": 0.0,
+   "second_pct": 0.0,
+   "draw_pct": 100.0
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "2人とも最後まで読む",
+   "first_pct": 0.0,
+   "second_pct": 0.0,
+   "draw_pct": 100.0
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "2人とも並ぶ手をさける",
+   "first_pct": 13.7221,
+   "second_pct": 63.9576,
+   "draw_pct": 22.3203
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "先の人だけ並ぶ手をさける",
+   "first_pct": 42.5121,
+   "second_pct": 41.175,
+   "draw_pct": 16.3128
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "後の人だけ並ぶ手をさける",
+   "first_pct": 8.642,
+   "second_pct": 73.9153,
+   "draw_pct": 17.4427
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "先はでたらめ、後は最後まで読む",
+   "first_pct": 0.0,
+   "second_pct": 99.8648,
+   "draw_pct": 0.1352
+  },
+  {
+   "rule": "並べたら負け",
+   "players": "先は最後まで読む、後はでたらめ",
+   "first_pct": 57.9861,
+   "second_pct": 0.0,
+   "draw_pct": 42.0139
+  }
+ ],
+ "only_one": [
+  {
+   "how_to_divide": "盤を同じ重みで割る",
+   "ordinary_pct": 50.8143,
+   "line_loses_pct": 41.3448,
+   "difference": -9.4695,
+   "note": "4,298盤"
+  },
+  {
+   "how_to_divide": "でたらめどうしの出やすさで重みを付ける",
+   "ordinary_pct": 36.6285,
+   "line_loses_pct": 40.3964,
+   "difference": 3.768,
+   "note": "手数ごとの割合を、その手数まで続いた回で重み付け"
+  },
+  {
+   "how_to_divide": "手数ごとの割合を、そのまま平均する",
+   "ordinary_pct": 39.055,
+   "line_loses_pct": 42.1051,
+   "difference": 3.0501,
+   "note": "0〜7手のあとの8つ"
+  },
+  {
+   "how_to_divide": "出やすさの重み、始めの盤と2手のあとを除く",
+   "ordinary_pct": 48.4123,
+   "line_loses_pct": 27.2736,
+   "difference": -21.1387,
+   "note": "1・3〜7手のあと"
+  },
+  {
+   "how_to_divide": "同じ重み、始めの盤と2手のあとを除く",
+   "ordinary_pct": 51.503,
+   "line_loses_pct": 41.1834,
+   "difference": -10.3195,
+   "note": "1・3〜7手のあと"
+  },
+  {
+   "how_to_divide": "どこに置いても結果が同じ盤を除く",
+   "ordinary_pct": 68.4425,
+   "line_loses_pct": 66.5792,
+   "difference": -1.8633,
+   "note": "分母は決まりごとに違う"
+  },
+  {
+   "how_to_divide": "回す・裏返すで重なる盤を1つにまとめる",
+   "ordinary_pct": 49.5784,
+   "line_loses_pct": 39.4604,
+   "difference": -10.118,
+   "note": "593種類"
+  },
+  {
+   "how_to_divide": "3×4の盤で、盤を同じ重みで割る",
+   "ordinary_pct": 37.8937,
+   "line_loses_pct": 32.1858,
+   "difference": -5.7079,
+   "note": "79,153盤"
+  },
+  {
+   "how_to_divide": "3×4の盤で、出やすさで重みを付ける",
+   "ordinary_pct": 23.624,
+   "line_loses_pct": 24.4501,
+   "difference": 0.8261,
+   "note": "0〜10手のあと"
+  }
+ ],
+ "by_move": [
+  {
+   "moves": 0,
+   "boards": 1,
+   "play_weight_pct": 13.748,
+   "only_one_ordinary": 0,
+   "only_one_pct_ordinary": 0.0,
+   "any_place_same_ordinary": 1,
+   "only_one_line_loses": 1,
+   "only_one_pct_line_loses": 100.0,
+   "any_place_same_line_loses": 0,
+   "still_going_pct": 100.0
+  },
+  {
+   "moves": 1,
+   "boards": 9,
+   "play_weight_pct": 13.748,
+   "only_one_ordinary": 4,
+   "only_one_pct_ordinary": 44.4444,
+   "any_place_same_ordinary": 0,
+   "only_one_line_loses": 0,
+   "only_one_pct_line_loses": 0.0,
+   "any_place_same_line_loses": 1,
+   "still_going_pct": 100.0
+  },
+  {
+   "moves": 2,
+   "boards": 72,
+   "play_weight_pct": 13.748,
+   "only_one_ordinary": 8,
+   "only_one_pct_ordinary": 11.1111,
+   "any_place_same_ordinary": 12,
+   "only_one_line_loses": 36,
+   "only_one_pct_line_loses": 50.0,
+   "any_place_same_line_loses": 32,
+   "still_going_pct": 100.0
+  },
+  {
+   "moves": 3,
+   "boards": 252,
+   "play_weight_pct": 13.748,
+   "only_one_ordinary": 116,
+   "only_one_pct_ordinary": 46.0317,
+   "any_place_same_ordinary": 66,
+   "only_one_line_loses": 12,
+   "only_one_pct_line_loses": 4.7619,
+   "any_place_same_line_loses": 16,
+   "still_going_pct": 100.0
+  },
+  {
+   "moves": 4,
+   "boards": 756,
+   "play_weight_pct": 13.748,
+   "only_one_ordinary": 300,
+   "only_one_pct_ordinary": 39.6825,
+   "any_place_same_ordinary": 116,
+   "only_one_line_loses": 260,
+   "only_one_pct_line_loses": 34.3915,
+   "any_place_same_line_loses": 416,
+   "still_going_pct": 100.0
+  },
+  {
+   "moves": 5,
+   "boards": 1140,
+   "play_weight_pct": 12.4386,
+   "only_one_ordinary": 544,
+   "only_one_pct_ordinary": 47.7193,
+   "any_place_same_ordinary": 372,
+   "only_one_line_loses": 376,
+   "only_one_pct_line_loses": 32.9825,
+   "any_place_same_line_loses": 188,
+   "still_going_pct": 90.4762
+  },
+  {
+   "moves": 6,
+   "boards": 1372,
+   "play_weight_pct": 11.2275,
+   "only_one_ordinary": 716,
+   "only_one_pct_ordinary": 52.1866,
+   "any_place_same_ordinary": 340,
+   "only_one_line_loses": 596,
+   "only_one_pct_line_loses": 43.4402,
+   "any_place_same_line_loses": 776,
+   "still_going_pct": 81.6667
+  },
+  {
+   "moves": 7,
+   "boards": 696,
+   "play_weight_pct": 7.5941,
+   "only_one_ordinary": 496,
+   "only_one_pct_ordinary": 71.2644,
+   "any_place_same_ordinary": 200,
+   "only_one_line_loses": 496,
+   "only_one_pct_line_loses": 71.2644,
+   "any_place_same_line_loses": 200,
+   "still_going_pct": 55.2381
+  }
+ ],
+ "any_place_same_pct": [
+  25.7562,
+  37.9013
+ ],
+ "best_result": {
+  "ふつうの決まり": {
+   "始めの盤": 0,
+   "真ん中から": 0,
+   "角から": 0,
+   "辺から": 0,
+   "3×4の盤": 1
+  },
+  "並べたら負け": {
+   "始めの盤": 0,
+   "真ん中から": 0,
+   "角から": -1,
+   "辺から": -1,
+   "3×4の盤": -1
+  }
+ },
+ "both_rules": {
+  "only_in_ordinary": 972,
+  "only_in_line_loses": 565,
+  "in_both": 1212
+ },
+ "other_way": {
+  "boards_only_one_any_place": [
+   [
+    4298,
+    2184,
+    1107
+   ],
+   [
+    4298,
+    1777,
+    1629
+   ]
+  ],
+  "other": [
+   [
+    4298,
+    2184,
+    1107
+   ],
+   [
+    4298,
+    1777,
+    1629
+   ]
+  ],
+  "all_equal": true
+ },
+ "played": {
+  "games": 200000,
+  "first_second_draw_pct": [
+   28.782,
+   58.6505,
+   12.5675
+  ],
+  "band_low_pct": [
+   28.5836,
+   58.4347,
+   12.4222
+  ],
+  "band_high_pct": [
+   28.9804,
+   58.8663,
+   12.7128
+  ]
+ }
+}

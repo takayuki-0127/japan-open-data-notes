@@ -1,0 +1,687 @@
+{
+ "field_check": {
+  "expected": {
+   "ways": [
+    131184,
+    77904,
+    46080
+   ],
+   "ways_total": 255168,
+   "boards_by_move": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1260,
+    1520,
+    1140,
+    390,
+    78
+   ],
+   "boards_total": 5478,
+   "boards_going": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1140,
+    1372,
+    696,
+    222,
+    0
+   ],
+   "boards_ended": [
+    626,
+    316,
+    16
+   ],
+   "random_pct": [
+    58.4921,
+    28.8095,
+    12.6984
+   ],
+   "random_mean_moves": 7.6262,
+   "both_pct": [
+    31.1376,
+    17.381,
+    51.4815
+   ],
+   "best_result": 0,
+   "run_game1_cells": [
+    5,
+    4,
+    3,
+    1,
+    6,
+    8,
+    0,
+    -1,
+    -1
+   ],
+   "run_game2_cells": [
+    8,
+    6,
+    2,
+    0,
+    3,
+    4,
+    7,
+    5,
+    1
+   ],
+   "run_first5_result": [
+    0,
+    2,
+    1,
+    2,
+    0
+   ],
+   "run_first5_moves": [
+    7,
+    9,
+    8,
+    9,
+    5
+   ],
+   "run_counts": [
+    117095,
+    57495,
+    25410
+   ],
+   "run_mean_moves": 7.6221
+  },
+  "got": {
+   "ways": [
+    131184,
+    77904,
+    46080
+   ],
+   "ways_total": 255168,
+   "boards_by_move": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1260,
+    1520,
+    1140,
+    390,
+    78
+   ],
+   "boards_total": 5478,
+   "boards_going": [
+    1,
+    9,
+    72,
+    252,
+    756,
+    1140,
+    1372,
+    696,
+    222,
+    0
+   ],
+   "boards_ended": [
+    626,
+    316,
+    16
+   ],
+   "random_pct": [
+    58.4921,
+    28.8095,
+    12.6984
+   ],
+   "random_mean_moves": 7.6262,
+   "both_pct": [
+    31.1376,
+    17.381,
+    51.4815
+   ],
+   "best_result": 0,
+   "run_game1_cells": [
+    5,
+    4,
+    3,
+    1,
+    6,
+    8,
+    0,
+    -1,
+    -1
+   ],
+   "run_game2_cells": [
+    8,
+    6,
+    2,
+    0,
+    3,
+    4,
+    7,
+    5,
+    1
+   ],
+   "run_first5_result": [
+    0,
+    2,
+    1,
+    2,
+    0
+   ],
+   "run_first5_moves": [
+    7,
+    9,
+    8,
+    9,
+    5
+   ],
+   "run_counts": [
+    117095,
+    57495,
+    25410
+   ],
+   "run_mean_moves": 7.6221
+  },
+  "all_equal": true
+ },
+ "main": {
+  "random": {
+   "second_player": "どちらも見ない",
+   "second_loses_pct": 58.4921,
+   "second_wins_pct": 28.8095,
+   "draw_pct": 12.6984,
+   "second_not_lose_pct": 41.5079,
+   "win_plus_half_draw_pct": 35.1587
+  },
+  "win": {
+   "second_player": "勝てる手だけ見る",
+   "second_loses_pct": 39.5238,
+   "second_wins_pct": 52.1693,
+   "draw_pct": 8.3069,
+   "second_not_lose_pct": 60.4762,
+   "win_plus_half_draw_pct": 56.3228
+  },
+  "block": {
+   "second_player": "止める手だけ見る",
+   "second_loses_pct": 13.3245,
+   "second_wins_pct": 41.5785,
+   "draw_pct": 45.097,
+   "second_not_lose_pct": 86.6755,
+   "win_plus_half_draw_pct": 64.127
+  },
+  "both": {
+   "second_player": "両方見る",
+   "second_loses_pct": 6.0935,
+   "second_wins_pct": 69.9735,
+   "draw_pct": 23.933,
+   "second_not_lose_pct": 93.9065,
+   "win_plus_half_draw_pct": 81.94
+  },
+  "block_first": {
+   "second_player": "両方見る（止める手が先）",
+   "second_loses_pct": 12.8086,
+   "second_wins_pct": 45.8686,
+   "draw_pct": 41.3228,
+   "second_not_lose_pct": 87.1914,
+   "win_plus_half_draw_pct": 66.53
+  },
+  "best": {
+   "second_player": "最後まで読む",
+   "second_loses_pct": 0.0,
+   "second_wins_pct": 77.7484,
+   "draw_pct": 22.2516,
+   "second_not_lose_pct": 100.0,
+   "win_plus_half_draw_pct": 88.8742
+  }
+ },
+ "by_first": {
+  "random": {
+   "random": {
+    "second_loses_pct": 58.4921,
+    "second_wins_pct": 28.8095,
+    "draw_pct": 12.6984,
+    "second_not_lose_pct": 41.5079,
+    "win_plus_half_draw_pct": 35.1587
+   },
+   "win": {
+    "second_loses_pct": 39.5238,
+    "second_wins_pct": 52.1693,
+    "draw_pct": 8.3069,
+    "second_not_lose_pct": 60.4762,
+    "win_plus_half_draw_pct": 56.3228
+   },
+   "block": {
+    "second_loses_pct": 13.3245,
+    "second_wins_pct": 41.5785,
+    "draw_pct": 45.097,
+    "second_not_lose_pct": 86.6755,
+    "win_plus_half_draw_pct": 64.127
+   },
+   "both": {
+    "second_loses_pct": 6.0935,
+    "second_wins_pct": 69.9735,
+    "draw_pct": 23.933,
+    "second_not_lose_pct": 93.9065,
+    "win_plus_half_draw_pct": 81.94
+   },
+   "block_first": {
+    "second_loses_pct": 12.8086,
+    "second_wins_pct": 45.8686,
+    "draw_pct": 41.3228,
+    "second_not_lose_pct": 87.1914,
+    "win_plus_half_draw_pct": 66.53
+   },
+   "best": {
+    "second_loses_pct": 0.0,
+    "second_wins_pct": 77.7484,
+    "draw_pct": 22.2516,
+    "second_not_lose_pct": 100.0,
+    "win_plus_half_draw_pct": 88.8742
+   }
+  },
+  "win": {
+   "random": {
+    "second_loses_pct": 81.358,
+    "second_wins_pct": 12.0282,
+    "draw_pct": 6.6138,
+    "second_not_lose_pct": 18.642,
+    "win_plus_half_draw_pct": 15.3351
+   },
+   "win": {
+    "second_loses_pct": 68.545,
+    "second_wins_pct": 27.0282,
+    "draw_pct": 4.4268,
+    "second_not_lose_pct": 31.455,
+    "win_plus_half_draw_pct": 29.2416
+   },
+   "block": {
+    "second_loses_pct": 21.9841,
+    "second_wins_pct": 37.8924,
+    "draw_pct": 40.1235,
+    "second_not_lose_pct": 78.0159,
+    "win_plus_half_draw_pct": 57.9541
+   },
+   "both": {
+    "second_loses_pct": 14.1358,
+    "second_wins_pct": 65.5644,
+    "draw_pct": 20.2998,
+    "second_not_lose_pct": 85.8642,
+    "win_plus_half_draw_pct": 75.7143
+   },
+   "block_first": {
+    "second_loses_pct": 21.4683,
+    "second_wins_pct": 42.1825,
+    "draw_pct": 36.3492,
+    "second_not_lose_pct": 78.5317,
+    "win_plus_half_draw_pct": 60.3571
+   },
+   "best": {
+    "second_loses_pct": 0.0,
+    "second_wins_pct": 77.7484,
+    "draw_pct": 22.2516,
+    "second_not_lose_pct": 100.0,
+    "win_plus_half_draw_pct": 88.8742
+   }
+  },
+  "block": {
+   "random": {
+    "second_loses_pct": 79.0476,
+    "second_wins_pct": 2.9894,
+    "draw_pct": 17.963,
+    "second_not_lose_pct": 20.9524,
+    "win_plus_half_draw_pct": 11.9709
+   },
+   "win": {
+    "second_loses_pct": 76.6138,
+    "second_wins_pct": 5.9788,
+    "draw_pct": 17.4074,
+    "second_not_lose_pct": 23.3862,
+    "win_plus_half_draw_pct": 14.6825
+   },
+   "block": {
+    "second_loses_pct": 20.6548,
+    "second_wins_pct": 10.0595,
+    "draw_pct": 69.2857,
+    "second_not_lose_pct": 79.3452,
+    "win_plus_half_draw_pct": 44.7024
+   },
+   "both": {
+    "second_loses_pct": 17.8836,
+    "second_wins_pct": 19.5238,
+    "draw_pct": 62.5926,
+    "second_not_lose_pct": 82.1164,
+    "win_plus_half_draw_pct": 50.8201
+   },
+   "block_first": {
+    "second_loses_pct": 20.6548,
+    "second_wins_pct": 11.6204,
+    "draw_pct": 67.7249,
+    "second_not_lose_pct": 79.3452,
+    "win_plus_half_draw_pct": 45.4828
+   },
+   "best": {
+    "second_loses_pct": 0.0,
+    "second_wins_pct": 16.5079,
+    "draw_pct": 83.4921,
+    "second_not_lose_pct": 100.0,
+    "win_plus_half_draw_pct": 58.254
+   }
+  },
+  "both": {
+   "random": {
+    "second_loses_pct": 89.5547,
+    "second_wins_pct": 1.3095,
+    "draw_pct": 9.1358,
+    "second_not_lose_pct": 10.4453,
+    "win_plus_half_draw_pct": 5.8774
+   },
+   "win": {
+    "second_loses_pct": 88.6155,
+    "second_wins_pct": 2.619,
+    "draw_pct": 8.7654,
+    "second_not_lose_pct": 11.3845,
+    "win_plus_half_draw_pct": 7.0018
+   },
+   "block": {
+    "second_loses_pct": 33.2606,
+    "second_wins_pct": 8.5648,
+    "draw_pct": 58.1746,
+    "second_not_lose_pct": 66.7394,
+    "win_plus_half_draw_pct": 37.6521
+   },
+   "both": {
+    "second_loses_pct": 31.1376,
+    "second_wins_pct": 17.381,
+    "draw_pct": 51.4815,
+    "second_not_lose_pct": 68.8624,
+    "win_plus_half_draw_pct": 43.1217
+   },
+   "block_first": {
+    "second_loses_pct": 33.2606,
+    "second_wins_pct": 10.1257,
+    "draw_pct": 56.6138,
+    "second_not_lose_pct": 66.7394,
+    "win_plus_half_draw_pct": 38.4325
+   },
+   "best": {
+    "second_loses_pct": 0.0,
+    "second_wins_pct": 16.5079,
+    "draw_pct": 83.4921,
+    "second_not_lose_pct": 100.0,
+    "win_plus_half_draw_pct": 58.254
+   }
+  }
+ },
+ "block_minus_win_points": {
+  "random": {
+   "second_wins": -10.5908,
+   "second_not_lose": 26.1993
+  },
+  "win": {
+   "second_wins": 10.8642,
+   "second_not_lose": 46.5608
+  },
+  "block": {
+   "second_wins": 4.0807,
+   "second_not_lose": 55.959
+  },
+  "both": {
+   "second_wins": 5.9458,
+   "second_not_lose": 55.3549
+  }
+ },
+ "chooser_starts": {
+  "random": {
+   "loses_pct": 28.8095,
+   "wins_pct": 58.4921,
+   "draw_pct": 12.6984
+  },
+  "win": {
+   "loses_pct": 12.0282,
+   "wins_pct": 81.358,
+   "draw_pct": 6.6138
+  },
+  "block": {
+   "loses_pct": 2.9894,
+   "wins_pct": 79.0476,
+   "draw_pct": 17.963
+  },
+  "both": {
+   "loses_pct": 1.3095,
+   "wins_pct": 89.5547,
+   "draw_pct": 9.1358
+  },
+  "block_first": {
+   "loses_pct": 2.4074,
+   "wins_pct": 85.4277,
+   "draw_pct": 12.1649
+  },
+  "best": {
+   "loses_pct": 0.0,
+   "wins_pct": 96.7811,
+   "draw_pct": 3.2189
+  }
+ },
+ "missed": {
+  "random": {
+   "win": {
+    "chance_pct_of_all": 52.1693,
+    "missed_pct_of_all": 33.8889,
+    "missed_pct_of_chance": 64.9594,
+    "after_miss_second_loses_pct": 55.9719,
+    "after_miss_second_wins_pct": 31.0695,
+    "after_miss_draw_pct": 12.9586,
+    "missed_and_loses_pct_of_all": 18.9683,
+    "missed_and_wins_pct_of_all": 10.5291,
+    "missed_and_draw_pct_of_all": 4.3915,
+    "loses_without_miss_pct_of_all": 39.5238
+   },
+   "stop": {
+    "chance_pct_of_all": 80.0705,
+    "missed_pct_of_all": 65.0617,
+    "missed_pct_of_chance": 81.2555,
+    "after_miss_second_loses_pct": 72.7568,
+    "after_miss_second_wins_pct": 19.653,
+    "after_miss_draw_pct": 7.5901,
+    "missed_and_loses_pct_of_all": 47.3369,
+    "missed_and_wins_pct_of_all": 12.7866,
+    "missed_and_draw_pct_of_all": 4.9383,
+    "loses_without_miss_pct_of_all": 11.1552
+   }
+  },
+  "win": {
+   "win": {
+    "chance_pct_of_all": 52.1693,
+    "missed_pct_of_all": 0.0,
+    "missed_pct_of_chance": 0.0,
+    "after_miss_second_loses_pct": 0.0,
+    "after_miss_second_wins_pct": 0.0,
+    "after_miss_draw_pct": 0.0,
+    "missed_and_loses_pct_of_all": 0.0,
+    "missed_and_wins_pct_of_all": 0.0,
+    "missed_and_draw_pct_of_all": 0.0,
+    "loses_without_miss_pct_of_all": 39.5238
+   },
+   "stop": {
+    "chance_pct_of_all": 78.6243,
+    "missed_pct_of_all": 64.5326,
+    "missed_pct_of_chance": 82.0772,
+    "after_miss_second_loses_pct": 57.5977,
+    "after_miss_second_wins_pct": 37.0456,
+    "after_miss_draw_pct": 5.3567,
+    "missed_and_loses_pct_of_all": 37.1693,
+    "missed_and_wins_pct_of_all": 23.9065,
+    "missed_and_draw_pct_of_all": 3.4568,
+    "loses_without_miss_pct_of_all": 2.3545
+   }
+  },
+  "block": {
+   "win": {
+    "chance_pct_of_all": 69.9735,
+    "missed_pct_of_all": 46.1817,
+    "missed_pct_of_chance": 65.9987,
+    "after_miss_second_loses_pct": 15.6578,
+    "after_miss_second_wins_pct": 38.5144,
+    "after_miss_draw_pct": 45.8278,
+    "missed_and_loses_pct_of_all": 7.231,
+    "missed_and_wins_pct_of_all": 17.7866,
+    "missed_and_draw_pct_of_all": 21.164,
+    "loses_without_miss_pct_of_all": 6.0935
+   },
+   "stop": {
+    "chance_pct_of_all": 79.7443,
+    "missed_pct_of_all": 0.0,
+    "missed_pct_of_chance": 0.0,
+    "after_miss_second_loses_pct": 0.0,
+    "after_miss_second_wins_pct": 0.0,
+    "after_miss_draw_pct": 0.0,
+    "missed_and_loses_pct_of_all": 0.0,
+    "missed_and_wins_pct_of_all": 0.0,
+    "missed_and_draw_pct_of_all": 0.0,
+    "loses_without_miss_pct_of_all": 13.3245
+   }
+  },
+  "both": {
+   "win": {
+    "chance_pct_of_all": 69.9735,
+    "missed_pct_of_all": 0.0,
+    "missed_pct_of_chance": 0.0,
+    "after_miss_second_loses_pct": 0.0,
+    "after_miss_second_wins_pct": 0.0,
+    "after_miss_draw_pct": 0.0,
+    "missed_and_loses_pct_of_all": 0.0,
+    "missed_and_wins_pct_of_all": 0.0,
+    "missed_and_draw_pct_of_all": 0.0,
+    "loses_without_miss_pct_of_all": 6.0935
+   },
+   "stop": {
+    "chance_pct_of_all": 78.6243,
+    "missed_pct_of_all": 0.0,
+    "missed_pct_of_chance": 0.0,
+    "after_miss_second_loses_pct": 0.0,
+    "after_miss_second_wins_pct": 0.0,
+    "after_miss_draw_pct": 0.0,
+    "missed_and_loses_pct_of_all": 0.0,
+    "missed_and_wins_pct_of_all": 0.0,
+    "missed_and_draw_pct_of_all": 0.0,
+    "loses_without_miss_pct_of_all": 6.0935
+   }
+  },
+  "block_first": {
+   "win": {
+    "chance_pct_of_all": 69.9735,
+    "missed_pct_of_all": 37.2354,
+    "missed_pct_of_chance": 53.2136,
+    "after_miss_second_loses_pct": 18.0343,
+    "after_miss_second_wins_pct": 35.2635,
+    "after_miss_draw_pct": 46.7022,
+    "missed_and_loses_pct_of_all": 6.7152,
+    "missed_and_wins_pct_of_all": 13.1305,
+    "missed_and_draw_pct_of_all": 17.3898,
+    "loses_without_miss_pct_of_all": 6.0935
+   },
+   "stop": {
+    "chance_pct_of_all": 79.2945,
+    "missed_pct_of_all": 0.0,
+    "missed_pct_of_chance": 0.0,
+    "after_miss_second_loses_pct": 0.0,
+    "after_miss_second_wins_pct": 0.0,
+    "after_miss_draw_pct": 0.0,
+    "missed_and_loses_pct_of_all": 0.0,
+    "missed_and_wins_pct_of_all": 0.0,
+    "missed_and_draw_pct_of_all": 0.0,
+    "loses_without_miss_pct_of_all": 12.8086
+   }
+  }
+ },
+ "played": {
+  "win": {
+   "pct": [
+    39.5945,
+    52.03,
+    8.3755
+   ],
+   "loses_band_pct": [
+    39.3802,
+    39.8088
+   ],
+   "wins_band_pct": [
+    51.811,
+    52.249
+   ],
+   "missed_win_pct": 0.0,
+   "missed_stop_pct": 64.582
+  },
+  "block": {
+   "pct": [
+    13.3895,
+    41.657,
+    44.9535
+   ],
+   "loses_band_pct": [
+    13.2403,
+    13.5387
+   ],
+   "wins_band_pct": [
+    41.4409,
+    41.8731
+   ],
+   "missed_win_pct": 45.9445,
+   "missed_stop_pct": 0.0
+  },
+  "both": {
+   "pct": [
+    6.203,
+    69.8205,
+    23.9765
+   ],
+   "loses_band_pct": [
+    6.0973,
+    6.3087
+   ],
+   "wins_band_pct": [
+    69.6193,
+    70.0217
+   ],
+   "missed_win_pct": 0.0,
+   "missed_stop_pct": 0.0
+  }
+ },
+ "both_loses_again": [
+  {
+   "seed": [
+    3852,
+    2
+   ],
+   "pct": 6.1545,
+   "band_pct": [
+    6.0492,
+    6.2598
+   ]
+  },
+  {
+   "seed": [
+    3852,
+    3
+   ],
+   "pct": 6.001,
+   "band_pct": [
+    5.8969,
+    6.1051
+   ]
+  },
+  {
+   "seed": [
+    3852,
+    4
+   ],
+   "pct": 6.04,
+   "band_pct": [
+    5.9356,
+    6.1444
+   ]
+  }
+ ]
+}
