@@ -1,0 +1,522 @@
+{
+ "field_check": {
+  "expected": {
+   "rule_move_1_to_3": [
+    1,
+    2,
+    3,
+    0,
+    4,
+    5,
+    6,
+    1,
+    2,
+    3,
+    6,
+    0,
+    4,
+    5,
+    2,
+    3,
+    6,
+    1,
+    0,
+    4,
+    5
+   ],
+   "rule_back_moves_3_5_7_9": [
+    6,
+    10,
+    14,
+    18
+   ],
+   "first12_spots": [
+    1,
+    3,
+    5,
+    1,
+    2,
+    4,
+    4,
+    2,
+    3,
+    1,
+    5,
+    3
+   ],
+   "first_line_after_60": [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    0
+   ],
+   "first_line_after_240": [
+    2,
+    0,
+    6,
+    1,
+    4,
+    5,
+    3
+   ],
+   "mean_spot_all": 2.4994,
+   "swaps_back_10_20_40_80": [
+    4.5337,
+    6.3843,
+    8.4299,
+    9.9716
+   ],
+   "one_ring_pct_60_61": 12.365,
+   "home_pct_after_60": 16.2807,
+   "exact_swaps_back_10_20_40": [
+    4.5449,
+    6.4049,
+    8.4323
+   ],
+   "exact_home_pct_after_60": 16.1967
+  },
+  "got": {
+   "rule_move_1_to_3": [
+    1,
+    2,
+    3,
+    0,
+    4,
+    5,
+    6,
+    1,
+    2,
+    3,
+    6,
+    0,
+    4,
+    5,
+    2,
+    3,
+    6,
+    1,
+    0,
+    4,
+    5
+   ],
+   "rule_back_moves_3_5_7_9": [
+    6,
+    10,
+    14,
+    18
+   ],
+   "first12_spots": [
+    1,
+    3,
+    5,
+    1,
+    2,
+    4,
+    4,
+    2,
+    3,
+    1,
+    5,
+    3
+   ],
+   "first_line_after_60": [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    0
+   ],
+   "first_line_after_240": [
+    2,
+    0,
+    6,
+    1,
+    4,
+    5,
+    3
+   ],
+   "mean_spot_all": 2.4994,
+   "swaps_back_10_20_40_80": [
+    4.5337,
+    6.3843,
+    8.4299,
+    9.9716
+   ],
+   "one_ring_pct_60_61": 12.365,
+   "home_pct_after_60": 16.2807,
+   "exact_swaps_back_10_20_40": [
+    4.5449,
+    6.4049,
+    8.4323
+   ],
+   "exact_home_pct_after_60": 16.1967
+  },
+  "all_equal": true
+ },
+ "kinds": [
+  {
+   "strands": 7,
+   "coloured": 3,
+   "way": "真ん中へ移す",
+   "moves_back": 14,
+   "starts": 35,
+   "kinds_same0": 5,
+   "kinds_same1": 5,
+   "kinds_same2": 5,
+   "kinds_same3": 5,
+   "members": "7通り×5種類",
+   "walk_kinds": 5,
+   "link_kinds": 5,
+   "fixed_places": 0
+  },
+  {
+   "strands": 7,
+   "coloured": 3,
+   "way": "1つ先へ移す",
+   "moves_back": 10,
+   "starts": 35,
+   "kinds_same0": 7,
+   "kinds_same1": 7,
+   "kinds_same2": 7,
+   "kinds_same3": 5,
+   "members": "5通り×7種類",
+   "walk_kinds": 7,
+   "link_kinds": 5,
+   "fixed_places": 2
+  },
+  {
+   "strands": 9,
+   "coloured": 3,
+   "way": "真ん中へ移す",
+   "moves_back": 18,
+   "starts": 84,
+   "kinds_same0": 10,
+   "kinds_same1": 10,
+   "kinds_same2": 10,
+   "kinds_same3": 10,
+   "members": "3通り×1種類・9通り×9種類",
+   "walk_kinds": 10,
+   "link_kinds": 10,
+   "fixed_places": 0
+  },
+  {
+   "strands": 9,
+   "coloured": 3,
+   "way": "1つ先へ移す",
+   "moves_back": 14,
+   "starts": 84,
+   "kinds_same0": 12,
+   "kinds_same1": 12,
+   "kinds_same2": 12,
+   "kinds_same3": 9,
+   "members": "7通り×12種類",
+   "walk_kinds": 12,
+   "link_kinds": 9,
+   "fixed_places": 2
+  },
+  {
+   "strands": 5,
+   "coloured": 2,
+   "way": "真ん中へ移す",
+   "moves_back": 10,
+   "starts": 10,
+   "kinds_same0": 2,
+   "kinds_same1": 2,
+   "kinds_same2": 2,
+   "kinds_same3": 2,
+   "members": "5通り×2種類",
+   "walk_kinds": 2,
+   "link_kinds": 2,
+   "fixed_places": 0
+  },
+  {
+   "strands": 5,
+   "coloured": 2,
+   "way": "1つ先へ移す",
+   "moves_back": 6,
+   "starts": 10,
+   "kinds_same0": 4,
+   "kinds_same1": 4,
+   "kinds_same2": 4,
+   "kinds_same3": 3,
+   "members": "1通り×1種類・3通り×3種類",
+   "walk_kinds": 4,
+   "link_kinds": 3,
+   "fixed_places": 2
+  },
+  {
+   "strands": 7,
+   "coloured": 2,
+   "way": "真ん中へ移す",
+   "moves_back": 14,
+   "starts": 21,
+   "kinds_same0": 3,
+   "kinds_same1": 3,
+   "kinds_same2": 3,
+   "kinds_same3": 3,
+   "members": "7通り×3種類",
+   "walk_kinds": 3,
+   "link_kinds": 3,
+   "fixed_places": 0
+  },
+  {
+   "strands": 7,
+   "coloured": 2,
+   "way": "1つ先へ移す",
+   "moves_back": 10,
+   "starts": 21,
+   "kinds_same0": 5,
+   "kinds_same1": 5,
+   "kinds_same2": 5,
+   "kinds_same3": 4,
+   "members": "1通り×1種類・5通り×4種類",
+   "walk_kinds": 5,
+   "link_kinds": 4,
+   "fixed_places": 2
+  },
+  {
+   "strands": 9,
+   "coloured": 2,
+   "way": "真ん中へ移す",
+   "moves_back": 18,
+   "starts": 36,
+   "kinds_same0": 4,
+   "kinds_same1": 4,
+   "kinds_same2": 4,
+   "kinds_same3": 4,
+   "members": "9通り×4種類",
+   "walk_kinds": 4,
+   "link_kinds": 4,
+   "fixed_places": 0
+  },
+  {
+   "strands": 9,
+   "coloured": 2,
+   "way": "1つ先へ移す",
+   "moves_back": 14,
+   "starts": 36,
+   "kinds_same0": 6,
+   "kinds_same1": 6,
+   "kinds_same2": 6,
+   "kinds_same3": 5,
+   "members": "1通り×1種類・7通り×5種類",
+   "walk_kinds": 6,
+   "link_kinds": 5,
+   "fixed_places": 2
+  },
+  {
+   "strands": 9,
+   "coloured": 4,
+   "way": "真ん中へ移す",
+   "moves_back": 18,
+   "starts": 126,
+   "kinds_same0": 14,
+   "kinds_same1": 14,
+   "kinds_same2": 14,
+   "kinds_same3": 14,
+   "members": "9通り×14種類",
+   "walk_kinds": 14,
+   "link_kinds": 14,
+   "fixed_places": 0
+  },
+  {
+   "strands": 9,
+   "coloured": 4,
+   "way": "1つ先へ移す",
+   "moves_back": 14,
+   "starts": 126,
+   "kinds_same0": 18,
+   "kinds_same1": 18,
+   "kinds_same2": 18,
+   "kinds_same3": 13,
+   "members": "7通り×18種類",
+   "walk_kinds": 18,
+   "link_kinds": 13,
+   "fixed_places": 2
+  },
+  {
+   "strands": 11,
+   "coloured": 3,
+   "way": "真ん中へ移す",
+   "moves_back": 22,
+   "starts": 165,
+   "kinds_same0": 15,
+   "kinds_same1": 15,
+   "kinds_same2": 15,
+   "kinds_same3": 15,
+   "members": "11通り×15種類",
+   "walk_kinds": 15,
+   "link_kinds": 15,
+   "fixed_places": 0
+  },
+  {
+   "strands": 11,
+   "coloured": 3,
+   "way": "1つ先へ移す",
+   "moves_back": 18,
+   "starts": 165,
+   "kinds_same0": 19,
+   "kinds_same1": 19,
+   "kinds_same2": 19,
+   "kinds_same3": 15,
+   "members": "3通り×1種類・9通り×18種類",
+   "walk_kinds": 19,
+   "link_kinds": 15,
+   "fixed_places": 2
+  }
+ ],
+ "same_rules": [
+  "始まりを偶数の手だけずらす",
+  "始まりを何手ずらしてもよい",
+  "何手でもずらす・上下をさかさに置く",
+  "何手でもずらす・さかさ・裏返す"
+ ],
+ "link_mismatch": 0,
+ "walk_mismatch": 0,
+ "turned": [
+  {
+   "strands": 7,
+   "way": "真ん中へ移す",
+   "starts": 35,
+   "upside_down_meets_some_start": 0,
+   "upside_down_meets_itself": 0,
+   "left_right_meets_some_start": 35,
+   "left_right_meets_itself": 35,
+   "top_bottom_meets_some_start": 0,
+   "top_bottom_meets_itself": 0
+  },
+  {
+   "strands": 7,
+   "way": "1つ先へ移す",
+   "starts": 35,
+   "upside_down_meets_some_start": 0,
+   "upside_down_meets_itself": 0,
+   "left_right_meets_some_start": 35,
+   "left_right_meets_itself": 15,
+   "top_bottom_meets_some_start": 0,
+   "top_bottom_meets_itself": 0
+  },
+  {
+   "strands": 9,
+   "way": "真ん中へ移す",
+   "starts": 84,
+   "upside_down_meets_some_start": 0,
+   "upside_down_meets_itself": 0,
+   "left_right_meets_some_start": 84,
+   "left_right_meets_itself": 84,
+   "top_bottom_meets_some_start": 0,
+   "top_bottom_meets_itself": 0
+  },
+  {
+   "strands": 9,
+   "way": "1つ先へ移す",
+   "starts": 84,
+   "upside_down_meets_some_start": 0,
+   "upside_down_meets_itself": 0,
+   "left_right_meets_some_start": 84,
+   "left_right_meets_itself": 42,
+   "top_bottom_meets_some_start": 0,
+   "top_bottom_meets_itself": 0
+  }
+ ],
+ "all_destinations": [
+  {
+   "strands": 7,
+   "ways": 26,
+   "least": 5,
+   "ways_at_least": 5,
+   "most": 23,
+   "median": 7.0,
+   "spread": {
+    "5": 5,
+    "7": 11,
+    "11": 4,
+    "13": 1,
+    "15": 2,
+    "19": 1,
+    "23": 2
+   }
+  },
+  {
+   "strands": 9,
+   "ways": 43,
+   "least": 10,
+   "ways_at_least": 7,
+   "most": 53,
+   "median": 12.0,
+   "spread": {
+    "10": 7,
+    "11": 8,
+    "12": 7,
+    "17": 6,
+    "18": 1,
+    "20": 4,
+    "29": 2,
+    "31": 2,
+    "32": 1,
+    "40": 2,
+    "44": 1,
+    "53": 2
+   }
+  }
+ ],
+ "five_patterns": [
+  [
+   "1110000",
+   "1100100",
+   "1000110",
+   "0111000",
+   "0011001",
+   "0001011",
+   "0000111"
+  ],
+  [
+   "1101000",
+   "1010100",
+   "1000011",
+   "0110001",
+   "0100110",
+   "0011010",
+   "0001101"
+  ],
+  [
+   "1100010",
+   "1011000",
+   "1000101",
+   "0110100",
+   "0101001",
+   "0010011",
+   "0001110"
+  ],
+  [
+   "1100001",
+   "1001100",
+   "1001001",
+   "0110010",
+   "0100011",
+   "0011100",
+   "0010110"
+  ],
+  [
+   "1010010",
+   "1010001",
+   "1001010",
+   "0101100",
+   "0101010",
+   "0100101",
+   "0010101"
+  ]
+ ],
+ "small_family_9": [
+  [
+   "100100010",
+   "010010100",
+   "001001001"
+  ]
+ ]
+}

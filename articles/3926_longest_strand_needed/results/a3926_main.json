@@ -1,0 +1,442 @@
+{
+ "field_check": {
+  "expected": {
+   "rule_move_1_to_3": [
+    1,
+    2,
+    3,
+    0,
+    4,
+    5,
+    6,
+    1,
+    2,
+    3,
+    6,
+    0,
+    4,
+    5,
+    2,
+    3,
+    6,
+    1,
+    0,
+    4,
+    5
+   ],
+   "rule_back_moves_3_5_7_9": [
+    6,
+    10,
+    14,
+    18
+   ],
+   "first12_spots": [
+    1,
+    3,
+    5,
+    1,
+    2,
+    4,
+    4,
+    2,
+    3,
+    1,
+    5,
+    3
+   ],
+   "first_line_after_60": [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    0
+   ],
+   "first_line_after_240": [
+    2,
+    0,
+    6,
+    1,
+    4,
+    5,
+    3
+   ],
+   "mean_spot_all": 2.4994,
+   "swaps_back_10_20_40_80": [
+    4.5337,
+    6.3843,
+    8.4299,
+    9.9716
+   ],
+   "one_ring_pct_60_61": 12.365,
+   "home_pct_after_60": 16.2807,
+   "exact_swaps_back_10_20_40": [
+    4.5449,
+    6.4049,
+    8.4323
+   ],
+   "exact_home_pct_after_60": 16.1967
+  },
+  "got": {
+   "rule_move_1_to_3": [
+    1,
+    2,
+    3,
+    0,
+    4,
+    5,
+    6,
+    1,
+    2,
+    3,
+    6,
+    0,
+    4,
+    5,
+    2,
+    3,
+    6,
+    1,
+    0,
+    4,
+    5
+   ],
+   "rule_back_moves_3_5_7_9": [
+    6,
+    10,
+    14,
+    18
+   ],
+   "first12_spots": [
+    1,
+    3,
+    5,
+    1,
+    2,
+    4,
+    4,
+    2,
+    3,
+    1,
+    5,
+    3
+   ],
+   "first_line_after_60": [
+    2,
+    1,
+    3,
+    5,
+    4,
+    6,
+    0
+   ],
+   "first_line_after_240": [
+    2,
+    0,
+    6,
+    1,
+    4,
+    5,
+    3
+   ],
+   "mean_spot_all": 2.4994,
+   "swaps_back_10_20_40_80": [
+    4.5337,
+    6.3843,
+    8.4299,
+    9.9716
+   ],
+   "one_ring_pct_60_61": 12.365,
+   "home_pct_after_60": 16.2807,
+   "exact_swaps_back_10_20_40": [
+    4.5449,
+    6.4049,
+    8.4323
+   ],
+   "exact_home_pct_after_60": 16.1967
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "moves": 60,
+   "per_cross": 0.5,
+   "longer_pct": 4.2216,
+   "low": 4.1996,
+   "high": 4.2436,
+   "redraw_min": 4.1838,
+   "redraw_max": 4.2122,
+   "q10": 2.0833,
+   "q90": 6.4583,
+   "from_formula": 4.2216,
+   "shorter_pct": 4.2304
+  },
+  {
+   "moves": 60,
+   "per_cross": 1,
+   "longer_pct": 7.505,
+   "low": 7.4659,
+   "high": 7.5441,
+   "redraw_min": 7.4378,
+   "redraw_max": 7.4884,
+   "q10": 3.7037,
+   "q90": 11.4815,
+   "from_formula": 7.505,
+   "shorter_pct": 7.5207
+  },
+  {
+   "moves": 60,
+   "per_cross": 2,
+   "longer_pct": 12.281,
+   "low": 12.217,
+   "high": 12.3449,
+   "redraw_min": 12.171,
+   "redraw_max": 12.2537,
+   "q10": 6.0606,
+   "q90": 18.7879,
+   "from_formula": 12.281,
+   "shorter_pct": 12.3065
+  },
+  {
+   "moves": 240,
+   "per_cross": 0.5,
+   "longer_pct": 2.1362,
+   "low": 2.1252,
+   "high": 2.1471,
+   "redraw_min": 2.1004,
+   "redraw_max": 2.1439,
+   "q10": 1.1719,
+   "q90": 3.1771,
+   "from_formula": 2.1362,
+   "shorter_pct": 2.1464
+  },
+  {
+   "moves": 240,
+   "per_cross": 1,
+   "longer_pct": 3.7976,
+   "low": 3.7782,
+   "high": 3.817,
+   "redraw_min": 3.734,
+   "redraw_max": 3.8113,
+   "q10": 2.0833,
+   "q90": 5.6481,
+   "from_formula": 3.7976,
+   "shorter_pct": 3.8159
+  },
+  {
+   "moves": 240,
+   "per_cross": 2,
+   "longer_pct": 6.2143,
+   "low": 6.1825,
+   "high": 6.246,
+   "redraw_min": 6.1101,
+   "redraw_max": 6.2367,
+   "q10": 3.4091,
+   "q90": 9.2424,
+   "from_formula": 6.2143,
+   "shorter_pct": 6.2441
+  }
+ ],
+ "by_moves": [
+  {
+   "moves": 30,
+   "longer_pct": 10.4382,
+   "most_crossed": 12.5976,
+   "mean_crossed": 8.5714,
+   "least_crossed": 4.5972
+  },
+  {
+   "moves": 60,
+   "longer_pct": 7.505,
+   "most_crossed": 22.9325,
+   "mean_crossed": 17.1429,
+   "least_crossed": 11.3412
+  },
+  {
+   "moves": 120,
+   "longer_pct": 5.3429,
+   "most_crossed": 42.529,
+   "mean_crossed": 34.2857,
+   "least_crossed": 25.9887
+  },
+  {
+   "moves": 240,
+   "longer_pct": 3.7976,
+   "most_crossed": 80.2898,
+   "mean_crossed": 68.5714,
+   "least_crossed": 56.7968
+  }
+ ],
+ "by_start": [
+  {
+   "start": 0,
+   "crossed_60": 16.3903,
+   "crossed_240": 67.8455
+  },
+  {
+   "start": 1,
+   "crossed_60": 17.1548,
+   "crossed_240": 68.5815
+  },
+  {
+   "start": 2,
+   "crossed_60": 17.5864,
+   "crossed_240": 68.9371
+  },
+  {
+   "start": 3,
+   "crossed_60": 17.7237,
+   "crossed_240": 69.1757
+  },
+  {
+   "start": 4,
+   "crossed_60": 17.5694,
+   "crossed_240": 68.9656
+  },
+  {
+   "start": 5,
+   "crossed_60": 17.1589,
+   "crossed_240": 68.6496
+  },
+  {
+   "start": 6,
+   "crossed_60": 16.4167,
+   "crossed_240": 67.8453
+  }
+ ],
+ "moves60_100000": {
+  "0.5": [
+   4.2104,
+   4.2007,
+   4.2202
+  ],
+  "1": [
+   7.4852,
+   7.4679,
+   7.5026
+  ],
+  "2": [
+   12.2485,
+   12.2201,
+   12.2769
+  ]
+ },
+ "ways": [
+  {
+   "way": "主な場（7本）",
+   "moves": 60,
+   "longer_pct": 7.505
+  },
+  {
+   "way": "主な場（7本）",
+   "moves": 240,
+   "longer_pct": 3.7976
+  },
+  {
+   "way": "同じ場所を続けない（7本）",
+   "moves": 60,
+   "longer_pct": 6.0619
+  },
+  {
+   "way": "同じ場所を続けない（7本）",
+   "moves": 240,
+   "longer_pct": 3.0729
+  },
+  {
+   "way": "5本",
+   "moves": 60,
+   "longer_pct": 6.6238
+  },
+  {
+   "way": "5本",
+   "moves": 240,
+   "longer_pct": 3.3602
+  },
+  {
+   "way": "9本",
+   "moves": 60,
+   "longer_pct": 7.7022
+  },
+  {
+   "way": "9本",
+   "moves": 240,
+   "longer_pct": 3.9628
+  },
+  {
+   "way": "上に越す糸だけが1使う",
+   "moves": 60,
+   "longer_pct": 6.3842
+  },
+  {
+   "way": "上に越す糸だけが2使う",
+   "moves": 60,
+   "longer_pct": 11.3496
+  },
+  {
+   "way": "上に越す糸だけが1使う",
+   "moves": 240,
+   "longer_pct": 3.1366
+  },
+  {
+   "way": "上に越す糸だけが2使う",
+   "moves": 240,
+   "longer_pct": 5.5761
+  }
+ ],
+ "rule": [
+  {
+   "moves": 10,
+   "crossings": 30,
+   "longer_0.5": 5.0,
+   "longer_1": 7.6923,
+   "longer_2": 10.5263
+  },
+  {
+   "moves": 14,
+   "crossings": 42,
+   "longer_0.5": 0.0,
+   "longer_1": 0.0,
+   "longer_2": 0.0
+  },
+  {
+   "moves": 20,
+   "crossings": 60,
+   "longer_0.5": 1.5,
+   "longer_1": 2.3077,
+   "longer_2": 3.1579
+  },
+  {
+   "moves": 40,
+   "crossings": 120,
+   "longer_0.5": 0.625,
+   "longer_1": 0.9615,
+   "longer_2": 1.3158
+  },
+  {
+   "moves": 60,
+   "crossings": 180,
+   "longer_0.5": 0.9167,
+   "longer_1": 1.4103,
+   "longer_2": 1.9298
+  },
+  {
+   "moves": 80,
+   "crossings": 240,
+   "longer_0.5": 0.625,
+   "longer_1": 0.9615,
+   "longer_2": 1.3158
+  },
+  {
+   "moves": 240,
+   "crossings": 720,
+   "longer_0.5": 0.3333,
+   "longer_1": 0.5128,
+   "longer_2": 0.7018
+  }
+ ],
+ "by_hand": {
+  "strands_checked": 200,
+  "different": 0
+ }
+}
