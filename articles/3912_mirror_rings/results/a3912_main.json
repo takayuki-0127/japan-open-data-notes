@@ -1,0 +1,249 @@
+{
+ "field_check": {
+  "expected": {
+   "rows": 34650,
+   "kinds": 1493,
+   "kinds_no_flip": 2896,
+   "rows_per_kind": {
+    "6": 7,
+    "12": 88,
+    "24": 1398
+   },
+   "same_next_mean": 3.2727,
+   "same_next_open_mean": 3.0,
+   "no_same_rows": 804,
+   "no_same_kinds": 41,
+   "no_same_open_rows": 1092,
+   "no_same_pct": 2.3203,
+   "no_same_open_pct": 3.1515,
+   "mirror_rows": 1044,
+   "mirror_kinds": 90,
+   "longest_run_mean": 2.488,
+   "draw_first3": [
+    "青青白赤赤赤赤白青白白青",
+    "白青青白白赤白赤青青赤赤",
+    "青赤青赤赤白白白青青赤白"
+   ],
+   "draw_first10_same_next": [
+    6,
+    4,
+    4,
+    5,
+    2,
+    2,
+    1,
+    4,
+    3,
+    5
+   ],
+   "draw_same_next_mean": 3.2659,
+   "draw_no_same": 2362
+  },
+  "got": {
+   "rows": 34650,
+   "kinds": 1493,
+   "kinds_no_flip": 2896,
+   "rows_per_kind": {
+    "6": 7,
+    "12": 88,
+    "24": 1398
+   },
+   "same_next_mean": 3.2727,
+   "same_next_open_mean": 3.0,
+   "no_same_rows": 804,
+   "no_same_kinds": 41,
+   "no_same_open_rows": 1092,
+   "no_same_pct": 2.3203,
+   "no_same_open_pct": 3.1515,
+   "mirror_rows": 1044,
+   "mirror_kinds": 90,
+   "longest_run_mean": 2.488,
+   "draw_first3": [
+    "青青白赤赤赤赤白青白白青",
+    "白青青白白赤白赤青青赤赤",
+    "青赤青赤赤白白白青青赤白"
+   ],
+   "draw_first10_same_next": [
+    6,
+    4,
+    4,
+    5,
+    2,
+    2,
+    1,
+    4,
+    3,
+    5
+   ],
+   "draw_same_next_mean": 3.2659,
+   "draw_no_same": 2362
+  },
+  "all_equal": true
+ },
+ "main": {
+  "counts": "4・4・4",
+  "odd_colours": 0,
+  "rows": 34650,
+  "kinds": 1493,
+  "mirror_kinds": 90,
+  "mirror_kinds_pct": 6.0281,
+  "mirror_rows": 1044,
+  "mirror_rows_pct": 3.013,
+  "with_repeat_kinds": 95,
+  "with_repeat_kinds_pct": 6.363,
+  "with_repeat_rows_pct": 3.1688
+ },
+ "axis_kind": [
+  {
+   "axis": "玉の間を通る軸だけ",
+   "kinds": 45,
+   "rows": 522
+  },
+  {
+   "axis": "玉を通る軸だけ",
+   "kinds": 45,
+   "rows": 522
+  },
+  {
+   "axis": "両方の軸がある",
+   "kinds": 0,
+   "rows": 0
+  }
+ ],
+ "axis_number": [
+  {
+   "axes": 1,
+   "kinds": 84
+  },
+  {
+   "axes": 2,
+   "kinds": 6
+  }
+ ],
+ "by_rows_in_kind": [
+  {
+   "rows_in_kind": 6,
+   "kinds": 7,
+   "mirror": 6
+  },
+  {
+   "rows_in_kind": 12,
+   "kinds": 88,
+   "mirror": 84
+  },
+  {
+   "rows_in_kind": 24,
+   "kinds": 1398,
+   "mirror": 0
+  }
+ ],
+ "repeat_not_mirror": [
+  "赤赤白白青青赤赤白白青青",
+  "赤赤白青白青赤赤白青白青",
+  "赤白赤白青青赤白赤白青青",
+  "赤白白青赤青赤白白青赤青",
+  "赤白青赤白青赤白青赤白青"
+ ],
+ "no_same_neighbour": {
+  "kinds": 41,
+  "mirror_kinds": 12,
+  "kinds_pct": 29.2683,
+  "rows_pct": 15.6716,
+  "mirror_kinds_axis_through_beads": 12,
+  "mirror_kinds_axis_between_beads": 0
+ },
+ "draws": [
+  {
+   "seed": [
+    3912,
+    0
+   ],
+   "pct": [
+    3.0025,
+    2.9277,
+    3.0773
+   ]
+  },
+  {
+   "seed": [
+    3912,
+    1
+   ],
+   "pct": [
+    3.0585,
+    2.983,
+    3.134
+   ]
+  },
+  {
+   "seed": [
+    3912,
+    2
+   ],
+   "pct": [
+    2.9575,
+    2.8833,
+    3.0317
+   ]
+  },
+  {
+   "seed": [
+    3912,
+    3
+   ],
+   "pct": [
+    3.04,
+    2.9648,
+    3.1152
+   ]
+  },
+  {
+   "seed": [
+    3912,
+    4
+   ],
+   "pct": [
+    3.035,
+    2.9598,
+    3.1102
+   ]
+  },
+  {
+   "seed": [
+    3912,
+    5
+   ],
+   "pct": [
+    2.9565,
+    2.8823,
+    3.0307
+   ]
+  }
+ ],
+ "redraw_range": [
+  2.9565,
+  3.0585
+ ],
+ "examples": [
+  [
+   "玉の間を通る軸",
+   "赤赤白赤青白青青白青赤白"
+  ],
+  [
+   "玉を通る軸",
+   "赤白赤白赤青白青赤青白青"
+  ],
+  [
+   "軸が2本以上",
+   "赤赤白青青白赤赤白青青白"
+  ],
+  [
+   "対称でないくり返し",
+   "赤赤白白青青赤赤白白青青"
+  ],
+  [
+   "対称でない",
+   "赤白赤白赤青赤青白青白青"
+  ]
+ ]
+}
