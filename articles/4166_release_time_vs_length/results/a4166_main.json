@@ -1,0 +1,184 @@
+{
+ "field_check": {
+  "expected": {
+   "longest_cm": 34.358,
+   "shortest_cm": 23.248,
+   "smallest_gap_mm": 7.6848,
+   "largest_gap_mm": 13.0876,
+   "longest_period_s": 1.1765,
+   "shortest_period_s": 0.9677,
+   "exact_sync_60": 1.0,
+   "exact_mean_5_55": 0.0814,
+   "exact_max_5_55": 0.2224,
+   "z1": 1.9328,
+   "z2": 0.3129,
+   "z3": 0.5655,
+   "sync_run1": 0.8402,
+   "sync_run2": 0.9353,
+   "sync_run3": 0.9243,
+   "time_run1": 60.3,
+   "sync_mean": 0.8399,
+   "time_sd": 0.5441,
+   "over_line_count": 787
+  },
+  "got": {
+   "longest_cm": 34.358,
+   "shortest_cm": 23.248,
+   "smallest_gap_mm": 7.6848,
+   "largest_gap_mm": 13.0876,
+   "longest_period_s": 1.1765,
+   "shortest_period_s": 0.9677,
+   "exact_sync_60": 1.0,
+   "exact_mean_5_55": 0.0814,
+   "exact_max_5_55": 0.2224,
+   "z1": 1.9328,
+   "z2": 0.3129,
+   "z3": 0.5655,
+   "sync_run1": 0.8402,
+   "sync_run2": 0.9353,
+   "sync_run3": 0.9243,
+   "time_run1": 60.3,
+   "sync_mean": 0.8399,
+   "time_sd": 0.5441,
+   "over_line_count": 787
+  },
+  "all_equal": true
+ },
+ "main": {
+  "60": {
+   "sec": 60,
+   "release_mean": 0.8646,
+   "length_mean": 0.8401,
+   "length_worse_pct": 60.84,
+   "half_width_pct": 0.9567,
+   "remake5_low_pct": 59.28,
+   "remake5_high_pct": 59.91,
+   "release_worse_count": 3916,
+   "release_over_pct": 29.03,
+   "length_over_pct": 19.25,
+   "release_formula_rms": 0.8536,
+   "length_formula_rms": 0.8282,
+   "gap_p10": -0.0849,
+   "gap_p50": 0.0219,
+   "gap_p90": 0.1366
+  },
+  "120": {
+   "sec": 120,
+   "release_mean": 0.8646,
+   "length_mean": 0.5391,
+   "length_worse_pct": 98.84,
+   "half_width_pct": 0.2099,
+   "remake5_low_pct": 98.79,
+   "remake5_high_pct": 99.05,
+   "release_worse_count": 116,
+   "release_over_pct": 29.03,
+   "length_over_pct": 0.04,
+   "release_formula_rms": 0.8536,
+   "length_formula_rms": 0.5149,
+   "gap_p10": 0.1333,
+   "gap_p50": 0.3208,
+   "gap_p90": 0.5231
+  },
+  "180": {
+   "sec": 180,
+   "release_mean": 0.8646,
+   "length_mean": 0.3737,
+   "length_worse_pct": 99.94,
+   "half_width_pct": 0.048,
+   "remake5_low_pct": 99.87,
+   "remake5_high_pct": 99.96,
+   "release_worse_count": 6,
+   "release_over_pct": 29.03,
+   "length_over_pct": 0.0,
+   "release_formula_rms": 0.8536,
+   "length_formula_rms": 0.3358,
+   "gap_p10": 0.2951,
+   "gap_p50": 0.5018,
+   "gap_p90": 0.6726
+  },
+  "240": {
+   "sec": 240,
+   "release_mean": 0.8646,
+   "length_mean": 0.3373,
+   "length_worse_pct": 99.93,
+   "half_width_pct": 0.0518,
+   "remake5_low_pct": 99.96,
+   "remake5_high_pct": 99.99,
+   "release_worse_count": 7,
+   "release_over_pct": 29.03,
+   "length_over_pct": 0.0,
+   "release_formula_rms": 0.8536,
+   "length_formula_rms": 0.2939,
+   "gap_p10": 0.346,
+   "gap_p50": 0.536,
+   "gap_p90": 0.6997
+  },
+  "300": {
+   "sec": 300,
+   "release_mean": 0.8646,
+   "length_mean": 0.3319,
+   "length_worse_pct": 99.94,
+   "half_width_pct": 0.048,
+   "remake5_low_pct": 99.94,
+   "remake5_high_pct": 99.98,
+   "release_worse_count": 6,
+   "release_over_pct": 29.03,
+   "length_over_pct": 0.0,
+   "release_formula_rms": 0.8536,
+   "length_formula_rms": 0.2891,
+   "gap_p10": 0.3535,
+   "gap_p50": 0.5419,
+   "gap_p90": 0.7014
+  }
+ },
+ "release_worse_at_60_but_length_worse_at_300_pct": 39.1,
+ "of_release_worse_at_60_flipped_pct": 99.8468,
+ "more_pairs": {
+  "pairs": 200000,
+  "release_mean_60": 0.8642,
+  "length_mean_60": 0.8404,
+  "length_worse_60_pct": 60.3005,
+  "length_worse_300_pct": 99.9775
+ },
+ "remake5_reversed": {
+  "release0.2_length1_60s": [
+   3.38,
+   3.73
+  ],
+  "release0.2_length1_120s": [
+   56.37,
+   57.25
+  ],
+  "release0.2_length1_300s": [
+   89.86,
+   90.74
+  ],
+  "release0.1_length0.5_60s": [
+   3.41,
+   3.75
+  ],
+  "release0.1_length0.5_120s": [
+   59.28,
+   59.94
+  ],
+  "release0.1_length0.5_300s": [
+   99.69,
+   99.82
+  ]
+ },
+ "both_spread": {
+  "60s": {
+   "mean": 0.73,
+   "over_pct": 2.72
+  },
+  "300s": {
+   "mean": 0.3312,
+   "over_pct": 0.0
+  }
+ },
+ "other_way_500_pairs": {
+  "60s_pct": 59.4,
+  "120s_pct": 98.6,
+  "300s_pct": 99.8
+ }
+}

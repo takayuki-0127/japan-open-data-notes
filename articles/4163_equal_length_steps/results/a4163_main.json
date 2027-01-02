@@ -1,0 +1,387 @@
+{
+ "field_check": {
+  "expected": {
+   "longest_cm": 34.358,
+   "shortest_cm": 23.248,
+   "smallest_gap_mm": 7.6848,
+   "largest_gap_mm": 13.0876,
+   "longest_period_s": 1.1765,
+   "shortest_period_s": 0.9677,
+   "exact_sync_60": 1.0,
+   "exact_mean_5_55": 0.0814,
+   "exact_max_5_55": 0.2224,
+   "z1": 1.9328,
+   "z2": 0.3129,
+   "z3": 0.5655,
+   "sync_run1": 0.8402,
+   "sync_run2": 0.9353,
+   "sync_run3": 0.9243,
+   "time_run1": 60.3,
+   "sync_mean": 0.8399,
+   "time_sd": 0.5441,
+   "over_line_count": 787
+  },
+  "got": {
+   "longest_cm": 34.358,
+   "shortest_cm": 23.248,
+   "smallest_gap_mm": 7.6848,
+   "largest_gap_mm": 13.0876,
+   "longest_period_s": 1.1765,
+   "shortest_period_s": 0.9677,
+   "exact_sync_60": 1.0,
+   "exact_mean_5_55": 0.0814,
+   "exact_max_5_55": 0.2224,
+   "z1": 1.9328,
+   "z2": 0.3129,
+   "z3": 0.5655,
+   "sync_run1": 0.8402,
+   "sync_run2": 0.9353,
+   "sync_run3": 0.9243,
+   "time_run1": 60.3,
+   "sync_mean": 0.8399,
+   "time_sd": 0.5441,
+   "over_line_count": 787
+  },
+  "all_equal": true
+ },
+ "no_error": {
+  "gap_mm": 10.1001,
+  "time_s": 451.7,
+  "sync": 0.649,
+  "next_peaks": [
+   [
+    451.7,
+    0.649
+   ],
+   [
+    327.975,
+    0.5662
+   ],
+   [
+    310.875,
+    0.5643
+   ],
+   [
+    426.85,
+    0.5534
+   ],
+   [
+    147.525,
+    0.5432
+   ],
+   [
+    567.35,
+    0.5368
+   ],
+   [
+    475.675,
+    0.5285
+   ],
+   [
+    404.175,
+    0.5254
+   ]
+  ],
+  "over_line_seconds": 0.0,
+  "near_60s_sync": 0.3189,
+  "step_check": {
+   "0.05": [
+    0.649,
+    451.7
+   ],
+   "0.0125": [
+    0.649,
+    451.7
+   ]
+  }
+ },
+ "by_rule": {
+  "2分まで見る": [
+   70.0,
+   0.4792
+  ],
+  "5分まで見る": [
+   147.55,
+   0.5432
+  ],
+  "10分まで見る": [
+   451.7,
+   0.649
+  ],
+  "20分まで見る": [
+   879.0,
+   0.717
+  ],
+  "60分まで見る": [
+   879.0,
+   0.717
+  ],
+  "始めの5秒を除く": [
+   451.7,
+   0.649
+  ],
+  "始めの20秒を除く": [
+   451.7,
+   0.649
+  ],
+  "始めの60秒を除く": [
+   451.7,
+   0.649
+  ],
+  "1回ゆれる時間を等しい間隔にする": [
+   561.95,
+   0.6192
+  ],
+  "60秒でそろうように決めた列（100秒まで見る）": [
+   60.0,
+   1.0
+  ]
+ },
+ "other_77_rows": {
+  "sync_min_median_max": [
+   0.548,
+   0.5853,
+   0.7039
+  ],
+  "time_min_median_max": [
+   91.6,
+   355.45,
+   597.55
+  ],
+  "over_line": 0
+ },
+ "error": {
+  "0.05mm": {
+   "sync_mean": 0.6445,
+   "sync_low10_high10": [
+    0.5998,
+    0.6967
+   ],
+   "moved_5s_pct": 25.1,
+   "moved_1s_pct": 25.1,
+   "moved_60s_pct": 10.9,
+   "time_low10_mid_high10": [
+    426.9,
+    451.65,
+    452.1
+   ],
+   "over_line_pct": 0.0,
+   "at_452s_sync_mean": 0.6345,
+   "formula_rms_at_452s": 0.6338
+  },
+  "0.1mm": {
+   "sync_mean": 0.6575,
+   "sync_low10_high10": [
+    0.6028,
+    0.7249
+   ],
+   "moved_5s_pct": 61.0,
+   "moved_1s_pct": 61.3,
+   "moved_60s_pct": 34.9,
+   "time_low10_mid_high10": [
+    327.45,
+    451.5,
+    545.495
+   ],
+   "over_line_pct": 0.0,
+   "at_452s_sync_mean": 0.5936,
+   "formula_rms_at_452s": 0.5918
+  },
+  "0.2mm": {
+   "sync_mean": 0.6682,
+   "sync_low10_high10": [
+    0.6035,
+    0.7364
+   ],
+   "moved_5s_pct": 86.0,
+   "moved_1s_pct": 89.1,
+   "moved_60s_pct": 60.4,
+   "time_low10_mid_high10": [
+    295.575,
+    427.625,
+    566.2
+   ],
+   "over_line_pct": 0.0,
+   "at_452s_sync_mean": 0.4761,
+   "formula_rms_at_452s": 0.4663
+  },
+  "0.3mm": {
+   "sync_mean": 0.673,
+   "sync_low10_high10": [
+    0.6078,
+    0.7458
+   ],
+   "moved_5s_pct": 95.0,
+   "moved_1s_pct": 98.2,
+   "moved_60s_pct": 69.6,
+   "time_low10_mid_high10": [
+    228.245,
+    402.875,
+    554.74
+   ],
+   "over_line_pct": 0.1,
+   "at_452s_sync_mean": 0.3836,
+   "formula_rms_at_452s": 0.3588
+  },
+  "0.5mm": {
+   "sync_mean": 0.6828,
+   "sync_low10_high10": [
+    0.6128,
+    0.7626
+   ],
+   "moved_5s_pct": 97.5,
+   "moved_1s_pct": 99.4,
+   "moved_60s_pct": 72.8,
+   "time_low10_mid_high10": [
+    187.135,
+    380.45,
+    552.76
+   ],
+   "over_line_pct": 0.3,
+   "at_452s_sync_mean": 0.3349,
+   "formula_rms_at_452s": 0.2924
+  },
+  "1mm": {
+   "sync_mean": 0.6871,
+   "sync_low10_high10": [
+    0.6204,
+    0.7616
+   ],
+   "moved_5s_pct": 98.1,
+   "moved_1s_pct": 99.4,
+   "moved_60s_pct": 76.2,
+   "time_low10_mid_high10": [
+    139.405,
+    351.65,
+    555.515
+   ],
+   "over_line_pct": 0.0,
+   "at_452s_sync_mean": 0.3359,
+   "formula_rms_at_452s": 0.2887,
+   "moved_5s_range": 0.8462
+  },
+  "2mm": {
+   "sync_mean": 0.6934,
+   "sync_low10_high10": [
+    0.625,
+    0.7683
+   ],
+   "moved_5s_pct": 98.0,
+   "moved_1s_pct": 99.6,
+   "moved_60s_pct": 78.6,
+   "time_low10_mid_high10": [
+    83.46,
+    301.725,
+    531.125
+   ],
+   "over_line_pct": 0.3,
+   "at_452s_sync_mean": 0.3355,
+   "formula_rms_at_452s": 0.2887
+  }
+ },
+ "remake_1mm": {
+  "sync_mean": [
+   0.6851,
+   0.6903
+  ],
+  "moved_5s_pct": [
+   97.8,
+   98.6
+  ],
+  "over_line_pct": [
+   0.0,
+   0.1
+  ],
+  "time_mid": [
+   323.625,
+   341.35
+  ]
+ },
+ "more_rows_5000_1mm": {
+  "sync_mean": 0.6866,
+  "sync_low10_high10": [
+   0.6189,
+   0.7626
+  ],
+  "moved_5s_pct": 98.1,
+  "moved_1s_pct": 99.44,
+  "moved_60s_pct": 77.2,
+  "time_low10_mid_high10": [
+   132.69,
+   335.25,
+   545.255
+  ],
+  "over_line_pct": 0.12
+ },
+ "random_lengths_same_range": {
+  "sync_mean": 0.682,
+  "sync_low10_high10": [
+   0.6042,
+   0.767
+  ],
+  "moved_5s_pct": 98.3,
+  "moved_1s_pct": 99.8,
+  "moved_60s_pct": 81.5,
+  "time_low10_mid_high10": [
+   70.09,
+   295.45,
+   543.525
+  ],
+  "over_line_pct": 0.1
+ },
+ "step_check_1mm": {
+  "0.05": {
+   "sync_mean": 0.6818,
+   "sync_low10_high10": [
+    0.6165,
+    0.7554
+   ],
+   "moved_5s_pct": 97.6667,
+   "moved_1s_pct": 99.0,
+   "moved_60s_pct": 74.6667,
+   "time_low10_mid_high10": [
+    144.655,
+    348.675,
+    549.285
+   ],
+   "over_line_pct": 0.0
+  },
+  "0.025": {
+   "sync_mean": 0.6818,
+   "sync_low10_high10": [
+    0.6165,
+    0.7554
+   ],
+   "moved_5s_pct": 97.6667,
+   "moved_1s_pct": 99.0,
+   "moved_60s_pct": 74.6667,
+   "time_low10_mid_high10": [
+    144.655,
+    348.6875,
+    549.2875
+   ],
+   "over_line_pct": 0.0
+  }
+ },
+ "other_way_no_error": [
+  451.7,
+  0.649
+ ],
+ "other_way_1000rows_1mm": {
+  "sync_mean": 0.6859,
+  "sync_low10_high10": [
+   0.6197,
+   0.7634
+  ],
+  "moved_5s_pct": 98.8,
+  "moved_1s_pct": 99.8,
+  "moved_60s_pct": 77.0,
+  "time_low10_mid_high10": [
+   126.39,
+   331.575,
+   539.775
+  ],
+  "over_line_pct": 0.1
+ },
+ "random12_mean": 0.3315
+}
