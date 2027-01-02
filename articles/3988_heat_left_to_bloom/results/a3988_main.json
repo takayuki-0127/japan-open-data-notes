@@ -1,0 +1,340 @@
+{
+ "field_check": {
+  "expected": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "got": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "left": 150,
+   "days_ahead": 20.4566,
+   "miss": {
+    "mean": 3.1567,
+    "ci": 0.0371
+   },
+   "bias": {
+    "mean": 0.5714,
+    "ci": 0.0568
+   },
+   "over3_pct": 35.675,
+   "exact_pct": 10.23,
+   "late_pct": 49.31,
+   "early_pct": 40.46,
+   "miss_over_ahead_pct": 15.4312,
+   "p95_miss": 8
+  },
+  {
+   "left": 100,
+   "days_ahead": 12.3685,
+   "miss": {
+    "mean": 2.1988,
+    "ci": 0.0263
+   },
+   "bias": {
+    "mean": 0.3522,
+    "ci": 0.04
+   },
+   "over3_pct": 19.415,
+   "exact_pct": 15.08,
+   "late_pct": 47.6,
+   "early_pct": 37.32,
+   "miss_over_ahead_pct": 17.7771,
+   "p95_miss": 6
+  },
+  {
+   "left": 50,
+   "days_ahead": 5.7403,
+   "miss": {
+    "mean": 1.1882,
+    "ci": 0.0155
+   },
+   "bias": {
+    "mean": 0.1423,
+    "ci": 0.0225
+   },
+   "over3_pct": 3.845,
+   "exact_pct": 27.66,
+   "late_pct": 41.955,
+   "early_pct": 30.385,
+   "miss_over_ahead_pct": 20.6994,
+   "p95_miss": 3
+  },
+  {
+   "left": 20,
+   "days_ahead": 2.2142,
+   "miss": {
+    "mean": 0.4645,
+    "ci": 0.0088
+   },
+   "bias": {
+    "mean": 0.0084,
+    "ci": 0.0109
+   },
+   "over3_pct": 0.31,
+   "exact_pct": 59.17,
+   "late_pct": 22.395,
+   "early_pct": 18.435,
+   "miss_over_ahead_pct": 20.9764,
+   "p95_miss": 1
+  }
+ ],
+ "average_date": {
+  "date": 117.6714,
+  "miss": {
+   "mean": 7.3396,
+   "ci": 0.0778
+  },
+  "over3_pct": 74.605
+ },
+ "last_days_pace": [
+  {
+   "left": 100,
+   "last7": {
+    "mean": 4.6845,
+    "ci": 0.0849
+   },
+   "last14": {
+    "mean": 5.529,
+    "ci": 0.0681
+   },
+   "last7_bias": {
+    "mean": 3.4321,
+    "ci": 0.0957
+   },
+   "last14_bias": {
+    "mean": 4.9661,
+    "ci": 0.076
+   }
+  },
+  {
+   "left": 50,
+   "last7": {
+    "mean": 1.6338,
+    "ci": 0.0364
+   },
+   "last14": {
+    "mean": 1.8551,
+    "ci": 0.0219
+   },
+   "last7_bias": {
+    "mean": 0.8287,
+    "ci": 0.0413
+   },
+   "last14_bias": {
+    "mean": 1.3398,
+    "ci": 0.0282
+   }
+  }
+ ],
+ "remake": {
+  "left": [
+   100,
+   50
+  ],
+  "low": [
+   2.1878,
+   1.158
+  ],
+  "high": [
+   2.2448,
+   1.2124
+  ]
+ },
+ "by_step": {
+  "years": 40000,
+  "rows": [
+   {
+    "step": "1日",
+    "left150": 3.1324,
+    "left100": 2.189,
+    "left50": 1.1881,
+    "left20": 0.4619
+   },
+   {
+    "step": "半日",
+    "left150": 3.1311,
+    "left100": 2.1861,
+    "left50": 1.1843,
+    "left20": 0.4562
+   },
+   {
+    "step": "4分の1日",
+    "left150": 3.1311,
+    "left100": 2.184,
+    "left50": 1.1832,
+    "left20": 0.4555
+   },
+   {
+    "step": "8分の1日",
+    "left150": 3.1316,
+    "left100": 2.184,
+    "left50": 1.1835,
+    "left20": 0.4554
+   },
+   {
+    "step": "刻まない",
+    "left150": 3.1318,
+    "left100": 2.1842,
+    "left50": 1.1832,
+    "left20": 0.4553
+   }
+  ],
+  "same_as_day_unit": true
+ },
+ "step_by_step_check": [
+  {
+   "left": 100,
+   "years": 3000,
+   "ten_parts": 2.1942,
+   "same_years_formula_ten_parts": 2.1942,
+   "same_years_day_unit": 2.2
+  },
+  {
+   "left": 50,
+   "years": 3000,
+   "ten_parts": 1.2042,
+   "same_years_formula_ten_parts": 1.2042,
+   "same_years_day_unit": 1.21
+  }
+ ],
+ "settings": [
+  {
+   "setting": "日々のゆれ2度",
+   "years": 5000,
+   "miss100": 1.4928,
+   "ahead100": 11.4504,
+   "miss50": 0.7858,
+   "ahead50": 5.3652
+  },
+  {
+   "setting": "日々のゆれ5度",
+   "years": 5000,
+   "miss100": 4.1296,
+   "ahead100": 15.2598,
+   "miss50": 2.422,
+   "ahead50": 6.92
+  },
+  {
+   "setting": "年のずれ0度",
+   "years": 5000,
+   "miss100": 1.8352,
+   "ahead100": 12.2138,
+   "miss50": 1.0448,
+   "ahead50": 5.6844
+  },
+  {
+   "setting": "年のずれ2度",
+   "years": 5000,
+   "miss100": 3.3562,
+   "ahead100": 12.6926,
+   "miss50": 1.7656,
+   "ahead50": 5.8846
+  },
+  {
+   "setting": "前の日のゆれが残らない",
+   "years": 5000,
+   "miss100": 1.409,
+   "ahead100": 12.352,
+   "miss50": 0.7802,
+   "ahead50": 5.7556
+  },
+  {
+   "setting": "前の日のゆれが9割残る",
+   "years": 5000,
+   "miss100": 2.9772,
+   "ahead100": 12.3558,
+   "miss50": 1.469,
+   "ahead50": 5.7322
+  },
+  {
+   "setting": "足し始める線0度・合計600",
+   "years": 5000,
+   "miss100": 1.311,
+   "ahead100": 8.9072,
+   "miss50": 0.7048,
+   "ahead50": 4.291
+  },
+  {
+   "setting": "季節の波：振れ8度",
+   "years": 4000,
+   "miss100": 3.8408,
+   "ahead100": 17.7655,
+   "miss50": 2.1633,
+   "ahead50": 8.1158
+  },
+  {
+   "setting": "季節の波：平均17度・振れ14度",
+   "years": 4000,
+   "miss100": 1.861,
+   "ahead100": 11.1338,
+   "miss50": 0.9893,
+   "ahead50": 5.1778
+  },
+  {
+   "setting": "季節の波：平均5度・振れ9度・いちばん暑い日が6月1日ごろ",
+   "years": 4000,
+   "miss100": 2.7753,
+   "ahead100": 13.8608,
+   "miss50": 1.5578,
+   "ahead50": 6.639
+  }
+ ]
+}

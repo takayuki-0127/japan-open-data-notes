@@ -1,0 +1,368 @@
+{
+ "field_check": {
+  "expected": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "got": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "mark": "最初の1輪",
+   "reversed": {
+    "mean": 17.235,
+    "ci": 0.5235
+   },
+   "error_sd": 1.8152,
+   "error_mean": -10.8456,
+   "formula": 17.2716,
+   "gap_under1": 42.5131,
+   "gap_1to3": 22.4555,
+   "gap_over3": 3.7075,
+   "by_day_reversed": 13.6,
+   "by_day_same": 8.205
+  },
+  {
+   "mark": "1割の日",
+   "reversed": {
+    "mean": 12.3,
+    "ci": 0.4552
+   },
+   "error_sd": 1.2138,
+   "error_mean": -4.5043,
+   "formula": 12.1995,
+   "gap_under1": 38.7435,
+   "gap_1to3": 13.6879,
+   "gap_over3": 0.901,
+   "by_day_reversed": 8.5,
+   "by_day_same": 8.72
+  },
+  {
+   "mark": "5割の日",
+   "reversed": {
+    "mean": 10.03,
+    "ci": 0.4163
+   },
+   "error_sd": 0.9715,
+   "error_mean": 0.0007,
+   "formula": 9.9363,
+   "gap_under1": 36.3089,
+   "gap_1to3": 9.1815,
+   "gap_over3": 0.2071,
+   "by_day_reversed": 6.31,
+   "by_day_same": 8.855
+  }
+ ],
+ "steps": {
+  "first_minus_tenth": {
+   "mean": 4.935,
+   "ci": 0.4229
+  },
+  "tenth_minus_half": {
+   "mean": 2.27,
+   "ci": 0.4162
+  }
+ },
+ "pairs_by_gap_pct": [
+  19.1,
+  32.62,
+  48.28
+ ],
+ "agree": {
+  "all_three_right": 77.595,
+  "all_three_wrong": 5.175,
+  "first_wrong_half_right": 11.52,
+  "first_right_half_wrong": 4.315
+ },
+ "remake": {
+  "low": [
+   16.8375,
+   12.0875,
+   9.9625
+  ],
+  "high": [
+   17.375,
+   12.55,
+   10.4875
+  ]
+ },
+ "all_flowers": {
+  "pairs": 5000,
+  "reversed": [
+   {
+    "mean": 17.78,
+    "ci": 1.0599
+   },
+   {
+    "mean": 12.86,
+    "ci": 0.928
+   },
+   {
+    "mean": 10.0,
+    "ci": 0.8316
+   }
+  ]
+ },
+ "settings": [
+  {
+   "setting": "年のずれ2日",
+   "pairs": 4000,
+   "first": 22.225,
+   "tenth": 16.675,
+   "half": 14.425
+  },
+  {
+   "setting": "年のずれ5日",
+   "pairs": 4000,
+   "first": 10.5,
+   "tenth": 7.025,
+   "half": 6.1
+  },
+  {
+   "setting": "木のくせが半分続く",
+   "pairs": 4000,
+   "first": 15.6,
+   "tenth": 9.95,
+   "half": 7.425
+  },
+  {
+   "setting": "木のくせが9割続く",
+   "pairs": 4000,
+   "first": 11.45,
+   "tenth": 5.5,
+   "half": 4.025
+  },
+  {
+   "setting": "木のずれの幅も年で3割ほど変わる",
+   "pairs": 4000,
+   "first": 20.325,
+   "tenth": 15.025,
+   "half": 10.9
+  },
+  {
+   "setting": "見る木50本",
+   "pairs": 2000,
+   "first": 12.35,
+   "tenth": 4.6,
+   "half": 3.7
+  },
+  {
+   "setting": "見る木200本（1本50輪）",
+   "pairs": 2000,
+   "first": 12.9,
+   "tenth": 1.7,
+   "half": 0.8
+  },
+  {
+   "setting": "1本50輪",
+   "pairs": 4000,
+   "first": 17.6,
+   "tenth": 12.65,
+   "half": 9.675
+  },
+  {
+   "setting": "木のずれ1.5日",
+   "pairs": 4000,
+   "first": 10.4,
+   "tenth": 5.45,
+   "half": 4.975
+  },
+  {
+   "setting": "木のずれ5日",
+   "pairs": 4000,
+   "first": 23.325,
+   "tenth": 18.8,
+   "half": 16.325
+  }
+ ],
+ "by_trees": [
+  {
+   "trees": 3,
+   "pairs": 20000,
+   "reversed": [
+    {
+     "mean": 20.695,
+     "ci": 0.5615
+    },
+    {
+     "mean": 19.185,
+     "ci": 0.5457
+    },
+    {
+     "mean": 17.36,
+     "ci": 0.525
+    }
+   ],
+   "steps": {
+    "first_minus_tenth": {
+     "mean": 1.51,
+     "ci": 0.3467
+    },
+    "tenth_minus_half": {
+     "mean": 1.825,
+     "ci": 0.4551
+    }
+   },
+   "error_sd": [
+    2.3094,
+    2.0776,
+    1.8033
+   ]
+  },
+  {
+   "trees": 10,
+   "pairs": 20000,
+   "reversed": [
+    {
+     "mean": 17.235,
+     "ci": 0.5235
+    },
+    {
+     "mean": 12.3,
+     "ci": 0.4552
+    },
+    {
+     "mean": 10.03,
+     "ci": 0.4163
+    }
+   ],
+   "steps": {
+    "first_minus_tenth": {
+     "mean": 4.935,
+     "ci": 0.4229
+    },
+    "tenth_minus_half": {
+     "mean": 2.27,
+     "ci": 0.4162
+    }
+   },
+   "error_sd": [
+    1.8152,
+    1.2138,
+    0.9715
+   ]
+  },
+  {
+   "trees": 20,
+   "pairs": 20000,
+   "reversed": [
+    {
+     "mean": 15.88,
+     "ci": 0.5066
+    },
+    {
+     "mean": 8.855,
+     "ci": 0.3937
+    },
+    {
+     "mean": 7.28,
+     "ci": 0.3601
+    }
+   ],
+   "steps": {
+    "first_minus_tenth": {
+     "mean": 7.025,
+     "ci": 0.4595
+    },
+    "tenth_minus_half": {
+     "mean": 1.575,
+     "ci": 0.3606
+    }
+   },
+   "error_sd": [
+    1.6257,
+    0.8523,
+    0.6705
+   ]
+  },
+  {
+   "trees": 50,
+   "pairs": 20000,
+   "reversed": [
+    {
+     "mean": 13.98,
+     "ci": 0.4806
+    },
+    {
+     "mean": 5.22,
+     "ci": 0.3083
+    },
+    {
+     "mean": 3.985,
+     "ci": 0.2711
+    }
+   ],
+   "steps": {
+    "first_minus_tenth": {
+     "mean": 8.76,
+     "ci": 0.4686
+    },
+    "tenth_minus_half": {
+     "mean": 1.235,
+     "ci": 0.296
+    }
+   },
+   "error_sd": [
+    1.4364,
+    0.5107,
+    0.3938
+   ]
+  }
+ ]
+}

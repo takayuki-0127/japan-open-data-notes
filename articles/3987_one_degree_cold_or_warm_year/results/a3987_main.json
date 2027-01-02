@@ -1,0 +1,628 @@
+{
+ "field_check": {
+  "expected": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "got": {
+   "year1_first3_days": [
+    -0.0511,
+    0.181,
+    -0.3286
+   ],
+   "year1_first": -16.7817,
+   "year1_mean": -0.1306,
+   "year1_peak_pct": 67.568,
+   "year1_peak_day": 3.25,
+   "year1_good_days": 6.5,
+   "mean_first": -14.5661,
+   "mean_peak_pct": 66.9615,
+   "mean_peak_day": 3.5013,
+   "mean_good_days": 6.425,
+   "mean_one_tree_peak_pct": 92.341,
+   "formula_peak_pct": 66.8315,
+   "temp_first3": [
+    5.8551,
+    -0.1336,
+    2.5835
+   ],
+   "bloom_first3": [
+    116,
+    115,
+    110
+   ],
+   "bloom_mean": 117.4273,
+   "bloom_sd": 9.1948
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "year": "寒い年",
+   "offset": -2,
+   "bloom": 131.4713,
+   "bloom_plus1": 124.9945,
+   "earlier": {
+    "mean": 6.4768,
+    "ci": 0.0243
+   },
+   "p5": 4,
+   "p95": 10
+  },
+  {
+   "year": "ふつうの年",
+   "offset": 0,
+   "bloom": 118.0728,
+   "bloom_plus1": 110.4153,
+   "earlier": {
+    "mean": 7.6575,
+    "ci": 0.0295
+   },
+   "p5": 5,
+   "p95": 12
+  },
+  {
+   "year": "暖かい年",
+   "offset": 2,
+   "bloom": 101.8956,
+   "bloom_plus1": 92.738,
+   "earlier": {
+    "mean": 9.1576,
+    "ci": 0.0369
+   },
+   "p5": 6,
+   "p95": 14
+  }
+ ],
+ "warm_minus_cold": 2.6808,
+ "remake": {
+  "low": [
+   6.4325,
+   7.63,
+   9.1928
+  ],
+  "high": [
+   6.5065,
+   7.6863,
+   9.277
+  ]
+ },
+ "more_years": [
+  {
+   "year": "寒い年",
+   "years": 40000,
+   "earlier": {
+    "mean": 6.4756,
+    "ci": 0.0172
+   },
+   "earlier_inside_day": {
+    "mean": 6.4718,
+    "ci": 0.0167
+   }
+  },
+  {
+   "year": "ふつうの年",
+   "years": 40000,
+   "earlier": {
+    "mean": 7.663,
+    "ci": 0.0212
+   },
+   "earlier_inside_day": {
+    "mean": 7.6635,
+    "ci": 0.0207
+   }
+  },
+  {
+   "year": "暖かい年",
+   "years": 40000,
+   "earlier": {
+    "mean": 9.1401,
+    "ci": 0.0261
+   },
+   "earlier_inside_day": {
+    "mean": 9.1416,
+    "ci": 0.0257
+   }
+  }
+ ],
+ "settings": [
+  {
+   "kind": "足し方とゆれ",
+   "setting": "線0度・合計600",
+   "cold": 7.9698,
+   "usual": 8.1545,
+   "warm": 7.6803,
+   "warm_minus_cold": -0.2895,
+   "usual_bloom": 105.7178
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "線0度・合計300",
+   "cold": 9.7928,
+   "usual": 9.6768,
+   "warm": 7.4565,
+   "warm_minus_cold": -2.3362,
+   "usual_bloom": 72.9313
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "線8度・合計150",
+   "cold": 5.6803,
+   "usual": 6.5218,
+   "warm": 8.0328,
+   "warm_minus_cold": 2.3525,
+   "usual_bloom": 119.564
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "合計150",
+   "cold": 7.1278,
+   "usual": 9.2713,
+   "warm": 11.8448,
+   "warm_minus_cold": 4.717,
+   "usual_bloom": 97.7958
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "合計450",
+   "cold": 6.294,
+   "usual": 7.0895,
+   "warm": 8.1358,
+   "warm_minus_cold": 1.8418,
+   "usual_bloom": 132.0518
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "日々のゆれ2度",
+   "cold": 6.0708,
+   "usual": 7.4528,
+   "warm": 9.509,
+   "warm_minus_cold": 3.4383,
+   "usual_bloom": 121.018
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "日々のゆれ5度",
+   "cold": 7.032,
+   "usual": 7.9003,
+   "warm": 8.6098,
+   "warm_minus_cold": 1.5778,
+   "usual_bloom": 109.7643
+  },
+  {
+   "kind": "足し方とゆれ",
+   "setting": "前の日のゆれが残らない",
+   "cold": 6.4793,
+   "usual": 7.6363,
+   "warm": 9.1223,
+   "warm_minus_cold": 2.643,
+   "usual_bloom": 117.9815
+  },
+  {
+   "kind": "季節の波",
+   "setting": "平均5度・振れ9度・いちばん暑い日が6月1日ごろ",
+   "cold": 9.1103,
+   "usual": 7.6868,
+   "warm": 7.064,
+   "warm_minus_cold": -2.0463,
+   "usual_bloom": 122.4613
+  },
+  {
+   "kind": "季節の波",
+   "setting": "振れ8度",
+   "cold": 10.5068,
+   "usual": 11.6393,
+   "warm": 10.8618,
+   "warm_minus_cold": 0.355,
+   "usual_bloom": 99.2998
+  },
+  {
+   "kind": "季節の波",
+   "setting": "平均17度・振れ14度",
+   "cold": 5.3488,
+   "usual": 6.4948,
+   "warm": 7.9313,
+   "warm_minus_cold": 2.5825,
+   "usual_bloom": 109.639
+  },
+  {
+   "kind": "季節の波",
+   "setting": "平均12度",
+   "cold": 5.8515,
+   "usual": 6.5258,
+   "warm": 7.712,
+   "warm_minus_cold": 1.8605,
+   "usual_bloom": 131.5565
+  },
+  {
+   "kind": "季節の波",
+   "setting": "平均16度",
+   "cold": 7.712,
+   "usual": 9.1775,
+   "warm": 9.9583,
+   "warm_minus_cold": 2.2463,
+   "usual_bloom": 101.912
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が8月11日ごろ",
+   "cold": 6.9498,
+   "usual": 8.7118,
+   "warm": 11.3385,
+   "warm_minus_cold": 4.3888,
+   "usual_bloom": 131.1048
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が7月27日ごろ",
+   "cold": 6.4443,
+   "usual": 7.66,
+   "warm": 9.0823,
+   "warm_minus_cold": 2.638,
+   "usual_bloom": 117.9515
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が7月12日ごろ",
+   "cold": 6.2273,
+   "usual": 6.9585,
+   "warm": 7.8278,
+   "warm_minus_cold": 1.6005,
+   "usual_bloom": 103.95
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が6月27日ごろ",
+   "cold": 5.9998,
+   "usual": 6.4795,
+   "warm": 6.6623,
+   "warm_minus_cold": 0.6625,
+   "usual_bloom": 89.7535
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が6月22日ごろ",
+   "cold": 5.934,
+   "usual": 6.323,
+   "warm": 6.3503,
+   "warm_minus_cold": 0.4162,
+   "usual_bloom": 84.9808
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が6月17日ごろ",
+   "cold": 5.867,
+   "usual": 6.084,
+   "warm": 6.0545,
+   "warm_minus_cold": 0.1875,
+   "usual_bloom": 80.2085
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が6月12日ごろ",
+   "cold": 5.8488,
+   "usual": 5.8663,
+   "warm": 5.6928,
+   "warm_minus_cold": -0.156,
+   "usual_bloom": 75.5055
+  },
+  {
+   "kind": "いちばん暑い日の置き場所だけ",
+   "setting": "いちばん暑い日が6月1日ごろ",
+   "cold": 5.5448,
+   "usual": 5.4175,
+   "warm": 4.8785,
+   "warm_minus_cold": -0.6662,
+   "usual_bloom": 65.374
+  },
+  {
+   "kind": "平均5度・振れ9度で、いちばん暑い日の置き場所",
+   "setting": "平均5度・振れ9度で、いちばん暑い日が7月2日ごろ",
+   "cold": 9.1815,
+   "usual": 7.654,
+   "warm": 7.1283,
+   "warm_minus_cold": -2.0532,
+   "usual_bloom": 153.313
+  },
+  {
+   "kind": "平均5度・振れ9度で、いちばん暑い日の置き場所",
+   "setting": "平均5度・振れ9度で、いちばん暑い日が6月22日ごろ",
+   "cold": 9.1033,
+   "usual": 7.6813,
+   "warm": 7.1293,
+   "warm_minus_cold": -1.974,
+   "usual_bloom": 143.3438
+  },
+  {
+   "kind": "平均5度・振れ9度で、いちばん暑い日の置き場所",
+   "setting": "平均5度・振れ9度で、いちばん暑い日が6月12日ごろ",
+   "cold": 9.0695,
+   "usual": 7.6625,
+   "warm": 7.0293,
+   "warm_minus_cold": -2.0402,
+   "usual_bloom": 133.342
+  },
+  {
+   "kind": "平均5度・振れ9度で、いちばん暑い日の置き場所",
+   "setting": "平均5度・振れ9度で、いちばん暑い日が6月1日ごろ",
+   "cold": 9.1175,
+   "usual": 7.6093,
+   "warm": 7.0238,
+   "warm_minus_cold": -2.0938,
+   "usual_bloom": 122.3518
+  }
+ ],
+ "by_base": [
+  {
+   "base": 0.0,
+   "cold": 9.7416,
+   "warm": 7.4321,
+   "warm_minus_cold": -2.3095
+  },
+  {
+   "base": 0.5,
+   "cold": 9.4909,
+   "warm": 8.0994,
+   "warm_minus_cold": -1.3915
+  },
+  {
+   "base": 1.0,
+   "cold": 9.2105,
+   "warm": 8.7164,
+   "warm_minus_cold": -0.4941
+  },
+  {
+   "base": 1.5,
+   "cold": 8.844,
+   "warm": 9.2046,
+   "warm_minus_cold": 0.3606
+  },
+  {
+   "base": 2.0,
+   "cold": 8.444,
+   "warm": 9.551,
+   "warm_minus_cold": 1.107
+  },
+  {
+   "base": 2.5,
+   "cold": 8.0674,
+   "warm": 9.864,
+   "warm_minus_cold": 1.7966
+  },
+  {
+   "base": 3.0,
+   "cold": 7.705,
+   "warm": 10.015,
+   "warm_minus_cold": 2.31
+  },
+  {
+   "base": 3.5,
+   "cold": 7.3394,
+   "warm": 9.9435,
+   "warm_minus_cold": 2.6041
+  },
+  {
+   "base": 4.0,
+   "cold": 6.9965,
+   "warm": 9.7416,
+   "warm_minus_cold": 2.7451
+  },
+  {
+   "base": 4.5,
+   "cold": 6.7164,
+   "warm": 9.4909,
+   "warm_minus_cold": 2.7745
+  },
+  {
+   "base": 5.0,
+   "cold": 6.4906,
+   "warm": 9.2105,
+   "warm_minus_cold": 2.7199
+  },
+  {
+   "base": 5.5,
+   "cold": 6.2798,
+   "warm": 8.844,
+   "warm_minus_cold": 2.5642
+  },
+  {
+   "base": 6.0,
+   "cold": 6.1045,
+   "warm": 8.444,
+   "warm_minus_cold": 2.3395
+  },
+  {
+   "base": 6.5,
+   "cold": 5.9624,
+   "warm": 8.0674,
+   "warm_minus_cold": 2.105
+  },
+  {
+   "base": 7.0,
+   "cold": 5.8198,
+   "warm": 7.705,
+   "warm_minus_cold": 1.8853
+  }
+ ],
+ "even_base": {
+  "base": 1.289,
+  "remake_low": 1.1906,
+  "remake_high": 1.27
+ },
+ "guide": [
+  {
+   "setting": "もと",
+   "year": "寒い年",
+   "earlier": 6.515,
+   "days_over_line": 61.9961,
+   "last15_per_day": 8.2763,
+   "ratio": 7.4908
+  },
+  {
+   "setting": "もと",
+   "year": "ふつうの年",
+   "earlier": 7.6624,
+   "days_over_line": 68.477,
+   "last15_per_day": 7.8581,
+   "ratio": 8.7142
+  },
+  {
+   "setting": "もと",
+   "year": "暖かい年",
+   "earlier": 9.1416,
+   "days_over_line": 73.1303,
+   "last15_per_day": 6.9286,
+   "ratio": 10.5548
+  },
+  {
+   "setting": "線0度・合計600",
+   "year": "寒い年",
+   "earlier": 7.9343,
+   "days_over_line": 102.0989,
+   "last15_per_day": 11.6055,
+   "ratio": 8.7974
+  },
+  {
+   "setting": "線0度・合計600",
+   "year": "ふつうの年",
+   "earlier": 8.1508,
+   "days_over_line": 98.7605,
+   "last15_per_day": 10.6244,
+   "ratio": 9.2957
+  },
+  {
+   "setting": "線0度・合計600",
+   "year": "暖かい年",
+   "earlier": 7.6771,
+   "days_over_line": 88.3828,
+   "last15_per_day": 9.9208,
+   "ratio": 8.9088
+  },
+  {
+   "setting": "線0度・合計300",
+   "year": "寒い年",
+   "earlier": 9.7379,
+   "days_over_line": 73.0509,
+   "last15_per_day": 6.4247,
+   "ratio": 11.3704
+  },
+  {
+   "setting": "線0度・合計300",
+   "year": "ふつうの年",
+   "earlier": 9.615,
+   "days_over_line": 66.1638,
+   "last15_per_day": 5.5846,
+   "ratio": 11.8475
+  },
+  {
+   "setting": "線0度・合計300",
+   "year": "暖かい年",
+   "earlier": 7.4554,
+   "days_over_line": 53.64,
+   "last15_per_day": 5.821,
+   "ratio": 9.2149
+  },
+  {
+   "setting": "線8度・合計150",
+   "year": "寒い年",
+   "earlier": 5.7881,
+   "days_over_line": 38.9341,
+   "last15_per_day": 5.3266,
+   "ratio": 7.3094
+  },
+  {
+   "setting": "線8度・合計150",
+   "year": "ふつうの年",
+   "earlier": 6.4658,
+   "days_over_line": 41.5535,
+   "last15_per_day": 5.1093,
+   "ratio": 8.133
+  },
+  {
+   "setting": "線8度・合計150",
+   "year": "暖かい年",
+   "earlier": 8.0885,
+   "days_over_line": 46.1083,
+   "last15_per_day": 4.7147,
+   "ratio": 9.7797
+  },
+  {
+   "setting": "平均5度・振れ9度・いちばん暑い日が6月1日ごろ",
+   "year": "寒い年",
+   "earlier": 9.1659,
+   "days_over_line": 65.9938,
+   "last15_per_day": 6.47,
+   "ratio": 10.2
+  },
+  {
+   "setting": "平均5度・振れ9度・いちばん暑い日が6月1日ごろ",
+   "year": "ふつうの年",
+   "earlier": 7.6465,
+   "days_over_line": 62.5684,
+   "last15_per_day": 7.2081,
+   "ratio": 8.6803
+  },
+  {
+   "setting": "平均5度・振れ9度・いちばん暑い日が6月1日ごろ",
+   "year": "暖かい年",
+   "earlier": 7.0406,
+   "days_over_line": 61.3038,
+   "last15_per_day": 7.5732,
+   "ratio": 8.0949
+  },
+  {
+   "setting": "振れ8度",
+   "year": "寒い年",
+   "earlier": 10.4445,
+   "days_over_line": 77.0334,
+   "last15_per_day": 6.5995,
+   "ratio": 11.6726
+  },
+  {
+   "setting": "振れ8度",
+   "year": "ふつうの年",
+   "earlier": 11.5845,
+   "days_over_line": 77.1083,
+   "last15_per_day": 5.6983,
+   "ratio": 13.5317
+  },
+  {
+   "setting": "振れ8度",
+   "year": "暖かい年",
+   "earlier": 10.793,
+   "days_over_line": 68.3606,
+   "last15_per_day": 5.1763,
+   "ratio": 13.2066
+  }
+ ],
+ "check_day_by_day": {
+  "years": 300,
+  "same": 300
+ }
+}
