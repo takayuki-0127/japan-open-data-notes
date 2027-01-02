@@ -1,0 +1,748 @@
+{
+ "field_check": {
+  "expected": {
+   "days_400_years": 146097,
+   "leap_days_400_years": 97,
+   "first_weekday_year2_5_401": [
+    1,
+    5,
+    0
+   ],
+   "months_starting_sunday": 688,
+   "new_moon_first3": [
+    23.5464,
+    53.3471,
+    83.0592
+   ],
+   "new_moon_day_first3": [
+    23,
+    53,
+    83
+   ],
+   "full_moon_first3": [
+    8.8505,
+    38.2983,
+    67.7238
+   ],
+   "new_moons_400_years": 4947,
+   "true_minus_mean_abs": 0.2713,
+   "mark_first4": [
+    -10.4392,
+    19.005,
+    48.5947,
+    78.5531
+   ],
+   "mark_last": 146086.6578,
+   "leap_months_400_years": 148,
+   "leap_month_first3_start": [
+    142,
+    1175,
+    2061
+   ],
+   "noted_first3": [
+    1,
+    365,
+    730
+   ],
+   "sd_ends_20_minutes": 103.2704,
+   "sd_line_20_minutes": 53.964
+  },
+  "got": {
+   "days_400_years": 146097,
+   "leap_days_400_years": 97,
+   "first_weekday_year2_5_401": [
+    1,
+    5,
+    0
+   ],
+   "months_starting_sunday": 688,
+   "new_moon_first3": [
+    23.5464,
+    53.3471,
+    83.0592
+   ],
+   "new_moon_day_first3": [
+    23,
+    53,
+    83
+   ],
+   "full_moon_first3": [
+    8.8505,
+    38.2983,
+    67.7238
+   ],
+   "new_moons_400_years": 4947,
+   "true_minus_mean_abs": 0.2713,
+   "mark_first4": [
+    -10.4392,
+    19.005,
+    48.5947,
+    78.5531
+   ],
+   "mark_last": 146086.6578,
+   "leap_months_400_years": 148,
+   "leap_month_first3_start": [
+    142,
+    1175,
+    2061
+   ],
+   "noted_first3": [
+    1,
+    365,
+    730
+   ],
+   "sd_ends_20_minutes": 103.2704,
+   "sd_line_20_minutes": 53.964
+  },
+  "all_equal": true
+ },
+ "main": {
+  "months": 4947,
+  "wrong_months": 1347,
+  "wrong_percent": 27.228623408126136,
+  "table_1_day_early_percent": 13.644633110976349,
+  "table_1_day_late_percent": 13.583990297149787,
+  "two_days_or_more": 0,
+  "by_hand_percent": 27.228623408126136
+ },
+ "formula": {
+  "mean_abs_days": 0.27127463763980225,
+  "mean_abs_hours": 6.510591303355254,
+  "wrong_percent": 27.127463763980224,
+  "largest_abs_days": 0.5913268717085884,
+  "largest_abs_hours": 14.191844921006123
+ },
+ "day_boundary_24": {
+  "min": 26.94562361026885,
+  "max": 27.450980392156865
+ },
+ "by_400_years": [
+  {
+   "years": "年1〜400",
+   "months": 4947,
+   "wrong_percent": 27.228623408126136
+  },
+  {
+   "years": "年401〜800",
+   "months": 4947,
+   "wrong_percent": 26.98605215281989
+  },
+  {
+   "years": "年801〜1200",
+   "months": 4948,
+   "wrong_percent": 27.223120452708166
+  },
+  {
+   "years": "年1201〜1600",
+   "months": 4947,
+   "wrong_percent": 27.00626642409541
+  },
+  {
+   "years": "年1601〜2000",
+   "months": 4947,
+   "wrong_percent": 27.127552051748534
+  }
+ ],
+ "waves": [
+  {
+   "waves": 0,
+   "wrong_percent": 0.0,
+   "formula_percent": 0.0
+  },
+  {
+   "waves": 1,
+   "wrong_percent": 25.934910046492828,
+   "formula_percent": 25.919016281240808
+  },
+  {
+   "waves": 2,
+   "wrong_percent": 27.188194865575095,
+   "formula_percent": 27.122772833070197
+  },
+  {
+   "waves": 3,
+   "wrong_percent": 27.107337780473014,
+   "formula_percent": 27.128523262623382
+  },
+  {
+   "waves": 4,
+   "wrong_percent": 27.107337780473014,
+   "formula_percent": 27.133808883172687
+  },
+  {
+   "waves": 5,
+   "wrong_percent": 27.147766323024054,
+   "formula_percent": 27.129074130696225
+  },
+  {
+   "waves": 6,
+   "wrong_percent": 27.228623408126136,
+   "formula_percent": 27.127463763980224
+  },
+  {
+   "waves": 39,
+   "wrong_percent": 27.269051950677177,
+   "formula_percent": 27.131141904096364
+  }
+ ],
+ "table_moved": [
+  {
+   "table_moved_hours": -12,
+   "wrong_percent": 50.192035577117444,
+   "formula_percent": 50.22679540756789
+  },
+  {
+   "table_moved_hours": -11,
+   "wrong_percent": 46.63432383262583,
+   "formula_percent": 46.75472715790509
+  },
+  {
+   "table_moved_hours": -10,
+   "wrong_percent": 43.27875480088943,
+   "formula_percent": 43.41737399296374
+  },
+  {
+   "table_moved_hours": -9,
+   "wrong_percent": 40.30725692338791,
+   "formula_percent": 40.284580800487525
+  },
+  {
+   "table_moved_hours": -8,
+   "wrong_percent": 37.598544572468164,
+   "formula_percent": 37.422337813765054
+  },
+  {
+   "table_moved_hours": -7,
+   "wrong_percent": 34.86961795027289,
+   "formula_percent": 34.859106841332405
+  },
+  {
+   "table_moved_hours": -6,
+   "wrong_percent": 32.58540529613907,
+   "formula_percent": 32.63747785155257
+  },
+  {
+   "table_moved_hours": -5,
+   "wrong_percent": 30.76612088134223,
+   "formula_percent": 30.854734935883705
+  },
+  {
+   "table_moved_hours": -4,
+   "wrong_percent": 29.533050333535478,
+   "formula_percent": 29.47966046597036
+  },
+  {
+   "table_moved_hours": -3,
+   "wrong_percent": 28.62340812613705,
+   "formula_percent": 28.438252220870393
+  },
+  {
+   "table_moved_hours": -2,
+   "wrong_percent": 27.835051546391753,
+   "formula_percent": 27.704285163176994
+  },
+  {
+   "table_moved_hours": -1,
+   "wrong_percent": 27.269051950677177,
+   "formula_percent": 27.275328896558744
+  },
+  {
+   "table_moved_hours": 0,
+   "wrong_percent": 27.228623408126136,
+   "formula_percent": 27.127463763980224
+  },
+  {
+   "table_moved_hours": 1,
+   "wrong_percent": 27.349909035779262,
+   "formula_percent": 27.264448738196016
+  },
+  {
+   "table_moved_hours": 2,
+   "wrong_percent": 27.67333737618759,
+   "formula_percent": 27.69927409228856
+  },
+  {
+   "table_moved_hours": 3,
+   "wrong_percent": 28.360622599555285,
+   "formula_percent": 28.42312653907773
+  },
+  {
+   "table_moved_hours": 4,
+   "wrong_percent": 29.25005053567819,
+   "formula_percent": 29.460566311559365
+  },
+  {
+   "table_moved_hours": 5,
+   "wrong_percent": 30.86719223771983,
+   "formula_percent": 30.834681532074264
+  },
+  {
+   "table_moved_hours": 6,
+   "wrong_percent": 32.82797655144532,
+   "formula_percent": 32.615296779027354
+  },
+  {
+   "table_moved_hours": 7,
+   "wrong_percent": 34.91004649282393,
+   "formula_percent": 34.831602863374364
+  },
+  {
+   "table_moved_hours": 8,
+   "wrong_percent": 37.234687689508796,
+   "formula_percent": 37.38598819372479
+  },
+  {
+   "table_moved_hours": 9,
+   "wrong_percent": 39.92318576915302,
+   "formula_percent": 40.244966540461796
+  },
+  {
+   "table_moved_hours": 10,
+   "wrong_percent": 43.21811198706287,
+   "formula_percent": 43.375571282326504
+  },
+  {
+   "table_moved_hours": 11,
+   "wrong_percent": 46.735395189003434,
+   "formula_percent": 46.7135217215479
+  },
+  {
+   "table_moved_hours": 12,
+   "wrong_percent": 50.272892662219526,
+   "formula_percent": 50.18634690099829
+  }
+ ],
+ "alternate": [
+  {
+   "years": 1,
+   "months": 12,
+   "wrong_percent": 33.33333333333333
+  },
+  {
+   "years": 3,
+   "months": 37,
+   "wrong_percent": 64.86486486486487
+  },
+  {
+   "years": 10,
+   "months": 124,
+   "wrong_percent": 89.51612903225806
+  },
+  {
+   "years": 100,
+   "months": 1237,
+   "wrong_percent": 98.94907033144705
+  }
+ ],
+ "runs": {
+  "rows": [
+   {
+    "length_months": 1,
+    "runs": 1257,
+    "percent": 96.84129429892141,
+    "if_scattered_percent": 72.77137659187387
+   },
+   {
+    "length_months": 2,
+    "runs": 33,
+    "percent": 2.542372881355932,
+    "if_scattered_percent": 19.81464408111059
+   },
+   {
+    "length_months": 3,
+    "runs": 8,
+    "percent": 0.6163328197226502,
+    "if_scattered_percent": 5.395254816506158
+   },
+   {
+    "length_months": 4,
+    "runs": 0,
+    "percent": 0.0,
+    "if_scattered_percent": 1.4690536158952485
+   }
+  ],
+  "longest_wrong": 3,
+  "longest_right": 39,
+  "right_right_after_wrong_percent": 96.35958395245171
+ },
+ "wrong_again_after": [
+  {
+   "months_later": 1,
+   "both_wrong_percent": 3.6404160475482916
+  },
+  {
+   "months_later": 2,
+   "both_wrong_percent": 50.074294205052006
+  },
+  {
+   "months_later": 3,
+   "both_wrong_percent": 13.82899628252788
+  },
+  {
+   "months_later": 4,
+   "both_wrong_percent": 22.82527881040892
+  },
+  {
+   "months_later": 5,
+   "both_wrong_percent": 35.8364312267658
+  },
+  {
+   "months_later": 6,
+   "both_wrong_percent": 29.66542750929368
+  },
+  {
+   "months_later": 7,
+   "both_wrong_percent": 43.080357142857146
+  },
+  {
+   "months_later": 8,
+   "both_wrong_percent": 35.19345238095239
+  },
+  {
+   "months_later": 9,
+   "both_wrong_percent": 27.624720774385704
+  },
+  {
+   "months_later": 10,
+   "both_wrong_percent": 23.08265078183172
+  },
+  {
+   "months_later": 11,
+   "both_wrong_percent": 32.241250930752045
+  },
+  {
+   "months_later": 12,
+   "both_wrong_percent": 11.615785554728221
+  },
+  {
+   "months_later": 13,
+   "both_wrong_percent": 61.6530156366344
+  },
+  {
+   "months_later": 14,
+   "both_wrong_percent": 5.514157973174367
+  },
+  {
+   "months_later": 15,
+   "both_wrong_percent": 63.63636363636363
+  },
+  {
+   "months_later": 16,
+   "both_wrong_percent": 7.084265473527218
+  },
+  {
+   "months_later": 17,
+   "both_wrong_percent": 31.91648023862789
+  },
+  {
+   "months_later": 18,
+   "both_wrong_percent": 29.30648769574944
+  },
+  {
+   "months_later": 19,
+   "both_wrong_percent": 16.032811334824757
+  },
+  {
+   "months_later": 20,
+   "both_wrong_percent": 46.234153616703956
+  },
+  {
+   "months_later": 21,
+   "both_wrong_percent": 23.65671641791045
+  },
+  {
+   "months_later": 22,
+   "both_wrong_percent": 35.97014925373134
+  },
+  {
+   "months_later": 23,
+   "both_wrong_percent": 25.44776119402985
+  },
+  {
+   "months_later": 24,
+   "both_wrong_percent": 24.047796863330845
+  },
+  {
+   "months_later": 25,
+   "both_wrong_percent": 25.54144884241972
+  },
+  {
+   "months_later": 26,
+   "both_wrong_percent": 34.20463032113518
+  },
+  {
+   "months_later": 27,
+   "both_wrong_percent": 16.143497757847534
+  },
+  {
+   "months_later": 28,
+   "both_wrong_percent": 46.860986547085204
+  },
+  {
+   "months_later": 29,
+   "both_wrong_percent": 9.349289454001495
+  },
+  {
+   "months_later": 30,
+   "both_wrong_percent": 39.86537023186238
+  }
+ ],
+ "per_year": {
+  "mean": 3.3675,
+  "years": {
+   "0": 20,
+   "1": 42,
+   "2": 37,
+   "3": 96,
+   "4": 109,
+   "5": 69,
+   "6": 27
+  }
+ },
+ "by_month": [
+  {
+   "month": 1,
+   "months": 418,
+   "wrong_percent": 25.837320574162682,
+   "formula_percent": 25.773420211364744,
+   "table_early_percent": 14.114832535885165,
+   "table_late_percent": 11.722488038277511,
+   "mean_shift_hours": 0.6393870422823427
+  },
+  {
+   "month": 2,
+   "months": 381,
+   "wrong_percent": 27.821522309711288,
+   "formula_percent": 26.664802803464184,
+   "table_early_percent": 19.42257217847769,
+   "table_late_percent": 8.398950131233596,
+   "mean_shift_hours": 2.51784105146412
+  },
+  {
+   "month": 3,
+   "months": 420,
+   "wrong_percent": 27.61904761904762,
+   "formula_percent": 27.69545162319109,
+   "table_early_percent": 22.142857142857142,
+   "table_late_percent": 5.476190476190476,
+   "mean_shift_hours": 3.715142569286722
+  },
+  {
+   "month": 4,
+   "months": 408,
+   "wrong_percent": 29.166666666666668,
+   "formula_percent": 28.37447184230922,
+   "table_early_percent": 23.03921568627451,
+   "table_late_percent": 6.127450980392156,
+   "mean_shift_hours": 4.0519850540759785
+  },
+  {
+   "month": 5,
+   "months": 421,
+   "wrong_percent": 26.840855106888363,
+   "formula_percent": 27.601160400755,
+   "table_early_percent": 20.19002375296912,
+   "table_late_percent": 6.65083135391924,
+   "mean_shift_hours": 3.268799000416286
+  },
+  {
+   "month": 6,
+   "months": 403,
+   "wrong_percent": 27.04714640198511,
+   "formula_percent": 26.464971741462197,
+   "table_early_percent": 16.87344913151365,
+   "table_late_percent": 10.173697270471465,
+   "mean_shift_hours": 1.6345890791329287
+  },
+  {
+   "month": 7,
+   "months": 425,
+   "wrong_percent": 26.588235294117645,
+   "formula_percent": 26.28902876538866,
+   "table_early_percent": 11.76470588235294,
+   "table_late_percent": 14.823529411764705,
+   "mean_shift_hours": -0.39797821234885467
+  },
+  {
+   "month": 8,
+   "months": 420,
+   "wrong_percent": 26.190476190476193,
+   "formula_percent": 26.978316915157496,
+   "table_early_percent": 8.095238095238095,
+   "table_late_percent": 18.095238095238095,
+   "mean_shift_hours": -2.5633655627084684
+  },
+  {
+   "month": 9,
+   "months": 406,
+   "wrong_percent": 29.064039408866993,
+   "formula_percent": 28.019178069047747,
+   "table_early_percent": 6.403940886699508,
+   "table_late_percent": 22.660098522167488,
+   "mean_shift_hours": -3.837305296553777
+  },
+  {
+   "month": 10,
+   "months": 421,
+   "wrong_percent": 27.315914489311165,
+   "formula_percent": 28.17338654838083,
+   "table_early_percent": 5.225653206650831,
+   "table_late_percent": 22.090261282660332,
+   "mean_shift_hours": -4.11470613276407
+  },
+  {
+   "month": 11,
+   "months": 402,
+   "wrong_percent": 27.611940298507463,
+   "formula_percent": 27.35414772400761,
+   "table_early_percent": 6.965174129353234,
+   "table_late_percent": 20.64676616915423,
+   "mean_shift_hours": -3.265957377628825
+  },
+  {
+   "month": 12,
+   "months": 422,
+   "wrong_percent": 25.829383886255926,
+   "formula_percent": 26.1510844606664,
+   "table_early_percent": 9.95260663507109,
+   "table_late_percent": 15.876777251184834,
+   "mean_shift_hours": -1.4161647774390291
+  }
+ ],
+ "direction_by_400_years": [
+  {
+   "years": "年1〜400",
+   "part": "2〜5月ごろ",
+   "months": 1647,
+   "table_early_percent": 21.19004250151791,
+   "table_late_percent": 6.618093503339405,
+   "wrong_percent": 27.808136004857314
+  },
+  {
+   "years": "年1〜400",
+   "part": "8〜11月ごろ",
+   "months": 1652,
+   "table_early_percent": 6.779661016949152,
+   "table_late_percent": 20.883777239709442,
+   "wrong_percent": 27.663438256658594
+  },
+  {
+   "years": "年401〜800",
+   "part": "2〜5月ごろ",
+   "months": 1648,
+   "table_early_percent": 20.691747572815533,
+   "table_late_percent": 6.614077669902913,
+   "wrong_percent": 27.305825242718445
+  },
+  {
+   "years": "年401〜800",
+   "part": "8〜11月ごろ",
+   "months": 1650,
+   "table_early_percent": 6.6060606060606055,
+   "table_late_percent": 20.545454545454543,
+   "wrong_percent": 27.151515151515156
+  },
+  {
+   "years": "年801〜1200",
+   "part": "2〜5月ごろ",
+   "months": 1647,
+   "table_early_percent": 20.522161505768064,
+   "table_late_percent": 7.4074074074074066,
+   "wrong_percent": 27.929568913175473
+  },
+  {
+   "years": "年801〜1200",
+   "part": "8〜11月ごろ",
+   "months": 1652,
+   "table_early_percent": 7.324455205811138,
+   "table_late_percent": 19.975786924939467,
+   "wrong_percent": 27.300242130750608
+  },
+  {
+   "years": "年1201〜1600",
+   "part": "2〜5月ごろ",
+   "months": 1645,
+   "table_early_percent": 20.425531914893615,
+   "table_late_percent": 7.416413373860182,
+   "wrong_percent": 27.8419452887538
+  },
+  {
+   "years": "年1201〜1600",
+   "part": "8〜11月ごろ",
+   "months": 1653,
+   "table_early_percent": 7.259528130671507,
+   "table_late_percent": 19.903206291591047,
+   "wrong_percent": 27.162734422262552
+  },
+  {
+   "years": "年1601〜2000",
+   "part": "2〜5月ごろ",
+   "months": 1647,
+   "table_early_percent": 19.611414693381906,
+   "table_late_percent": 7.528840315725562,
+   "wrong_percent": 27.140255009107467
+  },
+  {
+   "years": "年1601〜2000",
+   "part": "8〜11月ごろ",
+   "months": 1650,
+   "table_early_percent": 7.818181818181818,
+   "table_late_percent": 19.757575757575758,
+   "wrong_percent": 27.575757575757574
+  }
+ ],
+ "by_quarter": [
+  {
+   "quarter": "春の節目の前後",
+   "months": 1223,
+   "wrong_percent": 27.96402289452167,
+   "blocks_400": [
+    27.96402289452167,
+    27.21311475409836,
+    27.832512315270936,
+    27.947238252267105,
+    27.1523178807947
+   ]
+  },
+  {
+   "quarter": "夏の節目の前後",
+   "months": 1278,
+   "wrong_percent": 26.68231611893584,
+   "blocks_400": [
+    26.68231611893584,
+    27.258444619010213,
+    27.222659323367427,
+    26.792750197005518,
+    26.91397000789266
+   ]
+  },
+  {
+   "quarter": "秋の節目の前後",
+   "months": 1246,
+   "wrong_percent": 27.68860353130016,
+   "blocks_400": [
+    27.68860353130016,
+    27.214684756584195,
+    27.027027027027028,
+    27.279936558287073,
+    27.466456195737965
+   ]
+  },
+  {
+   "quarter": "冬の節目の前後",
+   "months": 1200,
+   "wrong_percent": 26.583333333333332,
+   "blocks_400": [
+    26.583333333333332,
+    26.228143213988343,
+    26.81099084096586,
+    25.996677740863788,
+    26.970954356846473
+   ]
+  }
+ ],
+ "figure_1": {
+  "months": 62,
+  "wrong": 18
+ }
+}
