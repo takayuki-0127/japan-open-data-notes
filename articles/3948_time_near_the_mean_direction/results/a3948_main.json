@@ -1,0 +1,442 @@
+{
+ "field_check": {
+  "expected": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "got": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "all_equal": true
+ },
+ "by_turn": [
+  {
+   "turn_deg": 60,
+   "near_pct": 38.1416,
+   "ci": 0.2842,
+   "q50_pct": 36.1111,
+   "days_under_tenth_pct": 7.32
+  },
+  {
+   "turn_deg": 90,
+   "near_pct": 18.944,
+   "ci": 0.2013,
+   "q50_pct": 15.9722,
+   "days_under_tenth_pct": 30.9
+  },
+  {
+   "turn_deg": 105,
+   "near_pct": 13.2117,
+   "ci": 0.1555,
+   "q50_pct": 11.1111,
+   "days_under_tenth_pct": 45.615
+  },
+  {
+   "turn_deg": 120,
+   "near_pct": 10.3924,
+   "ci": 0.1352,
+   "q50_pct": 8.3333,
+   "days_under_tenth_pct": 56.34
+  },
+  {
+   "turn_deg": 135,
+   "near_pct": 10.5126,
+   "ci": 0.1561,
+   "q50_pct": 6.9444,
+   "days_under_tenth_pct": 59.295
+  },
+  {
+   "turn_deg": 150,
+   "near_pct": 13.2661,
+   "ci": 0.199,
+   "q50_pct": 8.3333,
+   "days_under_tenth_pct": 54.27
+  },
+  {
+   "turn_deg": 180,
+   "near_pct": 18.3995,
+   "ci": 0.2393,
+   "q50_pct": 13.8889,
+   "days_under_tenth_pct": 43.52
+  }
+ ],
+ "one_direction": [
+  {
+   "wobble_deg": 20,
+   "near_pct": 77.8456
+  },
+  {
+   "wobble_deg": 40,
+   "near_pct": 46.1596
+  },
+  {
+   "wobble_deg": 60,
+   "near_pct": 32.1885
+  }
+ ],
+ "even_all_round_pct": 12.5,
+ "reversal": [
+  {
+   "setting": "主な置き方（ゆれ20度）",
+   "turn90": 18.944,
+   "turn90_redo_low": 18.7233,
+   "turn90_redo_high": 19.1195,
+   "turn120": 10.3924,
+   "turn120_redo_low": 10.3718,
+   "turn120_redo_high": 10.5436,
+   "turn150": 13.2661,
+   "turn150_redo_low": 13.1551,
+   "turn150_redo_high": 13.5227,
+   "smallest_first": "120・150・90",
+   "redo_same_order": 5
+  },
+  {
+   "setting": "ゆれ5度",
+   "turn90": 5.5786,
+   "turn90_redo_low": 5.4569,
+   "turn90_redo_high": 5.9161,
+   "turn120": 1.2276,
+   "turn120_redo_low": 1.2091,
+   "turn120_redo_high": 1.2838,
+   "turn150": 8.7257,
+   "turn150_redo_low": 8.8672,
+   "turn150_redo_high": 9.1394,
+   "smallest_first": "120・90・150",
+   "redo_same_order": 5
+  },
+  {
+   "setting": "ゆれ30度",
+   "turn90": 24.5256,
+   "turn90_redo_low": 24.3176,
+   "turn90_redo_high": 24.6562,
+   "turn120": 16.4525,
+   "turn120_redo_low": 16.3241,
+   "turn120_redo_high": 16.5544,
+   "turn150": 15.9609,
+   "turn150_redo_low": 15.7905,
+   "turn150_redo_high": 16.0789,
+   "smallest_first": "150・120・90",
+   "redo_same_order": 5
+  },
+  {
+   "setting": "昼の長さ50%で固定",
+   "turn90": 14.4038,
+   "turn90_redo_low": 14.1176,
+   "turn90_redo_high": 14.5088,
+   "turn120": 3.8816,
+   "turn120_redo_low": 3.7888,
+   "turn120_redo_high": 3.9586,
+   "turn150": 1.3453,
+   "turn150_redo_low": 1.2978,
+   "turn150_redo_high": 1.3824,
+   "smallest_first": "150・120・90",
+   "redo_same_order": 5
+  },
+  {
+   "setting": "ゆれ10度",
+   "turn90": 9.9361,
+   "turn90_redo_low": 9.7801,
+   "turn90_redo_high": 10.2544,
+   "turn120": 3.5573,
+   "turn120_redo_low": 3.53,
+   "turn120_redo_high": 3.6393,
+   "turn150": 10.0642,
+   "turn150_redo_low": 10.0165,
+   "turn150_redo_high": 10.43,
+   "smallest_first": "120・90・150",
+   "redo_same_order": 3
+  }
+ ],
+ "days100000": {
+  "turn90": 18.9806,
+  "turn120": 10.4762,
+  "turn150": 13.2908
+ },
+ "variants": [
+  {
+   "changed": "ゆれ20度（主）",
+   "turn90": 18.944,
+   "turn120": 10.3924,
+   "turn150": 13.2661,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "ゆれ5度",
+   "turn90": 5.5786,
+   "turn120": 1.2276,
+   "turn150": 8.7257,
+   "smallest_first": "120・90・150"
+  },
+  {
+   "changed": "ゆれ10度",
+   "turn90": 9.9361,
+   "turn120": 3.5573,
+   "turn150": 10.0642,
+   "smallest_first": "120・90・150"
+  },
+  {
+   "changed": "ゆれ15度",
+   "turn90": 14.7059,
+   "turn120": 6.8835,
+   "turn150": 11.6828,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "ゆれ30度",
+   "turn90": 24.5256,
+   "turn120": 16.4525,
+   "turn150": 15.9609,
+   "smallest_first": "150・120・90"
+  },
+  {
+   "changed": "ゆれ40度",
+   "turn90": 26.4122,
+   "turn120": 19.9978,
+   "turn150": 17.8075,
+   "smallest_first": "150・120・90"
+  },
+  {
+   "changed": "昼の長さ35%で固定",
+   "turn90": 27.0587,
+   "turn120": 22.1461,
+   "turn150": 29.0193,
+   "smallest_first": "120・90・150"
+  },
+  {
+   "changed": "昼の長さ50%で固定",
+   "turn90": 14.4038,
+   "turn120": 3.8816,
+   "turn150": 1.3453,
+   "smallest_first": "150・120・90"
+  },
+  {
+   "changed": "昼の長さ65%で固定",
+   "turn90": 27.2838,
+   "turn120": 22.2227,
+   "turn150": 29.3394,
+   "smallest_first": "120・90・150"
+  },
+  {
+   "changed": "昼と夜の向きの日ごとのずれなし",
+   "turn90": 15.8992,
+   "turn120": 7.5908,
+   "turn150": 10.4653,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "前後11.25度を数える",
+   "turn90": 7.3905,
+   "turn120": 3.6824,
+   "turn150": 5.8775,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "前後45度を数える",
+   "turn90": 55.0018,
+   "turn120": 37.3872,
+   "turn150": 34.0685,
+   "smallest_first": "150・120・90"
+  },
+  {
+   "changed": "ゆれが30分で薄れる",
+   "turn90": 19.8114,
+   "turn120": 11.0637,
+   "turn150": 13.5897,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "ゆれが6時間で薄れる",
+   "turn90": 16.5372,
+   "turn120": 8.3736,
+   "turn150": 12.3133,
+   "smallest_first": "120・150・90"
+  },
+  {
+   "changed": "5分おきに読む",
+   "turn90": 19.0821,
+   "turn120": 10.4777,
+   "turn150": 13.276,
+   "smallest_first": "120・150・90"
+  }
+ ],
+ "sweep": [
+  {
+   "turn_deg": 0,
+   "near_pct_wobble10": 89.3875,
+   "near_pct_wobble20": 71.2875,
+   "near_pct_wobble30": 55.5844
+  },
+  {
+   "turn_deg": 15,
+   "near_pct_wobble10": 84.7281,
+   "near_pct_wobble20": 68.4824,
+   "near_pct_wobble30": 54.1664
+  },
+  {
+   "turn_deg": 30,
+   "near_pct_wobble10": 71.6196,
+   "near_pct_wobble20": 60.7539,
+   "near_pct_wobble30": 50.2696
+  },
+  {
+   "turn_deg": 45,
+   "near_pct_wobble10": 53.2265,
+   "near_pct_wobble20": 49.9036,
+   "near_pct_wobble30": 44.5145
+  },
+  {
+   "turn_deg": 60,
+   "near_pct_wobble10": 34.4519,
+   "near_pct_wobble20": 38.1416,
+   "near_pct_wobble30": 37.7055
+  },
+  {
+   "turn_deg": 75,
+   "near_pct_wobble10": 19.5218,
+   "near_pct_wobble20": 27.4227,
+   "near_pct_wobble30": 30.7933
+  },
+  {
+   "turn_deg": 90,
+   "near_pct_wobble10": 9.9361,
+   "near_pct_wobble20": 18.944,
+   "near_pct_wobble30": 24.5256
+  },
+  {
+   "turn_deg": 105,
+   "near_pct_wobble10": 5.0139,
+   "near_pct_wobble20": 13.2117,
+   "near_pct_wobble30": 19.5575
+  },
+  {
+   "turn_deg": 120,
+   "near_pct_wobble10": 3.5573,
+   "near_pct_wobble20": 10.3924,
+   "near_pct_wobble30": 16.4525
+  },
+  {
+   "turn_deg": 135,
+   "near_pct_wobble10": 5.103,
+   "near_pct_wobble20": 10.5126,
+   "near_pct_wobble30": 15.2992
+  },
+  {
+   "turn_deg": 150,
+   "near_pct_wobble10": 10.0642,
+   "near_pct_wobble20": 13.2661,
+   "near_pct_wobble30": 15.9609
+  },
+  {
+   "turn_deg": 165,
+   "near_pct_wobble10": 16.3959,
+   "near_pct_wobble20": 16.7108,
+   "near_pct_wobble30": 17.0895
+  },
+  {
+   "turn_deg": 180,
+   "near_pct_wobble10": 19.5311,
+   "near_pct_wobble20": 18.3995,
+   "near_pct_wobble30": 17.6624
+  }
+ ],
+ "sweep_lowest_turn": {
+  "wobble10": 120,
+  "wobble20": 120,
+  "wobble30": 135
+ },
+ "busiest45_first4000days_pct": {
+  "turn90": 49.3953,
+  "turn120": 48.4109,
+  "turn150": 48.3319
+ },
+ "by_hand": {
+  "days": 500,
+  "same_days": 500
+ },
+ "picture_day": {
+  "day": 10637,
+  "day_share_pct": 57.7733,
+  "turn90": 18.75,
+  "turn120": 10.4167,
+  "turn150": 13.1944
+ }
+}

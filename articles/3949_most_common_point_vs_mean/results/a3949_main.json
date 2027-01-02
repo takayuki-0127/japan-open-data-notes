@@ -1,0 +1,896 @@
+{
+ "field_check": {
+  "expected": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "got": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "wind": "昼夜120度",
+   "points": 16,
+   "over45_pct": 47.15,
+   "over45_plus_minus": 0.6919,
+   "tie_days_pct": 3.495,
+   "over45_if_far_pct": 48.985,
+   "share_in_top_point_pct": 28.2381,
+   "apart_p50_deg": 43.9757,
+   "apart_p90_deg": 70.0037
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 8,
+   "over45_pct": 50.4,
+   "over45_plus_minus": 0.693,
+   "tie_days_pct": 2.165,
+   "over45_if_far_pct": 51.45,
+   "share_in_top_point_pct": 41.095,
+   "apart_p50_deg": 45.1764,
+   "apart_p90_deg": 69.7622
+  },
+  {
+   "wind": "昼夜90度",
+   "points": 16,
+   "over45_pct": 28.245,
+   "over45_plus_minus": 0.6239,
+   "tie_days_pct": 3.905,
+   "over45_if_far_pct": 30.04,
+   "share_in_top_point_pct": 28.6181,
+   "apart_p50_deg": 36.3046,
+   "apart_p90_deg": 56.8636
+  },
+  {
+   "wind": "昼夜90度",
+   "points": 8,
+   "over45_pct": 30.985,
+   "over45_plus_minus": 0.6409,
+   "tie_days_pct": 1.855,
+   "over45_if_far_pct": 32.11,
+   "share_in_top_point_pct": 42.1209,
+   "apart_p50_deg": 35.9578,
+   "apart_p90_deg": 59.963
+  },
+  {
+   "wind": "昼夜150度",
+   "points": 16,
+   "over45_pct": 48.38,
+   "over45_plus_minus": 0.6926,
+   "tie_days_pct": 3.84,
+   "over45_if_far_pct": 50.07,
+   "share_in_top_point_pct": 28.2122,
+   "apart_p50_deg": 44.0665,
+   "apart_p90_deg": 86.5677
+  },
+  {
+   "wind": "昼夜150度",
+   "points": 8,
+   "over45_pct": 49.785,
+   "over45_plus_minus": 0.693,
+   "tie_days_pct": 1.925,
+   "over45_if_far_pct": 50.71,
+   "share_in_top_point_pct": 40.9573,
+   "apart_p50_deg": 44.8218,
+   "apart_p90_deg": 86.0824
+  },
+  {
+   "wind": "1つの向き・ゆれ20度",
+   "points": 16,
+   "over45_pct": 0.0,
+   "over45_plus_minus": 0.0,
+   "tie_days_pct": 1.49,
+   "over45_if_far_pct": 0.0,
+   "share_in_top_point_pct": 45.0209,
+   "apart_p50_deg": 6.3313,
+   "apart_p90_deg": 14.2767
+  },
+  {
+   "wind": "1つの向き・ゆれ20度",
+   "points": 8,
+   "over45_pct": 0.0,
+   "over45_plus_minus": 0.0,
+   "tie_days_pct": 0.525,
+   "over45_if_far_pct": 0.0,
+   "share_in_top_point_pct": 67.9335,
+   "apart_p50_deg": 11.1772,
+   "apart_p90_deg": 20.5589
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 16,
+   "over45_pct": 0.98,
+   "over45_plus_minus": 0.1365,
+   "tie_days_pct": 5.085,
+   "over45_if_far_pct": 1.2,
+   "share_in_top_point_pct": 26.5768,
+   "apart_p50_deg": 10.873,
+   "apart_p90_deg": 27.8696
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 8,
+   "over45_pct": 0.835,
+   "over45_plus_minus": 0.1261,
+   "tie_days_pct": 1.345,
+   "over45_if_far_pct": 0.985,
+   "share_in_top_point_pct": 45.0965,
+   "apart_p50_deg": 12.4169,
+   "apart_p90_deg": 27.7564
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 16,
+   "over45_pct": 6.29,
+   "over45_plus_minus": 0.3365,
+   "tie_days_pct": 9.025,
+   "over45_if_far_pct": 8.36,
+   "share_in_top_point_pct": 19.3057,
+   "apart_p50_deg": 15.6749,
+   "apart_p90_deg": 39.7047
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 8,
+   "over45_pct": 5.97,
+   "over45_plus_minus": 0.3284,
+   "tie_days_pct": 3.105,
+   "over45_if_far_pct": 6.965,
+   "share_in_top_point_pct": 33.3029,
+   "apart_p50_deg": 15.8495,
+   "apart_p90_deg": 39.1834
+  },
+  {
+   "wind": "1つの向き・ゆれ80度",
+   "points": 16,
+   "over45_pct": 12.685,
+   "over45_plus_minus": 0.4613,
+   "tie_days_pct": 11.825,
+   "over45_if_far_pct": 16.845,
+   "share_in_top_point_pct": 15.4784,
+   "apart_p50_deg": 19.0984,
+   "apart_p90_deg": 48.7077
+  },
+  {
+   "wind": "1つの向き・ゆれ80度",
+   "points": 8,
+   "over45_pct": 11.475,
+   "over45_plus_minus": 0.4417,
+   "tie_days_pct": 5.46,
+   "over45_if_far_pct": 13.865,
+   "share_in_top_point_pct": 26.5895,
+   "apart_p50_deg": 18.9793,
+   "apart_p90_deg": 47.0662
+  },
+  {
+   "wind": "1つの向き・ゆれ100度",
+   "points": 16,
+   "over45_pct": 18.08,
+   "over45_plus_minus": 0.5334,
+   "tie_days_pct": 14.64,
+   "over45_if_far_pct": 24.695,
+   "share_in_top_point_pct": 13.2217,
+   "apart_p50_deg": 21.7548,
+   "apart_p90_deg": 57.0717
+  },
+  {
+   "wind": "1つの向き・ゆれ100度",
+   "points": 8,
+   "over45_pct": 16.95,
+   "over45_plus_minus": 0.52,
+   "tie_days_pct": 6.905,
+   "over45_if_far_pct": 20.34,
+   "share_in_top_point_pct": 22.5608,
+   "apart_p50_deg": 21.4758,
+   "apart_p90_deg": 54.7262
+  }
+ ],
+ "remake": [
+  {
+   "wind": "昼夜120度",
+   "points": 16,
+   "line_deg": 30,
+   "main_pct": 82.32,
+   "main_plus_minus": 0.5287,
+   "remake_min": 82.24,
+   "remake_max": 82.49,
+   "main_in_range": "中",
+   "days100000_pct": 82.338,
+   "days100000_plus_minus": 0.2364
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 16,
+   "line_deg": 45,
+   "main_pct": 47.15,
+   "main_plus_minus": 0.6919,
+   "remake_min": 47.15,
+   "remake_max": 47.81,
+   "main_in_range": "中",
+   "days100000_pct": 47.612,
+   "days100000_plus_minus": 0.3096
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 16,
+   "line_deg": 60,
+   "main_pct": 19.6,
+   "main_plus_minus": 0.5502,
+   "remake_min": 19.305,
+   "remake_max": 19.685,
+   "main_in_range": "中",
+   "days100000_pct": 19.809,
+   "days100000_plus_minus": 0.247
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 16,
+   "line_deg": 30,
+   "main_pct": 7.68,
+   "main_plus_minus": 0.369,
+   "remake_min": 7.44,
+   "remake_max": 7.8,
+   "main_in_range": "中",
+   "days100000_pct": 7.353,
+   "days100000_plus_minus": 0.1618
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 16,
+   "line_deg": 45,
+   "main_pct": 0.98,
+   "main_plus_minus": 0.1365,
+   "remake_min": 0.98,
+   "remake_max": 1.07,
+   "main_in_range": "中",
+   "days100000_pct": 0.935,
+   "days100000_plus_minus": 0.0597
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 16,
+   "line_deg": 60,
+   "main_pct": 0.095,
+   "main_plus_minus": 0.0427,
+   "remake_min": 0.1,
+   "remake_max": 0.145,
+   "main_in_range": "外",
+   "days100000_pct": 0.105,
+   "days100000_plus_minus": 0.0201
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 16,
+   "line_deg": 30,
+   "main_pct": 20.375,
+   "main_plus_minus": 0.5582,
+   "remake_min": 20.39,
+   "remake_max": 20.94,
+   "main_in_range": "外",
+   "days100000_pct": 20.172,
+   "days100000_plus_minus": 0.2487
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 16,
+   "line_deg": 45,
+   "main_pct": 6.29,
+   "main_plus_minus": 0.3365,
+   "remake_min": 6.02,
+   "remake_max": 6.51,
+   "main_in_range": "中",
+   "days100000_pct": 6.224,
+   "days100000_plus_minus": 0.1497
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 16,
+   "line_deg": 60,
+   "main_pct": 1.66,
+   "main_plus_minus": 0.1771,
+   "remake_min": 1.665,
+   "remake_max": 1.775,
+   "main_in_range": "外",
+   "days100000_pct": 1.566,
+   "days100000_plus_minus": 0.077
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 8,
+   "line_deg": 30,
+   "main_pct": 77.61,
+   "main_plus_minus": 0.5777,
+   "remake_min": 76.935,
+   "remake_max": 78.02,
+   "main_in_range": "中",
+   "days100000_pct": 77.398,
+   "days100000_plus_minus": 0.2592
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 8,
+   "line_deg": 45,
+   "main_pct": 50.4,
+   "main_plus_minus": 0.693,
+   "remake_min": 49.785,
+   "remake_max": 50.545,
+   "main_in_range": "中",
+   "days100000_pct": 50.332,
+   "days100000_plus_minus": 0.3099
+  },
+  {
+   "wind": "昼夜120度",
+   "points": 8,
+   "line_deg": 60,
+   "main_pct": 21.745,
+   "main_plus_minus": 0.5717,
+   "remake_min": 21.0,
+   "remake_max": 22.165,
+   "main_in_range": "中",
+   "days100000_pct": 22.016,
+   "days100000_plus_minus": 0.2568
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 8,
+   "line_deg": 30,
+   "main_pct": 7.425,
+   "main_plus_minus": 0.3634,
+   "remake_min": 7.46,
+   "remake_max": 7.885,
+   "main_in_range": "外",
+   "days100000_pct": 7.334,
+   "days100000_plus_minus": 0.1616
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 8,
+   "line_deg": 45,
+   "main_pct": 0.835,
+   "main_plus_minus": 0.1261,
+   "remake_min": 0.755,
+   "remake_max": 0.94,
+   "main_in_range": "中",
+   "days100000_pct": 0.882,
+   "days100000_plus_minus": 0.058
+  },
+  {
+   "wind": "1つの向き・ゆれ40度",
+   "points": 8,
+   "line_deg": 60,
+   "main_pct": 0.09,
+   "main_plus_minus": 0.0416,
+   "remake_min": 0.075,
+   "remake_max": 0.105,
+   "main_in_range": "中",
+   "days100000_pct": 0.072,
+   "days100000_plus_minus": 0.0166
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 8,
+   "line_deg": 30,
+   "main_pct": 19.99,
+   "main_plus_minus": 0.5543,
+   "remake_min": 19.22,
+   "remake_max": 20.155,
+   "main_in_range": "中",
+   "days100000_pct": 19.566,
+   "days100000_plus_minus": 0.2459
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 8,
+   "line_deg": 45,
+   "main_pct": 5.97,
+   "main_plus_minus": 0.3284,
+   "remake_min": 5.385,
+   "remake_max": 5.815,
+   "main_in_range": "外",
+   "days100000_pct": 5.628,
+   "days100000_plus_minus": 0.1428
+  },
+  {
+   "wind": "1つの向き・ゆれ60度",
+   "points": 8,
+   "line_deg": 60,
+   "main_pct": 1.375,
+   "main_plus_minus": 0.1614,
+   "remake_min": 1.365,
+   "remake_max": 1.46,
+   "main_in_range": "中",
+   "days100000_pct": 1.303,
+   "days100000_plus_minus": 0.0703
+  }
+ ],
+ "settings": {
+  "主な場": {
+   "two_way120": [
+    47.15,
+    0.6919
+   ],
+   "one_way40": [
+    0.98,
+    0.1365
+   ],
+   "one_way60": [
+    6.29,
+    0.3365
+   ]
+  },
+  "1日24回だけ読む": {
+   "two_way120": [
+    44.535,
+    0.6888
+   ],
+   "one_way40": [
+    1.65,
+    0.1766
+   ],
+   "one_way60": [
+    8.57,
+    0.388
+   ]
+  },
+  "30分で薄れる": {
+   "two_way120": [
+    45.355,
+    0.69
+   ],
+   "one_way40": [
+    0.1,
+    0.0438
+   ],
+   "one_way60": [
+    3.215,
+    0.2445
+   ]
+  },
+  "6時間で薄れる": {
+   "two_way120": [
+    49.01,
+    0.6928
+   ],
+   "one_way40": [
+    1.965,
+    0.1924
+   ],
+   "one_way60": [
+    7.815,
+    0.372
+   ]
+  },
+  "5分おきに読む（20,000日）": {
+   "two_way120": [
+    48.04,
+    0.6924
+   ],
+   "one_way40": [
+    1.01,
+    0.1386
+   ],
+   "one_way60": [
+    6.245,
+    0.3354
+   ]
+  },
+  "2分おきに読む（5,000日）": {
+   "two_way120": [
+    47.46,
+    1.3843
+   ],
+   "one_way40": [
+    0.82,
+    0.25
+   ],
+   "one_way60": [
+    6.28,
+    0.6725
+   ]
+  },
+  "昼夜の風のゆれ10度": {
+   "two_way120": [
+    48.35,
+    0.6926
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  },
+  "昼夜の風のゆれ40度": {
+   "two_way120": [
+    38.235,
+    0.6735
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  },
+  "昼夜の向きの日ごとのずれなし": {
+   "two_way120": [
+    54.055,
+    0.6907
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  },
+  "昼の長さ35%で固定": {
+   "two_way120": [
+    10.08,
+    0.4173
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  },
+  "昼の長さ50%で固定": {
+   "two_way120": [
+    81.96,
+    0.5329
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  },
+  "昼の長さ65%で固定": {
+   "two_way120": [
+    8.475,
+    0.386
+   ],
+   "one_way40": [
+    "",
+    ""
+   ],
+   "one_way60": [
+    "",
+    ""
+   ]
+  }
+ },
+ "lines": {
+  "15": {
+   "16": [
+    [
+     97.57,
+     0.2134
+    ],
+    [
+     35.89,
+     0.6648
+    ],
+    [
+     51.815,
+     0.6925
+    ]
+   ],
+   "8": [
+    [
+     95.075,
+     0.2999
+    ],
+    [
+     40.71,
+     0.6809
+    ],
+    [
+     52.44,
+     0.6922
+    ]
+   ]
+  },
+  "30": {
+   "16": [
+    [
+     82.32,
+     0.5287
+    ],
+    [
+     7.68,
+     0.369
+    ],
+    [
+     20.375,
+     0.5582
+    ]
+   ],
+   "8": [
+    [
+     77.61,
+     0.5777
+    ],
+    [
+     7.425,
+     0.3634
+    ],
+    [
+     19.99,
+     0.5543
+    ]
+   ]
+  },
+  "45": {
+   "16": [
+    [
+     47.15,
+     0.6919
+    ],
+    [
+     0.98,
+     0.1365
+    ],
+    [
+     6.29,
+     0.3365
+    ]
+   ],
+   "8": [
+    [
+     50.4,
+     0.693
+    ],
+    [
+     0.835,
+     0.1261
+    ],
+    [
+     5.97,
+     0.3284
+    ]
+   ]
+  },
+  "60": {
+   "16": [
+    [
+     19.6,
+     0.5502
+    ],
+    [
+     0.095,
+     0.0427
+    ],
+    [
+     1.66,
+     0.1771
+    ]
+   ],
+   "8": [
+    [
+     21.745,
+     0.5717
+    ],
+    [
+     0.09,
+     0.0416
+    ],
+    [
+     1.375,
+     0.1614
+    ]
+   ]
+  },
+  "75": {
+   "16": [
+    [
+     7.155,
+     0.3572
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.37,
+     0.0841
+    ]
+   ],
+   "8": [
+    [
+     6.715,
+     0.3469
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.215,
+     0.0642
+    ]
+   ]
+  },
+  "90": {
+   "16": [
+    [
+     2.755,
+     0.2269
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.05,
+     0.031
+    ]
+   ],
+   "8": [
+    [
+     2.93,
+     0.2337
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.04,
+     0.0277
+    ]
+   ]
+  }
+ },
+ "by_day_length": [
+  {
+   "day_length": "35〜41%",
+   "days": 3888,
+   "over30_pct": 66.5381,
+   "over30_plus_minus": 1.4834,
+   "over45_pct": 20.8333,
+   "over45_plus_minus": 1.2767,
+   "over60_pct": 6.5072,
+   "over60_plus_minus": 0.7754,
+   "apart_mean_deg": 37.3316
+  },
+  {
+   "day_length": "41〜47%",
+   "days": 4072,
+   "over30_pct": 90.1768,
+   "over30_plus_minus": 0.9143,
+   "over45_pct": 59.2092,
+   "over45_plus_minus": 1.5097,
+   "over60_pct": 23.3055,
+   "over60_plus_minus": 1.2987,
+   "apart_mean_deg": 50.715
+  },
+  {
+   "day_length": "47〜53%",
+   "days": 3987,
+   "over30_pct": 97.0153,
+   "over30_plus_minus": 0.5283,
+   "over45_pct": 80.1354,
+   "over45_plus_minus": 1.2386,
+   "over60_pct": 42.463,
+   "over60_plus_minus": 1.5345,
+   "apart_mean_deg": 57.5281
+  },
+  {
+   "day_length": "53〜59%",
+   "days": 4071,
+   "over30_pct": 90.985,
+   "over30_plus_minus": 0.8799,
+   "over45_pct": 54.704,
+   "over45_plus_minus": 1.5293,
+   "over60_pct": 20.2407,
+   "over60_plus_minus": 1.2344,
+   "apart_mean_deg": 49.3339
+  },
+  {
+   "day_length": "59〜65%",
+   "days": 3982,
+   "over30_pct": 66.1226,
+   "over30_plus_minus": 1.4702,
+   "over45_pct": 19.7639,
+   "over45_plus_minus": 1.237,
+   "over60_pct": 5.0477,
+   "over60_plus_minus": 0.6801,
+   "apart_mean_deg": 36.4939
+  }
+ ]
+}

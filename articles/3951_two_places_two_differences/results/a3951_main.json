@@ -1,0 +1,639 @@
+{
+ "field_check": {
+  "expected": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "got": {
+   "main_first3": [
+    30.9256,
+    285.6676,
+    152.4082
+   ],
+   "wobble_day1_first3": [
+    -0.656,
+    -0.4048,
+    -0.2852
+   ],
+   "strength_day1_first3": [
+    0.7837,
+    1.0995,
+    0.4214
+   ],
+   "share_first3": [
+    0.6343,
+    0.5047,
+    0.5738
+   ],
+   "shift_day1": [
+    -0.9218,
+    1.3448
+   ],
+   "one_way40_day1_first3": [
+    4.6858,
+    14.7326,
+    19.5171
+   ],
+   "one_way40_day1_mean": 55.1205,
+   "one_way40_day1_length": 0.7527,
+   "two_way120_day1_mean": 185.2622,
+   "two_way120_day1_length": 0.266,
+   "main_mean": 180.7699,
+   "wobble_sd": 1.0003,
+   "wobble_next": 0.9206,
+   "share_mean": 0.5005,
+   "day_reads_mean": 72.0774,
+   "one_way40_length_mean": 0.8132,
+   "two_way120_length_mean": 0.4922,
+   "speed_mean": 1.0816
+  },
+  "all_equal": true
+ },
+ "main": [
+  {
+   "way": "1日の平均の向きどうしの差（符号つき）",
+   "deg": 19.919,
+   "plus_minus": 0.2297,
+   "remake_min": 19.8295,
+   "remake_max": 20.016,
+   "main_in_range": "中"
+  },
+  {
+   "way": "同じ差の1日ごとの大きさ",
+   "deg": 21.7791,
+   "plus_minus": 0.1946,
+   "remake_min": 21.7117,
+   "remake_max": 21.8934,
+   "main_in_range": "中"
+  },
+  {
+   "way": "毎回の差の大きさの平均",
+   "deg": 37.5608,
+   "plus_minus": 0.1205,
+   "remake_min": 37.4487,
+   "remake_max": 37.5858,
+   "main_in_range": "中"
+  },
+  {
+   "way": "開き（毎回−符号つき）",
+   "deg": 17.6418,
+   "plus_minus": 0.1713,
+   "remake_min": 17.5156,
+   "remake_max": 17.7053,
+   "main_in_range": "中"
+  },
+  {
+   "way": "開き（毎回−大きさ）",
+   "deg": 15.7817,
+   "plus_minus": 0.13,
+   "remake_min": 15.6924,
+   "remake_max": 15.8004,
+   "main_in_range": "中"
+  }
+ ],
+ "main_more": {
+  "signed_p10_p90": [
+   -1.3179,
+   41.085
+  ],
+  "every_p10_p90": [
+   27.2959,
+   49.0973
+  ],
+  "every_formula": 37.5445,
+  "reversed_reads_pct": [
+   32.01,
+   0.2071
+  ],
+  "signed_negative_days_pct": [
+   11.475,
+   0.4417
+  ],
+  "every_larger_than_size_days_pct": [
+   99.765,
+   0.0671
+  ]
+ },
+ "settings": {
+  "主な場（本当の差20度・ゆれ30度・似方0）": {
+   "signed": [
+    19.919,
+    0.2297
+   ],
+   "size": [
+    21.7791,
+    0.1946
+   ],
+   "every": [
+    37.5608,
+    0.1205
+   ],
+   "formula": 37.5445
+  },
+  "ゆれ5度": {
+   "signed": [
+    19.9871,
+    0.0382
+   ],
+   "size": [
+    19.9871,
+    0.0382
+   ],
+   "every": [
+    19.9964,
+    0.038
+   ],
+   "formula": 20.0098
+  },
+  "ゆれ15度": {
+   "signed": [
+    19.9609,
+    0.1146
+   ],
+   "size": [
+    20.0063,
+    0.1131
+   ],
+   "every": [
+    23.9224,
+    0.0819
+   ],
+   "formula": 23.9368
+  },
+  "ゆれ45度": {
+   "signed": [
+    19.8687,
+    0.3472
+   ],
+   "size": [
+    25.96,
+    0.2587
+   ],
+   "every": [
+    53.0494,
+    0.1568
+   ],
+   "formula": 53.2641
+  },
+  "ゆれ60度": {
+   "signed": [
+    19.7904,
+    0.4747
+   ],
+   "size": [
+    31.7067,
+    0.3279
+   ],
+   "every": [
+    67.1992,
+    0.1725
+   ],
+   "formula": 69.5747
+  },
+  "2か所のゆれの似方0.5": {
+   "signed": [
+    19.9608,
+    0.1627
+   ],
+   "size": [
+    20.4023,
+    0.1518
+   ],
+   "every": [
+    29.0669,
+    0.098
+   ],
+   "formula": 29.0672
+  },
+  "2か所のゆれの似方0.8": {
+   "signed": [
+    19.9833,
+    0.103
+   ],
+   "size": [
+    20.003,
+    0.1023
+   ],
+   "every": [
+    22.8404,
+    0.0774
+   ],
+   "formula": 22.8491
+  },
+  "2か所のゆれの似方0.95": {
+   "signed": [
+    19.9948,
+    0.0515
+   ],
+   "size": [
+    19.9948,
+    0.0515
+   ],
+   "every": [
+    20.1176,
+    0.0496
+   ],
+   "formula": 20.12
+  },
+  "本当の差0度": {
+   "signed": [
+    -0.081,
+    0.2297
+   ],
+   "size": [
+    13.2185,
+    0.1385
+   ],
+   "every": [
+    33.9211,
+    0.0965
+   ],
+   "formula": 33.8514
+  },
+  "本当の差10度": {
+   "signed": [
+    9.919,
+    0.2297
+   ],
+   "size": [
+    15.5151,
+    0.1594
+   ],
+   "every": [
+    34.833,
+    0.1032
+   ],
+   "formula": 34.7874
+  },
+  "本当の差40度": {
+   "signed": [
+    39.919,
+    0.2297
+   ],
+   "size": [
+    40.0114,
+    0.2266
+   ],
+   "every": [
+    47.8341,
+    0.1635
+   ],
+   "formula": 47.8737
+  },
+  "本当の差60度": {
+   "signed": [
+    59.919,
+    0.2297
+   ],
+   "size": [
+    59.9191,
+    0.2297
+   ],
+   "every": [
+    62.8955,
+    0.1964
+   ],
+   "formula": 63.0153
+  },
+  "本当の差90度": {
+   "signed": [
+    89.919,
+    0.2297
+   ],
+   "size": [
+    89.919,
+    0.2297
+   ],
+   "every": [
+    89.9181,
+    0.2146
+   ],
+   "formula": 90.5174
+  },
+  "30分で薄れる": {
+   "signed": [
+    19.9512,
+    0.1192
+   ],
+   "size": [
+    20.0105,
+    0.1173
+   ],
+   "every": [
+    37.5661,
+    0.0624
+   ],
+   "formula": 37.5445
+  },
+  "6時間で薄れる": {
+   "signed": [
+    19.9016,
+    0.3611
+   ],
+   "size": [
+    26.5302,
+    0.267
+   ],
+   "every": [
+    37.486,
+    0.1951
+   ],
+   "formula": 37.5445
+  },
+  "5分おきに読む（20,000日）": {
+   "signed": [
+    19.9887,
+    0.2317
+   ],
+   "size": [
+    21.9047,
+    0.1956
+   ],
+   "every": [
+    37.5574,
+    0.1215
+   ],
+   "formula": 37.5445
+  },
+  "2分おきに読む（5,000日）": {
+   "signed": [
+    19.7338,
+    0.4565
+   ],
+   "size": [
+    21.6121,
+    0.3856
+   ],
+   "every": [
+    37.3614,
+    0.2369
+   ],
+   "formula": 37.5445
+  }
+ },
+ "by_alike": [
+  {
+   "alike": 0,
+   "signed_deg": 19.919,
+   "signed_plus_minus": 0.2297,
+   "size_deg": 21.7791,
+   "every_deg": 37.5608,
+   "every_plus_minus": 0.1205,
+   "every_formula_deg": 37.5445
+  },
+  {
+   "alike": 0.1,
+   "signed_deg": 19.9278,
+   "signed_plus_minus": 0.218,
+   "size_deg": 21.4732,
+   "every_deg": 36.0129,
+   "every_plus_minus": 0.1165,
+   "every_formula_deg": 35.9993
+  },
+  {
+   "alike": 0.2,
+   "signed_deg": 19.9364,
+   "signed_plus_minus": 0.2056,
+   "size_deg": 21.1763,
+   "every_deg": 34.3986,
+   "every_plus_minus": 0.1123,
+   "every_formula_deg": 34.3881
+  },
+  {
+   "alike": 0.3,
+   "signed_deg": 19.9448,
+   "signed_plus_minus": 0.1924,
+   "size_deg": 20.891,
+   "every_deg": 32.709,
+   "every_plus_minus": 0.1078,
+   "every_formula_deg": 32.7024
+  },
+  {
+   "alike": 0.4,
+   "signed_deg": 19.9529,
+   "signed_plus_minus": 0.1782,
+   "size_deg": 20.63,
+   "every_deg": 30.9354,
+   "every_plus_minus": 0.1031,
+   "every_formula_deg": 30.9324
+  },
+  {
+   "alike": 0.5,
+   "signed_deg": 19.9608,
+   "signed_plus_minus": 0.1627,
+   "size_deg": 20.4023,
+   "every_deg": 29.0669,
+   "every_plus_minus": 0.098,
+   "every_formula_deg": 29.0672
+  },
+  {
+   "alike": 0.6,
+   "signed_deg": 19.9685,
+   "signed_plus_minus": 0.1456,
+   "size_deg": 20.2155,
+   "every_deg": 27.0923,
+   "every_plus_minus": 0.0923,
+   "every_formula_deg": 27.0958
+  },
+  {
+   "alike": 0.7,
+   "signed_deg": 19.9759,
+   "signed_plus_minus": 0.1261,
+   "size_deg": 20.08,
+   "every_deg": 25.007,
+   "every_plus_minus": 0.0858,
+   "every_formula_deg": 25.0138
+  },
+  {
+   "alike": 0.8,
+   "signed_deg": 19.9833,
+   "signed_plus_minus": 0.103,
+   "size_deg": 20.003,
+   "every_deg": 22.8404,
+   "every_plus_minus": 0.0774,
+   "every_formula_deg": 22.8491
+  },
+  {
+   "alike": 0.9,
+   "signed_deg": 19.9908,
+   "signed_plus_minus": 0.0728,
+   "size_deg": 19.9909,
+   "every_deg": 20.7965,
+   "every_plus_minus": 0.0638,
+   "every_formula_deg": 20.8032
+  },
+  {
+   "alike": 0.95,
+   "signed_deg": 19.9948,
+   "signed_plus_minus": 0.0515,
+   "size_deg": 19.9948,
+   "every_deg": 20.1176,
+   "every_plus_minus": 0.0496,
+   "every_formula_deg": 20.12
+  },
+  {
+   "alike": 1,
+   "signed_deg": 20.0,
+   "signed_plus_minus": 0.0,
+   "size_deg": 20.0,
+   "every_deg": 20.0,
+   "every_plus_minus": 0.0,
+   "every_formula_deg": 20.0
+  }
+ ],
+ "by_true_gap": [
+  {
+   "true": 0,
+   "signed": -0.081,
+   "size": 13.2185,
+   "every": 33.9211
+  },
+  {
+   "true": 10,
+   "signed": 9.919,
+   "size": 15.5151,
+   "every": 34.833
+  },
+  {
+   "true": 20,
+   "signed": 19.919,
+   "size": 21.7791,
+   "every": 37.5608
+  },
+  {
+   "true": 30,
+   "signed": 29.919,
+   "size": 30.3882,
+   "every": 41.9677
+  },
+  {
+   "true": 40,
+   "signed": 39.919,
+   "size": 40.0114,
+   "every": 47.8341
+  },
+  {
+   "true": 50,
+   "signed": 49.919,
+   "size": 49.9283,
+   "every": 54.901
+  },
+  {
+   "true": 60,
+   "signed": 59.919,
+   "size": 59.9191,
+   "every": 62.8955
+  },
+  {
+   "true": 70,
+   "signed": 69.919,
+   "size": 69.919,
+   "every": 71.5523
+  },
+  {
+   "true": 80,
+   "signed": 79.919,
+   "size": 79.919,
+   "every": 80.6325
+  },
+  {
+   "true": 90,
+   "signed": 89.919,
+   "size": 89.919,
+   "every": 89.9181
+  },
+  {
+   "true": 100,
+   "signed": 99.919,
+   "size": 99.919,
+   "every": 99.2043
+  },
+  {
+   "true": 110,
+   "signed": 109.919,
+   "size": 109.919,
+   "every": 108.2865
+  },
+  {
+   "true": 120,
+   "signed": 119.919,
+   "size": 119.9179,
+   "every": 116.9477
+  },
+  {
+   "true": 130,
+   "signed": 129.919,
+   "size": 129.9048,
+   "every": 124.949
+  },
+  {
+   "true": 140,
+   "signed": 139.919,
+   "size": 139.8277,
+   "every": 132.0296
+  },
+  {
+   "true": 150,
+   "signed": 149.919,
+   "size": 149.4592,
+   "every": 137.9193
+  },
+  {
+   "true": 160,
+   "signed": 159.919,
+   "size": 158.1084,
+   "every": 142.3603
+  },
+  {
+   "true": 170,
+   "signed": 169.919,
+   "size": 164.4106,
+   "every": 145.1288
+  },
+  {
+   "true": 180,
+   "signed": 179.919,
+   "size": 166.7815,
+   "every": 146.0789
+  }
+ ]
+}
