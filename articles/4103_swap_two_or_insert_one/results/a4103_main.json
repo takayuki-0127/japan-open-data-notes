@@ -1,0 +1,598 @@
+{
+ "field_check": {
+  "expected": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "got": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "all_equal": true
+ },
+ "main": {
+  "20": {
+   "shelves": 10000,
+   "swap_times_formula": 16.4023,
+   "insert": {
+    "mean": 13.3786,
+    "pm": 0.0215
+   },
+   "swap_times": {
+    "mean": 16.4095,
+    "pm": 0.0276
+   },
+   "swap_books": {
+    "mean": 32.819,
+    "pm": 0.0553
+   },
+   "ratio_books": 2.4531,
+   "ratio_times": 1.2265,
+   "different_books": {
+    "mean": 19.0199,
+    "pm": 0.0194
+   },
+   "ratio_different": 1.4217,
+   "swap_times_fewer_percent": 1.9,
+   "swap_times_same_percent": 4.74,
+   "swap_books_fewer_percent": 0.0,
+   "ratio_books_by_shelf": {
+    "mean": 2.4684,
+    "pm": 0.0056
+   }
+  },
+  "40": {
+   "shelves": 10000,
+   "swap_times_formula": 35.7215,
+   "insert": {
+    "mean": 30.0501,
+    "pm": 0.0261
+   },
+   "swap_times": {
+    "mean": 35.7335,
+    "pm": 0.0317
+   },
+   "swap_books": {
+    "mean": 71.467,
+    "pm": 0.0633
+   },
+   "ratio_books": 2.3783,
+   "ratio_times": 1.1891,
+   "different_books": {
+    "mean": 39.0147,
+    "pm": 0.0195
+   },
+   "ratio_different": 1.2983,
+   "swap_times_fewer_percent": 0.15,
+   "swap_times_same_percent": 0.37,
+   "swap_books_fewer_percent": 0.0,
+   "ratio_books_by_shelf": {
+    "mean": 2.3827,
+    "pm": 0.0029
+   }
+  },
+  "80": {
+   "shelves": 10000,
+   "swap_times_formula": 75.0345,
+   "insert": {
+    "mean": 65.2315,
+    "pm": 0.0308
+   },
+   "swap_times": {
+    "mean": 75.0518,
+    "pm": 0.0355
+   },
+   "swap_books": {
+    "mean": 150.1036,
+    "pm": 0.071
+   },
+   "ratio_books": 2.3011,
+   "ratio_times": 1.1505,
+   "different_books": {
+    "mean": 79.0009,
+    "pm": 0.0195
+   },
+   "ratio_different": 1.2111,
+   "swap_times_fewer_percent": 0.0,
+   "swap_times_same_percent": 0.0,
+   "swap_books_fewer_percent": 0.0,
+   "ratio_books_by_shelf": {
+    "mean": 2.3024,
+    "pm": 0.0015
+   }
+  }
+ },
+ "counted": {
+  "20": {
+   "insert": 13.3851,
+   "swap_books": 32.8045,
+   "ratio_books": 2.4508,
+   "ratio_times": 1.2254
+  },
+  "40": {
+   "insert": 30.0548,
+   "swap_books": 71.4429,
+   "ratio_books": 2.3771,
+   "ratio_times": 1.1885
+  }
+ },
+ "remake_ratio_books_40": {
+  "min": 2.3771,
+  "max": 2.3793,
+  "values": [
+   2.3771,
+   2.3774,
+   2.3778,
+   2.3793,
+   2.3775
+  ]
+ },
+ "by_start": [
+  {
+   "case": "でたらめな段（主な場）",
+   "shelves": 10000,
+   "insert": 30.0501,
+   "swap_times": 35.7335,
+   "swap_books": 71.467,
+   "swap_books_pm": 0.0633,
+   "ratio_books": 2.3783,
+   "ratio_times": 1.1891,
+   "different_books": 39.0147,
+   "swap_times_fewer_percent": 0.15,
+   "swap_times_same_percent": 0.37
+  },
+  {
+   "case": "1冊だけ戻した段",
+   "shelves": 5000,
+   "insert": 0.975,
+   "swap_times": 13.4274,
+   "swap_books": 26.8548,
+   "swap_books_pm": 0.5282,
+   "ratio_books": 27.5434,
+   "ratio_times": 13.7717,
+   "different_books": 14.4024,
+   "swap_times_fewer_percent": 0.0,
+   "swap_times_same_percent": 7.0
+  },
+  {
+   "case": "2冊だけ戻した段",
+   "shelves": 5000,
+   "insert": 1.951,
+   "swap_times": 18.6306,
+   "swap_books": 37.2612,
+   "swap_books_pm": 0.48,
+   "ratio_books": 19.0985,
+   "ratio_times": 9.5493,
+   "different_books": 20.0694,
+   "swap_times_fewer_percent": 0.08,
+   "swap_times_same_percent": 0.96
+  },
+  {
+   "case": "5冊だけ戻した段",
+   "shelves": 5000,
+   "insert": 4.865,
+   "swap_times": 25.686,
+   "swap_books": 51.372,
+   "swap_books_pm": 0.3486,
+   "ratio_books": 10.5595,
+   "ratio_times": 5.2798,
+   "different_books": 27.8478,
+   "swap_times_fewer_percent": 0.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "10冊だけ戻した段",
+   "shelves": 5000,
+   "insert": 9.6734,
+   "swap_times": 29.9706,
+   "swap_books": 59.9412,
+   "swap_books_pm": 0.2402,
+   "ratio_books": 6.1965,
+   "ratio_times": 3.0982,
+   "different_books": 32.6336,
+   "swap_times_fewer_percent": 0.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "20冊だけ戻した段",
+   "shelves": 5000,
+   "insert": 19.019,
+   "swap_times": 33.654,
+   "swap_books": 67.308,
+   "swap_books_pm": 0.1389,
+   "ratio_books": 3.539,
+   "ratio_times": 1.7695,
+   "different_books": 36.7542,
+   "swap_times_fewer_percent": 0.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "2組が入れかわった段",
+   "shelves": 5000,
+   "insert": 3.895,
+   "swap_times": 2.0,
+   "swap_books": 4.0,
+   "swap_books_pm": 0.0,
+   "ratio_books": 1.027,
+   "ratio_times": 0.5135,
+   "different_books": 4.0,
+   "swap_times_fewer_percent": 99.62,
+   "swap_times_same_percent": 0.38
+  },
+  {
+   "case": "5組が入れかわった段",
+   "shelves": 5000,
+   "insert": 9.6996,
+   "swap_times": 5.0,
+   "swap_books": 10.0,
+   "swap_books_pm": 0.0,
+   "ratio_books": 1.031,
+   "ratio_times": 0.5155,
+   "different_books": 10.0,
+   "swap_times_fewer_percent": 100.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "10組が入れかわった段",
+   "shelves": 5000,
+   "insert": 19.0994,
+   "swap_times": 10.0,
+   "swap_books": 20.0,
+   "swap_books_pm": 0.0,
+   "ratio_books": 1.0472,
+   "ratio_times": 0.5236,
+   "different_books": 20.0,
+   "swap_times_fewer_percent": 100.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "20組が入れかわった段",
+   "shelves": 5000,
+   "insert": 31.73,
+   "swap_times": 20.0,
+   "swap_books": 40.0,
+   "swap_books_pm": 0.0,
+   "ratio_books": 1.2606,
+   "ratio_times": 0.6303,
+   "different_books": 40.0,
+   "swap_times_fewer_percent": 100.0,
+   "swap_times_same_percent": 0.0
+  },
+  {
+   "case": "ゆるく並んだ段（±1割）",
+   "shelves": 5000,
+   "insert": 17.462,
+   "swap_times": 24.6644,
+   "swap_books": 49.3288,
+   "swap_books_pm": 0.1551,
+   "ratio_books": 2.8249,
+   "ratio_times": 1.4125,
+   "different_books": 33.1426,
+   "swap_times_fewer_percent": 0.22,
+   "swap_times_same_percent": 0.5
+  },
+  {
+   "case": "ゆるく並んだ段（±2.5割）",
+   "shelves": 5000,
+   "insert": 23.3902,
+   "swap_times": 31.9318,
+   "swap_books": 63.8636,
+   "swap_books_pm": 0.1298,
+   "ratio_books": 2.7304,
+   "ratio_times": 1.3652,
+   "different_books": 36.891,
+   "swap_times_fewer_percent": 0.02,
+   "swap_times_same_percent": 0.1
+  }
+ ],
+ "remake_10_returned_ratio": {
+  "min": 6.2046,
+  "max": 6.223,
+  "values": [
+   6.2097,
+   6.2144,
+   6.2144,
+   6.2046,
+   6.223
+  ]
+ },
+ "one_returned_swap_books_formula": 26.65,
+ "touch": [
+  {
+   "case": "でたらめな段",
+   "shelves": 5000,
+   "swap_books": 71.436,
+   "different_books": {
+    "mean": 39.0108,
+    "pm": 0.0276
+   },
+   "taken_twice_or_more_books": {
+    "mean": 18.5018,
+    "pm": 0.055
+   },
+   "taken_three_or_more_books": {
+    "mean": 8.403,
+    "pm": 0.043
+   },
+   "most_times_one_book": {
+    "mean": 5.3802,
+    "pm": 0.0288
+   },
+   "extra_takes": {
+    "mean": 32.4252,
+    "pm": 0.0756
+   }
+  },
+  {
+   "case": "10冊だけ戻した段",
+   "shelves": 5000,
+   "swap_books": 59.9412,
+   "different_books": {
+    "mean": 32.6336,
+    "pm": 0.117
+   },
+   "taken_twice_or_more_books": {
+    "mean": 15.0624,
+    "pm": 0.2037
+   },
+   "taken_three_or_more_books": {
+    "mean": 3.7702,
+    "pm": 0.0383
+   },
+   "most_times_one_book": {
+    "mean": 7.809,
+    "pm": 0.0994
+   },
+   "extra_takes": {
+    "mean": 27.3076,
+    "pm": 0.1302
+   }
+  },
+  {
+   "case": "5組が入れかわった段",
+   "shelves": 5000,
+   "swap_books": 10.0,
+   "different_books": {
+    "mean": 10.0,
+    "pm": 0.0
+   },
+   "taken_twice_or_more_books": {
+    "mean": 0.0,
+    "pm": 0.0
+   },
+   "taken_three_or_more_books": {
+    "mean": 0.0,
+    "pm": 0.0
+   },
+   "most_times_one_book": {
+    "mean": 1.0,
+    "pm": 0.0
+   },
+   "extra_takes": {
+    "mean": 0.0,
+    "pm": 0.0
+   }
+  }
+ ],
+ "check": {
+  "orders_of_7_books": 5040,
+  "swap_not_equal": 0,
+  "insert_not_equal": 0,
+  "shelves_swapped_one_by_one": 5000,
+  "swap_times_not_equal": 0
+ }
+}

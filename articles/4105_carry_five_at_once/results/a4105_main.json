@@ -1,0 +1,918 @@
+{
+ "field_check": {
+  "expected": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "got": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "all_equal": true
+ },
+ "main": {
+  "shelves": 200,
+  "kept_rows": 5,
+  "one_by_one": {
+   "mean": 30.02,
+   "half_width": 0.181135
+  },
+  "by_hold": {
+   "2": {
+    "moves": {
+     "mean": 27.37,
+     "half_width": 0.209017
+    },
+    "less_pct": 8.827448,
+    "less_half_width": 0.547809,
+    "sizes": {
+     "moves": 5474,
+     "one_book_pct": 70.862258,
+     "mean_books": 1.291377,
+     "pct_by_books_1_to_10_and_more": [
+      70.862258,
+      29.137742,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "3": {
+    "moves": {
+     "mean": 24.72,
+     "half_width": 0.198525
+    },
+    "less_pct": 17.654897,
+    "less_half_width": 0.635233,
+    "sizes": {
+     "moves": 4944,
+     "one_book_pct": 43.264563,
+     "mean_books": 1.848301,
+     "pct_by_books_1_to_10_and_more": [
+      43.264563,
+      28.640777,
+      28.09466,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "5": {
+    "moves": {
+     "mean": 21.58,
+     "half_width": 0.165777
+    },
+    "less_pct": 28.11459,
+    "less_half_width": 0.589312,
+    "sizes": {
+     "moves": 4316,
+     "one_book_pct": 22.196478,
+     "mean_books": 2.913577,
+     "pct_by_books_1_to_10_and_more": [
+      22.196478,
+      20.620945,
+      19.694161,
+      18.60519,
+      18.883225,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "10": {
+    "moves": {
+     "mean": 19.72,
+     "half_width": 0.118026
+    },
+    "less_pct": 34.31046,
+    "less_half_width": 0.502399,
+    "sizes": {
+     "moves": 3944,
+     "one_book_pct": 14.503043,
+     "mean_books": 4.779919,
+     "pct_by_books_1_to_10_and_more": [
+      14.503043,
+      12.931034,
+      12.373225,
+      10.725152,
+      9.989858,
+      9.736308,
+      8.493915,
+      7.758621,
+      7.175456,
+      6.313387,
+      0.0
+     ]
+    }
+   },
+   "40": {
+    "moves": {
+     "mean": 19.565,
+     "half_width": 0.117549
+    },
+    "less_pct": 34.826782,
+    "less_half_width": 0.486959,
+    "sizes": {
+     "moves": 3913,
+     "one_book_pct": 13.442372,
+     "mean_books": 5.785587,
+     "pct_by_books_1_to_10_and_more": [
+      13.442372,
+      12.292359,
+      11.321237,
+      9.557884,
+      8.382315,
+      7.61564,
+      7.513417,
+      5.647841,
+      5.366726,
+      4.318937,
+      14.541273
+     ]
+    }
+   }
+  },
+  "lower_bound": {
+   "moves": {
+    "mean": 19.215,
+    "half_width": 0.101984
+   },
+   "less_pct": 35.992672,
+   "less_half_width": 0.44714
+  },
+  "any_equals_lower_bound_pct": 69.5,
+  "odd_order_shelves": {
+   "five_below_ten": 2,
+   "ten_below_any": 21
+  }
+ },
+ "remakes": [
+  {
+   "remake": 1,
+   "one_by_one": 30.105,
+   "five": 21.68,
+   "any": 19.545,
+   "five_less_pct": 27.985384,
+   "any_less_pct": 35.07723,
+   "lower_bound_less_pct": 35.974091
+  },
+  {
+   "remake": 2,
+   "one_by_one": 30.06,
+   "five": 21.465,
+   "any": 19.46,
+   "five_less_pct": 28.592814,
+   "any_less_pct": 35.262808,
+   "lower_bound_less_pct": 36.177645
+  },
+  {
+   "remake": 3,
+   "one_by_one": 29.81,
+   "five": 21.545,
+   "any": 19.525,
+   "five_less_pct": 27.725595,
+   "any_less_pct": 34.501845,
+   "lower_bound_less_pct": 35.608856
+  },
+  {
+   "remake": 4,
+   "one_by_one": 30.075,
+   "five": 21.72,
+   "any": 19.58,
+   "five_less_pct": 27.780549,
+   "any_less_pct": 34.896093,
+   "lower_bound_less_pct": 35.777224
+  },
+  {
+   "remake": 5,
+   "one_by_one": 29.92,
+   "five": 21.53,
+   "any": 19.475,
+   "five_less_pct": 28.041444,
+   "any_less_pct": 34.909759,
+   "lower_bound_less_pct": 36.079545
+  }
+ ],
+ "search": {
+  "shelves": 100,
+  "one_by_one": 30.21,
+  "lower_bound": 19.24,
+  "rows": [
+   {
+    "kept_rows": 1,
+    "hold_3": 25.89,
+    "hold_5": 22.94,
+    "hold_40": 19.99,
+    "hold_3_less_pct": 14.299901,
+    "hold_5_less_pct": 24.064879,
+    "hold_40_less_pct": 33.829858
+   },
+   {
+    "kept_rows": 3,
+    "hold_3": 24.99,
+    "hold_5": 22.0,
+    "hold_40": 19.64,
+    "hold_3_less_pct": 17.279047,
+    "hold_5_less_pct": 27.176432,
+    "hold_40_less_pct": 34.988414
+   },
+   {
+    "kept_rows": 5,
+    "hold_3": 24.55,
+    "hold_5": 21.74,
+    "hold_40": 19.57,
+    "hold_3_less_pct": 18.735518,
+    "hold_5_less_pct": 28.037074,
+    "hold_40_less_pct": 35.220126
+   },
+   {
+    "kept_rows": 20,
+    "hold_3": 24.18,
+    "hold_5": 20.99,
+    "hold_40": 19.45,
+    "hold_3_less_pct": 19.960278,
+    "hold_5_less_pct": 30.519695,
+    "hold_40_less_pct": 35.617345
+   }
+  ]
+ },
+ "starts": [
+  {
+   "name": "でたらめな20冊",
+   "shelves": 200,
+   "kept_rows": 5,
+   "one_by_one": {
+    "mean": 13.345,
+    "half_width": 0.153212
+   },
+   "lower_bound": 9.39,
+   "lower_bound_less_pct": 29.636568,
+   "five": {
+    "moves": {
+     "mean": 9.85,
+     "half_width": 0.104668
+    },
+    "less_pct": 26.189584,
+    "less_half_width": 0.917823,
+    "same_as_one_by_one_pct": 0.0,
+    "sizes": {
+     "moves": 1970,
+     "one_book_pct": 33.959391,
+     "mean_books": 2.416244,
+     "pct_by_books_1_to_10_and_more": [
+      33.959391,
+      25.025381,
+      17.309645,
+      12.84264,
+      10.862944,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "any": {
+    "moves": {
+     "mean": 9.685,
+     "half_width": 0.095836
+    },
+    "less_pct": 27.426002,
+    "less_half_width": 0.926307,
+    "same_as_one_by_one_pct": 0.0,
+    "sizes": {
+     "moves": 1937,
+     "one_book_pct": 33.144037,
+     "mean_books": 2.840475,
+     "pct_by_books_1_to_10_and_more": [
+      33.144037,
+      21.786267,
+      15.229737,
+      10.273619,
+      7.227672,
+      5.678885,
+      4.233351,
+      1.652039,
+      0.516262,
+      0.154879,
+      0.103252
+     ]
+    }
+   }
+  },
+  {
+   "name": "でたらめな80冊",
+   "shelves": 20,
+   "kept_rows": 2,
+   "one_by_one": {
+    "mean": 65.1,
+    "half_width": 0.601597
+   },
+   "lower_bound": 39.1,
+   "lower_bound_less_pct": 39.938556,
+   "five": {
+    "moves": {
+     "mean": 51.05,
+     "half_width": 0.870463
+    },
+    "less_pct": 21.582181,
+    "less_half_width": 1.380302,
+    "same_as_one_by_one_pct": 0.0,
+    "sizes": {
+     "moves": 1021,
+     "one_book_pct": 21.547502,
+     "mean_books": 2.952008,
+     "pct_by_books_1_to_10_and_more": [
+      21.547502,
+      20.666014,
+      18.41332,
+      19.784525,
+      19.588639,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "any": {
+    "moves": {
+     "mean": 39.3,
+     "half_width": 0.378886
+    },
+    "less_pct": 39.631336,
+    "less_half_width": 0.703157,
+    "same_as_one_by_one_pct": 0.0,
+    "sizes": {
+     "moves": 786,
+     "one_book_pct": 5.089059,
+     "mean_books": 11.085242,
+     "pct_by_books_1_to_10_and_more": [
+      5.089059,
+      5.725191,
+      6.997455,
+      7.124682,
+      4.3257,
+      4.834606,
+      5.725191,
+      5.343511,
+      5.343511,
+      4.3257,
+      45.165394
+     ]
+    }
+   }
+  },
+  {
+   "name": "5冊だけ戻した40冊",
+   "shelves": 200,
+   "kept_rows": 5,
+   "one_by_one": {
+    "mean": 4.875,
+    "half_width": 0.04595
+   },
+   "lower_bound": 4.84,
+   "lower_bound_less_pct": 0.717949,
+   "five": {
+    "moves": {
+     "mean": 4.84,
+     "half_width": 0.052797
+    },
+    "less_pct": 0.717949,
+    "less_half_width": 0.523898,
+    "same_as_one_by_one_pct": 96.5,
+    "sizes": {
+     "moves": 968,
+     "one_book_pct": 92.252066,
+     "mean_books": 1.15186,
+     "pct_by_books_1_to_10_and_more": [
+      92.252066,
+      3.615702,
+      1.756198,
+      1.446281,
+      0.929752,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "any": {
+    "moves": {
+     "mean": 4.84,
+     "half_width": 0.052797
+    },
+    "less_pct": 0.717949,
+    "less_half_width": 0.523898,
+    "same_as_one_by_one_pct": 96.5,
+    "sizes": {
+     "moves": 968,
+     "one_book_pct": 89.566116,
+     "mean_books": 1.35124,
+     "pct_by_books_1_to_10_and_more": [
+      89.566116,
+      3.615702,
+      1.756198,
+      1.446281,
+      0.929752,
+      0.516529,
+      0.72314,
+      0.619835,
+      0.206612,
+      0.103306,
+      0.516529
+     ]
+    }
+   }
+  },
+  {
+   "name": "10冊だけ戻した40冊",
+   "shelves": 200,
+   "kept_rows": 5,
+   "one_by_one": {
+    "mean": 9.72,
+    "half_width": 0.07373
+   },
+   "lower_bound": 9.575,
+   "lower_bound_less_pct": 1.49177,
+   "five": {
+    "moves": {
+     "mean": 9.595,
+     "half_width": 0.081132
+    },
+    "less_pct": 1.286008,
+    "less_half_width": 0.471449,
+    "same_as_one_by_one_pct": 87.5,
+    "sizes": {
+     "moves": 1919,
+     "one_book_pct": 92.912976,
+     "mean_books": 1.114643,
+     "pct_by_books_1_to_10_and_more": [
+      92.912976,
+      3.856175,
+      2.24075,
+      0.833768,
+      0.156331,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "any": {
+    "moves": {
+     "mean": 9.59,
+     "half_width": 0.082421
+    },
+    "less_pct": 1.337449,
+    "less_half_width": 0.479612,
+    "same_as_one_by_one_pct": 87.0,
+    "sizes": {
+     "moves": 1918,
+     "one_book_pct": 91.918665,
+     "mean_books": 1.205422,
+     "pct_by_books_1_to_10_and_more": [
+      91.918665,
+      3.597497,
+      1.98123,
+      0.990615,
+      0.260688,
+      0.417101,
+      0.156413,
+      0.208551,
+      0.208551,
+      0.052138,
+      0.208551
+     ]
+    }
+   }
+  },
+  {
+   "name": "20冊だけ戻した40冊",
+   "shelves": 200,
+   "kept_rows": 5,
+   "one_by_one": {
+    "mean": 18.96,
+    "half_width": 0.131694
+   },
+   "lower_bound": 16.515,
+   "lower_bound_less_pct": 12.89557,
+   "five": {
+    "moves": {
+     "mean": 17.11,
+     "half_width": 0.153333
+    },
+    "less_pct": 9.757384,
+    "less_half_width": 0.707028,
+    "same_as_one_by_one_pct": 8.0,
+    "sizes": {
+     "moves": 3422,
+     "one_book_pct": 58.854471,
+     "mean_books": 1.867621,
+     "pct_by_books_1_to_10_and_more": [
+      58.854471,
+      16.423144,
+      10.607832,
+      7.334892,
+      6.779661,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "any": {
+    "moves": {
+     "mean": 16.735,
+     "half_width": 0.145376
+    },
+    "less_pct": 11.735232,
+    "less_half_width": 0.746125,
+    "same_as_one_by_one_pct": 6.0,
+    "sizes": {
+     "moves": 3347,
+     "one_book_pct": 46.160741,
+     "mean_books": 3.327756,
+     "pct_by_books_1_to_10_and_more": [
+      46.160741,
+      14.759486,
+      8.156558,
+      6.065133,
+      4.810278,
+      4.093218,
+      3.555423,
+      2.74873,
+      2.181058,
+      1.703018,
+      5.766358
+     ]
+    }
+   }
+  },
+  {
+   "name": "並んだ20冊の段を2つ続けた40冊",
+   "shelves": 200,
+   "kept_rows": 5,
+   "one_by_one": {
+    "mean": 16.47,
+    "half_width": 0.310653
+   },
+   "lower_bound": 10.145,
+   "lower_bound_less_pct": 38.403157,
+   "any": {
+    "moves": {
+     "mean": 10.145,
+     "half_width": 0.213624
+    },
+    "less_pct": 38.403157,
+    "less_half_width": 1.500092,
+    "same_as_one_by_one_pct": 0.0,
+    "sizes": {
+     "moves": 2029,
+     "one_book_pct": 51.453918,
+     "mean_books": 1.893544,
+     "pct_by_books_1_to_10_and_more": [
+      51.453918,
+      25.924101,
+      12.86348,
+      4.879251,
+      2.710695,
+      1.527846,
+      0.344998,
+      0.147856,
+      0.0,
+      0.098571,
+      0.049285
+     ]
+    }
+   }
+  }
+ ],
+ "bound_10000_shelves": [
+  {
+   "name": "でたらめな40冊",
+   "shelves": 10000,
+   "one_by_one": {
+    "mean": 30.0414,
+    "half_width": 0.025988
+   },
+   "lower_bound": {
+    "mean": 19.2259,
+    "half_width": 0.014105
+   },
+   "less_pct": 36.001984,
+   "less_half_width": 0.06683,
+   "same_as_one_by_one_pct": 0.0
+  },
+  {
+   "name": "20冊だけ戻した40冊",
+   "shelves": 10000,
+   "one_by_one": {
+    "mean": 19.0168,
+    "half_width": 0.018455
+   },
+   "lower_bound": {
+    "mean": 16.5589,
+    "half_width": 0.02055
+   },
+   "less_pct": 12.924887,
+   "less_half_width": 0.103572,
+   "same_as_one_by_one_pct": 2.13
+  },
+  {
+   "name": "10冊だけ戻した40冊",
+   "shelves": 10000,
+   "one_by_one": {
+    "mean": 9.6759,
+    "half_width": 0.011054
+   },
+   "lower_bound": {
+    "mean": 9.5409,
+    "half_width": 0.012641
+   },
+   "less_pct": 1.395219,
+   "less_half_width": 0.072367,
+   "same_as_one_by_one_pct": 87.04
+  },
+  {
+   "name": "5冊だけ戻した40冊",
+   "shelves": 10000,
+   "one_by_one": {
+    "mean": 4.855,
+    "half_width": 0.007302
+   },
+   "lower_bound": {
+    "mean": 4.8387,
+    "half_width": 0.007674
+   },
+   "less_pct": 0.335736,
+   "less_half_width": 0.051117,
+   "same_as_one_by_one_pct": 98.37
+  }
+ ],
+ "small_check": [
+  {
+   "hold": 2,
+   "orders": 720,
+   "same_as_true_pct": 97.222222,
+   "largest_gap": 1
+  },
+  {
+   "hold": 3,
+   "orders": 720,
+   "same_as_true_pct": 97.638889,
+   "largest_gap": 1
+  },
+  {
+   "hold": 7,
+   "orders": 720,
+   "same_as_true_pct": 97.638889,
+   "largest_gap": 1
+  }
+ ],
+ "replayed_plans": 6040
+}

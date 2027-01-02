@@ -1,0 +1,799 @@
+{
+ "field_check": {
+  "expected": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "got": {
+   "shelf1": [
+    26,
+    20,
+    23,
+    3,
+    10,
+    24,
+    18,
+    13,
+    6,
+    28,
+    31,
+    36,
+    34,
+    9,
+    22,
+    21,
+    1,
+    37,
+    5,
+    16,
+    12,
+    40,
+    2,
+    39,
+    11,
+    33,
+    25,
+    15,
+    4,
+    30,
+    32,
+    29,
+    14,
+    38,
+    35,
+    19,
+    7,
+    8,
+    27,
+    17
+   ],
+   "shelf1_few_left_swap": [
+    32,
+    34,
+    35
+   ],
+   "mean_few_left_swap": [
+    30.0498,
+    35.72,
+    35.7093
+   ],
+   "formula_left_and_swap": 35.7215,
+   "scattered1": [
+    1,
+    3,
+    21,
+    4,
+    5,
+    19,
+    6,
+    38,
+    22,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    34,
+    13,
+    14,
+    15,
+    16,
+    35,
+    17,
+    18,
+    20,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    27,
+    33,
+    2,
+    36,
+    37,
+    39,
+    30,
+    40
+   ],
+   "scattered1_few_reversed": [
+    9,
+    9
+   ],
+   "mean_scattered_few_reversed": [
+    9.6741,
+    8.605
+   ],
+   "weight_first3": [
+    0.6436,
+    0.9126,
+    1.1965
+   ],
+   "weight_mean": 1.1322
+  },
+  "all_equal": true
+ },
+ "main": {
+  "moved_weight_pct_books_rule": {
+   "mean": 75.1828,
+   "pm": 0.138
+  },
+  "moved_weight_pct_weight_rule": {
+   "mean": 71.2725,
+   "pm": 0.1257
+  },
+  "less_pct": 5.2378,
+  "less_pct_pm": 0.1011,
+  "less_pct_mean_of_shelves": {
+   "mean": 5.1333,
+   "pm": 0.0987
+  },
+  "less_pct_p10_p90": [
+   1.3362,
+   9.4431
+  ],
+  "less_pct_vs_lightest_tie": 1.7052,
+  "less_pct_vs_heaviest_tie": 8.266,
+  "tie_share_of_gap_pct": 68.6144,
+  "books_fewest": {
+   "mean": 30.057,
+   "pm": 0.0403
+  },
+  "books_weight_rule": {
+   "mean": 30.7528,
+   "pm": 0.048
+  },
+  "books_more": {
+   "mean": 0.6958,
+   "pm": 0.0276
+  },
+  "ties_median": 8.0,
+  "only_one_pct": 5.15,
+  "same_number_of_books_pct": {
+   "mean": 52.75,
+   "pm": 1.5474
+  }
+ },
+ "remake": {
+  "less_pct": [
+   5.1751,
+   5.0954,
+   5.2005,
+   5.0526,
+   5.1657
+  ],
+  "less_pct_vs_lightest_tie": [
+   1.6666,
+   1.5893,
+   1.6121,
+   1.5454,
+   1.628
+  ],
+  "less_pct_vs_heaviest_tie": [
+   8.2219,
+   8.1497,
+   8.3275,
+   8.1133,
+   8.2545
+  ],
+  "books_more": [
+   0.6673,
+   0.6433,
+   0.6763,
+   0.6455,
+   0.6778
+  ]
+ },
+ "remake_min_max": {
+  "less_pct": [
+   5.0526,
+   5.2005
+  ],
+  "less_pct_vs_lightest_tie": [
+   1.5454,
+   1.6666
+  ],
+  "less_pct_vs_heaviest_tie": [
+   8.1133,
+   8.3275
+  ],
+  "books_more": [
+   0.6433,
+   0.6778
+  ]
+ },
+ "more_runs_40000": {
+  "moved_weight_pct_books_rule": {
+   "mean": 75.1368,
+   "pm": 0.0436
+  },
+  "moved_weight_pct_weight_rule": {
+   "mean": 71.3061,
+   "pm": 0.0399
+  },
+  "less_pct": 5.1297,
+  "less_pct_pm": 0.0316,
+  "less_pct_mean_of_shelves": {
+   "mean": 5.0336,
+   "pm": 0.0308
+  },
+  "less_pct_p10_p90": [
+   1.3536,
+   9.193
+  ],
+  "less_pct_vs_lightest_tie": 1.622,
+  "less_pct_vs_heaviest_tie": 8.1867,
+  "tie_share_of_gap_pct": 69.5077,
+  "books_fewest": {
+   "mean": 30.0536,
+   "pm": 0.0128
+  },
+  "books_weight_rule": {
+   "mean": 30.7197,
+   "pm": 0.0149
+  },
+  "books_more": {
+   "mean": 0.6662,
+   "pm": 0.0085
+  },
+  "ties_median": 8.0,
+  "only_one_pct": 5.1875,
+  "same_number_of_books_pct": {
+   "mean": 53.785,
+   "pm": 0.4886
+  }
+ },
+ "kept_by_weight_group_pct": {
+  "weight_rule": [
+   {
+    "mean": 38.0475,
+    "pm": 0.3375
+   },
+   {
+    "mean": 23.6875,
+    "pm": 0.3864
+   },
+   {
+    "mean": 17.4975,
+    "pm": 0.3573
+   },
+   {
+    "mean": 13.24,
+    "pm": 0.3268
+   }
+  ],
+  "books_rule": [
+   {
+    "mean": 24.671,
+    "pm": 0.3301
+   },
+   {
+    "mean": 24.9031,
+    "pm": 0.3288
+   },
+   {
+    "mean": 24.9705,
+    "pm": 0.3251
+   },
+   {
+    "mean": 24.8853,
+    "pm": 0.3319
+   }
+  ]
+ },
+ "heaviest_book_kept_pct": {
+  "weight_rule": {
+   "mean": 60.55,
+   "pm": 1.5148
+  },
+  "books_rule": {
+   "mean": 24.7038,
+   "pm": 1.1303
+  }
+ },
+ "variants": {
+  "重さのばらつき0.1": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.0952,
+    "pm": 0.1471
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 74.5755,
+    "pm": 0.1431
+   },
+   "less_pct": 0.692,
+   "less_pct_pm": 0.021,
+   "less_pct_mean_of_shelves": {
+    "mean": 0.6869,
+    "pm": 0.0209
+   },
+   "less_pct_p10_p90": [
+    0.1091,
+    1.3346
+   ],
+   "less_pct_vs_lightest_tie": 0.0006,
+   "less_pct_vs_heaviest_tie": 1.3604,
+   "tie_share_of_gap_pct": 99.9141,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 30.0325,
+    "pm": 0.0579
+   },
+   "books_more": {
+    "mean": 0.001,
+    "pm": 0.0014
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 99.9,
+    "pm": 0.1386
+   }
+  },
+  "重さのばらつき0.3": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.129,
+    "pm": 0.1645
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 73.2878,
+    "pm": 0.1547
+   },
+   "less_pct": 2.4547,
+   "less_pct_pm": 0.071,
+   "less_pct_mean_of_shelves": {
+    "mean": 2.4287,
+    "pm": 0.0701
+   },
+   "less_pct_p10_p90": [
+    0.5106,
+    4.5655
+   ],
+   "less_pct_vs_lightest_tie": 0.3668,
+   "less_pct_vs_heaviest_tie": 4.3665,
+   "tie_share_of_gap_pct": 85.3683,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 30.2775,
+    "pm": 0.062
+   },
+   "books_more": {
+    "mean": 0.246,
+    "pm": 0.0225
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 78.95,
+    "pm": 1.7871
+   }
+  },
+  "重さのばらつき0.8": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.2292,
+    "pm": 0.2725
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 66.6674,
+    "pm": 0.2557
+   },
+   "less_pct": 11.6302,
+   "less_pct_pm": 0.3102,
+   "less_pct_mean_of_shelves": {
+    "mean": 11.1682,
+    "pm": 0.2847
+   },
+   "less_pct_p10_p90": [
+    3.7661,
+    19.8261
+   ],
+   "less_pct_vs_lightest_tie": 6.2751,
+   "less_pct_vs_heaviest_tie": 15.9031,
+   "tie_share_of_gap_pct": 49.128,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 31.3915,
+    "pm": 0.0748
+   },
+   "books_more": {
+    "mean": 1.36,
+    "pm": 0.057
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 29.95,
+    "pm": 2.0079
+   }
+  },
+  "重さのばらつき1.2": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.3332,
+    "pm": 0.4094
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 58.951,
+    "pm": 0.3956
+   },
+   "less_pct": 23.1453,
+   "less_pct_pm": 0.6519,
+   "less_pct_mean_of_shelves": {
+    "mean": 21.108,
+    "pm": 0.5161
+   },
+   "less_pct_p10_p90": [
+    7.6548,
+    37.2254
+   ],
+   "less_pct_vs_lightest_tie": 15.8951,
+   "less_pct_vs_heaviest_tie": 28.3262,
+   "tie_share_of_gap_pct": 37.2445,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 32.012,
+    "pm": 0.0827
+   },
+   "books_more": {
+    "mean": 1.9805,
+    "pm": 0.0728
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 20.2,
+    "pm": 1.7601
+   }
+  },
+  "2割の本だけ4倍重い": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.143,
+    "pm": 0.2418
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 69.0479,
+    "pm": 0.2153
+   },
+   "less_pct": 8.1433,
+   "less_pct_pm": 0.1929,
+   "less_pct_mean_of_shelves": {
+    "mean": 7.9876,
+    "pm": 0.1923
+   },
+   "less_pct_p10_p90": [
+    2.7027,
+    13.7283
+   ],
+   "less_pct_vs_lightest_tie": 3.8669,
+   "less_pct_vs_heaviest_tie": 11.5257,
+   "tie_share_of_gap_pct": 54.6265,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 31.112,
+    "pm": 0.0717
+   },
+   "books_more": {
+    "mean": 1.0805,
+    "pm": 0.0504
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 39.3,
+    "pm": 2.1411
+   }
+  },
+  "番号の大きい本ほど重い": {
+   "moved_weight_pct_books_rule": {
+    "mean": 75.277,
+    "pm": 0.2219
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 72.3893,
+    "pm": 0.1812
+   },
+   "less_pct": 3.8498,
+   "less_pct_pm": 0.1637,
+   "less_pct_mean_of_shelves": {
+    "mean": 3.7068,
+    "pm": 0.156
+   },
+   "less_pct_p10_p90": [
+    0.2948,
+    8.8073
+   ],
+   "less_pct_vs_lightest_tie": 1.9008,
+   "less_pct_vs_heaviest_tie": 5.619,
+   "tie_share_of_gap_pct": 51.6072,
+   "books_fewest": {
+    "mean": 30.0315,
+    "pm": 0.0579
+   },
+   "books_weight_rule": {
+    "mean": 30.795,
+    "pm": 0.078
+   },
+   "books_more": {
+    "mean": 0.7635,
+    "pm": 0.0498
+   },
+   "ties_median": 8.0,
+   "only_one_pct": 5.25,
+   "same_number_of_books_pct": {
+    "mean": 58.45,
+    "pm": 2.1604
+   }
+  },
+  "20冊の段": {
+   "moved_weight_pct_books_rule": {
+    "mean": 66.7186,
+    "pm": 0.4415
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 62.0602,
+    "pm": 0.3979
+   },
+   "less_pct": 7.0248,
+   "less_pct_pm": 0.3035,
+   "less_pct_mean_of_shelves": {
+    "mean": 6.8216,
+    "pm": 0.2969
+   },
+   "less_pct_p10_p90": [
+    0.9039,
+    13.12
+   ],
+   "less_pct_vs_lightest_tie": 1.8031,
+   "less_pct_vs_heaviest_tie": 11.4259,
+   "tie_share_of_gap_pct": 75.6977,
+   "books_fewest": {
+    "mean": 13.339,
+    "pm": 0.0683
+   },
+   "books_weight_rule": {
+    "mean": 13.705,
+    "pm": 0.0766
+   },
+   "books_more": {
+    "mean": 0.366,
+    "pm": 0.0397
+   },
+   "ties_median": 4.0,
+   "only_one_pct": 12.4,
+   "same_number_of_books_pct": {
+    "mean": 71.0,
+    "pm": 2.8139
+   }
+  },
+  "80冊の段": {
+   "moved_weight_pct_books_rule": {
+    "mean": 81.5057,
+    "pm": 0.1694
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 78.4687,
+    "pm": 0.1492
+   },
+   "less_pct": 3.7396,
+   "less_pct_pm": 0.1197,
+   "less_pct_mean_of_shelves": {
+    "mean": 3.6984,
+    "pm": 0.118
+   },
+   "less_pct_p10_p90": [
+    1.4767,
+    6.2686
+   ],
+   "less_pct_vs_lightest_tie": 1.2626,
+   "less_pct_vs_heaviest_tie": 5.9348,
+   "tie_share_of_gap_pct": 67.0844,
+   "books_fewest": {
+    "mean": 65.218,
+    "pm": 0.0916
+   },
+   "books_weight_rule": {
+    "mean": 66.34,
+    "pm": 0.1142
+   },
+   "books_more": {
+    "mean": 1.122,
+    "pm": 0.0747
+   },
+   "ties_median": 24.0,
+   "only_one_pct": 1.8,
+   "same_number_of_books_pct": {
+    "mean": 37.7,
+    "pm": 3.0053
+   }
+  },
+  "10冊だけ戻した段": {
+   "moved_weight_pct_books_rule": {
+    "mean": 24.1835,
+    "pm": 0.1665
+   },
+   "moved_weight_pct_weight_rule": {
+    "mean": 23.6258,
+    "pm": 0.1628
+   },
+   "less_pct": 2.3324,
+   "less_pct_pm": 0.1689,
+   "less_pct_mean_of_shelves": {
+    "mean": 2.2472,
+    "pm": 0.1545
+   },
+   "less_pct_p10_p90": [
+    0.0,
+    6.7839
+   ],
+   "less_pct_vs_lightest_tie": 0.4903,
+   "less_pct_vs_heaviest_tie": 4.0919,
+   "tie_share_of_gap_pct": 79.3664,
+   "books_fewest": {
+    "mean": 9.661,
+    "pm": 0.0246
+   },
+   "books_weight_rule": {
+    "mean": 9.7615,
+    "pm": 0.0315
+   },
+   "books_more": {
+    "mean": 0.1005,
+    "pm": 0.0184
+   },
+   "ties_median": 1.0,
+   "only_one_pct": 51.2,
+   "same_number_of_books_pct": {
+    "mean": 92.85,
+    "pm": 1.1295
+   }
+  }
+ },
+ "try_all_8_books": {
+  "shelves": 200,
+  "mismatch": 0
+ },
+ "heaviest_over_lightest_median": {
+  "0.1": 1.5295,
+  "0.3": 3.578,
+  "0.5": 8.3702,
+  "0.8": 29.9488,
+  "1.2": 163.8965
+ },
+ "example": {
+  "shelf": 264,
+  "books": [
+   30,
+   31
+  ],
+  "moved_weight": [
+   35.6012,
+   33.5339
+  ],
+  "less_pct": 5.8069
+ }
+}
