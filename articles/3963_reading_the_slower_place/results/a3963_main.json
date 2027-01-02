@@ -1,0 +1,684 @@
+{
+ "no": 3963,
+ "field_check": {
+  "expected": {
+   "z_first5": [
+    0.0415,
+    -0.3436,
+    -0.4482,
+    1.5055,
+    -0.9761
+   ],
+   "z_mean": -0.0012,
+   "change_um_first5_1.5mm": [
+    1062,
+    485,
+    328,
+    3258,
+    -464
+   ],
+   "height_um_site1_last_1.5mm": 1096606,
+   "stripes_site1_1.5mm": 668,
+   "kept_pct_1.5mm": 64.0823,
+   "rise_pct_1.5mm": 74.6648,
+   "kept_thick_mm_1.5mm": 1.5584,
+   "longest_gap_1.5mm": 14.2855,
+   "change_um_first5_3mm": [
+    1124,
+    -31,
+    -345,
+    5516,
+    -1928
+   ],
+   "height_um_site1_last_3mm": 1193229,
+   "stripes_site1_3mm": 448,
+   "kept_pct_3mm": 38.7869,
+   "rise_pct_3mm": 62.9946,
+   "kept_thick_mm_3mm": 2.5764,
+   "longest_gap_3mm": 41.7825,
+   "change_um_first5_6mm": [
+    1249,
+    -1062,
+    -1689,
+    10033,
+    -4856
+   ],
+   "height_um_site1_last_6mm": 1386453,
+   "stripes_site1_6mm": 284,
+   "kept_pct_6mm": 21.5414,
+   "rise_pct_6mm": 56.5824,
+   "kept_thick_mm_6mm": 4.6783,
+   "longest_gap_6mm": 108.922
+  },
+  "got": {
+   "z_first5": [
+    0.0415,
+    -0.3436,
+    -0.4482,
+    1.5055,
+    -0.9761
+   ],
+   "z_mean": -0.0012,
+   "change_um_first5_1.5mm": [
+    1062,
+    485,
+    328,
+    3258,
+    -464
+   ],
+   "height_um_site1_last_1.5mm": 1096606,
+   "stripes_site1_1.5mm": 668,
+   "kept_pct_1.5mm": 64.0823,
+   "rise_pct_1.5mm": 74.6648,
+   "kept_thick_mm_1.5mm": 1.5584,
+   "longest_gap_1.5mm": 14.2855,
+   "change_um_first5_3mm": [
+    1124,
+    -31,
+    -345,
+    5516,
+    -1928
+   ],
+   "height_um_site1_last_3mm": 1193229,
+   "stripes_site1_3mm": 448,
+   "kept_pct_3mm": 38.7869,
+   "rise_pct_3mm": 62.9946,
+   "kept_thick_mm_3mm": 2.5764,
+   "longest_gap_3mm": 41.7825,
+   "change_um_first5_6mm": [
+    1249,
+    -1062,
+    -1689,
+    10033,
+    -4856
+   ],
+   "height_um_site1_last_6mm": 1386453,
+   "stripes_site1_6mm": 284,
+   "kept_pct_6mm": 21.5414,
+   "rise_pct_6mm": 56.5824,
+   "kept_thick_mm_6mm": 4.6783,
+   "longest_gap_6mm": 108.922
+  },
+  "all_equal": true
+ },
+ "sites": 2000,
+ "years": 1000,
+ "by_spread": {
+  "1.5mm": {
+   "fast": {
+    "kept_pct": [
+     64.0823,
+     63.9816,
+     64.183
+    ],
+    "thick_mm": 1.5584
+   },
+   "slow": {
+    "kept_pct": [
+     39.0471,
+     38.9029,
+     39.1913
+    ],
+    "thick_mm": 1.288
+   },
+   "take": {
+    "20": {
+     "hit_pct": [
+      81.05,
+      79.332,
+      82.768
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 81.05
+    },
+    "50": {
+     "hit_pct": [
+      90.95,
+      89.6923,
+      92.2077
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 90.95
+    },
+    "100": {
+     "hit_pct": [
+      96.65,
+      95.8612,
+      97.4388
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 96.65
+    },
+    "150": {
+     "hit_pct": [
+      98.7,
+      98.2034,
+      99.1966
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 98.7
+    }
+   },
+   "formula_kept_pct": [
+    64.1961,
+    38.8397
+   ],
+   "fewer_years_pct": 39.0673,
+   "thinner_pct": 17.3526,
+   "hit_by_count_pct": 100.0,
+   "again_range": {
+    "20枚": [
+     78.5,
+     80.75
+    ],
+    "50枚": [
+     90.35,
+     91.05
+    ],
+    "速い所の残る年": [
+     64.1618,
+     64.238
+    ],
+    "遅い所の残る年": [
+     38.903,
+     38.9846
+    ],
+    "速い所の厚さ": [
+     1.5575,
+     1.5592
+    ],
+    "遅い所の厚さ": [
+     1.2872,
+     1.2899
+    ]
+   },
+   "pairs_20000": {
+    "hit_pct": [
+     90.41,
+     90.0019,
+     90.8181
+    ],
+    "left_out": 0,
+    "slow_has_fewer_stripes": 20000,
+    "same_number": 0,
+    "all_pairs": 20000,
+    "fast_kept_pct": [
+     64.2437,
+     64.2116,
+     64.2757
+    ],
+    "slow_kept_pct": [
+     38.9379,
+     38.8931,
+     38.9827
+    ],
+    "hit_pct_20": [
+     79.75,
+     79.193,
+     80.307
+    ],
+    "left_out_20": 0
+   }
+  },
+  "3mm": {
+   "fast": {
+    "kept_pct": [
+     38.7869,
+     38.6464,
+     38.9274
+    ],
+    "thick_mm": 2.5764
+   },
+   "slow": {
+    "kept_pct": [
+     21.7958,
+     21.6284,
+     21.9633
+    ],
+    "thick_mm": 2.3403
+   },
+   "take": {
+    "20": {
+     "hit_pct": [
+      65.0,
+      62.9091,
+      67.0909
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 65.0
+    },
+    "50": {
+     "hit_pct": [
+      74.5,
+      72.5893,
+      76.4107
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 74.5
+    },
+    "100": {
+     "hit_pct": [
+      82.2233,
+      80.5461,
+      83.9006
+     ],
+     "pairs": 1997,
+     "left_out": 3,
+     "hit_pct_short_is_slow": 82.25
+    },
+    "150": {
+     "hit_pct": [
+      85.759,
+      84.1942,
+      87.3238
+     ],
+     "pairs": 1917,
+     "left_out": 83,
+     "hit_pct_short_is_slow": 86.35
+    }
+   },
+   "formula_kept_pct": [
+    38.8397,
+    21.3905
+   ],
+   "fewer_years_pct": 43.8062,
+   "thinner_pct": 9.165,
+   "hit_by_count_pct": 100.0,
+   "again_range": {
+    "20枚": [
+     62.6,
+     67.15
+    ],
+    "50枚": [
+     73.05,
+     74.65
+    ],
+    "速い所の残る年": [
+     38.8319,
+     38.9928
+    ],
+    "遅い所の残る年": [
+     21.689,
+     21.7437
+    ],
+    "速い所の厚さ": [
+     2.5732,
+     2.5771
+    ],
+    "遅い所の厚さ": [
+     2.3381,
+     2.343
+    ]
+   },
+   "pairs_20000": {
+    "hit_pct": [
+     73.42,
+     72.8077,
+     74.0323
+    ],
+    "left_out": 0,
+    "slow_has_fewer_stripes": 19997,
+    "same_number": 1,
+    "all_pairs": 20000,
+    "fast_kept_pct": [
+     38.9529,
+     38.9083,
+     38.9976
+    ],
+    "slow_kept_pct": [
+     21.7009,
+     21.6488,
+     21.753
+    ],
+    "hit_pct_20": [
+     64.86,
+     64.1983,
+     65.5217
+    ],
+    "left_out_20": 0
+   }
+  },
+  "6mm": {
+   "fast": {
+    "kept_pct": [
+     21.5414,
+     21.3777,
+     21.7051
+    ],
+    "thick_mm": 4.6783
+   },
+   "slow": {
+    "kept_pct": [
+     12.0634,
+     11.8916,
+     12.2352
+    ],
+    "thick_mm": 4.4562
+   },
+   "take": {
+    "20": {
+     "hit_pct": [
+      58.4337,
+      56.2689,
+      60.5986
+     ],
+     "pairs": 1992,
+     "left_out": 8,
+     "hit_pct_short_is_slow": 58.6
+    },
+    "50": {
+     "hit_pct": [
+      63.726,
+      61.5787,
+      65.8733
+     ],
+     "pairs": 1927,
+     "left_out": 73,
+     "hit_pct_short_is_slow": 65.05
+    },
+    "100": {
+     "hit_pct": [
+      65.583,
+      63.1067,
+      68.0594
+     ],
+     "pairs": 1415,
+     "left_out": 585,
+     "hit_pct_short_is_slow": 75.475
+    },
+    "150": {
+     "hit_pct": [
+      69.5749,
+      65.3049,
+      73.845
+     ],
+     "pairs": 447,
+     "left_out": 1553,
+     "hit_pct_short_is_slow": 91.0
+    }
+   },
+   "formula_kept_pct": [
+    21.3905,
+    11.2267
+   ],
+   "fewer_years_pct": 43.999,
+   "thinner_pct": 4.7473,
+   "hit_by_count_pct": 96.15,
+   "again_range": {
+    "20枚": [
+     57.0639,
+     58.2164
+    ],
+    "50枚": [
+     59.7719,
+     63.147
+    ],
+    "速い所の残る年": [
+     21.6021,
+     21.7507
+    ],
+    "遅い所の残る年": [
+     11.951,
+     12.0178
+    ],
+    "速い所の厚さ": [
+     4.6733,
+     4.6826
+    ],
+    "遅い所の厚さ": [
+     4.4554,
+     4.4651
+    ]
+   },
+   "pairs_20000": {
+    "hit_pct": [
+     61.6347,
+     60.9479,
+     62.3216
+    ],
+    "left_out": 743,
+    "slow_has_fewer_stripes": 19266,
+    "same_number": 29,
+    "all_pairs": 20000,
+    "fast_kept_pct": [
+     21.7063,
+     21.6544,
+     21.7581
+    ],
+    "slow_kept_pct": [
+     11.9612,
+     11.9073,
+     12.0151
+    ],
+    "hit_pct_20": [
+     57.8548,
+     57.1692,
+     58.5405
+    ],
+    "left_out_20": 76
+   }
+  }
+ },
+ "other_shapes": {
+  "とがった山": {
+   "fast": {
+    "kept_pct": [
+     42.8852,
+     42.7328,
+     43.0376
+    ],
+    "thick_mm": 2.3411
+   },
+   "slow": {
+    "kept_pct": [
+     23.2038,
+     23.0279,
+     23.3796
+    ],
+    "thick_mm": 2.1784
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      64.65,
+      62.5543,
+      66.7457
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 64.65
+    }
+   }
+  },
+  "まれに大きく削れる": {
+   "fast": {
+    "kept_pct": [
+     45.6472,
+     45.4746,
+     45.8198
+    ],
+    "thick_mm": 2.2027
+   },
+   "slow": {
+    "kept_pct": [
+     27.6705,
+     27.4625,
+     27.8785
+    ],
+    "thick_mm": 1.844
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      95.8,
+      94.9207,
+      96.6793
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 95.8
+    }
+   }
+  },
+  "前の年に似る": {
+   "fast": {
+    "kept_pct": [
+     34.332,
+     34.1124,
+     34.5516
+    ],
+    "thick_mm": 2.9471
+   },
+   "slow": {
+    "kept_pct": [
+     18.7899,
+     18.548,
+     19.0318
+    ],
+    "thick_mm": 2.7581
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      62.3992,
+      60.2672,
+      64.5312
+     ],
+     "pairs": 1984,
+     "left_out": 16,
+     "hit_pct_short_is_slow": 62.7
+    }
+   }
+  }
+ },
+ "other_speeds": {
+  "0.8mm": {
+   "fast": {
+    "kept_pct": [
+     38.7869,
+     38.6464,
+     38.9274
+    ],
+    "thick_mm": 2.5764
+   },
+   "slow": {
+    "kept_pct": [
+     32.5309,
+     32.3781,
+     32.6837
+    ],
+    "thick_mm": 2.4806
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      61.1,
+      58.9628,
+      63.2372
+     ],
+     "pairs": 2000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 61.1
+    }
+   }
+  },
+  "0.2mm": {
+   "fast": {
+    "kept_pct": [
+     38.7869,
+     38.6464,
+     38.9274
+    ],
+    "thick_mm": 2.5764
+   },
+   "slow": {
+    "kept_pct": [
+     10.1068,
+     9.9371,
+     10.2764
+    ],
+    "thick_mm": 2.2077
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      84.2394,
+      82.5654,
+      85.9135
+     ],
+     "pairs": 1821,
+     "left_out": 179,
+     "hit_pct_short_is_slow": 85.65
+    }
+   }
+  }
+ },
+ "split_year": {
+  "2": {
+   "fast": {
+    "kept_pct": [
+     41.008,
+     40.7939,
+     41.2221
+    ],
+    "thick_mm": 2.4444
+   },
+   "slow": {
+    "kept_pct": [
+     22.823,
+     22.5812,
+     23.0648
+    ],
+    "thick_mm": 2.2175
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      73.0,
+      70.2469,
+      75.7531
+     ],
+     "pairs": 1000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 73.0
+    }
+   }
+  },
+  "4": {
+   "fast": {
+    "kept_pct": [
+     41.9584,
+     41.7426,
+     42.1742
+    ],
+    "thick_mm": 2.379
+   },
+   "slow": {
+    "kept_pct": [
+     23.6431,
+     23.393,
+     23.8932
+    ],
+    "thick_mm": 2.151
+   },
+   "take": {
+    "50": {
+     "hit_pct": [
+      73.0,
+      70.2469,
+      75.7531
+     ],
+     "pairs": 1000,
+     "left_out": 0,
+     "hit_pct_short_is_slow": 73.0
+    }
+   }
+  }
+ }
+}
