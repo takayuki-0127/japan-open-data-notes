@@ -1,0 +1,275 @@
+{
+ "field_check": {
+  "expected": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "got": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "all_equal": true
+ },
+ "main": {
+  "case": "1時間15度ずつ",
+  "over15_year": 74.8391,
+  "mean_year": 60.7958,
+  "over15_夏": 99.3789,
+  "mean_夏": 126.012,
+  "max_夏": 176.7568,
+  "over15_春": 89.6296,
+  "mean_春": 42.4241,
+  "max_春": 63.2895,
+  "over15_冬": 20.9524,
+  "mean_冬": 8.3157,
+  "max_冬": 33.5931
+ },
+ "points": {
+  "夏": 161,
+  "春": 135,
+  "冬": 105,
+  "1年": 48929
+ },
+ "within15_points_summer": 1,
+ "by_limit": [
+  {
+   "limit_min": 5,
+   "year": 88.6509,
+   "夏": 99.3789,
+   "春": 97.7778,
+   "冬": 38.0952
+  },
+  {
+   "limit_min": 15,
+   "year": 74.8391,
+   "夏": 99.3789,
+   "春": 89.6296,
+   "冬": 20.9524
+  },
+  {
+   "limit_min": 30,
+   "year": 61.6792,
+   "夏": 98.1366,
+   "春": 72.5926,
+   "冬": 3.8095
+  },
+  {
+   "limit_min": 60,
+   "year": 44.5278,
+   "夏": 94.4099,
+   "春": 22.2222,
+   "冬": 0.0
+  }
+ ],
+ "signed_by_hour": [
+  {
+   "season": "夏",
+   "-4h": -138.0508,
+   "-3h": -163.6791,
+   "-2h": -176.7546,
+   "-1h": -149.836,
+   "+0h": 0.0,
+   "+1h": 149.836,
+   "+2h": 176.7546,
+   "+3h": 163.6791,
+   "+4h": 138.0508
+  },
+  {
+   "season": "春",
+   "-4h": -46.966,
+   "-3h": -60.9117,
+   "-2h": -60.9994,
+   "-1h": -40.33,
+   "+0h": 0.0,
+   "+1h": 40.33,
+   "+2h": 60.9994,
+   "+3h": 60.9117,
+   "+4h": 46.966
+  },
+  {
+   "season": "冬",
+   "-4h": 26.1915,
+   "-3h": 8.3699,
+   "-2h": -1.6399,
+   "-1h": -3.5602,
+   "+0h": 0.0,
+   "+1h": 3.5602,
+   "+2h": 1.6399,
+   "+3h": -8.3699,
+   "+4h": -26.1915
+  }
+ ],
+ "lowest_days": {
+  "first_half": {
+   "day": 32,
+   "pct": 7.0796
+  },
+  "second_half": {
+   "day": 315,
+   "pct": 7.9646
+  },
+  "highest": {
+   "day": 156,
+   "pct": 99.3789
+  },
+  "days_below_winter_day": 62,
+  "days_over_90pct": 187,
+  "days_below_10pct": 8
+ },
+ "lowest_days_2_5min_grid": {
+  "first_half": {
+   "day": 32,
+   "pct": 7.9295
+  },
+  "second_half": {
+   "day": 315,
+   "pct": 8.37
+  }
+ },
+ "smallest_mean_day": {
+  "day": 7,
+  "mean_min": 7.7619
+ },
+ "one_day_marks_365": {
+  "best_day": 150,
+  "best_over15": 69.8441,
+  "worst_day": 110,
+  "worst_over15": 79.1228,
+  "days_better_than_even": 91,
+  "best_mean_day": 234,
+  "best_mean": 47.861,
+  "days_better_mean_than_even": 165
+ },
+ "one_day_marks_later": {
+  "夏": {
+   "10_days_later": 0.0,
+   "20_days_later": 0.0,
+   "30_days_later": 76.4331,
+   "60_days_later": 91.2752,
+   "90_days_later": 93.3824,
+   "days_below_10pct": 46,
+   "autumn_day": 93.3333
+  },
+  "春": {
+   "10_days_later": 56.1151,
+   "20_days_later": 82.5175,
+   "30_days_later": 89.7959,
+   "60_days_later": 96.8153,
+   "90_days_later": 98.1366,
+   "days_below_10pct": 28,
+   "autumn_day": 0.0
+  },
+  "冬": {
+   "10_days_later": 0.0,
+   "20_days_later": 0.0,
+   "30_days_later": 17.4312,
+   "60_days_later": 80.9917,
+   "90_days_later": 93.3333,
+   "days_below_10pct": 57,
+   "autumn_day": 93.3333
+  }
+ },
+ "crosscheck": {
+  "夏": {
+   "points": 161,
+   "over15_points": 160,
+   "over15_pct": 99.3789,
+   "mean": 126.012,
+   "max": 176.7568
+  },
+  "春": {
+   "points": 135,
+   "over15_points": 121,
+   "over15_pct": 89.6296,
+   "mean": 42.4241,
+   "max": 63.2895
+  },
+  "冬": {
+   "points": 105,
+   "over15_points": 22,
+   "over15_pct": 20.9524,
+   "mean": 8.3157,
+   "max": 33.5931
+  }
+ }
+}

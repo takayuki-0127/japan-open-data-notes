@@ -1,0 +1,231 @@
+{
+ "field_check": {
+  "expected": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "got": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "all_equal": true
+ },
+ "halves": {
+  "shortest_day": 173,
+  "longest_day": 356,
+  "days_getting_shorter": 183,
+  "days_getting_longer": 184
+ },
+ "main": {
+  "year_days": 1.5828,
+  "spring_days": 0.7452,
+  "summer_days": 5.5948,
+  "autumn_days": 0.7549,
+  "winter_days": 2.7687,
+  "worst_days": 6.024,
+  "worst_day": 165,
+  "days_over_3": 44
+ },
+ "main_half_width": {
+  "春": 0.0079,
+  "夏": 0.046,
+  "秋": 0.0079,
+  "冬": 0.0222
+ },
+ "ratio_summer_spring": 7.5078,
+ "remake": {
+  "year_days": [
+   1.5764,
+   1.5817
+  ],
+  "spring_days": [
+   0.7386,
+   0.7468
+  ],
+  "summer_days": [
+   5.5216,
+   5.5909
+  ],
+  "autumn_days": [
+   0.7489,
+   0.7614
+  ],
+  "winter_days": [
+   2.751,
+   2.7754
+  ],
+  "worst_days": [
+   6.01,
+   6.0995
+  ],
+  "worst_day": [
+   163,
+   165
+  ],
+  "days_over_3": [
+   44,
+   45
+  ]
+ },
+ "around": {
+  "春": {
+   "within_1day_pct": 87.4833,
+   "over_7days_pct": 0.0,
+   "answered_end_day_pct": 0.0
+  },
+  "夏": {
+   "within_1day_pct": 15.5933,
+   "over_7days_pct": 27.5567,
+   "answered_end_day_pct": 45.1867
+  },
+  "秋": {
+   "within_1day_pct": 87.1567,
+   "over_7days_pct": 0.0,
+   "answered_end_day_pct": 0.0
+  },
+  "冬": {
+   "within_1day_pct": 31.2967,
+   "over_7days_pct": 1.37,
+   "answered_end_day_pct": 34.13
+  }
+ },
+ "formula": {
+  "春": {
+   "change_cm_a_day": 1.0259,
+   "formula_days": 0.7793,
+   "counted_days": 0.7452
+  },
+  "夏": {
+   "change_cm_a_day": 0.0472,
+   "formula_days": 34.1077,
+   "counted_days": 5.5948
+  },
+  "秋": {
+   "change_cm_a_day": 1.0104,
+   "formula_days": 0.7912,
+   "counted_days": 0.7549
+  },
+  "冬": {
+   "change_cm_a_day": 0.1852,
+   "formula_days": 23.0508,
+   "counted_days": 2.7687
+  }
+ },
+ "crosscheck": [
+  {
+   "around": "春",
+   "day": 80,
+   "reads": 1000,
+   "other_way_days": 0.756,
+   "this_way_days": 0.756
+  },
+  {
+   "around": "夏",
+   "day": 172,
+   "reads": 1000,
+   "other_way_days": 5.56,
+   "this_way_days": 5.56
+  },
+  {
+   "around": "夏の少し前",
+   "day": 165,
+   "reads": 1000,
+   "other_way_days": 5.924,
+   "this_way_days": 5.924
+  },
+  {
+   "around": "秋",
+   "day": 266,
+   "reads": 1000,
+   "other_way_days": 0.73,
+   "this_way_days": 0.73
+  },
+  {
+   "around": "冬",
+   "day": 356,
+   "reads": 1000,
+   "other_way_days": 2.555,
+   "this_way_days": 2.555
+  }
+ ]
+}

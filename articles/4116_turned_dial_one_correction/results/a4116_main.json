@@ -1,0 +1,171 @@
+{
+ "field_check": {
+  "expected": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "got": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "all_equal": true
+ },
+ "main": {
+  "case": "丸ごと東へ3度",
+  "before_mean": 6.7875,
+  "before_min": -11.1537,
+  "before_max": -2.6145,
+  "after_mean": 2.4567,
+  "after_half_width": 0.0078,
+  "worse_pct": 8.2435,
+  "all_pairs_after_mean": 2.4619,
+  "all_pairs_worse_pct": 8.2342,
+  "best_constant_mean": 1.7476,
+  "ratio_after_over_before": 0.3619
+ },
+ "remake": [
+  {
+   "after_mean": 2.4579,
+   "after_half_width": 0.0078,
+   "worse_pct": 8.2455
+  },
+  {
+   "after_mean": 2.4618,
+   "after_half_width": 0.0078,
+   "worse_pct": 8.251
+  },
+  {
+   "after_mean": 2.4621,
+   "after_half_width": 0.0078,
+   "worse_pct": 8.2425
+  },
+  {
+   "after_mean": 2.4666,
+   "after_half_width": 0.0078,
+   "worse_pct": 8.3425
+  },
+  {
+   "after_mean": 2.4602,
+   "after_half_width": 0.0078,
+   "worse_pct": 8.247
+  }
+ ],
+ "formula_noon_spring_min": 6.8829,
+ "left_after_range": {
+  "min": 1.7476,
+  "max": 4.3662
+ },
+ "error_by_hour": [
+  {
+   "season": "夏",
+   "-4h": -4.6827,
+   "-2h": -3.0975,
+   "+0h": -2.6204,
+   "+2h": -3.2846,
+   "+4h": -4.823
+  },
+  {
+   "season": "春",
+   "-4h": -6.7935,
+   "-2h": -6.7849,
+   "+0h": -6.8679,
+   "+2h": -6.9574,
+   "+4h": -6.9644
+  },
+  {
+   "season": "冬",
+   "-4h": -8.8385,
+   "-2h": -10.4153,
+   "+0h": -11.1391,
+   "+2h": -10.7301,
+   "+4h": -9.2006
+  }
+ ],
+ "crosscheck": {
+  "pairs": 20000,
+  "after_mean": 2.4535,
+  "worse_pct": 8.3,
+  "main_after_mean": 2.4535,
+  "main_worse_pct": 8.3
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "field_check": {
+  "expected": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "got": {
+   "dec_4days": [
+    0.0751,
+    23.4389,
+    0.085,
+    -23.44
+   ],
+   "ahead_4days": [
+    -7.3882,
+    -1.6159,
+    7.4098,
+    1.7289
+   ],
+   "noon_before_max": 16.4242,
+   "noon_before_max_day": 307,
+   "noon_after_max": 14.2443,
+   "noon_after_max_day": 43,
+   "days_over_5min": 208,
+   "mean_abs_ahead": 7.1851,
+   "noon_shadow_4days": [
+    0.6983,
+    0.2046,
+    0.698,
+    1.628
+   ],
+   "grid_points_5min": 48929,
+   "mean_height": 35.6062,
+   "right_dial_max_error": 0.0,
+   "read_day_first3": [
+    252,
+    136,
+    296
+   ],
+   "read_angle_first3": [
+    51.6672,
+    95.6588,
+    -46.8872
+   ],
+   "tip_first": [
+    1.3863,
+    0.4995
+   ],
+   "read_height_mean": 35.6954
+  },
+  "all_equal": true
+ },
+ "main": {
+  "東": {
+   "mean_min": 6.5983,
+   "max_min": 8.5436,
+   "bias_min": 6.5983,
+   "morning_min": 6.619,
+   "afternoon_min": 6.5777
+  },
+  "西": {
+   "mean_min": 6.5983,
+   "max_min": 8.5436,
+   "bias_min": -6.5983,
+   "morning_min": -6.5776,
+   "afternoon_min": -6.6191
+  },
+  "北": {
+   "mean_min": 1.3085,
+   "max_min": 3.4727,
+   "bias_min": -0.0001,
+   "morning_min": 0.3279,
+   "afternoon_min": -0.3282
+  },
+  "南": {
+   "mean_min": 1.3159,
+   "max_min": 3.4727,
+   "bias_min": 0.0001,
+   "morning_min": -0.4348,
+   "afternoon_min": 0.4351
+  }
+ },
+ "ratio": 5.0283,
+ "over_5min_pct": {
+  "東": 92.8182,
+  "西": 92.8161,
+  "北": 0.0,
+  "南": 0.0
+ },
+ "formula": {
+  "east_equinox_min": 6.5532,
+  "東": {
+   "mean_min": 6.5981,
+   "max_gap_min": 0.0537
+  },
+  "西": {
+   "mean_min": 6.5981,
+   "max_gap_min": 0.0537
+  },
+  "北": {
+   "mean_min": 1.3114,
+   "max_gap_min": 0.0973
+  },
+  "南": {
+   "mean_min": 1.3114,
+   "max_gap_min": 0.0973
+  }
+ },
+ "directions": {
+  "mean_min": 4.3277,
+  "best_deg": 0,
+  "best_min": 1.3085,
+  "worst_deg": 90,
+  "worst_min": 6.5983,
+  "within_5min_pct": 52.7778,
+  "eight": {
+   "0": 1.3085,
+   "45": 4.6621,
+   "90": 6.5983,
+   "135": 4.6697,
+   "180": 1.3159,
+   "225": 4.6695,
+   "270": 6.5983,
+   "315": 4.6623
+  }
+ },
+ "by_day": {
+  "east_low": 4.9711,
+  "east_high": 7.6668,
+  "north_low": 0.0202,
+  "north_high": 2.2865,
+  "ratio_low": 2.6887,
+  "ratio_low_day": 356,
+  "days_north_larger": 0
+ },
+ "one_check": {
+  "東": {
+   "before_min": 6.5983,
+   "after_min": 1.1485,
+   "worse_pct": 0.0
+  },
+  "西": {
+   "before_min": 6.5983,
+   "after_min": 1.1485,
+   "worse_pct": 0.0
+  },
+  "北": {
+   "before_min": 1.3085,
+   "after_min": 1.8673,
+   "worse_pct": 65.2252
+  },
+  "南": {
+   "before_min": 1.3159,
+   "after_min": 1.8788,
+   "worse_pct": 65.2426
+  }
+ },
+ "stands": {
+  "mean_min": 2.7183,
+  "within_5min_pct": 86.9,
+  "remake_mean": [
+   2.6804,
+   2.7482
+  ],
+  "remake_within": [
+   86.625,
+   87.425
+  ]
+ },
+ "crosscheck": {
+  "東": {
+   "points": 266,
+   "other_way_mean": 6.6002,
+   "this_way_mean": 6.6008,
+   "max_gap_min": 0.0199
+  },
+  "北": {
+   "points": 266,
+   "other_way_mean": 1.2991,
+   "this_way_mean": 1.2988,
+   "max_gap_min": 0.02
+  }
+ }
+}
