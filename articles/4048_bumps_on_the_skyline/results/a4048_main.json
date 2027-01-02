@@ -1,0 +1,640 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_dist3_km": [
+    29.3397,
+    45.3981,
+    40.508
+   ],
+   "run1_height3_m": [
+    607.7419,
+    353.23,
+    784.7202
+   ],
+   "run1_width3_m": [
+    1148.0727,
+    693.1322,
+    1469.1819
+   ],
+   "run1_eye_m": 100.0,
+   "run1_angle3_deg": [
+    0.8763,
+    0.1414,
+    0.8095
+   ],
+   "run1_seen": 28,
+   "run1_buried": 6,
+   "run1_bumps": 19,
+   "run1_sky_max_deg": 4.0097,
+   "mean_height_m": 778.5005,
+   "redrawn_total": 19,
+   "mean_open": 55.91,
+   "mean_seen": 29.335,
+   "highest_looks_highest_pct": 12.0,
+   "mean_hidden_of_top5": 1.26
+  },
+  "got": {
+   "run1_dist3_km": [
+    29.3397,
+    45.3981,
+    40.508
+   ],
+   "run1_height3_m": [
+    607.7419,
+    353.23,
+    784.7202
+   ],
+   "run1_width3_m": [
+    1148.0727,
+    693.1322,
+    1469.1819
+   ],
+   "run1_eye_m": 100.0,
+   "run1_angle3_deg": [
+    0.8763,
+    0.1414,
+    0.8095
+   ],
+   "run1_seen": 28,
+   "run1_buried": 6,
+   "run1_bumps": 19,
+   "run1_sky_max_deg": 4.0097,
+   "mean_height_m": 778.5005,
+   "redrawn_total": 19,
+   "mean_open": 55.91,
+   "mean_seen": 29.335,
+   "highest_looks_highest_pct": 12.0,
+   "mean_hidden_of_top5": 1.26
+  },
+  "all_equal": true
+ },
+ "main": {
+  "runs": 400,
+  "turn_deg": 0.25,
+  "seen": {
+   "mean": 29.0425,
+   "ci": 0.5276840616764622
+  },
+  "not_on_sky": {
+   "mean": 2.7375,
+   "ci": 0.1658997927306426
+  },
+  "not_on_sky_pct_pooled": 9.425841439270036,
+  "not_on_sky_pct_by_field": {
+   "mean": 9.210957690847618,
+   "ci": 0.5106479262893905
+  },
+  "on_sky": 26.305,
+  "dip0": {
+   "bumps": {
+    "mean": 25.57,
+    "ci": 0.44863768212730576
+   },
+   "fewer": {
+    "mean": 3.4725,
+    "ci": 0.18223490575955248
+   },
+   "fewer_pct_pooled": 11.956615305156237,
+   "fewer_pct_by_field": 11.66345088250597,
+   "rest_shallow": 0.735,
+   "fields_not_fewer": 16,
+   "fewer_q10_q90": [
+    1.0,
+    6.0
+   ]
+  },
+  "dip0.05": {
+   "bumps": {
+    "mean": 23.0975,
+    "ci": 0.41209203047249937
+   },
+   "fewer": {
+    "mean": 5.945,
+    "ci": 0.24208639461180043
+   },
+   "fewer_pct_pooled": 20.47000086080744,
+   "fewer_pct_by_field": 20.10548509076737,
+   "rest_shallow": 3.2075,
+   "fields_not_fewer": 2,
+   "fewer_q10_q90": [
+    3.0,
+    9.0
+   ]
+  },
+  "dip0.1": {
+   "bumps": {
+    "mean": 21.6875,
+    "ci": 0.3902133076134084
+   },
+   "fewer": {
+    "mean": 7.355,
+    "ci": 0.2712871683646284
+   },
+   "fewer_pct_pooled": 25.324954807609537,
+   "fewer_pct_by_field": 24.927864707440136,
+   "rest_shallow": 4.6175,
+   "fields_not_fewer": 1,
+   "fewer_q10_q90": [
+    4.0,
+    11.0
+   ]
+  },
+  "dip0.2": {
+   "bumps": {
+    "mean": 19.5725,
+    "ci": 0.3609228758068706
+   },
+   "fewer": {
+    "mean": 9.47,
+    "ci": 0.3005039650028866
+   },
+   "fewer_pct_pooled": 32.60738572781269,
+   "fewer_pct_by_field": 32.206799717740104,
+   "rest_shallow": 6.7325,
+   "fields_not_fewer": 0,
+   "fewer_q10_q90": [
+    6.0,
+    13.0
+   ]
+  },
+  "dip0.5": {
+   "bumps": {
+    "mean": 15.035,
+    "ci": 0.26896682505925545
+   },
+   "fewer": {
+    "mean": 14.0075,
+    "ci": 0.374315307794275
+   },
+   "fewer_pct_pooled": 48.231040716191785,
+   "fewer_pct_by_field": 47.68599980635176,
+   "rest_shallow": 11.27,
+   "fields_not_fewer": 0,
+   "fewer_q10_q90": [
+    9.0,
+    19.0
+   ]
+  }
+ },
+ "pairs": {
+  "shallow": {
+   "pairs_per_field": 4.975,
+   "apart_km_median": 11.70348841882111,
+   "gap_deg_median": 4.866639814734157,
+   "distance_difference_km_median": 11.18694845589477,
+   "apart_over_10km_pct": 57.537688442211056
+  },
+  "deep": {
+   "pairs_per_field": 21.33,
+   "apart_km_median": 13.66847582628279,
+   "gap_deg_median": 12.459049064566926,
+   "distance_difference_km_median": 10.93933457364636,
+   "apart_over_10km_pct": 67.92076887013596
+  },
+  "all": {
+   "pairs_per_field": 26.305,
+   "apart_km_median": 13.371015708075905,
+   "gap_deg_median": 11.077528628215617,
+   "distance_difference_km_median": 11.00012107900048,
+   "apart_over_10km_pct": 65.95704238737883
+  }
+ },
+ "main_half_degree": {
+  "runs": 400,
+  "turn_deg": 0.5,
+  "seen": {
+   "mean": 29.0425,
+   "ci": 0.5276840616764622
+  },
+  "not_on_sky": {
+   "mean": 2.7375,
+   "ci": 0.1658997927306426
+  },
+  "not_on_sky_pct_pooled": 9.425841439270036,
+  "not_on_sky_pct_by_field": {
+   "mean": 9.210957690847618,
+   "ci": 0.5106479262893905
+  },
+  "on_sky": 26.305,
+  "dip0": {
+   "bumps": {
+    "mean": 24.73,
+    "ci": 0.4332104646319923
+   },
+   "fewer": {
+    "mean": 4.3125,
+    "ci": 0.2069864920586289
+   },
+   "fewer_pct_pooled": 14.848928294740466,
+   "fewer_pct_by_field": 14.505860379696237,
+   "rest_shallow": 1.575,
+   "fields_not_fewer": 5,
+   "fewer_q10_q90": [
+    2.0,
+    7.0
+   ]
+  },
+  "dip0.05": {
+   "bumps": {
+    "mean": 22.6825,
+    "ci": 0.40476897309322923
+   },
+   "fewer": {
+    "mean": 6.36,
+    "ci": 0.25180288587173366
+   },
+   "fewer_pct_pooled": 21.898941206852026,
+   "fewer_pct_by_field": 21.51784980874879,
+   "rest_shallow": 3.6225,
+   "fields_not_fewer": 1,
+   "fewer_q10_q90": [
+    3.0,
+    10.0
+   ]
+  },
+  "dip0.1": {
+   "bumps": {
+    "mean": 21.345,
+    "ci": 0.38569816123355755
+   },
+   "fewer": {
+    "mean": 7.6975,
+    "ci": 0.27607198940373023
+   },
+   "fewer_pct_pooled": 26.504260996815013,
+   "fewer_pct_by_field": 26.10441231847427,
+   "rest_shallow": 4.96,
+   "fields_not_fewer": 1,
+   "fewer_q10_q90": [
+    4.0,
+    11.0
+   ]
+  },
+  "dip0.2": {
+   "bumps": {
+    "mean": 19.2725,
+    "ci": 0.35525637320357023
+   },
+   "fewer": {
+    "mean": 9.77,
+    "ci": 0.3098581588347985
+   },
+   "fewer_pct_pooled": 33.6403546526642,
+   "fewer_pct_by_field": 33.2128550835762,
+   "rest_shallow": 7.0325,
+   "fields_not_fewer": 0,
+   "fewer_q10_q90": [
+    6.0,
+    14.0
+   ]
+  },
+  "dip0.5": {
+   "bumps": {
+    "mean": 14.83,
+    "ci": 0.26558652999028526
+   },
+   "fewer": {
+    "mean": 14.2125,
+    "ci": 0.37566199463151223
+   },
+   "fewer_pct_pooled": 48.93690281484032,
+   "fewer_pct_by_field": 48.39811538286364,
+   "rest_shallow": 11.475,
+   "fields_not_fewer": 0,
+   "fewer_q10_q90": [
+    9.0,
+    19.0
+   ]
+  }
+ },
+ "redo": [
+  {
+   "variant": "種 404801",
+   "runs": 200,
+   "turn_deg": 0.5,
+   "seen": 28.52,
+   "bumps_dip0.1": 21.195,
+   "fewer_dip0.1": 7.325,
+   "fewer_ci": 0.36202989271064395,
+   "fewer_pct": 25.683730715287517,
+   "not_on_sky": 2.65,
+   "not_on_sky_ci": 0.22219657194231096,
+   "not_on_sky_pct": 9.291725105189341,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "種 404802",
+   "runs": 200,
+   "turn_deg": 0.5,
+   "seen": 28.33,
+   "bumps_dip0.1": 20.96,
+   "fewer_dip0.1": 7.37,
+   "fewer_ci": 0.40180300280775233,
+   "fewer_pct": 26.014825273561595,
+   "not_on_sky": 2.695,
+   "not_on_sky_ci": 0.25889152149017447,
+   "not_on_sky_pct": 9.512883868690434,
+   "fields_not_fewer": 1
+  },
+  {
+   "variant": "種 404803",
+   "runs": 200,
+   "turn_deg": 0.5,
+   "seen": 28.88,
+   "bumps_dip0.1": 21.275,
+   "fewer_dip0.1": 7.605,
+   "fewer_ci": 0.4167984121633736,
+   "fewer_pct": 26.333102493074794,
+   "not_on_sky": 2.645,
+   "not_on_sky_ci": 0.23900125480631887,
+   "not_on_sky_pct": 9.158587257617729,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "種 404804",
+   "runs": 200,
+   "turn_deg": 0.5,
+   "seen": 28.52,
+   "bumps_dip0.1": 21.115,
+   "fewer_dip0.1": 7.405,
+   "fewer_ci": 0.40414735334538615,
+   "fewer_pct": 25.964235624123422,
+   "not_on_sky": 2.635,
+   "not_on_sky_ci": 0.2435141678624649,
+   "not_on_sky_pct": 9.23913043478261,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "種 404805",
+   "runs": 200,
+   "turn_deg": 0.5,
+   "seen": 29.275,
+   "bumps_dip0.1": 21.48,
+   "fewer_dip0.1": 7.795,
+   "fewer_ci": 0.4065761238963905,
+   "fewer_pct": 26.6268146883006,
+   "not_on_sky": 2.63,
+   "not_on_sky_ci": 0.24277281147185686,
+   "not_on_sky_pct": 8.983774551665244,
+   "fields_not_fewer": 0
+  }
+ ],
+ "back_only": [
+  {
+   "seed": 4041,
+   "runs": 2000,
+   "seen": {
+    "mean": 28.7765,
+    "ci": 0.2426123345805924
+   },
+   "not_on_sky": {
+    "mean": 2.734,
+    "ci": 0.076336412668854
+   },
+   "pct_pooled": 9.500807950932185,
+   "pct_by_field": {
+    "mean": 9.253279803453049,
+    "ci": 0.23764910285903112
+   }
+  },
+  {
+   "seed": 404891,
+   "runs": 2000,
+   "seen": {
+    "mean": 28.7165,
+    "ci": 0.24507745727061703
+   },
+   "not_on_sky": {
+    "mean": 2.653,
+    "ci": 0.07512273760755012
+   },
+   "pct_pooled": 9.238591053923702,
+   "pct_by_field": {
+    "mean": 8.972476470409045,
+    "ci": 0.2289899634996777
+   }
+  }
+ ],
+ "steps": [
+  {
+   "turn_deg": 0.5,
+   "runs": 40,
+   "seen": 29.325,
+   "on_sky": 26.65,
+   "bumps_dip0": 25.025,
+   "bumps_dip0.05": 22.675,
+   "bumps_dip0.1": 21.425,
+   "bumps_dip0.2": 19.5,
+   "bumps_dip0.5": 15.075
+  },
+  {
+   "turn_deg": 0.25,
+   "runs": 40,
+   "seen": 29.325,
+   "on_sky": 26.65,
+   "bumps_dip0": 25.775,
+   "bumps_dip0.05": 23.15,
+   "bumps_dip0.1": 21.825,
+   "bumps_dip0.2": 19.75,
+   "bumps_dip0.5": 15.35
+  },
+  {
+   "turn_deg": 0.125,
+   "runs": 40,
+   "seen": 29.325,
+   "on_sky": 26.65,
+   "bumps_dip0": 26.275,
+   "bumps_dip0.05": 23.375,
+   "bumps_dip0.1": 21.975,
+   "bumps_dip0.2": 19.85,
+   "bumps_dip0.5": 15.425
+  },
+  {
+   "turn_deg": 0.0625,
+   "runs": 40,
+   "seen": 29.325,
+   "on_sky": 26.65,
+   "bumps_dip0": 26.4,
+   "bumps_dip0.05": 23.475,
+   "bumps_dip0.1": 22.025,
+   "bumps_dip0.2": 19.9,
+   "bumps_dip0.5": 15.45
+  }
+ ],
+ "variants": [
+  {
+   "variant": "広がり2.0倍・真ん中の値400m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 43.6,
+   "bumps_dip0.1": 34.25333333333333,
+   "fewer_dip0.1": 9.346666666666666,
+   "fewer_ci": 0.4336313528981231,
+   "fewer_pct": 21.43730886850153,
+   "not_on_sky": 2.3533333333333335,
+   "not_on_sky_ci": 0.25363649916009606,
+   "not_on_sky_pct": 5.397553516819572,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "広がり2.5倍・真ん中の値400m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 40.266666666666666,
+   "bumps_dip0.1": 30.46,
+   "fewer_dip0.1": 9.806666666666667,
+   "fewer_ci": 0.44098530259707847,
+   "fewer_pct": 24.35430463576159,
+   "not_on_sky": 2.56,
+   "not_on_sky_ci": 0.27153493074183915,
+   "not_on_sky_pct": 6.357615894039735,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "広がり3.5倍・真ん中の値400m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 34.43333333333333,
+   "bumps_dip0.1": 24.106666666666666,
+   "fewer_dip0.1": 10.326666666666666,
+   "fewer_ci": 0.4648189173441142,
+   "fewer_pct": 29.99031945788964,
+   "not_on_sky": 2.9066666666666667,
+   "not_on_sky_ci": 0.26762432427021415,
+   "not_on_sky_pct": 8.441432720232333,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "広がり2.0倍・真ん中の値700m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 33.74,
+   "bumps_dip0.1": 25.62,
+   "fewer_dip0.1": 8.12,
+   "fewer_ci": 0.4199108749583385,
+   "fewer_pct": 24.066390041493776,
+   "not_on_sky": 2.6666666666666665,
+   "not_on_sky_ci": 0.26395109483073104,
+   "not_on_sky_pct": 7.903576368306659,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "広がり2.5倍・真ん中の値700m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 29.546666666666667,
+   "bumps_dip0.1": 21.78,
+   "fewer_dip0.1": 7.766666666666667,
+   "fewer_ci": 0.4595828345408729,
+   "fewer_pct": 26.28610108303249,
+   "not_on_sky": 2.7333333333333334,
+   "not_on_sky_ci": 0.2593526732032818,
+   "not_on_sky_pct": 9.250902527075812,
+   "fields_not_fewer": 1
+  },
+  {
+   "variant": "広がり3.5倍・真ん中の値700m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 23.793333333333333,
+   "bumps_dip0.1": 16.34,
+   "fewer_dip0.1": 7.453333333333333,
+   "fewer_ci": 0.45172525738339114,
+   "fewer_pct": 31.325301204819276,
+   "not_on_sky": 2.7066666666666666,
+   "not_on_sky_ci": 0.25593694600059863,
+   "not_on_sky_pct": 11.375735500140095,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "広がり2.0倍・真ん中の値1000m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 26.733333333333334,
+   "bumps_dip0.1": 20.213333333333335,
+   "fewer_dip0.1": 6.52,
+   "fewer_ci": 0.40183876606792035,
+   "fewer_pct": 24.389027431421447,
+   "not_on_sky": 2.58,
+   "not_on_sky_ci": 0.25908965254075905,
+   "not_on_sky_pct": 9.650872817955113,
+   "fields_not_fewer": 1
+  },
+  {
+   "variant": "広がり2.5倍・真ん中の値1000m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 23.24,
+   "bumps_dip0.1": 16.80666666666667,
+   "fewer_dip0.1": 6.433333333333334,
+   "fewer_ci": 0.41434663985212755,
+   "fewer_pct": 27.68215720022949,
+   "not_on_sky": 2.533333333333333,
+   "not_on_sky_ci": 0.25058897363249927,
+   "not_on_sky_pct": 10.900745840504877,
+   "fields_not_fewer": 1
+  },
+  {
+   "variant": "広がり3.5倍・真ん中の値1000m",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 18.813333333333333,
+   "bumps_dip0.1": 12.88,
+   "fewer_dip0.1": 5.933333333333334,
+   "fewer_ci": 0.489027072871729,
+   "fewer_pct": 31.537916371367825,
+   "not_on_sky": 2.5533333333333332,
+   "not_on_sky_ci": 0.2881534606471406,
+   "not_on_sky_pct": 13.571934798015592,
+   "fields_not_fewer": 1
+  },
+  {
+   "variant": "高さのばらつき0.25",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 32.02,
+   "bumps_dip0.1": 24.426666666666666,
+   "fewer_dip0.1": 7.593333333333334,
+   "fewer_ci": 0.43049253875178195,
+   "fewer_pct": 23.714345200916092,
+   "not_on_sky": 1.24,
+   "not_on_sky_ci": 0.18041034211935897,
+   "not_on_sky_pct": 3.872579637726421,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "高さのばらつき0.6",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 27.0,
+   "bumps_dip0.1": 18.85333333333333,
+   "fewer_dip0.1": 8.146666666666667,
+   "fewer_ci": 0.4573220580265549,
+   "fewer_pct": 30.17283950617284,
+   "not_on_sky": 3.5733333333333333,
+   "not_on_sky_ci": 0.299163300735709,
+   "not_on_sky_pct": 13.234567901234568,
+   "fields_not_fewer": 0
+  },
+  {
+   "variant": "頂がとがり裾が長い山",
+   "runs": 150,
+   "turn_deg": 0.5,
+   "seen": 31.273333333333333,
+   "bumps_dip0.1": 23.873333333333335,
+   "fewer_dip0.1": 7.4,
+   "fewer_ci": 0.409583277063544,
+   "fewer_pct": 23.662332125346406,
+   "not_on_sky": 2.18,
+   "not_on_sky_ci": 0.2515497045719714,
+   "not_on_sky_pct": 6.970795139629077,
+   "fields_not_fewer": 0
+  }
+ ],
+ "figure1": {
+  "field": 299,
+  "seen": 28,
+  "bumps": 22,
+  "not_on_sky": 1
+ }
+}

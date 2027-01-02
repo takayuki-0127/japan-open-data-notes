@@ -1,0 +1,356 @@
+{
+ "field_check": {
+  "expected": {
+   "run1_dist3_km": [
+    29.3397,
+    45.3981,
+    40.508
+   ],
+   "run1_height3_m": [
+    607.7419,
+    353.23,
+    784.7202
+   ],
+   "run1_width3_m": [
+    1148.0727,
+    693.1322,
+    1469.1819
+   ],
+   "run1_eye_m": 100.0,
+   "run1_angle3_deg": [
+    0.8763,
+    0.1414,
+    0.8095
+   ],
+   "run1_seen": 28,
+   "run1_buried": 6,
+   "run1_bumps": 19,
+   "run1_sky_max_deg": 4.0097,
+   "mean_height_m": 778.5005,
+   "redrawn_total": 19,
+   "mean_open": 55.91,
+   "mean_seen": 29.335,
+   "highest_looks_highest_pct": 12.0,
+   "mean_hidden_of_top5": 1.26
+  },
+  "got": {
+   "run1_dist3_km": [
+    29.3397,
+    45.3981,
+    40.508
+   ],
+   "run1_height3_m": [
+    607.7419,
+    353.23,
+    784.7202
+   ],
+   "run1_width3_m": [
+    1148.0727,
+    693.1322,
+    1469.1819
+   ],
+   "run1_eye_m": 100.0,
+   "run1_angle3_deg": [
+    0.8763,
+    0.1414,
+    0.8095
+   ],
+   "run1_seen": 28,
+   "run1_buried": 6,
+   "run1_bumps": 19,
+   "run1_sky_max_deg": 4.0097,
+   "mean_height_m": 778.5005,
+   "redrawn_total": 19,
+   "mean_open": 55.91,
+   "mean_seen": 29.335,
+   "highest_looks_highest_pct": 12.0,
+   "mean_hidden_of_top5": 1.26
+  },
+  "all_equal": true
+ },
+ "main": {
+  "fields": 2000,
+  "pairs": 57553,
+  "distance_mid_km": 12.7853,
+  "distance_q10_km": 4.79,
+  "distance_q90_km": 27.4984,
+  "over10km": {
+   "value": 62.8899,
+   "ci": 0.396,
+   "mean_by_field": 63.3687
+  },
+  "over20km": {
+   "value": 24.9613,
+   "ci": 0.3747,
+   "mean_by_field": 25.4688
+  },
+  "redo_mid_km": [
+   12.7195,
+   12.8578
+  ],
+  "redo_over10km_pct": [
+   62.6903,
+   63.1746
+  ],
+  "redo_over10km_by_field_pct": [
+   63.0643,
+   63.584
+  ],
+  "nearest_is_neighbour_pct": {
+   "value": 67.3874,
+   "ci": 0.5162
+  },
+  "redo_nearest_pct": [
+   66.8506,
+   67.7332
+  ],
+  "by_field_ci": 0.407,
+  "gap_mid_deg": 9.8789,
+  "depth_mid_km": 10.7371
+ },
+ "shuffled": {
+  "distance_mid_km": 38.8537,
+  "over10km": {
+   "value": 95.2565,
+   "ci": 0.1765,
+   "mean_by_field": 95.1768
+  }
+ },
+ "by_gap": [
+  {
+   "gap_deg": "0-2",
+   "pairs_pct": 7.4783,
+   "distance_mid_km": 8.4557,
+   "distance_q10_km": 2.6043,
+   "distance_q90_km": 19.7964,
+   "over10km_pct": 41.961,
+   "depth_mid_km": 8.4385
+  },
+  {
+   "gap_deg": "2-5",
+   "pairs_pct": 16.1121,
+   "distance_mid_km": 9.1379,
+   "distance_q10_km": 3.0698,
+   "distance_q90_km": 21.5131,
+   "over10km_pct": 45.8212,
+   "depth_mid_km": 8.8817
+  },
+  {
+   "gap_deg": "5-10",
+   "pairs_pct": 26.9925,
+   "distance_mid_km": 11.1422,
+   "distance_q10_km": 4.7013,
+   "distance_q90_km": 24.376,
+   "over10km_pct": 55.4361,
+   "depth_mid_km": 10.2999
+  },
+  {
+   "gap_deg": "10-20",
+   "pairs_pct": 31.5518,
+   "distance_mid_km": 14.0331,
+   "distance_q10_km": 6.5538,
+   "distance_q90_km": 28.3152,
+   "over10km_pct": 71.1052,
+   "depth_mid_km": 11.715
+  },
+  {
+   "gap_deg": "20-30",
+   "pairs_pct": 11.2001,
+   "distance_mid_km": 18.0852,
+   "distance_q10_km": 8.0859,
+   "distance_q90_km": 32.3694,
+   "over10km_pct": 82.9196,
+   "depth_mid_km": 13.5856
+  },
+  {
+   "gap_deg": "30-",
+   "pairs_pct": 6.6652,
+   "distance_mid_km": 20.5254,
+   "distance_q10_km": 8.6378,
+   "distance_q90_km": 36.8271,
+   "over10km_pct": 85.2711,
+   "depth_mid_km": 14.5931
+  }
+ ],
+ "height_and_width": [
+  {
+   "rule": "真ん中400m・広がり2.0倍",
+   "mid_m": 400.0,
+   "wide": 2.0,
+   "distance_mid_km": 12.3942,
+   "over10km_pct": 60.5302,
+   "over10km_ci": 0.6925,
+   "seen_peaks": 42.6275
+  },
+  {
+   "rule": "真ん中400m・広がり2.5倍",
+   "mid_m": 400.0,
+   "wide": 2.5,
+   "distance_mid_km": 12.3887,
+   "over10km_pct": 60.6631,
+   "over10km_ci": 0.7564,
+   "seen_peaks": 39.2125
+  },
+  {
+   "rule": "真ん中400m・広がり3.5倍",
+   "mid_m": 400.0,
+   "wide": 3.5,
+   "distance_mid_km": 12.4747,
+   "over10km_pct": 61.5373,
+   "over10km_ci": 0.8074,
+   "seen_peaks": 33.5975
+  },
+  {
+   "rule": "真ん中700m・広がり2.0倍",
+   "mid_m": 700.0,
+   "wide": 2.0,
+   "distance_mid_km": 12.4425,
+   "over10km_pct": 61.356,
+   "over10km_ci": 0.7943,
+   "seen_peaks": 32.89
+  },
+  {
+   "rule": "真ん中700m・広がり2.5倍",
+   "mid_m": 700.0,
+   "wide": 2.5,
+   "distance_mid_km": 12.6797,
+   "over10km_pct": 62.7356,
+   "over10km_ci": 0.8543,
+   "seen_peaks": 29.0425
+  },
+  {
+   "rule": "真ん中700m・広がり3.5倍",
+   "mid_m": 700.0,
+   "wide": 3.5,
+   "distance_mid_km": 13.2037,
+   "over10km_pct": 65.8298,
+   "over10km_ci": 0.9594,
+   "seen_peaks": 23.5
+  },
+  {
+   "rule": "真ん中1000m・広がり2.0倍",
+   "mid_m": 1000.0,
+   "wide": 2.0,
+   "distance_mid_km": 12.7963,
+   "over10km_pct": 63.6535,
+   "over10km_ci": 0.8733,
+   "seen_peaks": 26.5775
+  },
+  {
+   "rule": "真ん中1000m・広がり2.5倍",
+   "mid_m": 1000.0,
+   "wide": 2.5,
+   "distance_mid_km": 13.1952,
+   "over10km_pct": 65.9337,
+   "over10km_ci": 0.9467,
+   "seen_peaks": 23.08
+  },
+  {
+   "rule": "真ん中1000m・広がり3.5倍",
+   "mid_m": 1000.0,
+   "wide": 3.5,
+   "distance_mid_km": 14.005,
+   "over10km_pct": 70.8333,
+   "over10km_ci": 1.0535,
+   "seen_peaks": 18.96
+  }
+ ],
+ "other_rules": [
+  {
+   "rule": "高さのばらつき0.25",
+   "distance_mid_km": 11.8929,
+   "over10km_pct": 58.7185,
+   "over10km_ci": 0.837,
+   "seen_peaks": 31.37
+  },
+  {
+   "rule": "高さのばらつき0.6",
+   "distance_mid_km": 13.4037,
+   "over10km_pct": 66.5692,
+   "over10km_ci": 0.8888,
+   "seen_peaks": 26.495
+  },
+  {
+   "rule": "山30",
+   "distance_mid_km": 15.4288,
+   "over10km_pct": 73.0544,
+   "over10km_ci": 0.9451,
+   "seen_peaks": 20.0775
+  },
+  {
+   "rule": "山120",
+   "distance_mid_km": 11.1163,
+   "over10km_pct": 55.0266,
+   "over10km_ci": 0.9079,
+   "seen_peaks": 31.98
+  },
+  {
+   "rule": "まっすぐな斜面",
+   "distance_mid_km": 12.5818,
+   "over10km_pct": 62.2928,
+   "over10km_ci": 0.8498,
+   "seen_peaks": 28.8075
+  },
+  {
+   "rule": "頂がとがり裾が長い",
+   "distance_mid_km": 12.7473,
+   "over10km_pct": 63.2838,
+   "over10km_ci": 0.8381,
+   "seen_peaks": 30.94
+  },
+  {
+   "rule": "頂は丸く裾がとても長い",
+   "distance_mid_km": 12.657,
+   "over10km_pct": 63.163,
+   "over10km_ci": 0.8341,
+   "seen_peaks": 30.7775
+  },
+  {
+   "rule": "遠い所の沈みなし",
+   "distance_mid_km": 12.7614,
+   "over10km_pct": 62.8836,
+   "over10km_ci": 0.8467,
+   "seen_peaks": 29.7375
+  },
+  {
+   "rule": "目の高さ20m",
+   "distance_mid_km": 12.5346,
+   "over10km_pct": 62.2124,
+   "over10km_ci": 0.8744,
+   "seen_peaks": 27.165
+  },
+  {
+   "rule": "目の高さ300m",
+   "distance_mid_km": 12.8731,
+   "over10km_pct": 63.5179,
+   "over10km_ci": 0.8,
+   "seen_peaks": 32.8175
+  }
+ ],
+ "steps": {
+  "300.0m": {
+   "distance_mid_km": 12.6157,
+   "over10km_pct": 62.7171,
+   "over10km_ci": 1.184,
+   "seen_peaks": 29.37
+  },
+  "150.0m": {
+   "distance_mid_km": 12.6127,
+   "over10km_pct": 62.7237,
+   "over10km_ci": 1.183,
+   "seen_peaks": 29.335
+  },
+  "75.0m": {
+   "distance_mid_km": 12.6127,
+   "over10km_pct": 62.7237,
+   "over10km_ci": 1.183,
+   "seen_peaks": 29.335
+  }
+ },
+ "picture_field": {
+  "field": 179,
+  "seen": 36,
+  "distance_mid_km": 12.7641,
+  "pairs_over10km": 23
+ }
+}
