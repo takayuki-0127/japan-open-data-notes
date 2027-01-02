@@ -1,0 +1,496 @@
+{
+ "field_check": {
+  "expected": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "got": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "1回ずつ": {
+   "right_boxes_pct": 32.9923,
+   "right_range": 0.119,
+   "box_off": 0.9831,
+   "total_off": 5.8547,
+   "total_off_range": 0.0616,
+   "total_lean": 0.0136,
+   "total_spread": 7.3517,
+   "total_over_box": 5.9551
+  },
+  "300と違えば3回まで": {
+   "right_boxes_pct": 56.8402,
+   "right_range": 0.1253,
+   "box_off": 0.6291,
+   "total_off": 5.0699,
+   "total_off_range": 0.0533,
+   "total_lean": 2.5749,
+   "total_spread": 5.8183,
+   "total_over_box": 8.0591
+  },
+  "帳面の300のまま": {
+   "right_boxes_pct": 70.0197,
+   "right_range": 0.1159,
+   "box_off": 0.599,
+   "total_off": 17.9709,
+   "total_off_range": 0.0766,
+   "total_lean": 17.9709,
+   "total_spread": 5.5239,
+   "total_over_box": 30.0
+  },
+  "同じ数が2回続くまで": {
+   "right_boxes_pct": 46.6923,
+   "right_range": 0.1262,
+   "box_off": 0.6273,
+   "total_off": 3.9665,
+   "total_off_range": 0.0422,
+   "total_lean": 0.0242,
+   "total_spread": 4.9997,
+   "total_over_box": 6.3228,
+   "counts_mean": 5.7413
+  }
+ },
+ "table": {
+  "1回ずつ": {
+   "right_boxes_pct": 32.8914,
+   "box_off": 0.9826,
+   "total_off": 5.8399,
+   "total_lean": 0.0,
+   "total_spread": 7.3362
+  },
+  "300と違えば3回まで": {
+   "right_boxes_pct": 56.7125,
+   "box_off": 0.6316,
+   "total_off": 5.0826,
+   "total_lean": 2.5821,
+   "total_spread": 5.836
+  }
+ },
+ "lean_from": {
+  "本当に300個の箱": {
+   "1回ずつ": -0.0454,
+   "300と違えば3回まで": -0.0411
+  },
+  "少ない箱": {
+   "1回ずつ": 0.059,
+   "300と違えば3回まで": 2.6159
+  }
+ },
+ "same_shipment_pct": {
+  "数え直した方が合計の外れが大きい": 41.735,
+  "同じ": 7.75,
+  "小さい": 50.515
+ },
+ "remakes": {
+  "1回ずつ 合う箱": {
+   "low": 32.7998,
+   "high": 32.963
+  },
+  "数え直し 合う箱": {
+   "low": 56.692,
+   "high": 56.8012
+  },
+  "1回ずつ 合計の外れ": {
+   "low": 5.7831,
+   "high": 5.8585
+  },
+  "数え直し 合計の外れ": {
+   "low": 5.0605,
+   "high": 5.1542
+  },
+  "1回ずつ 向き": {
+   "low": -0.0529,
+   "high": 0.0596
+  },
+  "数え直し 向き": {
+   "low": 2.5397,
+   "high": 2.6332
+  }
+ },
+ "by_setting": [
+  {
+   "setting": "主な場（2万回）",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 56.8402,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.0699,
+   "recount_total_off_range": 0.0533,
+   "recount_lean": 2.5749,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.0826
+  },
+  {
+   "setting": "平均0.1%",
+   "once_right_pct": 59.9853,
+   "recount_right_pct": 81.2273,
+   "once_total_off": 3.3474,
+   "once_total_off_range": 0.0507,
+   "recount_total_off": 2.515,
+   "recount_total_off_range": 0.0389,
+   "recount_lean": 1.3112,
+   "table_once_total_off": 3.3558,
+   "table_recount_total_off": 2.4768
+  },
+  {
+   "setting": "平均0.5%",
+   "once_right_pct": 24.2083,
+   "recount_right_pct": 45.3303,
+   "once_total_off": 7.5549,
+   "once_total_off_range": 0.1121,
+   "recount_total_off": 6.7966,
+   "recount_total_off_range": 0.1016,
+   "recount_lean": 3.2636,
+   "table_once_total_off": 7.5464,
+   "table_recount_total_off": 6.8013
+  },
+  {
+   "setting": "見落とし0.4%・二重0.2%",
+   "once_right_pct": 30.9063,
+   "recount_right_pct": 54.8897,
+   "once_total_off": 18.0005,
+   "once_total_off_range": 0.1425,
+   "recount_total_off": 9.5763,
+   "recount_total_off_range": 0.1097,
+   "recount_lean": -9.2891,
+   "table_once_total_off": 17.9702,
+   "table_recount_total_off": 9.7109
+  },
+  {
+   "setting": "見落とし0.5%・二重0.1%",
+   "once_right_pct": 24.939,
+   "recount_right_pct": 47.3577,
+   "once_total_off": 35.8113,
+   "once_total_off_range": 0.1443,
+   "recount_total_off": 23.9259,
+   "recount_total_off_range": 0.1352,
+   "recount_lean": -23.9259,
+   "table_once_total_off": 35.8802,
+   "table_recount_total_off": 23.9697
+  },
+  {
+   "setting": "10箱",
+   "once_right_pct": 33.044,
+   "recount_right_pct": 56.703,
+   "once_total_off": 3.3509,
+   "once_total_off_range": 0.0508,
+   "recount_total_off": 2.7358,
+   "recount_total_off_range": 0.0423,
+   "recount_lean": 0.8922,
+   "table_once_total_off": 3.3559,
+   "table_recount_total_off": 2.7292
+  },
+  {
+   "setting": "100箱（5,000回）",
+   "once_right_pct": 32.9176,
+   "recount_right_pct": 56.7552,
+   "once_total_off": 10.664,
+   "once_total_off_range": 0.2225,
+   "recount_total_off": 11.3588,
+   "recount_total_off_range": 0.226,
+   "recount_lean": 8.9608,
+   "table_once_total_off": 10.6795,
+   "table_recount_total_off": 11.1266
+  },
+  {
+   "setting": "少ない箱と多い箱が1割5分ずつ",
+   "once_right_pct": 32.804,
+   "recount_right_pct": 56.7827,
+   "once_total_off": 5.8417,
+   "once_total_off_range": 0.0861,
+   "recount_total_off": 4.7043,
+   "recount_total_off_range": 0.0702,
+   "recount_lean": 0.1157,
+   "table_once_total_off": 5.8497,
+   "table_recount_total_off": 4.6574
+  },
+  {
+   "setting": "少ない箱は1〜10個少ない",
+   "once_right_pct": 33.0897,
+   "recount_right_pct": 58.117,
+   "once_total_off": 5.9116,
+   "once_total_off_range": 0.0875,
+   "recount_total_off": 4.6339,
+   "recount_total_off_range": 0.0706,
+   "recount_lean": 0.8569,
+   "table_once_total_off": 5.8229,
+   "table_recount_total_off": 4.6199
+  }
+ ],
+ "by_tries": [
+  {
+   "tries": 1,
+   "setting": "1回まで",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 32.9923,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.8547,
+   "recount_total_off_range": 0.0616,
+   "recount_lean": 0.0136,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.8399
+  },
+  {
+   "tries": 2,
+   "setting": "2回まで",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 47.3335,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.3126,
+   "recount_total_off_range": 0.056,
+   "recount_lean": 1.4386,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.265
+  },
+  {
+   "tries": 3,
+   "setting": "3回まで",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 56.8402,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.0699,
+   "recount_total_off_range": 0.0533,
+   "recount_lean": 2.5749,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.0826
+  },
+  {
+   "tries": 5,
+   "setting": "5回まで",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 67.0123,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.5586,
+   "recount_total_off_range": 0.055,
+   "recount_lean": 4.5449,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.5234
+  },
+  {
+   "tries": 10,
+   "setting": "10回まで",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 73.1897,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 7.9215,
+   "recount_total_off_range": 0.0596,
+   "recount_lean": 7.7946,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 7.9046
+  }
+ ],
+ "by_lack": [
+  {
+   "lack_pct": 0,
+   "setting": "少ない箱0割",
+   "once_right_pct": 32.8585,
+   "recount_right_pct": 69.6248,
+   "once_total_off": 5.8595,
+   "once_total_off_range": 0.0623,
+   "recount_total_off": 3.9165,
+   "recount_total_off_range": 0.042,
+   "recount_lean": 0.0068,
+   "table_once_total_off": 5.8497,
+   "table_recount_total_off": 3.8974
+  },
+  {
+   "lack_pct": 10,
+   "setting": "少ない箱1割",
+   "once_right_pct": 32.915,
+   "recount_right_pct": 65.3843,
+   "once_total_off": 5.8057,
+   "once_total_off_range": 0.0615,
+   "recount_total_off": 4.2346,
+   "recount_total_off_range": 0.0452,
+   "recount_lean": 0.857,
+   "table_once_total_off": 5.8464,
+   "table_recount_total_off": 4.2163
+  },
+  {
+   "lack_pct": 20,
+   "setting": "少ない箱2割",
+   "once_right_pct": 32.9562,
+   "recount_right_pct": 61.0562,
+   "once_total_off": 5.8957,
+   "once_total_off_range": 0.062,
+   "recount_total_off": 4.6279,
+   "recount_total_off_range": 0.0492,
+   "recount_lean": 1.7678,
+   "table_once_total_off": 5.8432,
+   "table_recount_total_off": 4.6158
+  },
+  {
+   "lack_pct": 30,
+   "setting": "少ない箱3割",
+   "once_right_pct": 32.9923,
+   "recount_right_pct": 56.8402,
+   "once_total_off": 5.8547,
+   "once_total_off_range": 0.0616,
+   "recount_total_off": 5.0699,
+   "recount_total_off_range": 0.0533,
+   "recount_lean": 2.5749,
+   "table_once_total_off": 5.8399,
+   "table_recount_total_off": 5.0826
+  },
+  {
+   "lack_pct": 40,
+   "setting": "少ない箱4割",
+   "once_right_pct": 32.9867,
+   "recount_right_pct": 52.319,
+   "once_total_off": 5.8211,
+   "once_total_off_range": 0.0617,
+   "recount_total_off": 5.6207,
+   "recount_total_off_range": 0.0582,
+   "recount_lean": 3.5192,
+   "table_once_total_off": 5.8367,
+   "table_recount_total_off": 5.6057
+  },
+  {
+   "lack_pct": 50,
+   "setting": "少ない箱5割",
+   "once_right_pct": 32.9347,
+   "recount_right_pct": 48.1178,
+   "once_total_off": 5.8444,
+   "once_total_off_range": 0.0621,
+   "recount_total_off": 6.2016,
+   "recount_total_off_range": 0.0629,
+   "recount_lean": 4.3448,
+   "table_once_total_off": 5.8334,
+   "table_recount_total_off": 6.1764
+  }
+ ],
+ "table_cross_lack_pct": 44.2,
+ "table_cross_boxes": 83
+}

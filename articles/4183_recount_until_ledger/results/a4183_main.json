@@ -1,0 +1,488 @@
+{
+ "field_check": {
+  "expected": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "got": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "1回だけ": {
+   "true_pct": 32.954,
+   "true_range": 0.206,
+   "book_pct": 21.9035,
+   "book_range": 0.1813,
+   "mean_off": 0.9838,
+   "mean_off_range": 0.004,
+   "lean": 0.0003,
+   "counts_mean": 1.0
+  },
+  "300と違えば3回まで": {
+   "true_pct": 20.076,
+   "true_range": 0.1756,
+   "book_pct": 52.094,
+   "book_range": 0.2189,
+   "mean_off": 0.9907,
+   "mean_off_range": 0.0031,
+   "lean": 0.3821,
+   "counts_mean": 2.392
+  },
+  "同じ数が2回続くまで": {
+   "true_pct": 46.651,
+   "true_range": 0.2186,
+   "book_pct": 22.2555,
+   "book_range": 0.1823,
+   "mean_off": 0.6282,
+   "mean_off_range": 0.0029,
+   "lean": 0.0013,
+   "counts_mean": 5.7415
+  },
+  "帳面を見ずに3回の真ん中": {
+   "true_pct": 47.5265,
+   "true_range": 0.2189,
+   "book_pct": 22.4335,
+   "book_range": 0.1828,
+   "mean_off": 0.6064,
+   "mean_off_range": 0.0028,
+   "lean": 0.0004,
+   "counts_mean": 3.0
+  }
+ },
+ "cut_at_60": 0,
+ "table": {
+  "1回だけ": {
+   "true_pct": 32.9356,
+   "book_pct": 21.8003,
+   "mean_off": 0.9813
+  },
+  "300と違えば3回まで": {
+   "true_pct": 20.1408,
+   "book_pct": 52.1794,
+   "mean_off": 0.9885
+  },
+  "同じ数が2回続くまで": {
+   "true_pct": 46.7071,
+   "book_pct": 22.3342,
+   "mean_off": 0.6264
+  }
+ },
+ "remakes": {
+  "1回だけ 299と書く": {
+   "low": 32.772,
+   "high": 33.044
+  },
+  "1回だけ 300と書く": {
+   "low": 21.745,
+   "high": 22.002
+  },
+  "1回だけ 外れ": {
+   "low": 0.9785,
+   "high": 0.9833
+  },
+  "300と違えば3回まで 299と書く": {
+   "low": 20.0615,
+   "high": 20.2105
+  },
+  "300と違えば3回まで 300と書く": {
+   "low": 52.1225,
+   "high": 52.388
+  },
+  "300と違えば3回まで 外れ": {
+   "low": 0.9877,
+   "high": 0.9898
+  },
+  "同じ数が2回続くまで 299と書く": {
+   "low": 46.649,
+   "high": 46.991
+  },
+  "同じ数が2回続くまで 300と書く": {
+   "low": 22.301,
+   "high": 22.491
+  },
+  "同じ数が2回続くまで 外れ": {
+   "low": 0.622,
+   "high": 0.627
+  }
+ },
+ "by_true_number": [
+  {
+   "true": 295,
+   "once_true_pct": 33.2325,
+   "upto3_true_pct": 33.418,
+   "once_book_pct": 0.0815,
+   "upto3_book_pct": 0.247,
+   "once_mean_off": 0.9708,
+   "upto3_mean_off": 0.9737,
+   "table_upto3_true_pct": 33.3329,
+   "table_upto3_book_pct": 0.2491
+  },
+  {
+   "true": 296,
+   "once_true_pct": 33.2115,
+   "upto3_true_pct": 33.0955,
+   "once_book_pct": 0.4675,
+   "upto3_book_pct": 1.4505,
+   "once_mean_off": 0.9726,
+   "upto3_mean_off": 1.0014,
+   "table_upto3_true_pct": 32.9432,
+   "table_upto3_book_pct": 1.4877
+  },
+  {
+   "true": 297,
+   "once_true_pct": 33.118,
+   "upto3_true_pct": 31.479,
+   "once_book_pct": 2.369,
+   "upto3_book_pct": 6.902,
+   "once_mean_off": 0.9763,
+   "upto3_mean_off": 1.0737,
+   "table_upto3_true_pct": 31.5976,
+   "table_upto3_book_pct": 6.986
+  },
+  {
+   "true": 298,
+   "once_true_pct": 33.1815,
+   "upto3_true_pct": 27.611,
+   "once_book_pct": 8.682,
+   "upto3_book_pct": 23.696,
+   "once_mean_off": 0.9784,
+   "upto3_mean_off": 1.1479,
+   "table_upto3_true_pct": 27.5813,
+   "table_upto3_book_pct": 23.7552
+  },
+  {
+   "true": 299,
+   "once_true_pct": 32.954,
+   "upto3_true_pct": 20.076,
+   "once_book_pct": 21.9035,
+   "upto3_book_pct": 52.094,
+   "once_mean_off": 0.9838,
+   "upto3_mean_off": 0.9907,
+   "table_upto3_true_pct": 20.1408,
+   "table_upto3_book_pct": 52.1794
+  },
+  {
+   "true": 300,
+   "once_true_pct": 32.868,
+   "upto3_true_pct": 69.7205,
+   "once_book_pct": 32.868,
+   "upto3_book_pct": 69.7205,
+   "once_mean_off": 0.9856,
+   "upto3_mean_off": 0.4446,
+   "table_upto3_true_pct": 69.6864,
+   "table_upto3_book_pct": 69.6864
+  },
+  {
+   "true": 301,
+   "once_true_pct": 32.7345,
+   "upto3_true_pct": 19.9245,
+   "once_book_pct": 21.6585,
+   "upto3_book_pct": 52.047,
+   "once_mean_off": 0.9917,
+   "upto3_mean_off": 0.9947,
+   "table_upto3_true_pct": 20.0155,
+   "table_upto3_book_pct": 52.1424
+  },
+  {
+   "true": 302,
+   "once_true_pct": 32.5805,
+   "upto3_true_pct": 27.3295,
+   "once_book_pct": 8.8725,
+   "upto3_book_pct": 24.2235,
+   "once_mean_off": 0.9947,
+   "upto3_mean_off": 1.1615,
+   "table_upto3_true_pct": 27.1301,
+   "table_upto3_book_pct": 24.0971
+  }
+ ],
+ "by_tries": [
+  {
+   "tries": 1,
+   "true_pct": 32.954,
+   "book_pct": 21.9035,
+   "mean_off": 0.9838,
+   "lean": 0.0003,
+   "counts_mean": 1.0,
+   "table_true_pct": 32.9356,
+   "table_book_pct": 21.8003,
+   "table_mean_off": 0.9813
+  },
+  {
+   "tries": 2,
+   "true_pct": 25.7875,
+   "book_pct": 38.892,
+   "mean_off": 0.9843,
+   "lean": 0.2193,
+   "counts_mean": 1.781,
+   "table_true_pct": 25.7556,
+   "table_book_pct": 38.8481,
+   "table_mean_off": 0.9854
+  },
+  {
+   "tries": 3,
+   "true_pct": 20.076,
+   "book_pct": 52.094,
+   "mean_off": 0.9907,
+   "lean": 0.3821,
+   "counts_mean": 2.392,
+   "table_true_pct": 20.1408,
+   "table_book_pct": 52.1794,
+   "table_mean_off": 0.9885
+  },
+  {
+   "tries": 5,
+   "true_pct": 12.3645,
+   "book_pct": 70.6255,
+   "mean_off": 0.993,
+   "lean": 0.6247,
+   "counts_mean": 3.246,
+   "table_true_pct": 12.3165,
+   "table_book_pct": 70.7568,
+   "table_mean_off": 0.993
+  },
+  {
+   "tries": 10,
+   "true_pct": 3.5705,
+   "book_pct": 91.4155,
+   "mean_off": 0.9993,
+   "lean": 0.891,
+   "counts_mean": 4.1988,
+   "table_true_pct": 3.6017,
+   "table_book_pct": 91.4484,
+   "table_mean_off": 0.998
+  }
+ ],
+ "by_setting": [
+  {
+   "setting": "主な場",
+   "once_true_pct": 32.811,
+   "once_book_pct": 22.001,
+   "once_mean_off": 0.9847,
+   "upto3_true_pct": 20.271,
+   "upto3_book_pct": 52.389,
+   "upto3_mean_off": 0.9869,
+   "twice_true_pct": 46.682,
+   "twice_book_pct": 22.174,
+   "twice_mean_off": 0.6271
+  },
+  {
+   "setting": "平均0.1%",
+   "once_true_pct": 59.781,
+   "once_book_pct": 17.19,
+   "once_mean_off": 0.465,
+   "upto3_true_pct": 41.222,
+   "upto3_book_pct": 43.265,
+   "upto3_mean_off": 0.6302,
+   "twice_true_pct": 81.306,
+   "twice_book_pct": 9.096,
+   "twice_mean_off": 0.1916
+  },
+  {
+   "setting": "平均0.5%",
+   "once_true_pct": 24.495,
+   "once_book_pct": 19.496,
+   "once_mean_off": 1.3172,
+   "upto3_true_pct": 15.717,
+   "upto3_book_pct": 48.098,
+   "upto3_mean_off": 1.2029,
+   "twice_true_pct": 33.846,
+   "twice_book_pct": 23.164,
+   "twice_mean_off": 0.8961
+  },
+  {
+   "setting": "見落とし0.5%・二重0.1%",
+   "once_true_pct": 24.896,
+   "once_book_pct": 6.194,
+   "once_mean_off": 1.3586,
+   "upto3_true_pct": 22.003,
+   "upto3_book_pct": 17.349,
+   "upto3_mean_off": 1.3105,
+   "twice_true_pct": 28.06,
+   "twice_book_pct": 1.983,
+   "twice_mean_off": 1.0777
+  },
+  {
+   "setting": "二重0.5%・見落とし0.1%",
+   "once_true_pct": 24.772,
+   "once_book_pct": 30.867,
+   "once_mean_off": 1.3598,
+   "upto3_true_pct": 11.858,
+   "upto3_book_pct": 66.913,
+   "upto3_mean_off": 1.173,
+   "twice_true_pct": 28.196,
+   "twice_book_pct": 41.615,
+   "twice_mean_off": 1.0733
+  },
+  {
+   "setting": "まちがいの半分が決まった物（5割ずつ）",
+   "once_true_pct": 33.094,
+   "once_book_pct": 21.633,
+   "once_mean_off": 0.9801,
+   "upto3_true_pct": 20.412,
+   "upto3_book_pct": 50.118,
+   "upto3_mean_off": 0.9919,
+   "twice_true_pct": 41.814,
+   "twice_book_pct": 22.385,
+   "twice_mean_off": 0.7398
+  },
+  {
+   "setting": "まちがいの半分が決まった物（毎回）",
+   "once_true_pct": 33.111,
+   "once_book_pct": 21.667,
+   "once_mean_off": 0.98,
+   "upto3_true_pct": 20.591,
+   "upto3_book_pct": 46.702,
+   "upto3_mean_off": 1.0095,
+   "twice_true_pct": 40.304,
+   "twice_book_pct": 21.841,
+   "twice_mean_off": 0.7889
+  }
+ ],
+ "book_number_right": [
+  {
+   "share_299_pct": 10,
+   "once_book_right_pct": 93.1277,
+   "upto3_book_right_pct": 92.3193,
+   "twice_book_right_pct": 94.9381
+  },
+  {
+   "share_299_pct": 30,
+   "once_book_right_pct": 77.843,
+   "upto3_book_right_pct": 75.7058,
+   "twice_book_right_pct": 82.9424
+  },
+  {
+   "share_299_pct": 50,
+   "once_book_right_pct": 60.0907,
+   "upto3_book_right_pct": 57.1829,
+   "twice_book_right_pct": 67.5737
+  }
+ ]
+}

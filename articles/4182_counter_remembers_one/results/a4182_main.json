@@ -1,0 +1,539 @@
+{
+ "field_check": {
+  "expected": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "got": {
+   "rate_1_150_300_pct": [
+    0.1,
+    0.2993,
+    0.5
+   ],
+   "rate_mean_pct": 0.3,
+   "first10_missed": [
+    1,
+    1,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "first10_doubled": [
+    3,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "first10_counted": [
+    302,
+    300,
+    298,
+    300,
+    299,
+    300,
+    299,
+    300,
+    301,
+    299
+   ],
+   "mean_missed": 0.8978,
+   "mean_doubled": 0.897,
+   "exact_pct": 32.95,
+   "mean_off": 0.9821,
+   "off5_pct": 0.212,
+   "off10_pct": 0.0,
+   "table_exact_pct": 32.8243,
+   "table_mean_off": 0.9846,
+   "first10_piles_counted": [
+    300,
+    299,
+    300,
+    302,
+    299,
+    299,
+    300,
+    300,
+    299,
+    300
+   ],
+   "piles_exact_pct": 54.5035,
+   "piles_mean_off": 1.1414
+  },
+  "all_equal": true
+ },
+ "main": {
+  "ばらばら": [
+   {
+    "keep": 0,
+    "missed_pct": 23.1463,
+    "range": 0.0914,
+    "mean_of_runs_pct": 23.1203
+   },
+   {
+    "keep": 1,
+    "missed_pct": 3.9342,
+    "range": 0.0523,
+    "mean_of_runs_pct": 3.9222
+   },
+   {
+    "keep": 2,
+    "missed_pct": 0.565,
+    "range": 0.0216,
+    "mean_of_runs_pct": 0.562
+   },
+   {
+    "keep": 3,
+    "missed_pct": 0.075,
+    "range": 0.0077,
+    "mean_of_runs_pct": 0.0744
+   },
+   {
+    "keep": 4,
+    "missed_pct": 0.0108,
+    "range": 0.003,
+    "mean_of_runs_pct": 0.0107
+   },
+   {
+    "keep": 5,
+    "missed_pct": 0.0017,
+    "range": 0.0012,
+    "mean_of_runs_pct": 0.0017
+   }
+  ],
+  "3個ずつかたまる": [
+   {
+    "keep": 0,
+    "missed_pct": 37.2206,
+    "range": 0.1043,
+    "mean_of_runs_pct": 37.1733
+   },
+   {
+    "keep": 1,
+    "missed_pct": 13.2213,
+    "range": 0.1002,
+    "mean_of_runs_pct": 13.1702
+   },
+   {
+    "keep": 2,
+    "missed_pct": 5.1942,
+    "range": 0.0777,
+    "mean_of_runs_pct": 5.1575
+   },
+   {
+    "keep": 3,
+    "missed_pct": 2.2658,
+    "range": 0.0581,
+    "mean_of_runs_pct": 2.2426
+   },
+   {
+    "keep": 4,
+    "missed_pct": 1.0408,
+    "range": 0.0422,
+    "mean_of_runs_pct": 1.0267
+   },
+   {
+    "keep": 5,
+    "missed_pct": 0.4991,
+    "range": 0.0301,
+    "mean_of_runs_pct": 0.491
+   }
+  ],
+  "needed_keep": 3
+ },
+ "formula": {
+  "keep0_pct": 23.0769,
+  "keep1_pct": 3.9217
+ },
+ "grid_table": [
+  {
+   "arrivals": "ばらばら",
+   "keep": 0,
+   "counted_pct": 23.1463,
+   "table_step_0.01s_pct": 22.4806,
+   "table_step_0.005s_pct": 22.7799,
+   "extended_pct": 23.0792
+  },
+  {
+   "arrivals": "ばらばら",
+   "keep": 1,
+   "counted_pct": 3.9342,
+   "table_step_0.01s_pct": 3.6438,
+   "table_step_0.005s_pct": 3.7823,
+   "extended_pct": 3.9208
+  },
+  {
+   "arrivals": "ばらばら",
+   "keep": 2,
+   "counted_pct": 0.565,
+   "table_step_0.01s_pct": 0.4898,
+   "table_step_0.005s_pct": 0.5245,
+   "extended_pct": 0.5593
+  },
+  {
+   "arrivals": "ばらばら",
+   "keep": 3,
+   "counted_pct": 0.075,
+   "table_step_0.01s_pct": 0.0602,
+   "table_step_0.005s_pct": 0.0665,
+   "extended_pct": 0.0729
+  },
+  {
+   "arrivals": "3個ずつかたまる",
+   "keep": 0,
+   "counted_pct": 37.2206,
+   "table_step_0.01s_pct": 36.628,
+   "table_step_0.005s_pct": 36.9649,
+   "extended_pct": 37.3018
+  },
+  {
+   "arrivals": "3個ずつかたまる",
+   "keep": 1,
+   "counted_pct": 13.2213,
+   "table_step_0.01s_pct": 12.7564,
+   "table_step_0.005s_pct": 13.0089,
+   "extended_pct": 13.2614
+  },
+  {
+   "arrivals": "3個ずつかたまる",
+   "keep": 2,
+   "counted_pct": 5.1942,
+   "table_step_0.01s_pct": 4.9488,
+   "table_step_0.005s_pct": 5.0826,
+   "extended_pct": 5.2163
+  },
+  {
+   "arrivals": "3個ずつかたまる",
+   "keep": 3,
+   "counted_pct": 2.2658,
+   "table_step_0.01s_pct": 2.127,
+   "table_step_0.005s_pct": 2.1973,
+   "extended_pct": 2.2676
+  }
+ ],
+ "remakes": {
+  "ばらばら 0個": {
+   "low": 22.9787,
+   "high": 23.1386
+  },
+  "ばらばら 1個": {
+   "low": 3.908,
+   "high": 3.9793
+  },
+  "ばらばら 2個": {
+   "low": 0.5539,
+   "high": 0.5916
+  },
+  "ばらばら 3個": {
+   "low": 0.0699,
+   "high": 0.0783
+  },
+  "3個ずつかたまる 0個": {
+   "low": 37.2364,
+   "high": 37.3838
+  },
+  "3個ずつかたまる 1個": {
+   "low": 13.1781,
+   "high": 13.321
+  },
+  "3個ずつかたまる 2個": {
+   "low": 5.1289,
+   "high": 5.2572
+  },
+  "3個ずつかたまる 3個": {
+   "low": 2.1981,
+   "high": 2.2971
+  },
+  "足りる覚える数": {
+   "low": 3,
+   "high": 3
+  }
+ },
+ "by_setting": [
+  {
+   "setting": "主な場",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 37.2206,
+   "groups_keep1_pct": 13.2213,
+   "groups_keep2_pct": 5.1942,
+   "groups_keep3_pct": 2.2658,
+   "groups_keep4_pct": 1.0408,
+   "groups_keep5_pct": 0.4991,
+   "needed_keep": 3
+  },
+  {
+   "setting": "押せない0.1秒",
+   "scattered_keep0_pct": 9.0811,
+   "scattered_keep1_pct": 0.4753,
+   "groups_keep0_pct": 17.4799,
+   "groups_keep1_pct": 2.34,
+   "groups_keep2_pct": 0.3156,
+   "groups_keep3_pct": 0.052,
+   "groups_keep4_pct": 0.0085,
+   "groups_keep5_pct": 0.0018,
+   "needed_keep": 2
+  },
+  {
+   "setting": "押せない0.2秒",
+   "scattered_keep0_pct": 16.7092,
+   "scattered_keep1_pct": 1.8307,
+   "groups_keep0_pct": 29.0369,
+   "groups_keep1_pct": 7.4178,
+   "groups_keep2_pct": 2.0151,
+   "groups_keep3_pct": 0.63,
+   "groups_keep4_pct": 0.2157,
+   "groups_keep5_pct": 0.0792,
+   "needed_keep": 3
+  },
+  {
+   "setting": "押せない0.5秒",
+   "scattered_keep0_pct": 33.3703,
+   "scattered_keep1_pct": 9.6533,
+   "groups_keep0_pct": 48.3692,
+   "groups_keep1_pct": 24.1127,
+   "groups_keep2_pct": 13.3971,
+   "groups_keep3_pct": 8.1464,
+   "groups_keep4_pct": 5.0763,
+   "groups_keep5_pct": 3.2633,
+   "needed_keep": 3
+  },
+  {
+   "setting": "1分20個",
+   "scattered_keep0_pct": 9.0794,
+   "scattered_keep1_pct": 0.4856,
+   "groups_keep0_pct": 29.9658,
+   "groups_keep1_pct": 6.5222,
+   "groups_keep2_pct": 1.2162,
+   "groups_keep3_pct": 0.2855,
+   "groups_keep4_pct": 0.0716,
+   "groups_keep5_pct": 0.0199,
+   "needed_keep": 3
+  },
+  {
+   "setting": "1分120個",
+   "scattered_keep0_pct": 37.5039,
+   "scattered_keep1_pct": 12.9404,
+   "groups_keep0_pct": 45.9948,
+   "groups_keep1_pct": 22.9872,
+   "groups_keep2_pct": 13.6498,
+   "groups_keep3_pct": 8.8931,
+   "groups_keep4_pct": 6.0591,
+   "groups_keep5_pct": 4.2279,
+   "needed_keep": 3
+  },
+  {
+   "setting": "同じ瞬間に来る",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 69.6931,
+   "groups_keep1_pct": 42.046,
+   "groups_keep2_pct": 16.8118,
+   "groups_keep3_pct": 10.3888,
+   "groups_keep4_pct": 5.5445,
+   "groups_keep5_pct": 2.4577,
+   "needed_keep": 5
+  },
+  {
+   "setting": "組の中の間0.3秒",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 50.8189,
+   "groups_keep1_pct": 23.3419,
+   "groups_keep2_pct": 9.4429,
+   "groups_keep3_pct": 4.8042,
+   "groups_keep4_pct": 2.2687,
+   "groups_keep5_pct": 1.1485,
+   "needed_keep": 4
+  },
+  {
+   "setting": "組の中の間1.5秒",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 31.3414,
+   "groups_keep1_pct": 9.4027,
+   "groups_keep2_pct": 3.1959,
+   "groups_keep3_pct": 1.227,
+   "groups_keep4_pct": 0.5193,
+   "groups_keep5_pct": 0.2347,
+   "needed_keep": 2
+  },
+  {
+   "setting": "組の中の間3秒",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 27.2747,
+   "groups_keep1_pct": 6.7981,
+   "groups_keep2_pct": 1.8627,
+   "groups_keep3_pct": 0.5873,
+   "groups_keep4_pct": 0.2084,
+   "groups_keep5_pct": 0.0807,
+   "needed_keep": 2
+  },
+  {
+   "setting": "2個ずつ",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 31.1222,
+   "groups_keep1_pct": 8.363,
+   "groups_keep2_pct": 2.4706,
+   "groups_keep3_pct": 0.7523,
+   "groups_keep4_pct": 0.2365,
+   "groups_keep5_pct": 0.0791,
+   "needed_keep": 2
+  },
+  {
+   "setting": "5個ずつ",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 46.2647,
+   "groups_keep1_pct": 23.3709,
+   "groups_keep2_pct": 12.2249,
+   "groups_keep3_pct": 7.059,
+   "groups_keep4_pct": 4.393,
+   "groups_keep5_pct": 2.7328,
+   "needed_keep": 5
+  },
+  {
+   "setting": "10個ずつ",
+   "scattered_keep0_pct": 23.1463,
+   "scattered_keep1_pct": 3.9342,
+   "groups_keep0_pct": 59.5207,
+   "groups_keep1_pct": 42.7173,
+   "groups_keep2_pct": 33.6146,
+   "groups_keep3_pct": 25.6453,
+   "groups_keep4_pct": 18.7281,
+   "groups_keep5_pct": 13.6244,
+   "needed_keep": 11
+  },
+  {
+   "setting": "1分ごとに90個と30個が交互",
+   "scattered_keep0_pct": 26.5216,
+   "scattered_keep1_pct": 6.286,
+   "groups_keep0_pct": 39.4432,
+   "groups_keep1_pct": 15.7137,
+   "groups_keep2_pct": 7.3879,
+   "groups_keep3_pct": 3.9538,
+   "groups_keep4_pct": 2.2312,
+   "groups_keep5_pct": 1.2975,
+   "needed_keep": 3
+  }
+ ],
+ "another_method": [
+  {
+   "group": 1,
+   "keep": 0,
+   "came": 3571,
+   "pressed": 2772,
+   "pressed_by_0.001s": 2772
+  },
+  {
+   "group": 1,
+   "keep": 1,
+   "came": 3571,
+   "pressed": 3439,
+   "pressed_by_0.001s": 3439
+  },
+  {
+   "group": 1,
+   "keep": 3,
+   "came": 3571,
+   "pressed": 3570,
+   "pressed_by_0.001s": 3570
+  },
+  {
+   "group": 3,
+   "keep": 0,
+   "came": 3546,
+   "pressed": 2245,
+   "pressed_by_0.001s": 2245
+  },
+  {
+   "group": 3,
+   "keep": 1,
+   "came": 3546,
+   "pressed": 3082,
+   "pressed_by_0.001s": 3082
+  },
+  {
+   "group": 3,
+   "keep": 3,
+   "came": 3546,
+   "pressed": 3475,
+   "pressed_by_0.001s": 3475
+  }
+ ],
+ "every_second_missed_pct": 0.0
+}
