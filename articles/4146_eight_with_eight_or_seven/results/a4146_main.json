@@ -1,0 +1,194 @@
+{
+ "field_check": {
+  "expected": {
+   "number_4_5_6_8_10": [
+    1820,
+    4368,
+    8008,
+    12870,
+    8008
+   ],
+   "repeat_4_5_6_8": [
+    28,
+    0,
+    56,
+    70
+   ],
+   "even_5_6_8": [
+    4681,
+    9509,
+    21845
+   ],
+   "first_three_types": [
+    46673,
+    22165,
+    48262
+   ],
+   "first_three_hits_1": [
+    1,
+    5,
+    7,
+    10,
+    11,
+    13,
+    14,
+    16
+   ],
+   "first_three_best_worst": [
+    14,
+    11,
+    15,
+    10,
+    14,
+    11
+   ],
+   "sum_two_groups_fill": 194913,
+   "mean_two_groups_fill": 9.7457,
+   "shake_first3_ms": [
+    44.1976,
+    6.7067,
+    -5.2737
+   ],
+   "shake_sd_ms": 19.9929,
+   "mean_fill_8": 12.2667,
+   "clap_run_mean_8": 3.4389,
+   "quiet_run_mean_5": 5.6081,
+   "union_weight_sum": 1.0
+  },
+  "got": {
+   "number_4_5_6_8_10": [
+    1820,
+    4368,
+    8008,
+    12870,
+    8008
+   ],
+   "repeat_4_5_6_8": [
+    28,
+    0,
+    56,
+    70
+   ],
+   "even_5_6_8": [
+    4681,
+    9509,
+    21845
+   ],
+   "first_three_types": [
+    46673,
+    22165,
+    48262
+   ],
+   "first_three_hits_1": [
+    1,
+    5,
+    7,
+    10,
+    11,
+    13,
+    14,
+    16
+   ],
+   "first_three_best_worst": [
+    14,
+    11,
+    15,
+    10,
+    14,
+    11
+   ],
+   "sum_two_groups_fill": 194913,
+   "mean_two_groups_fill": 9.7457,
+   "shake_first3_ms": [
+    44.1976,
+    6.7067,
+    -5.2737
+   ],
+   "shake_sd_ms": 19.9929,
+   "mean_fill_8": 12.2667,
+   "clap_run_mean_8": 3.4389,
+   "quiet_run_mean_5": 5.6081,
+   "union_weight_sum": 1.0
+  },
+  "all_equal": true
+ },
+ "main": {
+  "with_8": {
+   "first": "8拍の型で4拍",
+   "second": "8拍の型で4拍",
+   "line": 2,
+   "pairs": 4900,
+   "mean": 4.0,
+   "sd": 1.5119,
+   "few_pairs": 1190,
+   "few_pct": 24.2857,
+   "still_few_pairs": 1190,
+   "still_few_pct": 100.0,
+   "third_few_pairs": 1190,
+   "six_or_more_pct": 24.2857,
+   "none_pairs": 70,
+   "none_pct": 1.4286,
+   "change_mean": 0.0
+  },
+  "with_7": {
+   "first": "8拍の型で4拍",
+   "second": "7拍の型で3拍",
+   "line": 2,
+   "pairs": 2450,
+   "mean": 3.4286,
+   "sd": 1.0102,
+   "few_pairs": 404,
+   "few_pct": 16.4898,
+   "still_few_pairs": 12,
+   "still_few_pct": 2.9703,
+   "third_few_pairs": 0,
+   "six_or_more_pct": 1.7551,
+   "none_pairs": 3,
+   "none_pct": 0.1224,
+   "change_mean": 1.2931
+  }
+ },
+ "formula": {
+  "mean_8": 4.0,
+  "mean_7": 3.4286,
+  "few_8_pct": 24.2857,
+  "sd_8": 1.5119
+ },
+ "next": {
+  "few_pairs": 404,
+  "mean_first": 1.8416,
+  "mean_next": 4.0965,
+  "next_4_or_more_pct": 73.7624,
+  "all_pairs_next_few_pct": 16.4898
+ },
+ "round": {
+  "together_in_56": [
+   12,
+   12
+  ],
+  "low_mean": 1.6743,
+  "high_mean": 5.1886,
+  "low_few_pct": 97.1429,
+  "low_few_pairs": 2380,
+  "always_few_pairs": 0,
+  "gap_mean": 3.5143,
+  "few_start_high_mean": 5.599,
+  "few_start_high_low": 4,
+  "few_start_high_high": 7,
+  "few_windows_mean_pct": 16.4898,
+  "gap_low": 1,
+  "gap_high": 7
+ },
+ "other_way": {
+  "pairs": 2450,
+  "few_pairs": 404,
+  "still_few_pairs": 12
+ },
+ "example": {
+  "target_next_mean": 4.0612,
+  "eight": "●●●●・・・・",
+  "seven": "●・・・●●・",
+  "first_16": 2,
+  "next_16": 4
+ }
+}
