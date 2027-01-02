@@ -1,0 +1,404 @@
+{
+ "field_check": {
+  "expected": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "got": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "all_equal": true
+ },
+ "main": {
+  "4": {
+   "rule": "全部の動き",
+   "bells": 4,
+   "kinds": 4,
+   "moving_bells_mean": 2.5,
+   "choices": 64,
+   "orders_reached": 21,
+   "share_of_choices_pct": 32.81,
+   "choices_per_order": 3.05,
+   "all_orders": 24,
+   "share_of_all_orders_pct": 87.5,
+   "back_to_start_choices": 6,
+   "most_ways": 9,
+   "one_way_orders": 8
+  },
+  "5": {
+   "rule": "全部の動き",
+   "bells": 5,
+   "kinds": 7,
+   "moving_bells_mean": 2.86,
+   "choices": 343,
+   "orders_reached": 59,
+   "share_of_choices_pct": 17.2,
+   "choices_per_order": 5.81,
+   "all_orders": 120,
+   "share_of_all_orders_pct": 49.17,
+   "back_to_start_choices": 18,
+   "most_ways": 23,
+   "one_way_orders": 14
+  },
+  "6": {
+   "rule": "全部の動き",
+   "bells": 6,
+   "kinds": 12,
+   "moving_bells_mean": 3.33,
+   "choices": 1728,
+   "orders_reached": 168,
+   "share_of_choices_pct": 9.72,
+   "choices_per_order": 10.29,
+   "all_orders": 720,
+   "share_of_all_orders_pct": 23.33,
+   "back_to_start_choices": 60,
+   "most_ways": 63,
+   "one_way_orders": 28
+  },
+  "7": {
+   "rule": "全部の動き",
+   "bells": 7,
+   "kinds": 20,
+   "moving_bells_mean": 3.8,
+   "choices": 8000,
+   "orders_reached": 476,
+   "share_of_choices_pct": 5.95,
+   "choices_per_order": 16.81,
+   "all_orders": 5040,
+   "share_of_all_orders_pct": 9.44,
+   "back_to_start_choices": 156,
+   "most_ways": 156,
+   "one_way_orders": 40
+  },
+  "8": {
+   "rule": "全部の動き",
+   "bells": 8,
+   "kinds": 33,
+   "moving_bells_mean": 4.3,
+   "choices": 35937,
+   "orders_reached": 1377,
+   "share_of_choices_pct": 3.83,
+   "choices_per_order": 26.1,
+   "all_orders": 40320,
+   "share_of_all_orders_pct": 3.42,
+   "back_to_start_choices": 408,
+   "most_ways": 408,
+   "one_way_orders": 140
+  }
+ },
+ "rules": [
+  {
+   "rule": "2組以上だけ",
+   "bells": 5,
+   "kinds": 3,
+   "moving_bells_mean": 4.0,
+   "choices": 27,
+   "orders_reached": 13,
+   "share_of_choices_pct": 48.15,
+   "choices_per_order": 2.08,
+   "all_orders": 120,
+   "share_of_all_orders_pct": 10.83,
+   "back_to_start_choices": 0,
+   "most_ways": 5,
+   "one_way_orders": 8
+  },
+  {
+   "rule": "2組以上だけ",
+   "bells": 6,
+   "kinds": 7,
+   "moving_bells_mean": 4.29,
+   "choices": 343,
+   "orders_reached": 128,
+   "share_of_choices_pct": 37.32,
+   "choices_per_order": 2.68,
+   "all_orders": 720,
+   "share_of_all_orders_pct": 17.78,
+   "back_to_start_choices": 6,
+   "most_ways": 18,
+   "one_way_orders": 60
+  },
+  {
+   "rule": "2組以上だけ",
+   "bells": 7,
+   "kinds": 14,
+   "moving_bells_mean": 4.57,
+   "choices": 2744,
+   "orders_reached": 462,
+   "share_of_choices_pct": 16.84,
+   "choices_per_order": 5.94,
+   "all_orders": 5040,
+   "share_of_all_orders_pct": 9.17,
+   "back_to_start_choices": 24,
+   "most_ways": 52,
+   "one_way_orders": 92
+  },
+  {
+   "rule": "1組だけ",
+   "bells": 5,
+   "kinds": 4,
+   "moving_bells_mean": 2.0,
+   "choices": 64,
+   "orders_reached": 19,
+   "share_of_choices_pct": 29.69,
+   "choices_per_order": 3.37,
+   "all_orders": 120,
+   "share_of_all_orders_pct": 15.83,
+   "back_to_start_choices": 0,
+   "most_ways": 9,
+   "one_way_orders": 4
+  },
+  {
+   "rule": "1組だけ",
+   "bells": 6,
+   "kinds": 5,
+   "moving_bells_mean": 2.0,
+   "choices": 125,
+   "orders_reached": 34,
+   "share_of_choices_pct": 27.2,
+   "choices_per_order": 3.68,
+   "all_orders": 720,
+   "share_of_all_orders_pct": 4.72,
+   "back_to_start_choices": 0,
+   "most_ways": 12,
+   "one_way_orders": 6
+  },
+  {
+   "rule": "1組だけ",
+   "bells": 7,
+   "kinds": 6,
+   "moving_bells_mean": 2.0,
+   "choices": 216,
+   "orders_reached": 55,
+   "share_of_choices_pct": 25.46,
+   "choices_per_order": 3.93,
+   "all_orders": 5040,
+   "share_of_all_orders_pct": 1.09,
+   "back_to_start_choices": 0,
+   "most_ways": 15,
+   "one_way_orders": 8
+  }
+ ],
+ "times_5_to_7": {
+  "kinds": 2.86,
+  "choices": 23.32,
+  "orders_reached": 8.07
+ },
+ "by_row_6": [
+  {
+   "bells": 6,
+   "row": 1,
+   "choices": 12,
+   "orders_reached": 12,
+   "share_of_choices_pct": 100.0,
+   "share_of_all_orders_pct": 1.67,
+   "orders_within_row": 13
+  },
+  {
+   "bells": 6,
+   "row": 2,
+   "choices": 144,
+   "orders_reached": 53,
+   "share_of_choices_pct": 36.81,
+   "share_of_all_orders_pct": 7.36,
+   "orders_within_row": 53
+  },
+  {
+   "bells": 6,
+   "row": 3,
+   "choices": 1728,
+   "orders_reached": 168,
+   "share_of_choices_pct": 9.722,
+   "share_of_all_orders_pct": 23.33,
+   "orders_within_row": 168
+  },
+  {
+   "bells": 6,
+   "row": 4,
+   "choices": 20736,
+   "orders_reached": 387,
+   "share_of_choices_pct": 1.866,
+   "share_of_all_orders_pct": 53.75,
+   "orders_within_row": 387
+  },
+  {
+   "bells": 6,
+   "row": 5,
+   "choices": 248832,
+   "orders_reached": 659,
+   "share_of_choices_pct": 0.2648,
+   "share_of_all_orders_pct": 91.53,
+   "orders_within_row": 659
+  },
+  {
+   "bells": 6,
+   "row": 6,
+   "choices": 2985984,
+   "orders_reached": 720,
+   "share_of_choices_pct": 0.02411,
+   "share_of_all_orders_pct": 100.0,
+   "orders_within_row": 720
+  }
+ ],
+ "ways_6": {
+  "ten_or_more_orders": 57,
+  "ten_or_more_choices_pct": 79.4,
+  "median_ways": 4.0,
+  "orders_covering_half_of_choices": 22,
+  "orders_reached_by_more_ways_than_start": 7,
+  "most_way_orders": [
+   "123465",
+   "213456",
+   "213465"
+  ]
+ },
+ "no_same_move_in_a_row": {
+  "removed_choices": 276,
+  "removed_reach": 12,
+  "kept_choices": 1452,
+  "kept_reach": 168,
+  "kept_share_pct": 11.57
+ },
+ "other_way": {
+  "5": {
+   "kinds": 7,
+   "choices": 343,
+   "orders": 59,
+   "back_to_start": 18,
+   "most_ways": 23,
+   "one_way_orders": 14
+  },
+  "6": {
+   "kinds": 12,
+   "choices": 1728,
+   "orders": 168,
+   "back_to_start": 60,
+   "most_ways": 63,
+   "one_way_orders": 28
+  },
+  "7": {
+   "kinds": 20,
+   "choices": 8000,
+   "orders": 476,
+   "back_to_start": 156,
+   "most_ways": 156,
+   "one_way_orders": 40
+  }
+ },
+ "other_way_equal": true,
+ "figure_example": {
+  "order": [
+   2,
+   3,
+   5,
+   1,
+   6,
+   4
+  ],
+  "choices": [
+   [
+    "1・2",
+    "2・3と4・5",
+    "3・4と5・6"
+   ],
+   [
+    "1・2と4・5",
+    "2・3",
+    "3・4と5・6"
+   ],
+   [
+    "1・2と4・5",
+    "2・3と5・6",
+    "3・4"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,899 @@
+{
+ "field_check": {
+  "expected": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "got": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "all_equal": true
+ },
+ "full_runs_checked": {
+  "runs": 342,
+  "all_720_once": true,
+  "every_step_is_a_move": true
+ },
+ "main": {
+  "seed": 4160,
+  "runs": 4000,
+  "full_runs": 342,
+  "full_percent": 8.55,
+  "full_pm": 0.8666,
+  "mean_orders": 632.8493,
+  "mean_percent": 87.8957,
+  "orders_10_50_90": [
+   518.0,
+   656.0,
+   712.0
+  ],
+  "from_710_percent": 18.325
+ },
+ "remake": [
+  {
+   "seed": 416001,
+   "runs": 4000,
+   "full_runs": 350,
+   "full_percent": 8.75,
+   "full_pm": 0.8757,
+   "mean_orders": 632.6238,
+   "mean_percent": 87.8644
+  },
+  {
+   "seed": 416002,
+   "runs": 4000,
+   "full_runs": 317,
+   "full_percent": 7.925,
+   "full_pm": 0.8371,
+   "mean_orders": 632.341,
+   "mean_percent": 87.8251
+  },
+  {
+   "seed": 416003,
+   "runs": 4000,
+   "full_runs": 329,
+   "full_percent": 8.225,
+   "full_pm": 0.8514,
+   "mean_orders": 632.9675,
+   "mean_percent": 87.9122
+  },
+  {
+   "seed": 416004,
+   "runs": 4000,
+   "full_runs": 338,
+   "full_percent": 8.45,
+   "full_pm": 0.862,
+   "mean_orders": 630.8793,
+   "mean_percent": 87.6221
+  },
+  {
+   "seed": 416005,
+   "runs": 4000,
+   "full_runs": 347,
+   "full_percent": 8.675,
+   "full_pm": 0.8723,
+   "mean_orders": 631.6263,
+   "mean_percent": 87.7259
+  }
+ ],
+ "six_together": {
+  "runs": 24000,
+  "full_runs": 2023,
+  "full_percent": 8.4292,
+  "full_pm": 0.3515,
+  "mean_orders": 632.2145,
+  "mean_percent": 87.8076,
+  "from_710_percent": 17.4542,
+  "under_half_percent": 0.7625,
+  "orders_10_50_90": [
+   515.0,
+   655.0,
+   712.0
+  ]
+ },
+ "back_to_start": {
+  "full_runs": 2023,
+  "runs": 10,
+  "percent_of_full": 0.4943,
+  "pm": 0.3056
+ },
+ "other_ways": [
+  {
+   "bells": 4,
+   "moves": "全部の動き",
+   "way": "行き先の少ない順",
+   "runs": 20000,
+   "full_runs": 17887,
+   "full_percent": 89.435,
+   "full_pm": 0.426,
+   "mean_orders": 23.5835,
+   "mean_percent": 98.2644,
+   "most_orders": 24
+  },
+  {
+   "bells": 5,
+   "moves": "全部の動き",
+   "way": "行き先の少ない順",
+   "runs": 20000,
+   "full_runs": 10270,
+   "full_percent": 51.35,
+   "full_pm": 0.6927,
+   "mean_orders": 110.6233,
+   "mean_percent": 92.1861,
+   "most_orders": 120
+  },
+  {
+   "bells": 7,
+   "moves": "全部の動き",
+   "way": "行き先の少ない順",
+   "runs": 60,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 4537.1667,
+   "mean_percent": 90.0231,
+   "most_orders": 4992
+  },
+  {
+   "bells": 4,
+   "moves": "全部の動き",
+   "way": "でたらめ",
+   "runs": 20000,
+   "full_runs": 880,
+   "full_percent": 4.4,
+   "full_pm": 0.2842,
+   "mean_orders": 18.1116,
+   "mean_percent": 75.465,
+   "most_orders": 24
+  },
+  {
+   "bells": 5,
+   "moves": "全部の動き",
+   "way": "でたらめ",
+   "runs": 20000,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 69.6148,
+   "mean_percent": 58.0123,
+   "most_orders": 114
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "でたらめ",
+   "runs": 4000,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 403.6425,
+   "mean_percent": 56.0615,
+   "most_orders": 606
+  },
+  {
+   "bells": 5,
+   "moves": "全部の動き",
+   "way": "行き先の多い順",
+   "runs": 20000,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 79.6033,
+   "mean_percent": 66.3361,
+   "most_orders": 106
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "行き先の多い順",
+   "runs": 2000,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 474.0045,
+   "mean_percent": 65.834,
+   "most_orders": 551
+  },
+  {
+   "bells": 5,
+   "moves": "2組以上だけ",
+   "way": "行き先の少ない順",
+   "runs": 20000,
+   "full_runs": 0,
+   "full_percent": 0.0,
+   "full_pm": 0.0,
+   "mean_orders": 48.0113,
+   "mean_percent": 40.0094,
+   "most_orders": 60
+  },
+  {
+   "bells": 6,
+   "moves": "2組以上だけ",
+   "way": "行き先の少ない順",
+   "runs": 4000,
+   "full_runs": 32,
+   "full_percent": 0.8,
+   "full_pm": 0.2761,
+   "mean_orders": 641.1903,
+   "mean_percent": 89.0542,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "1組だけ",
+   "way": "行き先の少ない順",
+   "runs": 4000,
+   "full_runs": 64,
+   "full_percent": 1.6,
+   "full_pm": 0.3889,
+   "mean_orders": 550.7783,
+   "mean_percent": 76.497,
+   "most_orders": 720
+  },
+  {
+   "bells": 5,
+   "moves": "1組だけ",
+   "way": "行き先の少ない順",
+   "runs": 20000,
+   "full_runs": 5707,
+   "full_percent": 28.535,
+   "full_pm": 0.6259,
+   "mean_orders": 103.5495,
+   "mean_percent": 86.2912,
+   "most_orders": 120
+  },
+  {
+   "bells": 4,
+   "moves": "1組だけ",
+   "way": "行き先の少ない順",
+   "runs": 20000,
+   "full_runs": 17751,
+   "full_percent": 88.755,
+   "full_pm": 0.4378,
+   "mean_orders": 23.4445,
+   "mean_percent": 97.6854,
+   "most_orders": 24
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の多い動き（1回目）",
+   "runs": 2000,
+   "full_runs": 138,
+   "full_percent": 6.9,
+   "full_pm": 1.1108,
+   "mean_orders": 633.3375,
+   "mean_percent": 87.9635,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の多い動き（2回目）",
+   "runs": 2000,
+   "full_runs": 143,
+   "full_percent": 7.15,
+   "full_pm": 1.1292,
+   "mean_orders": 629.987,
+   "mean_percent": 87.4982,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の多い動き（3回目）",
+   "runs": 2000,
+   "full_runs": 150,
+   "full_percent": 7.5,
+   "full_pm": 1.1544,
+   "mean_orders": 633.7005,
+   "mean_percent": 88.014,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の少ない動き（1回目）",
+   "runs": 2000,
+   "full_runs": 118,
+   "full_percent": 5.9,
+   "full_pm": 1.0327,
+   "mean_orders": 622.4995,
+   "mean_percent": 86.4583,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の少ない動き（2回目）",
+   "runs": 2000,
+   "full_runs": 116,
+   "full_percent": 5.8,
+   "full_pm": 1.0244,
+   "mean_orders": 625.0035,
+   "mean_percent": 86.806,
+   "most_orders": 720
+  },
+  {
+   "bells": 6,
+   "moves": "全部の動き",
+   "way": "少ない順・同じ数なら組の少ない動き（3回目）",
+   "runs": 2000,
+   "full_runs": 113,
+   "full_percent": 5.65,
+   "full_pm": 1.0119,
+   "mean_orders": 623.2935,
+   "mean_percent": 86.5685,
+   "most_orders": 720
+  }
+ ],
+ "tie_rules": [
+  {
+   "way": "少ない順・同じ数なら組の多い動き",
+   "runs": 6000,
+   "full_runs": 431,
+   "full_percent": 7.1833,
+   "full_pm": 0.6534,
+   "mean_percent": 87.8252
+  },
+  {
+   "way": "少ない順・同じ数なら組の少ない動き",
+   "runs": 6000,
+   "full_runs": 347,
+   "full_percent": 5.7833,
+   "full_pm": 0.5907,
+   "mean_percent": 86.6109
+  }
+ ],
+ "by_tuples": [
+  {
+   "bells": 5,
+   "runs": 1500,
+   "full_percent": 51.1333,
+   "full_pm": 2.5297,
+   "mean_percent": 91.9722
+  },
+  {
+   "bells": 6,
+   "runs": 300,
+   "full_percent": 9.3333,
+   "full_pm": 3.2918,
+   "mean_percent": 88.2167
+  }
+ ],
+ "orders_rung": [
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 0,
+   "orders_to": 19,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 20,
+   "orders_to": 39,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 40,
+   "orders_to": 59,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 60,
+   "orders_to": 79,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 80,
+   "orders_to": 99,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 100,
+   "orders_to": 119,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 120,
+   "orders_to": 139,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 140,
+   "orders_to": 159,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 160,
+   "orders_to": 179,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 180,
+   "orders_to": 199,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 200,
+   "orders_to": 219,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 220,
+   "orders_to": 239,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 240,
+   "orders_to": 259,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 260,
+   "orders_to": 279,
+   "percent": 0.125
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 280,
+   "orders_to": 299,
+   "percent": 0.0
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 300,
+   "orders_to": 319,
+   "percent": 0.225
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 320,
+   "orders_to": 339,
+   "percent": 0.25
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 340,
+   "orders_to": 359,
+   "percent": 0.225
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 360,
+   "orders_to": 379,
+   "percent": 0.55
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 380,
+   "orders_to": 399,
+   "percent": 0.55
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 400,
+   "orders_to": 419,
+   "percent": 0.575
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 420,
+   "orders_to": 439,
+   "percent": 1.225
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 440,
+   "orders_to": 459,
+   "percent": 1.1
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 460,
+   "orders_to": 479,
+   "percent": 1.6
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 480,
+   "orders_to": 499,
+   "percent": 1.4
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 500,
+   "orders_to": 519,
+   "percent": 2.325
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 520,
+   "orders_to": 539,
+   "percent": 3.175
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 540,
+   "orders_to": 559,
+   "percent": 4.175
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 560,
+   "orders_to": 579,
+   "percent": 4.375
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 580,
+   "orders_to": 599,
+   "percent": 6.175
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 600,
+   "orders_to": 619,
+   "percent": 6.35
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 620,
+   "orders_to": 639,
+   "percent": 8.025
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 640,
+   "orders_to": 659,
+   "percent": 9.625
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 660,
+   "orders_to": 679,
+   "percent": 10.95
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 680,
+   "orders_to": 699,
+   "percent": 11.625
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 700,
+   "orders_to": 719,
+   "percent": 16.825
+  },
+  {
+   "way": "行き先の少ない順",
+   "orders_from": 720,
+   "orders_to": 720,
+   "percent": 8.55
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 0,
+   "orders_to": 19,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 20,
+   "orders_to": 39,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 40,
+   "orders_to": 59,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 60,
+   "orders_to": 79,
+   "percent": 0.05
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 80,
+   "orders_to": 99,
+   "percent": 0.1
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 100,
+   "orders_to": 119,
+   "percent": 0.2
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 120,
+   "orders_to": 139,
+   "percent": 0.2
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 140,
+   "orders_to": 159,
+   "percent": 0.3
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 160,
+   "orders_to": 179,
+   "percent": 0.675
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 180,
+   "orders_to": 199,
+   "percent": 0.8
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 200,
+   "orders_to": 219,
+   "percent": 0.925
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 220,
+   "orders_to": 239,
+   "percent": 1.325
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 240,
+   "orders_to": 259,
+   "percent": 1.85
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 260,
+   "orders_to": 279,
+   "percent": 2.675
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 280,
+   "orders_to": 299,
+   "percent": 3.65
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 300,
+   "orders_to": 319,
+   "percent": 3.75
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 320,
+   "orders_to": 339,
+   "percent": 5.05
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 340,
+   "orders_to": 359,
+   "percent": 6.075
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 360,
+   "orders_to": 379,
+   "percent": 6.95
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 380,
+   "orders_to": 399,
+   "percent": 8.275
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 400,
+   "orders_to": 419,
+   "percent": 9.4
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 420,
+   "orders_to": 439,
+   "percent": 9.4
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 440,
+   "orders_to": 459,
+   "percent": 10.25
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 460,
+   "orders_to": 479,
+   "percent": 8.45
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 480,
+   "orders_to": 499,
+   "percent": 7.775
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 500,
+   "orders_to": 519,
+   "percent": 5.825
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 520,
+   "orders_to": 539,
+   "percent": 3.175
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 540,
+   "orders_to": 559,
+   "percent": 1.775
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 560,
+   "orders_to": 579,
+   "percent": 0.9
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 580,
+   "orders_to": 599,
+   "percent": 0.175
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 600,
+   "orders_to": 619,
+   "percent": 0.025
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 620,
+   "orders_to": 639,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 640,
+   "orders_to": 659,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 660,
+   "orders_to": 679,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 680,
+   "orders_to": 699,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 700,
+   "orders_to": 719,
+   "percent": 0.0
+  },
+  {
+   "way": "でたらめ",
+   "orders_from": 720,
+   "orders_to": 720,
+   "percent": 0.0
+  }
+ ]
+}

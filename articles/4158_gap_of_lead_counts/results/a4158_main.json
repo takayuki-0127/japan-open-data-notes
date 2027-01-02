@@ -1,0 +1,329 @@
+{
+ "field_check": {
+  "expected": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "got": {
+   "kinds_4_to_8": [
+    4,
+    7,
+    12,
+    20,
+    33
+   ],
+   "moving_bells_5_6_7": [
+    2.8571,
+    3.3333,
+    3.8
+   ],
+   "orders": 720,
+   "table_sum_first_10": 7731,
+   "first_run_rows_1_to_8": [
+    2,
+    24,
+    240,
+    25,
+    241,
+    31,
+    240,
+    25
+   ],
+   "first_run_row_1": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    6
+   ],
+   "first_run_row_60": [
+    5,
+    1,
+    6,
+    4,
+    2,
+    3
+   ],
+   "row_60_number_mean": 353.7538,
+   "runs_with_repeat_by_60": 4000,
+   "first_repeat_mean": 8.094,
+   "lead_gap_mean": 22.9725,
+   "rows_between_mean": 4.2208,
+   "rows_between_max": 6
+  },
+  "all_equal": true
+ },
+ "main": {
+  "moves": {
+   "gap_mean": 22.8683,
+   "gap_pm": 0.0805,
+   "gap_10_50_90": [
+    16.0,
+    22.0,
+    31.0
+   ],
+   "most_bell_mean": 23.578,
+   "least_bell_mean": 0.7097,
+   "no_lead_bell_percent": 70.555
+  },
+  "fresh_orders": {
+   "gap_mean": 7.9827,
+   "gap_pm": 0.0372,
+   "gap_10_50_90": [
+    5.0,
+    8.0,
+    12.0
+   ],
+   "most_bell_mean": 14.1577,
+   "least_bell_mean": 6.175,
+   "no_lead_bell_percent": 0.005
+  },
+  "times": 2.8648,
+  "moves_gap_under_8_percent": 0.245,
+  "mean_by_bell": [
+   13.9202,
+   12.7653,
+   10.1838,
+   8.6821,
+   7.4081,
+   7.0406
+  ],
+  "mean_by_bell_fresh": [
+   10.0219,
+   9.9866,
+   9.991,
+   10.0032,
+   10.0174,
+   9.9802
+  ]
+ },
+ "remake": [
+  {
+   "seed": 415801,
+   "moves_gap": 22.8421,
+   "fresh_gap": 7.9756,
+   "times": 2.864,
+   "moves_no_lead_percent": 69.925,
+   "fresh_no_lead_percent": 0.03
+  },
+  {
+   "seed": 415802,
+   "moves_gap": 22.8939,
+   "fresh_gap": 7.9648,
+   "times": 2.8744,
+   "moves_no_lead_percent": 69.89,
+   "fresh_no_lead_percent": 0.015
+  },
+  {
+   "seed": 415803,
+   "moves_gap": 22.8807,
+   "fresh_gap": 8.0108,
+   "times": 2.8562,
+   "moves_no_lead_percent": 71.25,
+   "fresh_no_lead_percent": 0.005
+  },
+  {
+   "seed": 415804,
+   "moves_gap": 22.877,
+   "fresh_gap": 7.9728,
+   "times": 2.8694,
+   "moves_no_lead_percent": 70.795,
+   "fresh_no_lead_percent": 0.005
+  },
+  {
+   "seed": 415805,
+   "moves_gap": 22.8516,
+   "fresh_gap": 7.9569,
+   "times": 2.8719,
+   "moves_no_lead_percent": 69.88,
+   "fresh_no_lead_percent": 0.005
+  }
+ ],
+ "random_start": {
+  "mean_by_bell": [
+   10.0373,
+   9.8915,
+   10.0516,
+   10.0075,
+   9.9612,
+   10.051
+  ],
+  "gap_mean": 22.8683,
+  "same_gap_every_run": true
+ },
+ "rows_61_to_120": {
+  "gap_mean": 22.8485,
+  "gap_pm": 0.081,
+  "gap_10_50_90": [
+   16.0,
+   22.0,
+   31.0
+  ],
+  "most_bell_mean": 23.579,
+  "least_bell_mean": 0.7306,
+  "no_lead_bell_percent": 69.58
+ },
+ "unused": {
+  "runs_used": 9998,
+  "gap_mean": 18.8255,
+  "gap_pm": 0.0991,
+  "gap_10_50_90": [
+   12.0,
+   19.0,
+   25.0
+  ],
+  "most_bell_mean": 20.55,
+  "least_bell_mean": 1.7245,
+  "no_lead_bell_percent": 40.4781,
+  "times": 2.3583
+ },
+ "rules": [
+  {
+   "rule": "2組以上だけ",
+   "runs": 20000,
+   "gap_mean": 20.8016,
+   "gap_pm": 0.0752,
+   "fresh_gap_mean": 7.9842,
+   "times": 2.6054,
+   "gap_per_mean": 2.0802,
+   "fresh_gap_per_mean": 0.7984,
+   "no_lead_bell_percent": 54.095
+  },
+  {
+   "rule": "1組だけ",
+   "runs": 20000,
+   "gap_mean": 27.8051,
+   "gap_pm": 0.0974,
+   "fresh_gap_mean": 7.9494,
+   "times": 3.4978,
+   "gap_per_mean": 2.7805,
+   "fresh_gap_per_mean": 0.7949,
+   "no_lead_bell_percent": 94.185
+  },
+  {
+   "rule": "3番目で鳴る回数",
+   "runs": 20000,
+   "gap_mean": 13.9444,
+   "gap_pm": 0.0597,
+   "fresh_gap_mean": 7.972,
+   "times": 1.7492,
+   "gap_per_mean": 1.3944,
+   "fresh_gap_per_mean": 0.7972,
+   "no_lead_bell_percent": 7.15
+  },
+  {
+   "rule": "鐘5つ",
+   "runs": 20000,
+   "gap_mean": 20.8763,
+   "gap_pm": 0.0897,
+   "fresh_gap_mean": 8.0086,
+   "times": 2.6067,
+   "gap_per_mean": 1.7397,
+   "fresh_gap_per_mean": 0.6674,
+   "no_lead_bell_percent": 27.635
+  },
+  {
+   "rule": "鐘7つ",
+   "runs": 20000,
+   "gap_mean": 23.6199,
+   "gap_pm": 0.0762,
+   "fresh_gap_mean": 7.86,
+   "times": 3.0051,
+   "gap_per_mean": 2.7556,
+   "fresh_gap_per_mean": 0.917,
+   "no_lead_bell_percent": 93.9
+  },
+  {
+   "rule": "300行",
+   "runs": 4000,
+   "gap_mean": 56.173,
+   "gap_pm": 0.5501,
+   "fresh_gap_mean": 17.9268,
+   "times": 3.1335,
+   "gap_per_mean": 1.1235,
+   "fresh_gap_per_mean": 0.3585,
+   "no_lead_bell_percent": 0.15
+  },
+  {
+   "rule": "1200行",
+   "runs": 4000,
+   "gap_mean": 114.2995,
+   "gap_pm": 1.1824,
+   "fresh_gap_mean": 35.8215,
+   "times": 3.1908,
+   "gap_per_mean": 0.5715,
+   "fresh_gap_per_mean": 0.1791,
+   "no_lead_bell_percent": 0.0
+  }
+ ],
+ "by_tuples": {
+  "runs": 2000,
+  "gap_mean": 23.093,
+  "gap_pm": 0.2605
+ },
+ "example": {
+  "moves_run": 10,
+  "moves_counts": [
+   23,
+   15,
+   7,
+   0,
+   15,
+   0
+  ],
+  "fresh_run": 5,
+  "fresh_counts": [
+   11,
+   10,
+   11,
+   5,
+   10,
+   13
+  ]
+ }
+}
